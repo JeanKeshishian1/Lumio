@@ -64,3 +64,9 @@ export function contrastRatio(a: Oklch, b: Oklch): number {
 export function toCss({ l, c, h }: Oklch): string {
   return `oklch(${l} ${c} ${h})`;
 }
+
+/** Hex string for a color, e.g. `#bcb4f4`, for places CSS can't reach. */
+export function toHex(color: Oklch): string {
+  const { r, g, b } = oklchToSrgb(color);
+  return `#${[r, g, b].map((v) => v.toString(16).padStart(2, "0")).join("")}`;
+}

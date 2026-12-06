@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { contrastRatio, isInSrgbGamut, oklchToSrgb, toCss } from "./color";
+import {
+  contrastRatio,
+  isInSrgbGamut,
+  oklchToSrgb,
+  toCss,
+  toHex,
+} from "./color";
 
 const white = { l: 1, c: 0, h: 0 };
 const black = { l: 0, c: 0, h: 0 };
@@ -38,5 +44,13 @@ describe("contrastRatio", () => {
 describe("toCss", () => {
   it("formats an oklch() string", () => {
     expect(toCss({ l: 0.8, c: 0.09, h: 290 })).toBe("oklch(0.8 0.09 290)");
+  });
+});
+
+describe("toHex", () => {
+  it("writes white, black and a pastel as six-digit hex", () => {
+    expect(toHex({ l: 1, c: 0, h: 0 })).toBe("#ffffff");
+    expect(toHex({ l: 0, c: 0, h: 0 })).toBe("#000000");
+    expect(toHex({ l: 0.8, c: 0.09, h: 290 })).toBe("#bcb4f4");
   });
 });

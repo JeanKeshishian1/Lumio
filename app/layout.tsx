@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Nunito } from "next/font/google";
+import { APP_COLORS } from "@/lib/theme/app-colors";
 import { THEME_INIT_SCRIPT } from "@/lib/theme/prefs";
 import "./globals.css";
 
@@ -19,12 +20,22 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Lumio",
   description: "Learn, review and keep your streak glowing.",
+  applicationName: "Lumio",
+  // Home Screen app on iPhone: full screen and named Lumio. Its icon is
+  // app/apple-icon.png; the favicon is app/icon.svg.
+  appleWebApp: { capable: true, title: "Lumio", statusBarStyle: "default" },
 };
 
 // viewport-fit=cover lets the app draw under a phone's notch and home bar;
 // the shell pads itself with env(safe-area-inset-*) to stay clear of them.
 export const viewport: Viewport = {
   viewportFit: "cover",
+  // Tints the browser bar and the installed app's title bar to match the
+  // background in each mode.
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: APP_COLORS.light },
+    { media: "(prefers-color-scheme: dark)", color: APP_COLORS.dark },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
