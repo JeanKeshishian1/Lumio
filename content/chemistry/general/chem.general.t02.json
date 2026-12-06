@@ -1,0 +1,481 @@
+{
+  "id": "chem.general.t02",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c01",
+  "number": 2,
+  "title": "Atoms, molecules and relative masses",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Atoms and chemical elements",
+        "body": "An **atom** is the smallest particle of a chemical element that keeps that element's chemical properties. Every atom has a tiny, positively charged nucleus surrounded by negatively charged electrons, and the charges balance, so an atom is electrically neutral. Topic 3 looks inside the atom in detail.\n\nA **chemical element** is a type of atom with the same nuclear charge (the same number of protons). 118 elements are known today. Each has a symbol: H, O, Na, Cl.\n\nKeep the element apart from the simple substance it forms. Oxygen the *element* is present in water, in CO₂ and in the air. Oxygen the *simple substance* is the gas O₂. One element can form several simple substances, such as O₂ and ozone, O₃; this is called **allotropy**."
+      },
+      {
+        "heading": "Molecules",
+        "body": "A **molecule** is the smallest particle of a substance that keeps the chemical properties of that substance. It is made of atoms held together by chemical bonds: O₂ has two oxygen atoms, H₂O has two hydrogen atoms and one oxygen atom. Noble gases are a special case: their molecules are single atoms (He, Ne, Ar).\n\nNot every substance is built from molecules. Ionic substances such as NaCl are made of ions, and some solids, like diamond and quartz (SiO₂), are giant networks of atoms. For these, the formula shows only the ratio of particles.\n\nIn a chemical reaction, molecules break apart and their atoms join up in new ways, but the atoms themselves are kept. That is why the total mass of the substances doesn't change in a reaction (the **law of conservation of mass**)."
+      },
+      {
+        "heading": "Relative atomic mass",
+        "body": "Atoms are extremely light: a hydrogen atom has a mass of about 1.67 × 10⁻²⁴ g. Numbers like that are awkward, so chemists compare atoms with a standard instead.\n\nThe **atomic mass unit** (u) is 1/12 of the mass of one carbon-12 atom, about 1.66 × 10⁻²⁴ g. The **relative atomic mass** (Ar) of an element says how many times heavier its atom is than this unit:\n\nAr = m(atom) / u\n\nAr has no unit, because it is a ratio. For oxygen, Ar = 16: an oxygen atom is 16 times heavier than 1/12 of a carbon-12 atom.\n\nThe values in the periodic table are averages over the element's natural isotopes (topic 3), which is why some are not whole numbers. Chlorine is the classic case: Ar(Cl) = 35.5."
+      },
+      {
+        "heading": "Relative molecular mass and molar mass",
+        "body": "The **relative molecular mass** (Mr) is the sum of the relative atomic masses of all atoms in the formula:\n\n- Mr(H₂SO₄) = 2 × 1 + 32 + 4 × 16 = 98\n- Mr(Ca(OH)₂) = 40 + 2 × (16 + 1) = 74 (the subscript after the brackets multiplies everything inside)\n\nFor ionic or network substances the same sum is called the relative formula mass, and it is worked out the same way.\n\nThe molar mass from topic 1 links the two scales: **M in g/mol equals Mr in number**. Water has Mr = 18, so one molecule weighs 18 u and one mole weighs 18 g."
+      },
+      {
+        "heading": "Mass fraction of an element",
+        "body": "The **mass fraction** (ω) of an element tells you what share of a compound's mass that element makes up:\n\nω(E) = n × Ar(E) / Mr × 100%\n\nwhere n is the number of atoms of E in the formula.\n\n*Example:* in water, ω(H) = 2 × 1 / 18 × 100% ≈ 11.1% and ω(O) = 16 / 18 × 100% ≈ 88.9%. The fractions of all elements add up to 100%.\n\nThe reverse works too. To find a formula from mass fractions, divide each percentage by the element's Ar and turn the results into the smallest whole-number ratio. That gives the empirical formula; if you also know Mr, you can scale it up to the molecular formula."
+      }
+    ],
+    "keyPoints": [
+      "An atom is the smallest particle of an element that keeps its chemical properties; a molecule is the smallest particle of a substance that keeps its chemical properties.",
+      "A chemical element is a type of atom with the same nuclear charge; one element can form several simple substances (allotropy).",
+      "The atomic mass unit is 1/12 of the mass of a carbon-12 atom, about 1.66 × 10⁻²⁴ g.",
+      "Ar and Mr have no units; Mr is the sum of the Ar values of all atoms in the formula.",
+      "Molar mass in g/mol equals Mr in number.",
+      "Mass fraction: ω(E) = n × Ar(E) / Mr × 100%."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t02.f01",
+      "front": "Atom",
+      "back": "The smallest particle of a chemical element that keeps that element's chemical properties; electrically neutral."
+    },
+    {
+      "id": "chem.general.t02.f02",
+      "front": "Molecule",
+      "back": "The smallest particle of a substance that keeps the chemical properties of that substance."
+    },
+    {
+      "id": "chem.general.t02.f03",
+      "front": "Chemical element",
+      "back": "A type of atom with the same nuclear charge (the same number of protons)."
+    },
+    {
+      "id": "chem.general.t02.f04",
+      "front": "Allotropy",
+      "back": "One element forming several simple substances, e.g. oxygen O₂ and ozone O₃."
+    },
+    {
+      "id": "chem.general.t02.f05",
+      "front": "Atomic mass unit (u)",
+      "back": "1/12 of the mass of one carbon-12 atom, about 1.66 × 10⁻²⁴ g."
+    },
+    {
+      "id": "chem.general.t02.f06",
+      "front": "Relative atomic mass (Ar)",
+      "back": "How many times an atom's mass is greater than 1/12 of the mass of a carbon-12 atom. It has no unit."
+    },
+    {
+      "id": "chem.general.t02.f07",
+      "front": "Why is Ar(Cl) = 35.5 and not a whole number?",
+      "back": "Periodic table values are averages over an element's natural isotopes."
+    },
+    {
+      "id": "chem.general.t02.f08",
+      "front": "Relative molecular mass (Mr)",
+      "back": "The sum of the relative atomic masses of all atoms in a formula, e.g. Mr(H₂O) = 2 × 1 + 16 = 18."
+    },
+    {
+      "id": "chem.general.t02.f09",
+      "front": "Link between Mr and molar mass",
+      "back": "Molar mass in g/mol equals Mr in number: Mr(CO₂) = 44, so M(CO₂) = 44 g/mol."
+    },
+    {
+      "id": "chem.general.t02.f10",
+      "front": "Mass fraction of an element",
+      "back": "ω(E) = n × Ar(E) / Mr × 100%"
+    },
+    {
+      "id": "chem.general.t02.f11",
+      "front": "Finding an empirical formula from mass fractions",
+      "back": "Divide each element's percentage by its Ar, then turn the results into the smallest whole-number ratio."
+    },
+    {
+      "id": "chem.general.t02.f12",
+      "front": "Law of conservation of mass",
+      "back": "The total mass of substances does not change in a chemical reaction, because atoms are only rearranged."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t02.e01",
+      "prompt": "Find the relative molecular mass of sulfuric acid, H₂SO₄. (Ar: H 1, S 32, O 16)",
+      "answer": 98,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "2 * 1 + 32 + 4 * 16",
+      "hints": ["Multiply each Ar by the number of those atoms, then add."],
+      "solution": "Mr = 2 × Ar(H) + Ar(S) + 4 × Ar(O)\n\nMr(H₂SO₄) = 2 × 1 + 32 + 4 × 16 = **98**."
+    },
+    {
+      "id": "chem.general.t02.e02",
+      "prompt": "Find the relative formula mass of calcium hydroxide, Ca(OH)₂. (Ar: Ca 40, O 16, H 1)",
+      "answer": 74,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "40 + 2 * (16 + 1)",
+      "hints": ["The subscript 2 after the brackets applies to both O and H."],
+      "solution": "Ca(OH)₂ contains 1 Ca, 2 O and 2 H.\n\nMr = 40 + 2 × (16 + 1) = 40 + 34 = **74**."
+    },
+    {
+      "id": "chem.general.t02.e03",
+      "prompt": "Find the relative formula mass of copper(II) sulfate pentahydrate, CuSO₄·5H₂O. (Ar: Cu 64, S 32, O 16, H 1)",
+      "answer": 250,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "64 + 32 + 4 * 16 + 5 * (2 * 1 + 16)",
+      "hints": [
+        "Work out CuSO₄ and H₂O separately.",
+        "The 5 in front of H₂O means five water molecules: add 5 × Mr(H₂O)."
+      ],
+      "solution": "1. Mr(CuSO₄) = 64 + 32 + 4 × 16 = 160.\n2. Mr(H₂O) = 2 × 1 + 16 = 18, and 5 × 18 = 90.\n3. Mr(CuSO₄·5H₂O) = 160 + 90 = **250**."
+    },
+    {
+      "id": "chem.general.t02.e04",
+      "prompt": "What is the mass fraction of oxygen in carbon dioxide, CO₂? (Ar: C 12, O 16)",
+      "answer": 72.7,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "2 * 16 / 44 * 100",
+      "hints": ["First find Mr(CO₂).", "ω(O) = n × Ar(O) / Mr × 100%."],
+      "solution": "1. Mr(CO₂) = 12 + 2 × 16 = 44.\n2. ω(O) = 2 × 16 / 44 × 100% = 32 / 44 × 100% ≈ **72.7%**."
+    },
+    {
+      "id": "chem.general.t02.e05",
+      "prompt": "What is the mass fraction of nitrogen in ammonium nitrate, NH₄NO₃? (Ar: N 14, H 1, O 16)",
+      "answer": 35,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "2 * 14 / (2 * 14 + 4 * 1 + 3 * 16) * 100",
+      "hints": [
+        "Count the nitrogen atoms carefully: there is one in NH₄ and one in NO₃."
+      ],
+      "solution": "1. NH₄NO₃ contains 2 N, 4 H and 3 O, so Mr = 2 × 14 + 4 × 1 + 3 × 16 = 80.\n2. ω(N) = 2 × 14 / 80 × 100% = **35%**."
+    },
+    {
+      "id": "chem.general.t02.e06",
+      "prompt": "What is the mass of one carbon-12 atom? Take u = 1.66 × 10⁻²⁴ g and give the answer as a number × 10⁻²³ g.",
+      "answer": 1.99,
+      "unit": "× 10⁻²³ g",
+      "tolerance": 0.01,
+      "check": "12 * 0.166",
+      "hints": ["By definition, a carbon-12 atom has a mass of exactly 12 u."],
+      "solution": "m = 12 × u = 12 × 1.66 × 10⁻²⁴ g = 19.92 × 10⁻²⁴ g ≈ **1.99 × 10⁻²³ g**."
+    },
+    {
+      "id": "chem.general.t02.e07",
+      "prompt": "An atom of an element has a mass of 3.82 × 10⁻²³ g. What is the element's relative atomic mass? (u = 1.66 × 10⁻²⁴ g)",
+      "answer": 23,
+      "unit": "",
+      "tolerance": 0.1,
+      "check": "3.82 / 0.166",
+      "hints": [
+        "Ar = m(atom) / u.",
+        "Watch the powers of ten: 10⁻²³ / 10⁻²⁴ = 10."
+      ],
+      "solution": "Ar = m(atom) / u = 3.82 × 10⁻²³ g ÷ 1.66 × 10⁻²⁴ g ≈ **23**.\n\nAn element with Ar = 23 is sodium, Na."
+    },
+    {
+      "id": "chem.general.t02.e08",
+      "prompt": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass, and its Mr is 60. How many carbon atoms are in one molecule? (Ar: C 12, H 1, O 16)",
+      "answer": 2,
+      "unit": "atoms",
+      "tolerance": 0.01,
+      "check": "60 / (12 + 2 * 1 + 16)",
+      "hints": [
+        "Divide each percentage by its Ar to get the atom ratio.",
+        "Find Mr of the empirical formula and compare it with 60."
+      ],
+      "solution": "1. Atom ratio: C 40.0 / 12 = 3.33; H 6.7 / 1 = 6.7; O 53.3 / 16 = 3.33.\n2. Divide by the smallest (3.33): C : H : O = 1 : 2 : 1, so the empirical formula is CH₂O, with Mr = 12 + 2 + 16 = 30.\n3. 60 / 30 = 2, so the molecular formula is C₂H₄O₂, with **2 carbon atoms**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t02.q01",
+      "type": "single",
+      "prompt": "Which statement best defines an atom?",
+      "options": [
+        {
+          "text": "The smallest particle of a chemical element that keeps its chemical properties",
+          "explanation": "Right: this is the definition used in chemistry."
+        },
+        {
+          "text": "The smallest particle of a substance that keeps the substance's properties",
+          "explanation": "This defines a molecule, not an atom."
+        },
+        {
+          "text": "A particle with an electric charge",
+          "explanation": "That is an ion. An atom is electrically neutral."
+        },
+        {
+          "text": "A particle that cannot be divided in any way",
+          "explanation": "Atoms are made of a nucleus and electrons, and nuclei can change in nuclear reactions. They are only indivisible in chemical reactions."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An atom is the smallest particle of an element that still behaves chemically like that element. It is neutral, and it has inner parts (topic 3).",
+      "difficulty": 1,
+      "tags": ["atom"]
+    },
+    {
+      "id": "chem.general.t02.q02",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Atom",
+          "right": "Smallest particle of an element that keeps its chemical properties"
+        },
+        {
+          "left": "Molecule",
+          "right": "Smallest particle of a substance that keeps its chemical properties"
+        },
+        {
+          "left": "Chemical element",
+          "right": "A type of atom with the same nuclear charge"
+        },
+        {
+          "left": "Allotropy",
+          "right": "One element forming several simple substances"
+        }
+      ],
+      "explanation": "Atoms of one element make up that element; atoms join into molecules; and one element can make several simple substances, such as O₂ and O₃.",
+      "difficulty": 1,
+      "tags": ["atom", "molecule"]
+    },
+    {
+      "id": "chem.general.t02.q03",
+      "type": "multiple",
+      "prompt": "Which of these substances are made of molecules? Select all that apply.",
+      "options": [
+        {
+          "text": "Oxygen, O₂",
+          "explanation": "Molecular: each particle is two bonded oxygen atoms."
+        },
+        {
+          "text": "Water, H₂O",
+          "explanation": "Molecular: each particle is one H₂O molecule."
+        },
+        {
+          "text": "Sodium chloride, NaCl",
+          "explanation": "Not molecular: NaCl is a crystal of Na⁺ and Cl⁻ ions."
+        },
+        {
+          "text": "Diamond, C",
+          "explanation": "Not molecular: diamond is one giant network of carbon atoms."
+        },
+        {
+          "text": "Carbon dioxide, CO₂",
+          "explanation": "Molecular: each particle is one CO₂ molecule."
+        }
+      ],
+      "answer": [0, 1, 4],
+      "explanation": "O₂, H₂O and CO₂ are made of separate molecules. NaCl is ionic and diamond is a covalent network, so their formulas show only the ratio of particles.",
+      "difficulty": 2,
+      "tags": ["molecule"]
+    },
+    {
+      "id": "chem.general.t02.q04",
+      "type": "true_false",
+      "prompt": "The relative atomic mass of oxygen is 16 g.",
+      "answer": false,
+      "explanation": "False. Relative atomic mass is a ratio, so it has no unit: Ar(O) = 16. An oxygen atom has a mass of 16 u, about 2.66 × 10⁻²³ g, and a mole of oxygen atoms has a mass of 16 g.",
+      "difficulty": 1,
+      "tags": ["relative mass"]
+    },
+    {
+      "id": "chem.general.t02.q05",
+      "type": "fill_blank",
+      "prompt": "The atomic mass unit is 1/___ of the mass of one carbon-12 atom.",
+      "answer": ["12", "twelve"],
+      "explanation": "The atomic mass unit is 1/12 of the mass of a carbon-12 atom, about 1.66 × 10⁻²⁴ g.",
+      "difficulty": 1,
+      "tags": ["relative mass"]
+    },
+    {
+      "id": "chem.general.t02.q06",
+      "type": "true_false",
+      "prompt": "The relative atomic mass of chlorine, 35.5, is not a whole number because it is an average over chlorine's natural isotopes.",
+      "answer": true,
+      "explanation": "True. Natural chlorine is a mix of chlorine-35 and chlorine-37, and the periodic table gives the weighted average, 35.5.",
+      "difficulty": 2,
+      "tags": ["relative mass"]
+    },
+    {
+      "id": "chem.general.t02.q07",
+      "type": "numeric",
+      "prompt": "Find the relative molecular mass of nitric acid, HNO₃. (Ar: H 1, N 14, O 16)",
+      "answer": 63,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "1 + 14 + 3 * 16",
+      "explanation": "Mr(HNO₃) = 1 + 14 + 3 × 16 = 63.",
+      "difficulty": 1,
+      "tags": ["relative mass"]
+    },
+    {
+      "id": "chem.general.t02.q08",
+      "type": "numeric",
+      "prompt": "Find the relative formula mass of aluminium sulfate, Al₂(SO₄)₃. (Ar: Al 27, S 32, O 16)",
+      "answer": 342,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "2 * 27 + 3 * (32 + 4 * 16)",
+      "explanation": "Al₂(SO₄)₃ has 2 Al and 3 SO₄ groups: 2 × 27 + 3 × (32 + 4 × 16) = 54 + 3 × 96 = 54 + 288 = 342.",
+      "difficulty": 2,
+      "tags": ["relative mass"]
+    },
+    {
+      "id": "chem.general.t02.q09",
+      "type": "single",
+      "prompt": "A gas is made of diatomic molecules X₂ and has Mr = 71. Which element is X? (Ar: N 14, O 16, F 19, Cl 35.5)",
+      "options": [
+        {
+          "text": "Nitrogen",
+          "explanation": "Mr(N₂) = 2 × 14 = 28, not 71."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "Mr(O₂) = 2 × 16 = 32, not 71."
+        },
+        {
+          "text": "Fluorine",
+          "explanation": "Mr(F₂) = 2 × 19 = 38, not 71."
+        },
+        {
+          "text": "Chlorine",
+          "explanation": "Right: Mr(Cl₂) = 2 × 35.5 = 71."
+        }
+      ],
+      "answer": 3,
+      "explanation": "Each atom has Ar = 71 / 2 = 35.5, which is chlorine. The gas is Cl₂.",
+      "difficulty": 2,
+      "tags": ["relative mass"]
+    },
+    {
+      "id": "chem.general.t02.q10",
+      "type": "single",
+      "prompt": "The relative molecular mass of water is 18. What is its molar mass?",
+      "options": [
+        {
+          "text": "18 g/mol",
+          "explanation": "Right: molar mass in g/mol equals Mr in number."
+        },
+        {
+          "text": "18 kg/mol",
+          "explanation": "In kg/mol it would be 0.018 kg/mol, not 18."
+        },
+        {
+          "text": "1.8 g/mol",
+          "explanation": "The number doesn't change: it is the same as Mr."
+        },
+        {
+          "text": "18 × 6.022 × 10²³ g/mol",
+          "explanation": "18 g is already the mass of 6.022 × 10²³ molecules, so there is no need to multiply by N_A."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Molar mass in g/mol is numerically equal to Mr, so M(H₂O) = 18 g/mol.",
+      "difficulty": 1,
+      "tags": ["molar mass"]
+    },
+    {
+      "id": "chem.general.t02.q11",
+      "type": "single",
+      "prompt": "In which compound is the mass fraction of oxygen highest? (Ar: H 1, C 12, O 16, S 32, Ca 40)",
+      "options": [
+        {
+          "text": "H₂O",
+          "explanation": "Right: ω(O) = 16 / 18 ≈ 88.9%, the highest of the four."
+        },
+        {
+          "text": "CO₂",
+          "explanation": "ω(O) = 32 / 44 ≈ 72.7%, lower than in water."
+        },
+        {
+          "text": "SO₂",
+          "explanation": "ω(O) = 32 / 64 = 50%."
+        },
+        {
+          "text": "CaO",
+          "explanation": "ω(O) = 16 / 56 ≈ 28.6%, the lowest of the four."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Work out ω(O) = n × 16 / Mr for each: H₂O 88.9%, CO₂ 72.7%, SO₂ 50%, CaO 28.6%. More oxygen atoms doesn't always mean a higher fraction; what matters is their share of the total mass.",
+      "difficulty": 2,
+      "tags": ["mass fraction"]
+    },
+    {
+      "id": "chem.general.t02.q12",
+      "type": "numeric",
+      "prompt": "What is the mass fraction of hydrogen in methane, CH₄, in %? (Ar: C 12, H 1)",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "4 * 1 / (12 + 4 * 1) * 100",
+      "explanation": "Mr(CH₄) = 12 + 4 = 16, so ω(H) = 4 × 1 / 16 × 100% = 25%.",
+      "difficulty": 1,
+      "tags": ["mass fraction"]
+    },
+    {
+      "id": "chem.general.t02.q13",
+      "type": "numeric",
+      "prompt": "What is the mass fraction of iron in iron(III) oxide, Fe₂O₃, in %? (Ar: Fe 56, O 16)",
+      "answer": 70,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "2 * 56 / (2 * 56 + 3 * 16) * 100",
+      "explanation": "Mr(Fe₂O₃) = 2 × 56 + 3 × 16 = 160, so ω(Fe) = 112 / 160 × 100% = 70%.",
+      "difficulty": 2,
+      "tags": ["mass fraction"]
+    },
+    {
+      "id": "chem.general.t02.q14",
+      "type": "single",
+      "prompt": "A compound contains 75% carbon and 25% hydrogen by mass. What is its formula? (Ar: C 12, H 1)",
+      "options": [
+        {
+          "text": "CH₄",
+          "explanation": "Right: C 75 / 12 = 6.25 and H 25 / 1 = 25, a ratio of 1 : 4."
+        },
+        {
+          "text": "C₃H",
+          "explanation": "This uses the percentages directly. Divide each one by Ar first."
+        },
+        {
+          "text": "CH₃",
+          "explanation": "The ratio 6.25 : 25 is 1 : 4, not 1 : 3."
+        },
+        {
+          "text": "C₂H₆",
+          "explanation": "C₂H₆ (ethane) has ω(C) = 24 / 30 = 80%, not 75%."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Divide each percentage by Ar: C 75 / 12 = 6.25, H 25 / 1 = 25. Divide by the smaller number: 1 : 4, so the formula is CH₄ (methane), with ω(C) = 12 / 16 = 75%.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    }
+  ],
+  "sources": ["Atom. Molecule. Relative atomic & molecular masses."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
