@@ -1,0 +1,513 @@
+{
+  "id": "chem.general.t09",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c03",
+  "number": 9,
+  "title": "Oxidation-reduction reactions",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Oxidation and reduction",
+        "body": "**Oxidation-reduction (redox) reactions** are reactions in which the oxidation numbers of atoms change, because electrons pass from one atom to another.\n\n- **Oxidation** is the loss of electrons: the oxidation number goes **up**. Zn⁰ − 2e⁻ → Zn⁺².\n- **Reduction** is the gain of electrons: the oxidation number goes **down**. Cu⁺² + 2e⁻ → Cu⁰.\n\nThe two always happen together, and the electrons lost equal the electrons gained. In Zn + CuSO₄ → ZnSO₄ + Cu, zinc is oxidised and copper ions are reduced.\n\nThe substance that takes electrons is the **oxidising agent** (oxidant); it is itself **reduced**. The substance that gives electrons is the **reducing agent** (reductant); it is itself **oxidised**. Here Cu²⁺ is the oxidising agent and Zn the reducing agent."
+      },
+      {
+        "heading": "Oxidising and reducing agents",
+        "body": "Typical **oxidising agents**: F₂, O₂, Cl₂, nitric acid HNO₃, concentrated H₂SO₄, KMnO₄, K₂Cr₂O₇. Typical **reducing agents**: metals, H₂, C, CO, H₂S, NH₃.\n\nThe oxidation number tells you what an atom can do:\n\n- At its **highest** oxidation number it can only gain electrons, so it can only be an oxidising agent: N⁺⁵ in HNO₃, S⁺⁶ in H₂SO₄, Mn⁺⁷ in KMnO₄.\n- At its **lowest** it can only lose electrons, so it can only be a reducing agent: S⁻² in H₂S, N⁻³ in NH₃.\n- In between it can do both: S⁺⁴ in SO₂, N⁺³ in HNO₂.\n\nThe products can depend on conditions. KMnO₄ (Mn⁺⁷) is reduced to colourless Mn²⁺ in acid, to brown MnO₂ in neutral solution and to green MnO₄²⁻ in alkali."
+      },
+      {
+        "heading": "Types of redox reactions",
+        "body": "- **Intermolecular**: the oxidising and reducing atoms are in different substances: Zn + CuSO₄ → ZnSO₄ + Cu.\n- **Intramolecular**: both are in the same substance: 2KClO₃ → 2KCl + 3O₂ (Cl⁺⁵ is reduced, O⁻² is oxidised).\n- **Disproportionation**: atoms of one element in one oxidation state are both oxidised and reduced: Cl₂ + 2NaOH → NaCl + NaClO + H₂O (Cl⁰ → Cl⁻¹ and Cl⁺¹)."
+      },
+      {
+        "heading": "Balancing by electron balance",
+        "body": "Redox equations are balanced so that the electrons lost equal the electrons gained.\n\n*Example:* copper with dilute nitric acid, Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O.\n\n1. Find the atoms whose oxidation numbers change: Cu⁰ → Cu⁺² and N⁺⁵ → N⁺².\n2. Write the electron changes: Cu⁰ − 2e⁻ → Cu⁺² and N⁺⁵ + 3e⁻ → N⁺².\n3. Make them equal: the lowest common multiple of 2 and 3 is 6, so multiply copper by 3 and nitrogen by 2.\n4. Put these in the equation, then balance the other atoms, leaving H and O for last. Extra HNO₃ is needed to make 3Cu(NO₃)₂: 6 NO₃⁻ plus 2 N reduced = 8 HNO₃.\n\n**3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O**\n\nCheck the oxygen: 24 on the left; 18 + 2 + 4 = 24 on the right."
+      }
+    ],
+    "keyPoints": [
+      "Redox reactions change oxidation numbers: oxidation is losing electrons (number goes up), reduction is gaining them (number goes down).",
+      "The oxidising agent gains electrons and is reduced; the reducing agent loses electrons and is oxidised.",
+      "Highest oxidation state: only an oxidant; lowest: only a reductant; in between: both.",
+      "Types: intermolecular, intramolecular and disproportionation.",
+      "Electron balance: electrons lost = electrons gained; use the lowest common multiple to find coefficients, then balance H and O last."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t09.f01",
+      "front": "Redox reaction",
+      "back": "A reaction in which oxidation numbers change because electrons move between atoms."
+    },
+    {
+      "id": "chem.general.t09.f02",
+      "front": "Oxidation",
+      "back": "Loss of electrons; the oxidation number increases."
+    },
+    {
+      "id": "chem.general.t09.f03",
+      "front": "Reduction",
+      "back": "Gain of electrons; the oxidation number decreases."
+    },
+    {
+      "id": "chem.general.t09.f04",
+      "front": "Oxidising agent",
+      "back": "Takes electrons and is itself reduced (e.g. Cl₂, O₂, HNO₃, KMnO₄)."
+    },
+    {
+      "id": "chem.general.t09.f05",
+      "front": "Reducing agent",
+      "back": "Gives electrons and is itself oxidised (e.g. metals, H₂, C, CO, H₂S)."
+    },
+    {
+      "id": "chem.general.t09.f06",
+      "front": "Atom at its highest oxidation number",
+      "back": "Can only be an oxidising agent (N⁺⁵, S⁺⁶, Mn⁺⁷)."
+    },
+    {
+      "id": "chem.general.t09.f07",
+      "front": "Atom at its lowest oxidation number",
+      "back": "Can only be a reducing agent (S⁻², N⁻³)."
+    },
+    {
+      "id": "chem.general.t09.f08",
+      "front": "Intramolecular redox reaction",
+      "back": "Oxidant and reductant atoms are in one substance: 2KClO₃ → 2KCl + 3O₂."
+    },
+    {
+      "id": "chem.general.t09.f09",
+      "front": "Disproportionation",
+      "back": "One element in one state is both oxidised and reduced: Cl₂ + 2NaOH → NaCl + NaClO + H₂O."
+    },
+    {
+      "id": "chem.general.t09.f10",
+      "front": "Electron balance rule",
+      "back": "Electrons lost by the reductant = electrons gained by the oxidant."
+    },
+    {
+      "id": "chem.general.t09.f11",
+      "front": "KMnO₄ products by medium",
+      "back": "Acid: Mn²⁺ (colourless). Neutral: MnO₂ (brown). Alkaline: MnO₄²⁻ (green)."
+    },
+    {
+      "id": "chem.general.t09.f12",
+      "front": "Copper with dilute nitric acid",
+      "back": "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t09.e01",
+      "prompt": "How many moles of electrons are lost when 0.5 mol of zinc is oxidised to Zn²⁺?",
+      "answer": 1,
+      "unit": "mol",
+      "tolerance": 0.001,
+      "check": "0.5 * 2",
+      "hints": ["Each zinc atom loses 2 electrons: Zn⁰ − 2e⁻ → Zn⁺²."],
+      "solution": "Each Zn loses 2 electrons, so 0.5 mol of Zn loses 0.5 × 2 = **1 mol of electrons**."
+    },
+    {
+      "id": "chem.general.t09.e02",
+      "prompt": "In the reaction 2Al + 3Cl₂ → 2AlCl₃, how many electrons are transferred in total for the equation as written?",
+      "answer": 6,
+      "unit": "electrons",
+      "tolerance": 0,
+      "check": "2 * 3",
+      "hints": ["Each Al goes from 0 to +3.", "There are 2 Al atoms."],
+      "solution": "Al⁰ − 3e⁻ → Al⁺³, and there are 2 Al: 2 × 3 = **6 electrons**. Check: 3 Cl₂ = 6 Cl atoms, each gaining 1 electron, so 6 gained."
+    },
+    {
+      "id": "chem.general.t09.e03",
+      "prompt": "Balance Al + O₂ → Al₂O₃ by electron balance. What is the sum of all the coefficients?",
+      "answer": 9,
+      "unit": "",
+      "tolerance": 0,
+      "check": "4 + 3 + 2",
+      "hints": [
+        "Al⁰ − 3e⁻ → Al⁺³; O₂⁰ + 4e⁻ → 2O⁻².",
+        "The lowest common multiple of 3 and 4 is 12."
+      ],
+      "solution": "1. Al⁰ − 3e⁻ → Al⁺³ (×4); O₂ + 4e⁻ → 2O⁻² (×3).\n2. **4Al + 3O₂ → 2Al₂O₃**.\n3. Sum of coefficients: 4 + 3 + 2 = **9**."
+    },
+    {
+      "id": "chem.general.t09.e04",
+      "prompt": "Balance Cu + HNO₃ (dilute) → Cu(NO₃)₂ + NO + H₂O. What is the coefficient in front of HNO₃?",
+      "answer": 8,
+      "unit": "",
+      "tolerance": 0,
+      "check": "3 * 2 + 2",
+      "hints": [
+        "Cu⁰ − 2e⁻ → Cu⁺² (×3); N⁺⁵ + 3e⁻ → N⁺² (×2).",
+        "Nitric acid is also needed for the nitrate in 3Cu(NO₃)₂."
+      ],
+      "solution": "1. Electron balance gives 3Cu and 2NO.\n2. 3Cu(NO₃)₂ needs 6 nitrate groups; 2 more N are reduced to NO. Total HNO₃ = 6 + 2 = **8**.\n3. 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O."
+    },
+    {
+      "id": "chem.general.t09.e05",
+      "prompt": "Balance MnO₂ + HCl → MnCl₂ + Cl₂ + H₂O. What is the coefficient in front of HCl?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 + 2",
+      "hints": [
+        "Mn⁺⁴ + 2e⁻ → Mn⁺²; 2Cl⁻ − 2e⁻ → Cl₂⁰. They already match.",
+        "HCl is also needed for the chloride in MnCl₂."
+      ],
+      "solution": "1. One MnO₂ takes 2 electrons; 2 Cl⁻ give 2 electrons to form one Cl₂.\n2. MnCl₂ needs 2 more Cl⁻ that aren't oxidised. Total HCl = 2 + 2 = **4**.\n3. MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O."
+    },
+    {
+      "id": "chem.general.t09.e06",
+      "prompt": "Balance KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O. What is the coefficient in front of HCl?",
+      "answer": 16,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 * 1 + 2 * 2 + 5 * 2",
+      "hints": [
+        "Mn⁺⁷ + 5e⁻ → Mn⁺² (×2); 2Cl⁻ − 2e⁻ → Cl₂ (×5).",
+        "Count the Cl in 2KCl, 2MnCl₂ and 5Cl₂."
+      ],
+      "solution": "1. Electron balance: 2Mn and 5Cl₂.\n2. Chlorine needed: 2 (in 2KCl) + 4 (in 2MnCl₂) + 10 (in 5Cl₂) = **16 HCl**.\n3. 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O."
+    },
+    {
+      "id": "chem.general.t09.e07",
+      "prompt": "6.5 g of zinc is added to excess copper(II) sulfate solution. What mass of copper forms? (Ar: Zn 65, Cu 64)",
+      "answer": 6.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "6.5 / 65 * 64",
+      "hints": ["Zn + CuSO₄ → ZnSO₄ + Cu: 1 mol Zn gives 1 mol Cu."],
+      "solution": "1. n(Zn) = 6.5 / 65 = 0.1 mol.\n2. By the equation n(Cu) = n(Zn) = 0.1 mol.\n3. m(Cu) = 0.1 × 64 = **6.4 g**."
+    },
+    {
+      "id": "chem.general.t09.e08",
+      "prompt": "8.7 g of manganese(IV) oxide reacts with excess hydrochloric acid: MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O. What volume of chlorine forms at STP? (Ar: Mn 55, O 16)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "8.7 / (55 + 2 * 16) * 22.4",
+      "hints": ["M(MnO₂) = 55 + 32 = 87 g/mol.", "1 mol MnO₂ gives 1 mol Cl₂."],
+      "solution": "1. n(MnO₂) = 8.7 / 87 = 0.1 mol.\n2. n(Cl₂) = n(MnO₂) = 0.1 mol.\n3. V = 0.1 × 22.4 = **2.24 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t09.q01",
+      "type": "single",
+      "prompt": "What is oxidation?",
+      "options": [
+        {
+          "text": "Loss of electrons, so the oxidation number rises",
+          "explanation": "Right."
+        },
+        {
+          "text": "Gain of electrons, so the oxidation number falls",
+          "explanation": "That is reduction."
+        },
+        {
+          "text": "Only a reaction with oxygen",
+          "explanation": "Reactions with oxygen are one kind of oxidation, but any loss of electrons counts."
+        },
+        {
+          "text": "Loss of protons",
+          "explanation": "Redox is about electrons, not protons."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Oxidation = losing electrons; reduction = gaining them. They always happen together.",
+      "difficulty": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "chem.general.t09.q02",
+      "type": "matching",
+      "prompt": "Match each term to what happens.",
+      "pairs": [
+        {
+          "left": "Oxidation",
+          "right": "Oxidation number increases"
+        },
+        {
+          "left": "Reduction",
+          "right": "Oxidation number decreases"
+        },
+        {
+          "left": "Oxidising agent",
+          "right": "Gains electrons"
+        },
+        {
+          "left": "Reducing agent",
+          "right": "Loses electrons"
+        }
+      ],
+      "explanation": "The oxidising agent takes electrons (and is reduced); the reducing agent gives them (and is oxidised).",
+      "difficulty": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "chem.general.t09.q03",
+      "type": "single",
+      "prompt": "In Zn + CuSO₄ → ZnSO₄ + Cu, which species is the oxidising agent?",
+      "options": [
+        {
+          "text": "Cu²⁺ (in CuSO₄)",
+          "explanation": "Right: it gains 2 electrons and becomes Cu⁰."
+        },
+        {
+          "text": "Zn",
+          "explanation": "Zinc loses electrons, so it is the reducing agent."
+        },
+        {
+          "text": "SO₄²⁻",
+          "explanation": "The sulfate ion doesn't change; it is a spectator."
+        },
+        {
+          "text": "ZnSO₄",
+          "explanation": "ZnSO₄ is a product."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cu⁺² + 2e⁻ → Cu⁰: copper ions are reduced, so they are the oxidising agent.",
+      "difficulty": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "chem.general.t09.q04",
+      "type": "true_false",
+      "prompt": "During a redox reaction, the oxidising agent is itself reduced.",
+      "answer": true,
+      "explanation": "True. By taking electrons from the reducing agent, the oxidising agent gains electrons, which is reduction.",
+      "difficulty": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "chem.general.t09.q05",
+      "type": "single",
+      "prompt": "Which of these is a redox reaction?",
+      "options": [
+        {
+          "text": "Zn + 2HCl → ZnCl₂ + H₂",
+          "explanation": "Right: Zn⁰ → Zn⁺² and H⁺ → H₂⁰."
+        },
+        {
+          "text": "NaOH + HCl → NaCl + H₂O",
+          "explanation": "No oxidation number changes: it is neutralisation."
+        },
+        {
+          "text": "CaCO₃ → CaO + CO₂",
+          "explanation": "Ca, C and O keep their oxidation numbers."
+        },
+        {
+          "text": "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+          "explanation": "An exchange reaction with no change in oxidation numbers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Check oxidation numbers: only in the zinc reaction do they change.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "chem.general.t09.q06",
+      "type": "multiple",
+      "prompt": "Which substances can act only as oxidising agents, because the key atom is at its highest oxidation number? Select all that apply.",
+      "options": [
+        {
+          "text": "HNO₃",
+          "explanation": "Yes: N is +5, its highest."
+        },
+        {
+          "text": "KMnO₄",
+          "explanation": "Yes: Mn is +7, its highest."
+        },
+        {
+          "text": "H₂SO₄",
+          "explanation": "Yes: S is +6, its highest."
+        },
+        {
+          "text": "H₂S",
+          "explanation": "No: S is −2, its lowest, so H₂S is only a reducing agent."
+        },
+        {
+          "text": "SO₂",
+          "explanation": "No: S is +4, in between, so SO₂ can be either."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "An atom at its highest oxidation number can only gain electrons.",
+      "difficulty": 2,
+      "tags": ["agents"]
+    },
+    {
+      "id": "chem.general.t09.q07",
+      "type": "single",
+      "prompt": "Which substance can act both as an oxidising agent and as a reducing agent?",
+      "options": [
+        {
+          "text": "SO₂",
+          "explanation": "Right: S⁺⁴ can go up to +6 or down to 0 or −2."
+        },
+        {
+          "text": "H₂S",
+          "explanation": "S⁻² is at its lowest, so it can only be oxidised."
+        },
+        {
+          "text": "H₂SO₄",
+          "explanation": "S⁺⁶ is at its highest, so it can only be reduced."
+        },
+        {
+          "text": "F₂",
+          "explanation": "Fluorine is the strongest oxidising agent and can't be oxidised."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An atom in an intermediate oxidation state can both gain and lose electrons.",
+      "difficulty": 2,
+      "tags": ["agents"]
+    },
+    {
+      "id": "chem.general.t09.q08",
+      "type": "numeric",
+      "prompt": "How many electrons does each nitrogen atom gain when N⁺⁵ in nitric acid is reduced to N⁺² in NO?",
+      "answer": 3,
+      "unit": "electrons",
+      "tolerance": 0,
+      "check": "5 - 2",
+      "explanation": "The oxidation number falls from +5 to +2, so each N gains 3 electrons.",
+      "difficulty": 1,
+      "tags": ["electrons"]
+    },
+    {
+      "id": "chem.general.t09.q09",
+      "type": "single",
+      "prompt": "What type of redox reaction is 2KClO₃ → 2KCl + 3O₂?",
+      "options": [
+        {
+          "text": "Intramolecular",
+          "explanation": "Right: Cl⁺⁵ (reduced) and O⁻² (oxidised) are in the same substance."
+        },
+        {
+          "text": "Intermolecular",
+          "explanation": "Both changing atoms come from one substance, KClO₃."
+        },
+        {
+          "text": "Disproportionation",
+          "explanation": "Two different elements change; in disproportionation it is one element."
+        },
+        {
+          "text": "Not a redox reaction",
+          "explanation": "Cl goes from +5 to −1 and O from −2 to 0."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In an intramolecular reaction the oxidising and reducing atoms sit in the same molecule or formula unit.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "chem.general.t09.q10",
+      "type": "single",
+      "prompt": "Which reaction is a disproportionation?",
+      "options": [
+        {
+          "text": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+          "explanation": "Right: Cl⁰ becomes both Cl⁻¹ and Cl⁺¹."
+        },
+        {
+          "text": "Zn + CuSO₄ → ZnSO₄ + Cu",
+          "explanation": "Two different elements change, in different substances."
+        },
+        {
+          "text": "2KClO₃ → 2KCl + 3O₂",
+          "explanation": "Two different elements change (Cl and O)."
+        },
+        {
+          "text": "2H₂ + O₂ → 2H₂O",
+          "explanation": "H is oxidised and O is reduced: two different elements."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In disproportionation, atoms of one element in one oxidation state are both oxidised and reduced.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "chem.general.t09.q11",
+      "type": "fill_blank",
+      "prompt": "A substance that gives away electrons in a redox reaction is called the ___ agent.",
+      "answer": ["reducing"],
+      "explanation": "The reducing agent gives electrons and is itself oxidised.",
+      "difficulty": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "chem.general.t09.q12",
+      "type": "numeric",
+      "prompt": "Balance 4NH₃ + ?O₂ → 4NO + 6H₂O. What coefficient goes in front of O₂?",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0,
+      "check": "(4 + 6) / 2",
+      "explanation": "The right side has 4 + 6 = 10 O atoms, so 5 O₂. Electron balance agrees: 4 N lose 5 e⁻ each (−3 → +2) = 20 e⁻, and 5 O₂ gain 4 e⁻ each = 20 e⁻.",
+      "difficulty": 2,
+      "tags": ["balancing"]
+    },
+    {
+      "id": "chem.general.t09.q13",
+      "type": "single",
+      "prompt": "Potassium permanganate, KMnO₄, oxidises a substance in acidic solution. What is manganese reduced to?",
+      "options": [
+        {
+          "text": "Mn²⁺, and the purple colour disappears",
+          "explanation": "Right: in acid, Mn⁺⁷ gains 5 electrons."
+        },
+        {
+          "text": "MnO₂, a brown precipitate",
+          "explanation": "MnO₂ forms in neutral solution."
+        },
+        {
+          "text": "MnO₄²⁻, a green solution",
+          "explanation": "Manganate forms in alkaline solution."
+        },
+        {
+          "text": "Mn metal",
+          "explanation": "Manganese isn't reduced all the way to the metal."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The products of KMnO₄ depend on the medium: acid → Mn²⁺, neutral → MnO₂, alkaline → MnO₄²⁻.",
+      "difficulty": 3,
+      "tags": ["agents"]
+    },
+    {
+      "id": "chem.general.t09.q14",
+      "type": "ordering",
+      "prompt": "Put the steps of the electron balance method in order.",
+      "items": [
+        "Find the atoms whose oxidation numbers change",
+        "Write how many electrons each gains or loses",
+        "Find multipliers so electrons lost equal electrons gained",
+        "Put the coefficients in and balance the other atoms, H and O last"
+      ],
+      "explanation": "Identify → electron changes → equalise with the lowest common multiple → finish balancing.",
+      "difficulty": 2,
+      "tags": ["balancing"]
+    }
+  ],
+  "sources": ["Oxidation- reduction reactions. Oxidation and reduction."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e; every equation re-balanced)",
+    "reviewedAt": "2026-12-06"
+  }
+}
