@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
+import { TopicCelebration } from "@/components/fun/TopicCelebration";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { PASS_MARK, isPass, score } from "@/lib/quiz/draw";
 import { grade, type Given, type Grade } from "@/lib/quiz/grade";
@@ -28,6 +29,7 @@ export function QuizRunner({
   items,
   onSubmit,
   backHref,
+  topicId,
 }: {
   items: QuizItem[];
   onSubmit: (
@@ -35,6 +37,8 @@ export function QuizRunner({
     startedAt: string,
   ) => Promise<QuizOutcome>;
   backHref: string;
+  /** The topic, when this is a topic quiz: celebrates completing it. */
+  topicId?: string;
 }) {
   const router = useRouter();
   const startedAt = useRef(new Date().toISOString());
@@ -56,6 +60,9 @@ export function QuizRunner({
     const right = answers.filter((a) => a.correct).length;
     return (
       <section className="rounded-card bg-surface shadow-card flex flex-col items-center gap-4 p-8 text-center">
+        {topicId && outcome !== "failed" && outcome?.completed ? (
+          <TopicCelebration topicId={topicId} />
+        ) : null}
         <p className="font-serif text-6xl font-semibold">
           {Math.round(fraction * 100)}%
         </p>

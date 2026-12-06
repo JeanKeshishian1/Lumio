@@ -48,6 +48,7 @@ export default async function TopicQuizPage({ params }: Props) {
         items={items}
         onSubmit={submitTopicQuiz.bind(null, topic.id)}
         backHref={topicHref}
+        topicId={topic.id}
       />
     </>
   );

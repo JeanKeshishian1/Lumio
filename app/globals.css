@@ -140,3 +140,22 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Confetti (components/fun/Confetti.tsx): each piece falls the full height
+   of the screen, drifting and spinning by its own --drift and --spin. */
+@keyframes confetti-fall {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(var(--drift), 105dvh, 0) rotate(var(--spin));
+    opacity: 0.2;
+  }
+}
+
+.confetti-piece {
+  animation-name: confetti-fall;
+  animation-timing-function: cubic-bezier(0.25, 0.6, 0.45, 1);
+  animation-fill-mode: both;
+}
