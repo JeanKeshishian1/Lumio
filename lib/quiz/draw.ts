@@ -1,0 +1,67 @@
+import type { Question } from "@/lib/content";
+
+import { isPlayable, type PlayableQuestion } from "./grade";
+
+/** How many questions a topic quiz asks (PLAN 3.1: 6 to 10). */
+export const TOPIC_QUIZ_SIZE = 8;
+
+/** Share of correct answers needed to pass a quiz (PLAN 3.1). */
+export const PASS_MARK = 0.7;
+
+/** A small seeded random generator (mulberry32), so draws can be tested. */
+export function seededRandom(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** A shuffled copy (Fisher-Yates). */
+export function shuffle<T>(items: readonly T[], random: () => number): T[] {
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/**
+ * Picks a quiz from a bank: active, playable questions only, `size` of
+ * them at random, then put back in bank order so the quiz flows the way
+ * the bank was written (easier ideas first).
+ */
+export function drawQuiz(
+  bank: readonly Question[],
+  size: number,
+  random: () => number,
+): PlayableQuestion[] {
+  const pool = bank.filter((q) => !q.retired).filter(isPlayable);
+  const picked = new Set(shuffle(pool, random).slice(0, size));
+  return pool.filter((q) => picked.has(q));
+}
+
+/** Indexes 0..n-1 in a shuffled order that isn't already the answer. */
+export function scrambled(n: number, random: () => number): number[] {
+  const order = Array.from({ length: n }, (_, i) => i);
+  if (n < 2) return order;
+  for (let tries = 0; tries < 10; tries += 1) {
+    const out = shuffle(order, random);
+    if (out.some((v, i) => v !== i)) return out;
+  }
+  return [...order.slice(1), order[0]];
+}
+
+export function score(results: readonly boolean[]): number {
+  return results.length === 0
+    ? 0
+    : results.filter(Boolean).length / results.length;
+}
+
+export function isPass(fraction: number): boolean {
+  return fraction >= PASS_MARK;
+}
