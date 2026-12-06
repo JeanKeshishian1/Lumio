@@ -1,0 +1,132 @@
+{
+  "id": "bio.zoology.c01.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.zoology.t01", "bio.zoology.t02"],
+  "questions": [
+    {
+      "id": "bio.zoology.c01.pair1.q01",
+      "type": "single",
+      "prompt": "What makes the paramecium different from a multicellular animal?",
+      "options": [
+        {
+          "text": "Its one cell carries out every function of life",
+          "explanation": "Right: feeding, moving, excreting and reproducing all happen in one cell."
+        },
+        {
+          "text": "It makes its own food by photosynthesis",
+          "explanation": "The paramecium is a heterotroph that eats bacteria."
+        },
+        {
+          "text": "It has a cellulose cell wall",
+          "explanation": "It has a pellicle, not a cellulose wall."
+        },
+        {
+          "text": "It is made of four kinds of tissue",
+          "explanation": "Tissues belong to multicellular animals; a single cell has organelles instead."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In protozoa one cell does everything; in multicellular animals, tissues and organs share the work.",
+      "difficulty": 1,
+      "tags": ["animals", "protozoa"]
+    },
+    {
+      "id": "bio.zoology.c01.pair1.q02",
+      "type": "multiple",
+      "prompt": "Which animal-like features does the paramecium show? Select all that apply.",
+      "options": [
+        {
+          "text": "Heterotrophic nutrition",
+          "explanation": "Yes: it eats bacteria."
+        },
+        {
+          "text": "No cellulose cell wall",
+          "explanation": "Yes: it has a flexible pellicle instead."
+        },
+        {
+          "text": "Active movement",
+          "explanation": "Yes: it swims with its cilia."
+        },
+        {
+          "text": "Tissues and organs",
+          "explanation": "No: it is a single cell."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "No: it has no chloroplasts."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Like animals, the paramecium is a heterotroph without a cell wall that moves actively; but it is a single cell, so it has no tissues.",
+      "difficulty": 2,
+      "tags": ["animals", "protozoa"]
+    },
+    {
+      "id": "bio.zoology.c01.pair1.q03",
+      "type": "true_false",
+      "prompt": "In the paramecium, organelles do the jobs that organs do in multicellular animals.",
+      "answer": true,
+      "explanation": "True. Cilia move it, food vacuoles digest, contractile vacuoles remove water and trichocysts defend it.",
+      "difficulty": 1,
+      "tags": ["animals", "protozoa"]
+    },
+    {
+      "id": "bio.zoology.c01.pair1.q04",
+      "type": "matching",
+      "prompt": "Match each life function to the paramecium organelle that carries it out.",
+      "pairs": [
+        {
+          "left": "Movement",
+          "right": "Cilia"
+        },
+        {
+          "left": "Digestion",
+          "right": "Food vacuole"
+        },
+        {
+          "left": "Removing excess water",
+          "right": "Contractile vacuole"
+        },
+        {
+          "left": "Defence",
+          "right": "Trichocysts"
+        }
+      ],
+      "explanation": "Each organelle of the single cell has its own job.",
+      "difficulty": 1,
+      "tags": ["protozoa"]
+    },
+    {
+      "id": "bio.zoology.c01.pair1.q05",
+      "type": "single",
+      "prompt": "Where does the paramecium sit in the school classification of animals?",
+      "options": [
+        {
+          "text": "Phylum Protozoa, class Ciliates",
+          "explanation": "Right: it is a single-celled ciliate."
+        },
+        {
+          "text": "Phylum Coelenterates, class Hydrozoa",
+          "explanation": "That is where the hydra belongs."
+        },
+        {
+          "text": "Phylum Chordata, class Fish",
+          "explanation": "Chordates are animals with a notochord or backbone."
+        },
+        {
+          "text": "Phylum Protozoa, class Flagellates",
+          "explanation": "Flagellates such as euglena move with a flagellum, not cilia."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Kingdom → phylum Protozoa → class Ciliates → ... → genus Paramecium → species Paramecium caudatum.",
+      "difficulty": 2,
+      "tags": ["classification", "protozoa"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}

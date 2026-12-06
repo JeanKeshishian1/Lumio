@@ -1,0 +1,173 @@
+{
+  "id": "bio.zoology.c01.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.zoology.t01", "bio.zoology.t02", "bio.zoology.t03"],
+  "questions": [
+    {
+      "id": "bio.zoology.c01.chapter.q01",
+      "type": "ordering",
+      "prompt": "Put these animals in order of body organisation, from simplest to most complex.",
+      "items": [
+        "Paramecium: a single cell",
+        "Hydra: two cell layers",
+        "Human: three germ layers and organ systems"
+      ],
+      "explanation": "Protozoa are single cells; coelenterates have two layers; most other animals, including humans, develop from three germ layers and build organ systems.",
+      "difficulty": 1,
+      "tags": ["animals"]
+    },
+    {
+      "id": "bio.zoology.c01.chapter.q02",
+      "type": "multiple",
+      "prompt": "What do the paramecium and the hydra have in common? Select all that apply.",
+      "options": [
+        {
+          "text": "Both are heterotrophs",
+          "explanation": "True: the paramecium eats bacteria, the hydra eats small crustaceans."
+        },
+        {
+          "text": "Both live in fresh water",
+          "explanation": "True: both live in ponds."
+        },
+        {
+          "text": "Both digest food inside food vacuoles",
+          "explanation": "True: in the hydra, digestive-muscle cells digest particles in food vacuoles."
+        },
+        {
+          "text": "Both are made of tissues",
+          "explanation": "False: the paramecium is a single cell."
+        },
+        {
+          "text": "Both have stinging cells",
+          "explanation": "False: only coelenterates have stinging cells."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Both are freshwater heterotrophs that use food vacuoles; only the hydra is multicellular with stinging cells.",
+      "difficulty": 2,
+      "tags": ["protozoa", "coelenterates"]
+    },
+    {
+      "id": "bio.zoology.c01.chapter.q03",
+      "type": "single",
+      "prompt": "How do the paramecium and the hydra reproduce asexually?",
+      "options": [
+        {
+          "text": "Paramecium by binary fission, hydra by budding",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both by budding",
+          "explanation": "The paramecium divides in two; it doesn't bud."
+        },
+        {
+          "text": "Both by binary fission",
+          "explanation": "The hydra grows buds; it doesn't split in two."
+        },
+        {
+          "text": "Paramecium by conjugation, hydra by spores",
+          "explanation": "Conjugation is sexual and doesn't add individuals; hydras don't form spores."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A single cell can simply split; a multicellular hydra grows a bud that becomes a new animal.",
+      "difficulty": 2,
+      "tags": ["protozoa", "coelenterates"]
+    },
+    {
+      "id": "bio.zoology.c01.chapter.q04",
+      "type": "true_false",
+      "prompt": "Like the paramecium, the hydra gets rid of undigested remains through an opening separate from its mouth.",
+      "answer": false,
+      "explanation": "False. The paramecium has an anal pore, but the hydra's gastric cavity has only one opening, the mouth.",
+      "difficulty": 2,
+      "tags": ["protozoa", "coelenterates"]
+    },
+    {
+      "id": "bio.zoology.c01.chapter.q05",
+      "type": "single",
+      "prompt": "Which animal has radial symmetry and two cell layers?",
+      "options": [
+        {
+          "text": "Hydra",
+          "explanation": "Right: a coelenterate."
+        },
+        {
+          "text": "Paramecium",
+          "explanation": "The paramecium is a single cell, so it has no cell layers."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "Earthworms are bilateral and have three germ layers."
+        },
+        {
+          "text": "Frog",
+          "explanation": "Vertebrates are bilateral and have three germ layers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Radial symmetry and two layers (ectoderm and endoderm) are the hallmarks of coelenterates.",
+      "difficulty": 1,
+      "tags": ["animals", "coelenterates"]
+    },
+    {
+      "id": "bio.zoology.c01.chapter.q06",
+      "type": "single",
+      "prompt": "How does the sexual process of the paramecium differ from that of the hydra?",
+      "options": [
+        {
+          "text": "Paramecia exchange micronuclear material without adding individuals; hydras form sex cells that fuse into a zygote",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both form eggs and sperm",
+          "explanation": "Paramecia don't form eggs and sperm; they conjugate."
+        },
+        {
+          "text": "Both reproduce sexually by budding",
+          "explanation": "Budding is asexual."
+        },
+        {
+          "text": "Hydras conjugate; paramecia form zygotes in autumn",
+          "explanation": "This is the wrong way round."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Conjugation mixes hereditary material between two existing cells. In the hydra, a sperm fertilises an egg and the zygote becomes a new animal.",
+      "difficulty": 3,
+      "tags": ["protozoa", "coelenterates"]
+    },
+    {
+      "id": "bio.zoology.c01.chapter.q07",
+      "type": "single",
+      "prompt": "Which of the four animal tissue types do the hydra's star-shaped cells that form a net belong to?",
+      "options": [
+        {
+          "text": "Nervous",
+          "explanation": "Right: they form the hydra's diffuse nerve net."
+        },
+        {
+          "text": "Muscle",
+          "explanation": "Contraction is done by epithelial-muscle and digestive-muscle cells."
+        },
+        {
+          "text": "Connective",
+          "explanation": "Connective tissue supports and links; the hydra's mesoglea is the closest thing to it."
+        },
+        {
+          "text": "Epithelial",
+          "explanation": "Epithelial-muscle cells cover the body; the star-shaped cells carry signals."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The hydra's nerve cells receive and pass on signals, the job of nervous tissue.",
+      "difficulty": 2,
+      "tags": ["animals", "coelenterates"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
