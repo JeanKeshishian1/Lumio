@@ -1,0 +1,421 @@
+{
+  "id": "bio.zoology.t01",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c01",
+  "number": 1,
+  "title": "General characteristics of animals",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What makes an animal",
+        "body": "**Animals** are eukaryotic organisms that share these features:\n\n- They are **heterotrophs**: they can't make their own food, so they take in ready-made organic matter, usually by swallowing it and digesting it inside the body.\n- Their cells have **no cell wall** and no chloroplasts, and they store carbohydrate as **glycogen**.\n- Most can **move actively** to find food, escape danger or find a mate.\n- Most have **limited growth**: they stop growing at a certain adult size, while plants keep growing all their lives.\n- Most respond quickly to the world around them, thanks to a **nervous system** and sense organs.\n\nMore than 1.5 million animal species have been described, far more than all plants and fungi together."
+      },
+      {
+        "heading": "Cells and tissues",
+        "body": "An animal cell is surrounded only by a thin cell membrane. It has a nucleus, mitochondria and other organelles, and a cell centre (centrioles) that helps it divide, but no plastids and no large central vacuole.\n\nIn multicellular animals, similar cells form **tissues**. There are four main kinds:\n\n- **Epithelial** tissue covers the body and lines its cavities and organs.\n- **Connective** tissue supports and links other tissues: bone, cartilage, blood and fat.\n- **Muscle** tissue contracts and makes movement possible.\n- **Nervous** tissue receives and conducts signals.\n\nTissues build **organs**, and organs that work together form **organ systems**, such as the digestive or nervous system."
+      },
+      {
+        "heading": "Body plans",
+        "body": "Animals differ in how their bodies are built.\n\n- **Symmetry.** In **radial** symmetry, several planes through a central axis divide the body into similar parts, as in the hydra or a jellyfish, which meet the world from all sides. In **bilateral** symmetry, only one plane divides the body into mirror-image left and right halves, as in worms, insects and vertebrates; these animals have a front end that leads when they move.\n- **Germ layers.** The embryo of coelenterates such as the hydra has two cell layers, ectoderm and endoderm. Most other animals add a third, the mesoderm, which gives rise to muscles and many organs.\n\nFrom simple to complex, these features show how animal groups evolved."
+      },
+      {
+        "heading": "Diversity and classification",
+        "body": "To make sense of so many species, animals are grouped into ranks, from the broadest to the narrowest:\n\n**kingdom → phylum (type) → class → order → family → genus → species**\n\nEach species has a two-part Latin name (**binomial nomenclature**, introduced by Carl Linnaeus): the genus plus the species, such as *Hydra vulgaris* or *Homo sapiens*.\n\nSchool zoology begins with **single-celled** animals (protozoa), whose whole body is one cell, and moves on to **multicellular** ones. Animals without a backbone are **invertebrates** (sponges, coelenterates, worms, molluscs, arthropods). Animals with a backbone, the **vertebrates**, belong to the phylum Chordata. Insects are by far the largest group, with more described species than all other animals together."
+      },
+      {
+        "heading": "How animals feed",
+        "body": "Animals are grouped by what they eat:\n\n- **Herbivores** eat plants (cow, grasshopper).\n- **Carnivores** eat other animals (wolf, ladybird).\n- **Omnivores** eat both (bear, pig, human).\n- **Parasites** live on or in another organism and feed on it (tapeworm, flea).\n\nIn every ecosystem animals are **consumers**: they pass on energy from producers (plants) along food chains. They also pollinate flowers, spread seeds and recycle matter, and people depend on them for food, wool, silk and medicines."
+      }
+    ],
+    "keyPoints": [
+      "Animals are heterotrophic eukaryotes whose cells have no cell wall or chloroplasts and store glycogen.",
+      "Most animals move actively, have limited growth and react quickly through a nervous system.",
+      "The four main animal tissues are epithelial, connective, muscle and nervous.",
+      "Body plans differ in symmetry (radial or bilateral) and in the number of germ layers (two or three).",
+      "Ranks from broadest to narrowest: kingdom, phylum, class, order, family, genus, species.",
+      "Animals are consumers: herbivores, carnivores, omnivores or parasites."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t01.f01",
+      "front": "Main features of animals",
+      "back": "Heterotrophs, no cell wall, glycogen as storage, mostly mobile, limited growth, nervous system."
+    },
+    {
+      "id": "bio.zoology.t01.f02",
+      "front": "How an animal cell differs from a plant cell",
+      "back": "No cell wall, no plastids, no large central vacuole; has centrioles; stores glycogen instead of starch."
+    },
+    {
+      "id": "bio.zoology.t01.f03",
+      "front": "Epithelial tissue",
+      "back": "Covers the body and lines its cavities and organs."
+    },
+    {
+      "id": "bio.zoology.t01.f04",
+      "front": "Connective tissue",
+      "back": "Supports and links other tissues: bone, cartilage, blood, fat."
+    },
+    {
+      "id": "bio.zoology.t01.f05",
+      "front": "Muscle tissue",
+      "back": "Contracts to produce movement."
+    },
+    {
+      "id": "bio.zoology.t01.f06",
+      "front": "Nervous tissue",
+      "back": "Receives and conducts signals."
+    },
+    {
+      "id": "bio.zoology.t01.f07",
+      "front": "Radial symmetry",
+      "back": "Several planes through a central axis divide the body into similar parts, e.g. hydra, jellyfish."
+    },
+    {
+      "id": "bio.zoology.t01.f08",
+      "front": "Bilateral symmetry",
+      "back": "Only one plane divides the body into left and right mirror halves, e.g. worms, insects, vertebrates."
+    },
+    {
+      "id": "bio.zoology.t01.f09",
+      "front": "Germ layers",
+      "back": "Embryonic cell layers: ectoderm and endoderm in coelenterates; most other animals also have mesoderm."
+    },
+    {
+      "id": "bio.zoology.t01.f10",
+      "front": "Ranks of classification",
+      "back": "Kingdom → phylum → class → order → family → genus → species."
+    },
+    {
+      "id": "bio.zoology.t01.f11",
+      "front": "Binomial nomenclature",
+      "back": "A two-part Latin name, genus + species (Homo sapiens), introduced by Linnaeus."
+    },
+    {
+      "id": "bio.zoology.t01.f12",
+      "front": "Invertebrates vs vertebrates",
+      "back": "Invertebrates have no backbone; vertebrates have one and belong to the phylum Chordata."
+    },
+    {
+      "id": "bio.zoology.t01.f13",
+      "front": "Herbivore, carnivore, omnivore",
+      "back": "Eats plants; eats animals; eats both."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t01.q01",
+      "type": "multiple",
+      "prompt": "Which features are typical of animals? Select all that apply.",
+      "options": [
+        {
+          "text": "Heterotrophic nutrition",
+          "explanation": "True: animals take in ready-made organic food."
+        },
+        {
+          "text": "Cells without a cell wall",
+          "explanation": "True: animal cells have only a cell membrane."
+        },
+        {
+          "text": "Glycogen as the storage carbohydrate",
+          "explanation": "True: plants store starch instead."
+        },
+        {
+          "text": "Chloroplasts in their cells",
+          "explanation": "False: chloroplasts are found in plants and algae."
+        },
+        {
+          "text": "Growth throughout life",
+          "explanation": "False: most animals have limited growth; unlimited growth is typical of plants and fungi."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Animals are heterotrophs with wall-less cells that store glycogen; they lack chloroplasts, and most stop growing at adult size.",
+      "difficulty": 1,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.zoology.t01.q02",
+      "type": "single",
+      "prompt": "Which structure is found in animal cells but not in the cells of flowering plants?",
+      "options": [
+        {
+          "text": "Centrioles",
+          "explanation": "Right: animal cells have a cell centre with centrioles; flowering plant cells don't."
+        },
+        {
+          "text": "Cell wall",
+          "explanation": "The cell wall is a plant (and fungal) feature, not an animal one."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "Chloroplasts are found in plant cells."
+        },
+        {
+          "text": "Large central vacuole",
+          "explanation": "A large central vacuole is typical of plant cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Animal cells have centrioles but no cell wall, chloroplasts or large central vacuole.",
+      "difficulty": 1,
+      "tags": ["cell"]
+    },
+    {
+      "id": "bio.zoology.t01.q03",
+      "type": "matching",
+      "prompt": "Match each animal tissue to its main job.",
+      "pairs": [
+        {
+          "left": "Epithelial",
+          "right": "Covers the body and lines its cavities"
+        },
+        {
+          "left": "Connective",
+          "right": "Supports and links other tissues"
+        },
+        {
+          "left": "Muscle",
+          "right": "Contracts to produce movement"
+        },
+        {
+          "left": "Nervous",
+          "right": "Receives and conducts signals"
+        }
+      ],
+      "explanation": "These are the four main tissue types of animals. Bone and blood are both connective tissues.",
+      "difficulty": 1,
+      "tags": ["tissues"]
+    },
+    {
+      "id": "bio.zoology.t01.q04",
+      "type": "single",
+      "prompt": "Which animal has radial symmetry?",
+      "options": [
+        {
+          "text": "Hydra",
+          "explanation": "Right: its body is arranged around a central axis."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "An earthworm has bilateral symmetry, with a front end and a back end."
+        },
+        {
+          "text": "Frog",
+          "explanation": "Vertebrates have bilateral symmetry."
+        },
+        {
+          "text": "Beetle",
+          "explanation": "Insects have bilateral symmetry."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Radial symmetry is typical of coelenterates such as the hydra and jellyfish; most other animals are bilaterally symmetrical.",
+      "difficulty": 1,
+      "tags": ["symmetry"]
+    },
+    {
+      "id": "bio.zoology.t01.q05",
+      "type": "multiple",
+      "prompt": "Which animals have bilateral symmetry? Select all that apply.",
+      "options": [
+        {
+          "text": "Earthworm",
+          "explanation": "Bilateral: one plane gives left and right halves."
+        },
+        {
+          "text": "Butterfly",
+          "explanation": "Bilateral: the left and right wings mirror each other."
+        },
+        {
+          "text": "Human",
+          "explanation": "Bilateral, like all vertebrates."
+        },
+        {
+          "text": "Hydra",
+          "explanation": "Radial: it is a coelenterate."
+        },
+        {
+          "text": "Jellyfish",
+          "explanation": "Radial: it is a coelenterate."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Worms, arthropods and vertebrates are bilateral. Coelenterates (hydra, jellyfish) are radial.",
+      "difficulty": 2,
+      "tags": ["symmetry"]
+    },
+    {
+      "id": "bio.zoology.t01.q06",
+      "type": "single",
+      "prompt": "Which animals develop from only two germ layers?",
+      "options": [
+        {
+          "text": "Coelenterates, such as the hydra",
+          "explanation": "Right: they have only ectoderm and endoderm."
+        },
+        {
+          "text": "Flatworms, such as planaria",
+          "explanation": "Flatworms already have a third layer, the mesoderm."
+        },
+        {
+          "text": "Earthworms",
+          "explanation": "Earthworms have three germ layers."
+        },
+        {
+          "text": "Vertebrates",
+          "explanation": "Vertebrates have three germ layers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Coelenterates are two-layered animals. From flatworms onwards, animals have three germ layers.",
+      "difficulty": 2,
+      "tags": ["body plan"]
+    },
+    {
+      "id": "bio.zoology.t01.q07",
+      "type": "ordering",
+      "prompt": "Put the ranks of classification in order, from the broadest to the narrowest.",
+      "items": [
+        "Kingdom",
+        "Phylum",
+        "Class",
+        "Order",
+        "Family",
+        "Genus",
+        "Species"
+      ],
+      "explanation": "Kingdom → phylum → class → order → family → genus → species. Each rank sits inside the one before it.",
+      "difficulty": 2,
+      "tags": ["classification"]
+    },
+    {
+      "id": "bio.zoology.t01.q08",
+      "type": "single",
+      "prompt": "What does the two-part scientific name Homo sapiens consist of?",
+      "options": [
+        {
+          "text": "The genus and the species",
+          "explanation": "Right: Homo is the genus, sapiens the species."
+        },
+        {
+          "text": "The family and the genus",
+          "explanation": "The family (Hominidae) isn't part of the name."
+        },
+        {
+          "text": "The class and the order",
+          "explanation": "Class and order aren't part of a species name."
+        },
+        {
+          "text": "The common name and the Latin name",
+          "explanation": "Both parts are Latin."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In binomial nomenclature, introduced by Linnaeus, every species is named by its genus plus a species word.",
+      "difficulty": 1,
+      "tags": ["classification"]
+    },
+    {
+      "id": "bio.zoology.t01.q09",
+      "type": "true_false",
+      "prompt": "Protozoa are multicellular animals.",
+      "answer": false,
+      "explanation": "False. In protozoa the whole body is a single cell that carries out every function of life.",
+      "difficulty": 1,
+      "tags": ["classification"]
+    },
+    {
+      "id": "bio.zoology.t01.q10",
+      "type": "true_false",
+      "prompt": "Most animals have limited growth: they stop growing once they reach adult size.",
+      "answer": true,
+      "explanation": "True. This is one difference from plants, which keep growing throughout their lives.",
+      "difficulty": 1,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.zoology.t01.q11",
+      "type": "fill_blank",
+      "prompt": "An animal that eats both plants and animals, such as a bear, is called an ___.",
+      "answer": ["omnivore", "omnivorous animal"],
+      "explanation": "Omnivores eat both plants and animals. Herbivores eat only plants and carnivores only animals.",
+      "difficulty": 1,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t01.q12",
+      "type": "single",
+      "prompt": "What role do animals play in an ecosystem's food chains?",
+      "options": [
+        {
+          "text": "Consumers",
+          "explanation": "Right: they feed on other organisms and pass energy along the chain."
+        },
+        {
+          "text": "Producers",
+          "explanation": "Producers make organic matter from light; that is what plants do."
+        },
+        {
+          "text": "Only decomposers",
+          "explanation": "Some animals help break down remains, but most are consumers; the main decomposers are bacteria and fungi."
+        },
+        {
+          "text": "None: they stand outside food chains",
+          "explanation": "Every animal eats, so every animal is part of food chains."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Animals are consumers: herbivores eat producers, and carnivores eat other consumers.",
+      "difficulty": 1,
+      "tags": ["ecology"]
+    },
+    {
+      "id": "bio.zoology.t01.q13",
+      "type": "single",
+      "prompt": "Which group has the largest number of described animal species?",
+      "options": [
+        {
+          "text": "Insects",
+          "explanation": "Right: insects make up more than half of all described animal species."
+        },
+        {
+          "text": "Mammals",
+          "explanation": "There are only just over 6,000 mammal species."
+        },
+        {
+          "text": "Birds",
+          "explanation": "There are about 11,000 bird species."
+        },
+        {
+          "text": "Fish",
+          "explanation": "There are about 36,000 fish species, still far fewer than insects."
+        }
+      ],
+      "answer": 0,
+      "explanation": "About a million insect species have been described, more than all other animals together.",
+      "difficulty": 2,
+      "tags": ["classification"]
+    }
+  ],
+  "sources": ["General characteristics of animals."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Zhang 2011, Animal biodiversity)",
+    "reviewedAt": "2026-12-06"
+  }
+}
