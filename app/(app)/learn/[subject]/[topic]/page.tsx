@@ -126,8 +126,10 @@ export default async function TopicPage({ params }: Props) {
           />
           {topic.hasCalculations ? (
             <Step
+              done={topicFacts?.exercisesDone ?? false}
               title="Practice exercises"
-              detail={`${topic.exercises.length} exercises · coming soon`}
+              detail={`${topic.exercises.length} calculations, with hints`}
+              href={`/learn/${subject.id}/${topic.id}/exercises`}
             />
           ) : null}
           <Step title="Topic quiz" detail="Coming soon" />

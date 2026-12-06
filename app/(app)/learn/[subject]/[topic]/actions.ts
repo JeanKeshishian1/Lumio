@@ -37,6 +37,15 @@ export async function finishFlashcards(topicId: string): Promise<void> {
   revalidate(topic.topicId);
 }
 
+/** The practice exercises are finished: marks the exercises step done. */
+export async function finishExercises(topicId: string): Promise<void> {
+  const formData = new FormData();
+  formData.set("topic", topicId);
+  const topic = await readTopic(formData);
+  await markTopicStep(topic.topicId, "exercises_done_at");
+  revalidate(topic.topicId);
+}
+
 /** Server actions are public endpoints: only accept real, written topics. */
 async function readTopic(formData: FormData) {
   const topicId = String(formData.get("topic") ?? "");
