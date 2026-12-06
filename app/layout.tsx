@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Nunito } from "next/font/google";
 import { THEME_INIT_SCRIPT } from "@/lib/theme/prefs";
 import "./globals.css";
@@ -19,6 +19,12 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Lumio",
   description: "Learn, review and keep your streak glowing.",
+};
+
+// viewport-fit=cover lets the app draw under a phone's notch and home bar;
+// the shell pads itself with env(safe-area-inset-*) to stay clear of them.
+export const viewport: Viewport = {
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
