@@ -70,7 +70,8 @@ Each topic page has, in order, with a checkbox next to each step:
    Marked done when the learner scrolls to the end and taps "I've read this".
 2. **Flashcards** for the topic (key terms, formulas, structures): 6 to 15 per topic.
 3. **Practice exercises** (only for calculation topics, see 3.3).
-4. **Topic quiz**: 6 to 10 questions. Passed at 70% or more.
+4. **Topic quiz**: 8 questions drawn from the bank on each try (6 to 10).
+   Passed at 70% or more. The server grades the answers again before saving.
 
 A topic is **complete** when its explanation is read, its exercises (if any) are
 done, and its topic quiz is passed. Completion fills the checkbox with confetti.
@@ -100,7 +101,7 @@ Quiz questions are drawn from a fixed bank per topic; pair/chapter quizzes use
 dedicated cross-topic questions plus a sample from each topic bank, so they
 don't just repeat the topic quizzes.
 
-**Question types:** single choice, multiple select, true/false, matching, ordering
+**Question types** (diagram labeling is drawn into quizzes once its figures exist): single choice, multiple select, true/false, matching, ordering
 (e.g. stages of mitosis), fill in the blank, numeric (with tolerance and unit),
 diagram labeling (tap the part of a line diagram), and short multi-step problems.
 
@@ -379,8 +380,8 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `profile` | time zone, accent, theme mode, reminder window/count, exam deadlines per subject, weekly hours per weekday, pomodoro settings, xp, level |
 | `topic_progress` | topic_id, explanation_read_at, exercises_done_at, best_quiz_score, completed_at |
 | `step_progress` | topic_id, step key (`explanation.<n>` for the nth section, `flashcards.done` after a full round; exercise steps later), done_at, for fine checkboxes |
-| `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope ids, started_at, finished_at, score |
-| `answers` | attempt_id, question_id, given, correct, answered_at |
+| `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope_id, counts, score, passed, started_at, finished_at |
+| `quiz_answers` | attempt_id, question_id, given (JSON, shape in `lib/quiz/grade.ts`), correct, answered_at |
 | `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result |
 | `streak_days` | local_date (PK), status (active/frozen/missed), counted_events |
 | `streak_state` | current, longest, freezes_used_this_month, month_key |

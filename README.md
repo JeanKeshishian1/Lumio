@@ -96,13 +96,13 @@ on a phone, where tapping a link would open the browser instead of the app.
 app/            routes and layouts; globals.css holds the theme tokens
   (app)/        the signed-in screens inside the app shell: Today (/), learn
                 (learn/[subject] is the syllabus tree, learn/[subject]/[topic]
-                a topic page, with flashcards/ and exercises/ under it), review, progress, me (settings such as
+                a topic page, with flashcards/, exercises/ and quiz/ under it), review, progress, me (settings such as
                 me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Lumio can be added to the home screen
 components/     UI components (ui/ has primitives such as ProgressBar; learn/
-                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; shell/ has the tab bar, side rail and page
+                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration and the install card)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
@@ -115,6 +115,7 @@ lib/supabase/   Supabase clients, config and generated database types
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math so far)
 lib/learn/      builds the Learn tree from the syllabus and the learner's progress
+lib/quiz/       grading, drawing and scoring quizzes, and checking submitted answers
 lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
