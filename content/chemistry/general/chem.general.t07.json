@@ -1,0 +1,454 @@
+{
+  "id": "chem.general.t07",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c03",
+  "number": 7,
+  "title": "Solutions and concentration",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric",
+    "multi_step"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Solutions",
+        "body": "A **solution** is a homogeneous mixture of two or more substances: the **solvent**, usually present in the larger amount (most often water), and one or more **solutes**. Its composition can vary, but every part of it is the same, and the particles are too small to see or to filter out. In a **suspension** (clay in water) or an **emulsion** (oil shaken in water), the particles are large and settle or separate over time.\n\nDissolving is not just mixing. Solute particles bond with water molecules (**hydration**; Mendeleev's hydrate theory), so dissolving is a **physico-chemical** process, often with a heat effect. Dissolving NaOH or sulfuric acid gives out heat; dissolving ammonium nitrate, NH₄NO₃, takes heat in and the solution gets cold. To dilute concentrated sulfuric acid, always pour the acid slowly into water, never water into the acid."
+      },
+      {
+        "heading": "Solubility",
+        "body": "**Solubility** is the greatest mass of a substance that dissolves in 100 g of water at a given temperature.\n\n- A **saturated** solution holds as much solute as it can at that temperature; extra solute stays undissolved.\n- An **unsaturated** solution can dissolve more.\n- A **supersaturated** solution holds more than the saturated amount. It is unstable: a speck of crystal makes the extra solute crystallise.\n\nThe solubility of most solids **rises** with temperature (calcium hydroxide is an exception). The solubility of gases **falls** as temperature rises and **rises** with pressure, which is why a fizzy drink goes flat when it warms up or is opened."
+      },
+      {
+        "heading": "Mass fraction",
+        "body": "The most common way to express concentration is the **mass fraction** of solute:\n\nω = m(solute) / m(solution) × 100%, where m(solution) = m(solute) + m(solvent)\n\n*Example:* 20 g of NaCl in 180 g of water gives 200 g of solution, so ω = 20 / 200 × 100% = 10%.\n\nWhen you add water, the mass of solute stays the same and only the mass of solution grows, so ω falls. When you mix two solutions, add up the masses of solute and the masses of solution separately."
+      },
+      {
+        "heading": "Molar concentration and other measures",
+        "body": "The **molar concentration** is the amount of solute per litre of solution:\n\nc = n / V (mol/L, also written M)\n\n*Example:* 0.5 mol of NaOH in 2 L of solution gives c = 0.25 mol/L.\n\nTo convert a mass fraction to a molar concentration, you need the solution's density ρ (g/mL): c = 1000 × ρ × ω / M, with ω as a fraction.\n\nYou may also meet:\n\n- **Normal (equivalent) concentration**, in moles of equivalents per litre. For an acid it counts the H⁺ ions it can give, so 1 mol/L H₂SO₄ is 2 N.\n- **Molality**, moles of solute per kilogram of solvent.\n- **Titre**, grams of solute per millilitre of solution."
+      }
+    ],
+    "keyPoints": [
+      "A solution is a homogeneous mixture of solvent and solute; dissolving is physico-chemical (hydration) and can release or absorb heat.",
+      "Solubility is the greatest mass that dissolves in 100 g of water at a given temperature; solutions can be unsaturated, saturated or supersaturated.",
+      "Solids usually dissolve better when hot; gases dissolve better when cold and under pressure.",
+      "Mass fraction: ω = m(solute) / m(solution) × 100%.",
+      "Molar concentration: c = n / V in mol/L; c = 1000ρω / M converts from mass fraction.",
+      "Always pour concentrated acid into water, never water into acid."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t07.f01",
+      "front": "Solution",
+      "back": "A homogeneous mixture of a solvent and one or more solutes."
+    },
+    {
+      "id": "chem.general.t07.f02",
+      "front": "Solvent vs solute",
+      "back": "The solvent is the substance that dissolves the others (usually water); the solute is what is dissolved."
+    },
+    {
+      "id": "chem.general.t07.f03",
+      "front": "Hydration",
+      "back": "Bonding of solute particles with water molecules during dissolving (Mendeleev's hydrate theory)."
+    },
+    {
+      "id": "chem.general.t07.f04",
+      "front": "Solubility",
+      "back": "The greatest mass of a substance that dissolves in 100 g of water at a given temperature."
+    },
+    {
+      "id": "chem.general.t07.f05",
+      "front": "Saturated solution",
+      "back": "A solution that can't dissolve any more solute at that temperature."
+    },
+    {
+      "id": "chem.general.t07.f06",
+      "front": "Supersaturated solution",
+      "back": "An unstable solution holding more solute than a saturated one; a seed crystal makes the extra crystallise."
+    },
+    {
+      "id": "chem.general.t07.f07",
+      "front": "Effect of temperature and pressure on gas solubility",
+      "back": "Gases dissolve less when hot and more under higher pressure."
+    },
+    {
+      "id": "chem.general.t07.f08",
+      "front": "Mass fraction of solute",
+      "back": "ω = m(solute) / m(solution) × 100%"
+    },
+    {
+      "id": "chem.general.t07.f09",
+      "front": "Mass of solution",
+      "back": "m(solution) = m(solute) + m(solvent)"
+    },
+    {
+      "id": "chem.general.t07.f10",
+      "front": "Molar concentration",
+      "back": "c = n / V, in mol/L."
+    },
+    {
+      "id": "chem.general.t07.f11",
+      "front": "Mass fraction to molar concentration",
+      "back": "c = 1000 × ρ × ω / M (ρ in g/mL, ω as a fraction)."
+    },
+    {
+      "id": "chem.general.t07.f12",
+      "front": "Normal concentration of H₂SO₄",
+      "back": "Twice its molar concentration, because each H₂SO₄ can give 2 H⁺."
+    },
+    {
+      "id": "chem.general.t07.f13",
+      "front": "Diluting concentrated sulfuric acid",
+      "back": "Pour the acid slowly into water, never water into the acid."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t07.e01",
+      "prompt": "20 g of sodium chloride is dissolved in 180 g of water. What is the mass fraction of NaCl?",
+      "answer": 10,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "20 / (20 + 180) * 100",
+      "hints": ["The mass of solution includes the salt and the water."],
+      "solution": "1. m(solution) = 20 + 180 = 200 g.\n2. **ω = m(solute) / m(solution) × 100%** = 20 / 200 × 100% = **10%**."
+    },
+    {
+      "id": "chem.general.t07.e02",
+      "prompt": "What mass of salt do you need to make 250 g of a 5% salt solution?",
+      "answer": 12.5,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "250 * 0.05",
+      "hints": ["m(solute) = ω × m(solution), with ω as a fraction."],
+      "solution": "**m(solute) = ω × m(solution)** = 0.05 × 250 g = **12.5 g** of salt (and 250 − 12.5 = 237.5 g of water)."
+    },
+    {
+      "id": "chem.general.t07.e03",
+      "prompt": "100 g of water is added to 200 g of a 15% solution. What is the new mass fraction?",
+      "answer": 10,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "200 * 0.15 / (200 + 100) * 100",
+      "hints": [
+        "The mass of solute doesn't change when you add water.",
+        "Only the mass of solution increases."
+      ],
+      "solution": "1. m(solute) = 0.15 × 200 = 30 g.\n2. New m(solution) = 200 + 100 = 300 g.\n3. ω = 30 / 300 × 100% = **10%**."
+    },
+    {
+      "id": "chem.general.t07.e04",
+      "prompt": "100 g of a 10% solution is mixed with 300 g of a 30% solution of the same substance. What is the mass fraction of the mixture?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "(100 * 0.1 + 300 * 0.3) / (100 + 300) * 100",
+      "hints": [
+        "Find the mass of solute in each solution and add them.",
+        "Divide by the total mass of solution."
+      ],
+      "solution": "1. Solute: 100 × 0.10 = 10 g and 300 × 0.30 = 90 g, total 100 g.\n2. Solution: 100 + 300 = 400 g.\n3. ω = 100 / 400 × 100% = **25%**."
+    },
+    {
+      "id": "chem.general.t07.e05",
+      "prompt": "0.5 mol of sodium hydroxide is dissolved in water to make 2 L of solution. What is its molar concentration?",
+      "answer": 0.25,
+      "unit": "mol/L",
+      "tolerance": 0.005,
+      "check": "0.5 / 2",
+      "hints": ["c = n / V."],
+      "solution": "**c = n / V** = 0.5 mol ÷ 2 L = **0.25 mol/L**."
+    },
+    {
+      "id": "chem.general.t07.e06",
+      "prompt": "What mass of sodium hydroxide is needed to make 500 mL of a 0.2 mol/L solution? (M(NaOH) = 40 g/mol)",
+      "answer": 4,
+      "unit": "g",
+      "tolerance": 0.02,
+      "check": "0.2 * 0.5 * 40",
+      "hints": [
+        "Convert 500 mL to litres first.",
+        "n = c × V, then m = n × M."
+      ],
+      "solution": "1. V = 500 mL = 0.5 L.\n2. n = c × V = 0.2 × 0.5 = 0.1 mol.\n3. m = n × M = 0.1 × 40 = **4 g**."
+    },
+    {
+      "id": "chem.general.t07.e07",
+      "prompt": "9.8 g of sulfuric acid, H₂SO₄, is dissolved to make 200 mL of solution. What is its molar concentration? (M(H₂SO₄) = 98 g/mol)",
+      "answer": 0.5,
+      "unit": "mol/L",
+      "tolerance": 0.005,
+      "check": "9.8 / 98 / 0.2",
+      "hints": ["First find n = m / M.", "Then c = n / V, with V in litres."],
+      "solution": "1. n = 9.8 / 98 = 0.1 mol.\n2. c = 0.1 mol ÷ 0.2 L = **0.5 mol/L**."
+    },
+    {
+      "id": "chem.general.t07.e08",
+      "prompt": "A 10% sodium hydroxide solution has a density of 1.11 g/mL. What is its molar concentration? (M(NaOH) = 40 g/mol)",
+      "answer": 2.78,
+      "unit": "mol/L",
+      "tolerance": 0.01,
+      "check": "1000 * 1.11 * 0.1 / 40",
+      "hints": [
+        "Take 1 L (1000 mL) of solution and find its mass from the density.",
+        "Then find the mass and moles of NaOH in it."
+      ],
+      "solution": "1. Mass of 1 L of solution: 1000 mL × 1.11 g/mL = 1110 g.\n2. Mass of NaOH: 0.10 × 1110 = 111 g.\n3. n = 111 / 40 = 2.775 mol in 1 L, so **c ≈ 2.78 mol/L**.\n\nIn one step: **c = 1000 × ρ × ω / M**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t07.q01",
+      "type": "single",
+      "prompt": "What is a solution?",
+      "options": [
+        {
+          "text": "A homogeneous mixture of a solvent and solutes",
+          "explanation": "Right: it is uniform throughout."
+        },
+        {
+          "text": "A pure substance",
+          "explanation": "A solution contains at least two substances."
+        },
+        {
+          "text": "A mixture in which particles settle over time",
+          "explanation": "That describes a suspension, such as clay in water."
+        },
+        {
+          "text": "A compound of water with a solute in a fixed ratio",
+          "explanation": "A solution's composition can vary, unlike a compound's."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A solution is a homogeneous mixture whose composition can vary within limits.",
+      "difficulty": 1,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t07.q02",
+      "type": "single",
+      "prompt": "Why is dissolving called a physico-chemical process?",
+      "options": [
+        {
+          "text": "Solute particles spread out and also bond with water molecules (hydration)",
+          "explanation": "Right: mixing is physical, hydration is chemical, and there is often a heat effect."
+        },
+        {
+          "text": "Because the solute always reacts to form a new compound",
+          "explanation": "Most solutes can be recovered unchanged, for example by evaporating the water."
+        },
+        {
+          "text": "Because it only changes the state of the solute",
+          "explanation": "Dissolving also involves interaction with the solvent."
+        },
+        {
+          "text": "Because it always gives out heat",
+          "explanation": "Some dissolving takes heat in, such as ammonium nitrate."
+        }
+      ],
+      "answer": 0,
+      "explanation": "According to Mendeleev's hydrate theory, dissolved particles form hydrates with water, so dissolving has both physical and chemical sides.",
+      "difficulty": 2,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t07.q03",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Saturated solution",
+          "right": "Can't dissolve any more solute at this temperature"
+        },
+        {
+          "left": "Unsaturated solution",
+          "right": "Can still dissolve more solute"
+        },
+        {
+          "left": "Supersaturated solution",
+          "right": "Holds extra solute and crystallises easily"
+        },
+        {
+          "left": "Solubility",
+          "right": "Greatest mass that dissolves in 100 g of water"
+        }
+      ],
+      "explanation": "Solubility sets the limit; a solution below it is unsaturated, at it saturated, and above it supersaturated.",
+      "difficulty": 1,
+      "tags": ["solubility"]
+    },
+    {
+      "id": "chem.general.t07.q04",
+      "type": "multiple",
+      "prompt": "Which changes make more of a gas such as CO₂ dissolve in water? Select all that apply.",
+      "options": [
+        {
+          "text": "Lowering the temperature",
+          "explanation": "Yes: gases dissolve better in cold water."
+        },
+        {
+          "text": "Raising the pressure of the gas",
+          "explanation": "Yes: that is why fizzy drinks are bottled under pressure."
+        },
+        {
+          "text": "Heating the water",
+          "explanation": "No: warm water holds less gas."
+        },
+        {
+          "text": "Lowering the pressure",
+          "explanation": "No: opening a bottle lowers the pressure and the gas bubbles out."
+        },
+        {
+          "text": "Stirring",
+          "explanation": "No: stirring speeds up dissolving but doesn't change how much can dissolve."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Gas solubility rises with pressure and falls with temperature.",
+      "difficulty": 2,
+      "tags": ["solubility"]
+    },
+    {
+      "id": "chem.general.t07.q05",
+      "type": "true_false",
+      "prompt": "The solubility of gases in water falls as the temperature rises.",
+      "answer": true,
+      "explanation": "True. That is why a warm fizzy drink goes flat faster, and why warm water holds less oxygen for fish.",
+      "difficulty": 1,
+      "tags": ["solubility"]
+    },
+    {
+      "id": "chem.general.t07.q06",
+      "type": "fill_blank",
+      "prompt": "In a solution, the substance that dissolves the others, usually water, is called the ___.",
+      "answer": ["solvent"],
+      "explanation": "The solvent dissolves the solute. Water is the most common solvent.",
+      "difficulty": 1,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t07.q07",
+      "type": "single",
+      "prompt": "How should you dilute concentrated sulfuric acid?",
+      "options": [
+        {
+          "text": "Pour the acid slowly into water, stirring",
+          "explanation": "Right: the large mass of water absorbs the heat safely."
+        },
+        {
+          "text": "Pour water into the acid",
+          "explanation": "Dangerous: the water can boil on contact and spray acid."
+        },
+        {
+          "text": "Mix them quickly in any order",
+          "explanation": "The order matters because a lot of heat is released."
+        },
+        {
+          "text": "Heat the acid first",
+          "explanation": "Heating makes it more dangerous."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Dissolving sulfuric acid gives out a lot of heat. Adding acid to water keeps the mixture dilute and cooler.",
+      "difficulty": 1,
+      "tags": ["safety"]
+    },
+    {
+      "id": "chem.general.t07.q08",
+      "type": "numeric",
+      "prompt": "15 g of sugar is dissolved in 135 g of water. What is the mass fraction of sugar?",
+      "answer": 10,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "15 / (15 + 135) * 100",
+      "explanation": "m(solution) = 15 + 135 = 150 g; ω = 15 / 150 × 100% = 10%.",
+      "difficulty": 1,
+      "tags": ["mass fraction"]
+    },
+    {
+      "id": "chem.general.t07.q09",
+      "type": "numeric",
+      "prompt": "What mass of potassium hydroxide is in 300 g of an 8% KOH solution?",
+      "answer": 24,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "300 * 0.08",
+      "explanation": "m(KOH) = 0.08 × 300 = 24 g.",
+      "difficulty": 1,
+      "tags": ["mass fraction"]
+    },
+    {
+      "id": "chem.general.t07.q10",
+      "type": "true_false",
+      "prompt": "Adding water to a solution lowers its mass fraction but doesn't change the mass of solute.",
+      "answer": true,
+      "explanation": "True. The solute stays; only the total mass of solution grows, so ω = m(solute) / m(solution) falls.",
+      "difficulty": 1,
+      "tags": ["mass fraction"]
+    },
+    {
+      "id": "chem.general.t07.q11",
+      "type": "numeric",
+      "prompt": "How many moles of NaCl are in 250 mL of a 0.4 mol/L solution?",
+      "answer": 0.1,
+      "unit": "mol",
+      "tolerance": 0.001,
+      "check": "0.4 * 0.25",
+      "explanation": "n = c × V = 0.4 mol/L × 0.25 L = 0.1 mol.",
+      "difficulty": 1,
+      "tags": ["molar concentration"]
+    },
+    {
+      "id": "chem.general.t07.q12",
+      "type": "numeric",
+      "prompt": "What is the normal (equivalent) concentration of a 0.5 mol/L sulfuric acid solution?",
+      "answer": 1,
+      "unit": "N",
+      "tolerance": 0.001,
+      "check": "0.5 * 2",
+      "explanation": "Each H₂SO₄ can give 2 H⁺, so one mole holds 2 equivalents: 0.5 × 2 = 1 N.",
+      "difficulty": 2,
+      "tags": ["normal concentration"]
+    },
+    {
+      "id": "chem.general.t07.q13",
+      "type": "multi_step",
+      "prompt": "50 g of water is added to 200 g of a 20% sodium hydroxide solution.",
+      "steps": [
+        {
+          "prompt": "What mass of NaOH does the solution contain?",
+          "answer": 40,
+          "unit": "g",
+          "tolerance": 0.05,
+          "check": "200 * 0.2"
+        },
+        {
+          "prompt": "What is the new mass fraction of NaOH?",
+          "answer": 16,
+          "unit": "%",
+          "tolerance": 0.05,
+          "check": "40 / (200 + 50) * 100"
+        }
+      ],
+      "explanation": "1. m(NaOH) = 0.20 × 200 = 40 g.\n2. New m(solution) = 250 g, so ω = 40 / 250 × 100% = 16%.",
+      "difficulty": 2,
+      "tags": ["mass fraction"]
+    }
+  ],
+  "sources": ["Solutions. Solubility. Methods of expression of concentration."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
