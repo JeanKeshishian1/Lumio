@@ -1,0 +1,14 @@
+/**
+ * Every topic file and ladder quiz bank, keyed by ID.
+ *
+ * The Workers runtime has no file system, so content is reached through static
+ * imports that the bundler can see. Add one line here for each new file under
+ * content/; `npm run content:check` fails if a file and this list disagree.
+ *
+ *   "chem.general.t01": () => import("@/content/chemistry/general/chem.general.t01.json"),
+ */
+type Loader = () => Promise<{ default: unknown }>;
+
+export const topicFiles: Record<string, Loader> = {};
+
+export const quizBankFiles: Record<string, Loader> = {};
