@@ -1,0 +1,257 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+
+import { Markdown } from "@/components/content/Markdown";
+import { TopicCheck } from "@/components/learn/TopicCheck";
+import { PageHeader } from "@/components/shell/PageHeader";
+import { ProgressBar } from "@/components/ui/ProgressBar";
+import {
+  getTopicEntry,
+  hasTopicFile,
+  loadTopic,
+  nextTopic,
+} from "@/lib/content";
+import { topicFraction } from "@/lib/domain/progress";
+import { explanationStepKey } from "@/lib/learn/steps";
+import { getStepsDone, getTopicFacts } from "@/lib/supabase/progress";
+
+import { finishExplanation, tickSection } from "./actions";
+
+type Props = PageProps<"/learn/[subject]/[topic]">;
+
+async function entryFor(params: Props["params"]) {
+  const { subject, topic } = await params;
+  const entry = getTopicEntry(topic);
+  return entry && entry.subject.id === subject ? entry : undefined;
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const entry = await entryFor(params);
+  return { title: entry ? `${entry.topic.title} · Lumio` : "Lumio" };
+}
+
+export default async function TopicPage({ params }: Props) {
+  const entry = await entryFor(params);
+  if (!entry) notFound();
+  const { subject, section, chapter } = entry;
+  const topic = await loadTopic(entry.topic.id);
+  const chapterNumber = section.chapters.indexOf(chapter) + 1;
+  const subjectHref = `/learn/${subject.id}`;
+
+  const back = (
+    <Link
+      href={subjectHref}
+      className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
+    >
+      ← {subject.title}
+    </Link>
+  );
+  const eyebrow = (
+    <p className="text-accent-strong text-sm font-semibold">
+      {section.title} · Chapter {chapterNumber} · Topic {entry.topic.number}
+    </p>
+  );
+
+  if (!topic) {
+    return (
+      <>
+        {back}
+        <div className="flex flex-col gap-1">
+          {eyebrow}
+          <PageHeader title={entry.topic.title} />
+        </div>
+        <section className="rounded-card bg-accent-soft flex flex-col gap-2 p-6">
+          <p className="text-accent-strong text-sm font-semibold">
+            Being written
+          </p>
+          <p>
+            This topic&apos;s explanation, flashcards and quiz are on their way.
+            Everything earlier in the list is ready for you.
+          </p>
+        </section>
+      </>
+    );
+  }
+
+  const [facts, steps] = await Promise.all([
+    getTopicFacts(),
+    getStepsDone(topic.id),
+  ]);
+  const topicFacts = facts.get(topic.id);
+  const read = topicFacts?.explanationRead ?? false;
+  const sections = topic.explanation.sections;
+  const sectionsDone = sections.filter(
+    (_, i) => read || steps.has(explanationStepKey(i + 1)),
+  ).length;
+  const fraction = topicFraction(topicFacts, topic.hasCalculations);
+  const next = nextTopic(topic.id);
+
+  return (
+    <>
+      {back}
+      <div className="flex flex-col gap-1">
+        {eyebrow}
+        <PageHeader title={topic.title} />
+        {topic.review.status === "draft" ? (
+          <p className="bg-warn-soft text-warn w-fit rounded-full px-3 py-1 text-xs font-bold">
+            Draft: still being checked
+          </p>
+        ) : null}
+      </div>
+
+      <section
+        aria-labelledby="steps-title"
+        className="rounded-card bg-surface shadow-card flex flex-col gap-4 p-6"
+      >
+        <div className="flex flex-col gap-2">
+          <h2 id="steps-title" className="font-bold">
+            Your steps
+          </h2>
+          <ProgressBar fraction={fraction} label={`${topic.title} progress`} />
+        </div>
+        <ol className="flex flex-col gap-1">
+          <Step
+            done={read}
+            fraction={sectionsDone / sections.length}
+            title="Read the explanation"
+            detail={`${sectionsDone} of ${sections.length} parts`}
+            href="#explanation"
+          />
+          <Step
+            title="Flashcards"
+            detail={`${topic.flashcards.length} cards · coming soon`}
+          />
+          {topic.hasCalculations ? (
+            <Step
+              title="Practice exercises"
+              detail={`${topic.exercises.length} exercises · coming soon`}
+            />
+          ) : null}
+          <Step title="Topic quiz" detail="Coming soon" />
+        </ol>
+      </section>
+
+      <div id="explanation" className="flex scroll-mt-6 flex-col gap-4">
+        {sections.map((part, i) => {
+          const done = read || steps.has(explanationStepKey(i + 1));
+          return (
+            <section
+              key={part.heading}
+              aria-labelledby={`part-${i + 1}`}
+              className="rounded-card bg-surface shadow-card flex flex-col gap-4 p-6"
+            >
+              <h2
+                id={`part-${i + 1}`}
+                className="font-serif text-2xl font-semibold"
+              >
+                {part.heading}
+              </h2>
+              <Markdown source={part.body} />
+              {done ? (
+                <p className="text-success flex min-h-11 items-center gap-2 font-semibold">
+                  <TopicCheck fraction={1} complete />
+                  Got it
+                </p>
+              ) : (
+                <form action={tickSection}>
+                  <input type="hidden" name="topic" value={topic.id} />
+                  <input type="hidden" name="section" value={i + 1} />
+                  <button
+                    type="submit"
+                    className="border-border text-accent-strong flex min-h-11 items-center gap-2 rounded-full border px-5 font-semibold"
+                  >
+                    <TopicCheck fraction={0} complete={false} />
+                    Got it
+                  </button>
+                </form>
+              )}
+            </section>
+          );
+        })}
+
+        <section
+          aria-labelledby="key-points"
+          className="rounded-card bg-accent-soft flex flex-col gap-3 p-6"
+        >
+          <h2 id="key-points" className="font-serif text-2xl font-semibold">
+            Key points
+          </h2>
+          <ul className="marker:text-accent-strong flex list-disc flex-col gap-1.5 pl-6">
+            {topic.explanation.keyPoints.map((point) => (
+              <li key={point} className="pl-1">
+                {point}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {read ? (
+          <p className="rounded-card bg-success-soft text-success flex items-center gap-3 p-6 font-bold">
+            <TopicCheck fraction={1} complete />
+            Explanation done. Nice work!
+          </p>
+        ) : (
+          <form action={finishExplanation}>
+            <input type="hidden" name="topic" value={topic.id} />
+            <button
+              type="submit"
+              className="bg-accent text-accent-contrast min-h-12 w-full rounded-full px-6 text-lg font-bold transition-transform active:scale-95"
+            >
+              I&apos;ve read this
+            </button>
+          </form>
+        )}
+
+        {next && hasTopicFile(next.topic.id) ? (
+          <Link
+            href={`/learn/${next.subject.id}/${next.topic.id}`}
+            className="text-accent-strong flex min-h-11 items-center justify-center rounded-full px-5 font-semibold"
+          >
+            Next topic: {next.topic.title} →
+          </Link>
+        ) : null}
+      </div>
+    </>
+  );
+}
+
+function Step({
+  title,
+  detail,
+  done = false,
+  fraction = 0,
+  href,
+}: {
+  title: string;
+  detail: string;
+  done?: boolean;
+  fraction?: number;
+  href?: string;
+}) {
+  const body = (
+    <>
+      <TopicCheck fraction={fraction} complete={done} />
+      <span className="flex flex-col">
+        <span className={`font-semibold ${href ? "" : "text-muted"}`}>
+          {title}
+        </span>
+        <span className="text-muted text-sm">{done ? "Done" : detail}</span>
+      </span>
+    </>
+  );
+  return (
+    <li>
+      {href ? (
+        <a
+          href={href}
+          className="hover:bg-surface-sunken -mx-2 flex min-h-12 items-center gap-3 rounded-2xl px-2"
+        >
+          {body}
+        </a>
+      ) : (
+        <div className="flex min-h-12 items-center gap-3">{body}</div>
+      )}
+    </li>
+  );
+}
