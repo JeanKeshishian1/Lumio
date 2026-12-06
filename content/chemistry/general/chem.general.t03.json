@@ -1,0 +1,513 @@
+{
+  "id": "chem.general.t03",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c01",
+  "number": 3,
+  "title": "Atomic structure and isotopes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Inside the atom",
+        "body": "An atom has a tiny, dense **nucleus** with almost all of its mass, and **electrons** moving around it.\n\n- **Proton** (p⁺): charge +1, mass about 1 u, in the nucleus.\n- **Neutron** (n⁰): no charge, mass about 1 u, in the nucleus.\n- **Electron** (e⁻): charge −1, mass about 1/1836 of a proton, around the nucleus.\n\nThe **atomic number** Z is the number of protons. It is the nuclear charge and the element's place in the periodic table. In a neutral atom, electrons = protons = Z. The **mass number** A is the number of protons plus neutrons, so neutrons N = A − Z. We write ²³₁₁Na: A = 23, Z = 11, N = 12."
+      },
+      {
+        "heading": "Isotopes",
+        "body": "**Isotopes** are atoms of the same element (same Z) with different numbers of neutrons, so different mass numbers. Hydrogen has three: protium ¹H, deuterium ²H and tritium ³H. Isotopes of an element have the same electrons, so they behave the same way chemically.\n\nThe relative atomic mass in the periodic table is the average of the isotopes, weighted by how common each is:\n\nAr = (A₁ × x₁) + (A₂ × x₂), with x as fractions\n\n*Example:* chlorine is about 75% ³⁵Cl and 25% ³⁷Cl, so Ar = 35 × 0.75 + 37 × 0.25 = 35.5."
+      },
+      {
+        "heading": "Nuclear reactions",
+        "body": "In a **nuclear reaction** the nucleus itself changes, and one element can turn into another. The total mass number and the total charge stay the same on both sides of a nuclear equation.\n\n- **Alpha decay:** the nucleus gives off an α particle (⁴₂He), so A falls by 4 and Z by 2: ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.\n- **Beta decay:** a neutron turns into a proton and gives off an electron, so A stays the same and Z rises by 1: ¹⁴₆C → ¹⁴₇N + e⁻.\n- **Gamma rays** are high-energy radiation; they change neither A nor Z.\n\nNuclei can also be changed artificially. Rutherford was first, in 1919: ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H."
+      },
+      {
+        "heading": "Orbitals and quantum numbers",
+        "body": "An electron has no exact path. An **atomic orbital** (AO) is the region around the nucleus where an electron is most likely to be found. Four **quantum numbers** describe each electron:\n\n- **n**, principal (1, 2, 3...): the energy level and the size of the orbital.\n- **l**, orbital (0 to n − 1): the sublevel and the shape: l = 0 is s (sphere), 1 is p (dumbbell), 2 is d, 3 is f.\n- **mₗ**, magnetic (−l to +l): the orientation in space, so s has 1 orbital, p 3, d 5, f 7.\n- **mₛ**, spin: +½ or −½.\n\nThe **Pauli principle** says no two electrons in an atom share all four numbers, so one orbital holds at most 2 electrons with opposite spins. Sublevels hold s 2, p 6, d 10, f 14 electrons, and level n holds at most 2n²."
+      },
+      {
+        "heading": "Electron configurations",
+        "body": "Electrons fill sublevels from the lowest energy up, in order of increasing n + l (**Klechkovsky's rule**): 1s 2s 2p 3s 3p 4s 3d 4p 5s... Note that 4s fills before 3d. Within a sublevel, **Hund's rule** says electrons first occupy separate orbitals with parallel spins, and only then pair up.\n\n*Examples:* Na (Z = 11): 1s² 2s² 2p⁶ 3s¹. Cl (Z = 17): 1s² 2s² 2p⁶ 3s² 3p⁵. The electrons in the outer level, the **valence electrons**, decide how an atom reacts."
+      },
+      {
+        "heading": "Properties of atoms",
+        "body": "Several properties change regularly across the periodic table:\n\n- **Atomic radius** shrinks across a period (more protons pull the electrons closer) and grows down a group (more levels).\n- **Ionization energy**, the energy needed to remove an electron, generally rises across a period and falls down a group.\n- **Electronegativity**, an atom's pull on shared electrons, rises across a period and falls down a group. Fluorine has the highest.\n\nSo metallic character grows down a group and to the left; non-metallic character grows up and to the right."
+      }
+    ],
+    "keyPoints": [
+      "Z = number of protons = nuclear charge = electrons in a neutral atom; A = protons + neutrons, so N = A − Z.",
+      "Isotopes have the same Z but different numbers of neutrons; Ar is their weighted average.",
+      "Alpha decay: A − 4, Z − 2. Beta decay: A unchanged, Z + 1. Mass number and charge are conserved.",
+      "Quantum numbers n, l, mₗ, mₛ give an electron's level, sublevel shape, orbital orientation and spin.",
+      "One orbital holds at most 2 electrons (Pauli); level n holds at most 2n²; sublevels fill by n + l, so 4s comes before 3d.",
+      "Down a group, radius grows and ionization energy and electronegativity fall; across a period, the opposite."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t03.f01",
+      "front": "Atomic number (Z)",
+      "back": "The number of protons in the nucleus: the nuclear charge, and the element's number in the periodic table."
+    },
+    {
+      "id": "chem.general.t03.f02",
+      "front": "Mass number (A)",
+      "back": "The number of protons plus neutrons in a nucleus. Neutrons N = A − Z."
+    },
+    {
+      "id": "chem.general.t03.f03",
+      "front": "Isotopes",
+      "back": "Atoms of the same element (same Z) with different numbers of neutrons, e.g. ³⁵Cl and ³⁷Cl."
+    },
+    {
+      "id": "chem.general.t03.f04",
+      "front": "Average Ar from isotopes",
+      "back": "Ar = A₁x₁ + A₂x₂ + ..., where x is each isotope's fraction."
+    },
+    {
+      "id": "chem.general.t03.f05",
+      "front": "Alpha decay",
+      "back": "The nucleus gives off ⁴₂He: mass number falls by 4, atomic number by 2."
+    },
+    {
+      "id": "chem.general.t03.f06",
+      "front": "Beta decay",
+      "back": "A neutron becomes a proton and an electron is given off: mass number unchanged, atomic number rises by 1."
+    },
+    {
+      "id": "chem.general.t03.f07",
+      "front": "Atomic orbital",
+      "back": "The region around the nucleus where an electron is most likely to be found."
+    },
+    {
+      "id": "chem.general.t03.f08",
+      "front": "Principal quantum number n",
+      "back": "Gives the energy level and the size of the orbital: n = 1, 2, 3..."
+    },
+    {
+      "id": "chem.general.t03.f09",
+      "front": "Orbital quantum number l",
+      "back": "Gives the sublevel and orbital shape: 0 = s, 1 = p, 2 = d, 3 = f (l runs from 0 to n − 1)."
+    },
+    {
+      "id": "chem.general.t03.f10",
+      "front": "Pauli principle",
+      "back": "No two electrons in an atom have all four quantum numbers the same, so an orbital holds at most 2 electrons, with opposite spins."
+    },
+    {
+      "id": "chem.general.t03.f11",
+      "front": "Hund's rule",
+      "back": "Electrons fill the orbitals of a sublevel singly with parallel spins before they pair up."
+    },
+    {
+      "id": "chem.general.t03.f12",
+      "front": "Sublevel filling order",
+      "back": "1s 2s 2p 3s 3p 4s 3d 4p 5s..., by increasing n + l (Klechkovsky's rule)."
+    },
+    {
+      "id": "chem.general.t03.f13",
+      "front": "Maximum electrons on level n",
+      "back": "2n²: 2, 8, 18, 32 for n = 1 to 4."
+    },
+    {
+      "id": "chem.general.t03.f14",
+      "front": "Electronegativity trend",
+      "back": "Rises across a period and falls down a group; fluorine is the most electronegative element."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t03.e01",
+      "prompt": "How many neutrons are in an atom of chlorine-35, ³⁵₁₇Cl?",
+      "answer": 18,
+      "unit": "neutrons",
+      "tolerance": 0,
+      "check": "35 - 17",
+      "hints": ["N = A − Z."],
+      "solution": "**N = A − Z** = 35 − 17 = **18 neutrons**."
+    },
+    {
+      "id": "chem.general.t03.e02",
+      "prompt": "How many electrons does the iron(III) ion, Fe³⁺, have? (Z(Fe) = 26)",
+      "answer": 23,
+      "unit": "electrons",
+      "tolerance": 0,
+      "check": "26 - 3",
+      "hints": [
+        "A neutral Fe atom has as many electrons as protons.",
+        "A 3+ charge means 3 electrons were lost."
+      ],
+      "solution": "1. A neutral Fe atom has Z = 26 electrons.\n2. Fe³⁺ has lost 3 of them: 26 − 3 = **23 electrons**."
+    },
+    {
+      "id": "chem.general.t03.e03",
+      "prompt": "Natural chlorine is 75% chlorine-35 and 25% chlorine-37. Work out its relative atomic mass.",
+      "answer": 35.5,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "35 * 0.75 + 37 * 0.25",
+      "hints": [
+        "Turn the percentages into fractions: 0.75 and 0.25.",
+        "Multiply each mass number by its fraction and add."
+      ],
+      "solution": "**Ar = A₁x₁ + A₂x₂**\n\nAr = 35 × 0.75 + 37 × 0.25 = 26.25 + 9.25 = **35.5**."
+    },
+    {
+      "id": "chem.general.t03.e04",
+      "prompt": "Copper is about 69% copper-63 and 31% copper-65. Work out its relative atomic mass to two decimal places.",
+      "answer": 63.62,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "63 * 0.69 + 65 * 0.31",
+      "hints": ["Ar = A₁x₁ + A₂x₂, with x as fractions."],
+      "solution": "Ar = 63 × 0.69 + 65 × 0.31 = 43.47 + 20.15 = **63.62**.\n\n(The periodic table value, 63.55, uses more exact abundances and isotope masses.)"
+    },
+    {
+      "id": "chem.general.t03.e05",
+      "prompt": "Boron has two isotopes, boron-10 and boron-11, and Ar(B) = 10.8. What percentage of boron atoms are boron-10?",
+      "answer": 20,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(11 - 10.8) / (11 - 10) * 100",
+      "hints": [
+        "Call the fraction of boron-10 x; then boron-11 is 1 − x.",
+        "Solve 10x + 11(1 − x) = 10.8."
+      ],
+      "solution": "Let x be the fraction of ¹⁰B, so ¹¹B is 1 − x.\n\n10x + 11(1 − x) = 10.8\n\n11 − x = 10.8, so x = 0.2, which is **20%** boron-10."
+    },
+    {
+      "id": "chem.general.t03.e06",
+      "prompt": "Uranium-238 (²³⁸₉₂U) decays step by step into lead-206 (²⁰⁶₈₂Pb). How many alpha decays happen along the way?",
+      "answer": 8,
+      "unit": "alpha decays",
+      "tolerance": 0,
+      "check": "(238 - 206) / 4",
+      "hints": ["Only alpha decay changes the mass number, by 4 each time."],
+      "solution": "Beta decay doesn't change A, so the whole drop in mass number comes from alpha decays:\n\n(238 − 206) ÷ 4 = 32 ÷ 4 = **8 alpha decays**."
+    },
+    {
+      "id": "chem.general.t03.e07",
+      "prompt": "In the same chain, ²³⁸₉₂U → ²⁰⁶₈₂Pb with 8 alpha decays, how many beta decays happen?",
+      "answer": 6,
+      "unit": "beta decays",
+      "tolerance": 0,
+      "check": "82 - (92 - 2 * 8)",
+      "hints": [
+        "8 alpha decays lower Z by 2 × 8 = 16.",
+        "Each beta decay raises Z by 1."
+      ],
+      "solution": "1. After 8 alpha decays: Z = 92 − 2 × 8 = 76.\n2. Lead has Z = 82, so Z must still rise by 82 − 76 = 6.\n3. Each beta decay adds 1, so there are **6 beta decays**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t03.q01",
+      "type": "single",
+      "prompt": "What does the atomic number Z of an element tell you?",
+      "options": [
+        {
+          "text": "The number of protons in the nucleus",
+          "explanation": "Right: Z is the nuclear charge, the number of protons."
+        },
+        {
+          "text": "The number of neutrons in the nucleus",
+          "explanation": "Neutrons are N = A − Z; they don't define the element."
+        },
+        {
+          "text": "The number of protons plus neutrons",
+          "explanation": "That is the mass number A."
+        },
+        {
+          "text": "The number of energy levels",
+          "explanation": "The number of occupied energy levels is the period number, not Z."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Z is the number of protons, which is also the nuclear charge and, in a neutral atom, the number of electrons.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.general.t03.q02",
+      "type": "numeric",
+      "prompt": "How many neutrons are in an atom of iron-56, ⁵⁶₂₆Fe?",
+      "answer": 30,
+      "unit": "neutrons",
+      "tolerance": 0,
+      "check": "56 - 26",
+      "explanation": "N = A − Z = 56 − 26 = 30.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.general.t03.q03",
+      "type": "numeric",
+      "prompt": "How many electrons does the sulfide ion, S²⁻, have? (Z(S) = 16)",
+      "answer": 18,
+      "unit": "electrons",
+      "tolerance": 0,
+      "check": "16 + 2",
+      "explanation": "A neutral S atom has 16 electrons. A 2− charge means it gained 2, so S²⁻ has 18.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.general.t03.q04",
+      "type": "single",
+      "prompt": "How do two isotopes of the same element differ?",
+      "options": [
+        {
+          "text": "In the number of neutrons",
+          "explanation": "Right: same protons, different neutrons, so different mass numbers."
+        },
+        {
+          "text": "In the number of protons",
+          "explanation": "A different number of protons would make it a different element."
+        },
+        {
+          "text": "In the number of electrons in the neutral atom",
+          "explanation": "Neutral atoms of one element always have Z electrons."
+        },
+        {
+          "text": "In their chemical properties",
+          "explanation": "Isotopes have the same electrons, so they react in the same way."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Isotopes share the atomic number Z but have different numbers of neutrons, for example ¹H, ²H and ³H.",
+      "difficulty": 1,
+      "tags": ["isotopes"]
+    },
+    {
+      "id": "chem.general.t03.q05",
+      "type": "true_false",
+      "prompt": "Carbon-12 and carbon-14 have the same atomic number.",
+      "answer": true,
+      "explanation": "True. Both are carbon, so both have Z = 6. Carbon-14 simply has 8 neutrons instead of 6.",
+      "difficulty": 1,
+      "tags": ["isotopes"]
+    },
+    {
+      "id": "chem.general.t03.q06",
+      "type": "single",
+      "prompt": "Uranium-238 (Z = 92) undergoes one alpha decay. What forms?",
+      "options": [
+        {
+          "text": "Thorium-234 (Z = 90)",
+          "explanation": "Right: A falls by 4 and Z by 2."
+        },
+        {
+          "text": "Protactinium-234 (Z = 91)",
+          "explanation": "Z falls by 2 in alpha decay, not by 1."
+        },
+        {
+          "text": "Uranium-234 (Z = 92)",
+          "explanation": "Losing 2 protons changes the element, so it can't still be uranium."
+        },
+        {
+          "text": "Neptunium-238 (Z = 93)",
+          "explanation": "That would follow a beta decay: A unchanged, Z + 1."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An α particle is ⁴₂He, so ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. Both mass number (238 = 234 + 4) and charge (92 = 90 + 2) balance.",
+      "difficulty": 2,
+      "tags": ["nuclear"]
+    },
+    {
+      "id": "chem.general.t03.q07",
+      "type": "fill_blank",
+      "prompt": "In beta decay the mass number stays the same and the atomic number rises by ___.",
+      "answer": ["1", "one"],
+      "explanation": "A neutron turns into a proton, giving off an electron, so Z goes up by 1 while A stays the same.",
+      "difficulty": 1,
+      "tags": ["nuclear"]
+    },
+    {
+      "id": "chem.general.t03.q08",
+      "type": "matching",
+      "prompt": "Match each quantum number to what it describes.",
+      "pairs": [
+        {
+          "left": "Principal, n",
+          "right": "Energy level and size of the orbital"
+        },
+        {
+          "left": "Orbital, l",
+          "right": "Sublevel and shape of the orbital"
+        },
+        {
+          "left": "Magnetic, mₗ",
+          "right": "Orientation of the orbital in space"
+        },
+        {
+          "left": "Spin, mₛ",
+          "right": "The electron's own spin, +½ or −½"
+        }
+      ],
+      "explanation": "n sets the level, l the shape (s, p, d, f), mₗ the orientation and so the number of orbitals in a sublevel, and mₛ the spin.",
+      "difficulty": 2,
+      "tags": ["quantum numbers"]
+    },
+    {
+      "id": "chem.general.t03.q09",
+      "type": "single",
+      "prompt": "How many orbitals does a p sublevel have?",
+      "options": [
+        {
+          "text": "3",
+          "explanation": "Right: mₗ can be −1, 0 or +1."
+        },
+        {
+          "text": "1",
+          "explanation": "An s sublevel has one orbital."
+        },
+        {
+          "text": "5",
+          "explanation": "A d sublevel has five orbitals."
+        },
+        {
+          "text": "6",
+          "explanation": "6 is how many electrons a p sublevel can hold (3 orbitals × 2)."
+        }
+      ],
+      "answer": 0,
+      "explanation": "For p, l = 1, so mₗ = −1, 0, +1: three orbitals holding up to 6 electrons.",
+      "difficulty": 1,
+      "tags": ["orbitals"]
+    },
+    {
+      "id": "chem.general.t03.q10",
+      "type": "numeric",
+      "prompt": "What is the largest number of electrons the fourth energy level (n = 4) can hold?",
+      "answer": 32,
+      "unit": "electrons",
+      "tolerance": 0,
+      "check": "2 * 4 ^ 2",
+      "explanation": "Level n holds at most 2n² electrons: 2 × 4² = 32 (4s 2 + 4p 6 + 4d 10 + 4f 14).",
+      "difficulty": 2,
+      "tags": ["orbitals"]
+    },
+    {
+      "id": "chem.general.t03.q11",
+      "type": "ordering",
+      "prompt": "Put these sublevels in the order electrons fill them.",
+      "items": ["1s", "2s", "2p", "3s", "3p", "4s", "3d", "4p"],
+      "explanation": "Sublevels fill by increasing n + l. 4s (4 + 0 = 4) has a lower sum than 3d (3 + 2 = 5), so 4s fills before 3d.",
+      "difficulty": 2,
+      "tags": ["configuration"]
+    },
+    {
+      "id": "chem.general.t03.q12",
+      "type": "single",
+      "prompt": "Which is the electron configuration of sodium (Z = 11)?",
+      "options": [
+        {
+          "text": "1s² 2s² 2p⁶ 3s¹",
+          "explanation": "Right: 2 + 2 + 6 + 1 = 11 electrons, filled in order."
+        },
+        {
+          "text": "1s² 2s² 2p⁷",
+          "explanation": "A p sublevel holds at most 6 electrons."
+        },
+        {
+          "text": "1s² 2s² 2p⁵ 3s²",
+          "explanation": "2p must be full (6 electrons) before 3s starts."
+        },
+        {
+          "text": "1s² 2s² 2p⁶ 3p¹",
+          "explanation": "3s is lower in energy than 3p, so the 11th electron goes into 3s."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fill in order 1s, 2s, 2p, 3s: 1s² 2s² 2p⁶ uses 10 electrons, and the 11th goes into 3s.",
+      "difficulty": 1,
+      "tags": ["configuration"]
+    },
+    {
+      "id": "chem.general.t03.q13",
+      "type": "true_false",
+      "prompt": "One orbital can hold at most two electrons, and they must have opposite spins.",
+      "answer": true,
+      "explanation": "True. This follows from the Pauli principle: no two electrons in an atom can have all four quantum numbers the same.",
+      "difficulty": 1,
+      "tags": ["orbitals"]
+    },
+    {
+      "id": "chem.general.t03.q14",
+      "type": "single",
+      "prompt": "Which element has the highest electronegativity?",
+      "options": [
+        {
+          "text": "Fluorine",
+          "explanation": "Right: fluorine is the most electronegative of all elements."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "Oxygen is second, just after fluorine."
+        },
+        {
+          "text": "Chlorine",
+          "explanation": "Chlorine is below fluorine in the same group, so it is less electronegative."
+        },
+        {
+          "text": "Sodium",
+          "explanation": "Sodium is a metal with a low electronegativity."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Electronegativity rises across a period and falls down a group, so the top right (excluding noble gases) has the highest: fluorine.",
+      "difficulty": 1,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.general.t03.q15",
+      "type": "multiple",
+      "prompt": "What happens as you go down a main group of the periodic table? Select all that apply.",
+      "options": [
+        {
+          "text": "The atomic radius increases",
+          "explanation": "True: each step down adds an energy level."
+        },
+        {
+          "text": "The ionization energy decreases",
+          "explanation": "True: the outer electrons are farther from the nucleus and easier to remove."
+        },
+        {
+          "text": "The electronegativity increases",
+          "explanation": "False: electronegativity decreases down a group."
+        },
+        {
+          "text": "The metallic character increases",
+          "explanation": "True: atoms lose their outer electrons more easily."
+        },
+        {
+          "text": "The number of occupied energy levels increases",
+          "explanation": "True: it equals the period number."
+        }
+      ],
+      "answer": [0, 1, 3, 4],
+      "explanation": "Down a group, atoms gain energy levels, so they get bigger and hold their outer electrons less tightly: ionization energy and electronegativity fall, metallic character rises.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    }
+  ],
+  "sources": [
+    "Atomic structure. AO. Quantum numbers. Isotopes. Nuclear reactions. Properties of atom."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
