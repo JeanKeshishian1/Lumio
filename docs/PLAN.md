@@ -429,7 +429,7 @@ history reads as a story.
 
 | # | PR | Phase |
 |---|---|---|
-| 1 | `docs: product plan and CLAUDE.md` (this PR) | – |
+| 1 | `docs: product plan and CLAUDE.md` (this PR, squash-merged into one commit) | – |
 | 2 | `chore: scaffold Next.js, TypeScript, Tailwind, ESLint, Vitest, CI, PR template` | 0 |
 | 3 | `feat(theme): design tokens, light/dark modes, accent presets and picker` | 0 |
 | 4 | `feat(shell): app shell, bottom nav, placeholder screens` | 0 |
