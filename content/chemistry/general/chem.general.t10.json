@@ -1,0 +1,472 @@
+{
+  "id": "chem.general.t10",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c04",
+  "number": 10,
+  "title": "Electrolysis",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What electrolysis is",
+        "body": "**Electrolysis** is a redox reaction driven by a direct electric current passed through a melt or a solution of an electrolyte. Two electrodes dip into it:\n\n- the **cathode** (−) gives electrons, so **reduction** happens there; cations move to it;\n- the **anode** (+) takes electrons, so **oxidation** happens there; anions move to it.\n\n*Molten sodium chloride* gives the simplest case:\n\n- cathode: Na⁺ + e⁻ → Na\n- anode: 2Cl⁻ − 2e⁻ → Cl₂\n- overall: 2NaCl → 2Na + Cl₂"
+      },
+      {
+        "heading": "Electrolysis of solutions: the cathode",
+        "body": "In a solution, water molecules can also gain electrons, so the cathode product depends on the metal's place in the **activity series**:\n\n- **Very active metals** (from Li to Al: Li, K, Ba, Ca, Na, Mg, Al) are not reduced. Water is reduced instead: 2H₂O + 2e⁻ → H₂↑ + 2OH⁻.\n- **Medium metals** (between Al and H: Zn, Fe, Ni, Sn, Pb) are reduced together with some water, giving the metal and some hydrogen.\n- **Low-activity metals** (after H: Cu, Ag, Hg, Au) are reduced to the metal: Cu²⁺ + 2e⁻ → Cu.\n- In acid solutions, H⁺ ions are reduced: 2H⁺ + 2e⁻ → H₂↑."
+      },
+      {
+        "heading": "Electrolysis of solutions: the anode",
+        "body": "With an **inert anode** (graphite or platinum):\n\n- **Oxygen-free anions** (Cl⁻, Br⁻, I⁻, S²⁻) are oxidised: 2Cl⁻ − 2e⁻ → Cl₂↑.\n- **Oxygen-containing anions** (SO₄²⁻, NO₃⁻, PO₄³⁻) and F⁻ are not; water is oxidised instead: 2H₂O − 4e⁻ → O₂↑ + 4H⁺. (In alkali: 4OH⁻ − 4e⁻ → O₂↑ + 2H₂O.)\n\nAn **active anode**, such as copper, dissolves itself: Cu − 2e⁻ → Cu²⁺. This is used to purify copper.\n\nExamples with inert electrodes:\n\n| Solution | Cathode | Anode | Left in solution |\n|---|---|---|---|\n| CuCl₂ | Cu | Cl₂ | – |\n| NaCl | H₂ | Cl₂ | NaOH |\n| CuSO₄ | Cu | O₂ | H₂SO₄ |\n| Na₂SO₄ | H₂ | O₂ | Na₂SO₄ (only water is split) |\n\nSo 2NaCl + 2H₂O → H₂ + Cl₂ + 2NaOH, and 2CuSO₄ + 2H₂O → 2Cu + O₂ + 2H₂SO₄."
+      },
+      {
+        "heading": "Faraday's law and uses",
+        "body": "The amount of substance formed at an electrode is proportional to the charge passed. **Faraday's law**:\n\nm = M × I × t / (z × F)\n\nwhere I is the current (A), t the time (s), z the number of electrons per ion, and F the **Faraday constant**, about 96,500 C/mol (the charge of one mole of electrons).\n\n*Example:* 2 A for 9650 s through CuSO₄ solution (z = 2) deposits m = 64 × 2 × 9650 / (2 × 96,500) = 6.4 g of copper.\n\nElectrolysis is used to make active metals (aluminium from Al₂O₃ dissolved in molten cryolite; sodium; magnesium), chlorine and sodium hydroxide, to purify copper, and to coat objects with a thin metal layer (electroplating)."
+      }
+    ],
+    "keyPoints": [
+      "Electrolysis is a redox reaction driven by electric current: reduction at the cathode (−), oxidation at the anode (+).",
+      "In solution, active metals (Li to Al) stay as ions and water gives H₂; metals after H are deposited.",
+      "At an inert anode, Cl⁻, Br⁻, I⁻ and S²⁻ are oxidised; oxygen-containing anions are not, so O₂ forms from water.",
+      "NaCl solution gives H₂, Cl₂ and NaOH; CuSO₄ solution gives Cu, O₂ and H₂SO₄.",
+      "Faraday's law: m = M × I × t / (z × F), F ≈ 96,500 C/mol."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t10.f01",
+      "front": "Electrolysis",
+      "back": "A redox reaction driven by direct current through a melt or solution of an electrolyte."
+    },
+    {
+      "id": "chem.general.t10.f02",
+      "front": "Cathode",
+      "back": "The negative electrode; cations go there and are reduced."
+    },
+    {
+      "id": "chem.general.t10.f03",
+      "front": "Anode",
+      "back": "The positive electrode; anions go there and are oxidised."
+    },
+    {
+      "id": "chem.general.t10.f04",
+      "front": "Electrolysis of molten NaCl",
+      "back": "Cathode: Na; anode: Cl₂. 2NaCl → 2Na + Cl₂."
+    },
+    {
+      "id": "chem.general.t10.f05",
+      "front": "Cathode in solution: active metals (Li to Al)",
+      "back": "Not reduced; water gives H₂ (2H₂O + 2e⁻ → H₂ + 2OH⁻)."
+    },
+    {
+      "id": "chem.general.t10.f06",
+      "front": "Cathode in solution: metals after hydrogen",
+      "back": "Deposited as metal, e.g. Cu²⁺ + 2e⁻ → Cu."
+    },
+    {
+      "id": "chem.general.t10.f07",
+      "front": "Inert anode: oxygen-free anions",
+      "back": "Cl⁻, Br⁻, I⁻, S²⁻ are oxidised (e.g. to Cl₂)."
+    },
+    {
+      "id": "chem.general.t10.f08",
+      "front": "Inert anode: oxygen-containing anions",
+      "back": "SO₄²⁻, NO₃⁻ are not oxidised; water gives O₂."
+    },
+    {
+      "id": "chem.general.t10.f09",
+      "front": "Electrolysis of NaCl solution",
+      "back": "2NaCl + 2H₂O → H₂ + Cl₂ + 2NaOH"
+    },
+    {
+      "id": "chem.general.t10.f10",
+      "front": "Electrolysis of CuSO₄ solution",
+      "back": "2CuSO₄ + 2H₂O → 2Cu + O₂ + 2H₂SO₄"
+    },
+    {
+      "id": "chem.general.t10.f11",
+      "front": "Faraday's law",
+      "back": "m = M × I × t / (z × F)"
+    },
+    {
+      "id": "chem.general.t10.f12",
+      "front": "Faraday constant",
+      "back": "About 96,500 C/mol, the charge of one mole of electrons."
+    },
+    {
+      "id": "chem.general.t10.f13",
+      "front": "How aluminium is made",
+      "back": "By electrolysis of Al₂O₃ dissolved in molten cryolite."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t10.e01",
+      "prompt": "A current of 2 A passes through copper(II) sulfate solution for 9650 s. What mass of copper is deposited? (Ar(Cu) = 64, F = 96,500 C/mol)",
+      "answer": 6.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "64 * 2 * 9650 / (2 * 96500)",
+      "hints": [
+        "Use m = M × I × t / (z × F).",
+        "Cu²⁺ needs 2 electrons, so z = 2."
+      ],
+      "solution": "**m = M × I × t / (z × F)** = 64 × 2 × 9650 / (2 × 96,500) = **6.4 g**."
+    },
+    {
+      "id": "chem.general.t10.e02",
+      "prompt": "How long must a current of 1 A flow through silver nitrate solution to deposit 10.8 g of silver? (Ar(Ag) = 108, F = 96,500 C/mol)",
+      "answer": 9650,
+      "unit": "s",
+      "tolerance": 5,
+      "check": "10.8 / 108 * 1 * 96500 / 1",
+      "hints": [
+        "n(Ag) = 10.8 / 108.",
+        "Ag⁺ + e⁻ → Ag, so z = 1; t = n × z × F / I."
+      ],
+      "solution": "1. n(Ag) = 10.8 / 108 = 0.1 mol.\n2. Charge needed: Q = n × z × F = 0.1 × 1 × 96,500 = 9650 C.\n3. t = Q / I = 9650 / 1 = **9650 s** (about 2 h 41 min)."
+    },
+    {
+      "id": "chem.general.t10.e03",
+      "prompt": "What charge is needed to produce 2.7 g of aluminium by electrolysis? (Ar(Al) = 27, F = 96,500 C/mol)",
+      "answer": 28950,
+      "unit": "C",
+      "tolerance": 10,
+      "check": "2.7 / 27 * 3 * 96500",
+      "hints": ["Al³⁺ + 3e⁻ → Al, so z = 3."],
+      "solution": "1. n(Al) = 2.7 / 27 = 0.1 mol.\n2. Electrons: 0.1 × 3 = 0.3 mol.\n3. Q = 0.3 × 96,500 = **28,950 C**."
+    },
+    {
+      "id": "chem.general.t10.e04",
+      "prompt": "Electrolysis of molten sodium chloride produced 4.6 g of sodium. What volume of chlorine formed at the anode at STP? (Ar(Na) = 23)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.6 / 23 / 2 * 22.4",
+      "hints": ["2NaCl → 2Na + Cl₂: 2 mol Na come with 1 mol Cl₂."],
+      "solution": "1. n(Na) = 4.6 / 23 = 0.2 mol.\n2. n(Cl₂) = 0.2 / 2 = 0.1 mol.\n3. V = 0.1 × 22.4 = **2.24 L**."
+    },
+    {
+      "id": "chem.general.t10.e05",
+      "prompt": "Sodium sulfate solution is electrolysed, and 4.48 L of hydrogen forms at the cathode (STP). What volume of oxygen forms at the anode?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.48 / 2",
+      "hints": ["Only water is split: 2H₂O → 2H₂ + O₂."],
+      "solution": "Water is decomposed: **2H₂O → 2H₂ + O₂**, so V(O₂) = V(H₂) / 2 = 4.48 / 2 = **2.24 L**."
+    },
+    {
+      "id": "chem.general.t10.e06",
+      "prompt": "During electrolysis of sodium chloride solution, 2.24 L of chlorine (STP) is released. What mass of sodium hydroxide forms in the solution? (M(NaOH) = 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.24 / 22.4 * 2 * 40",
+      "hints": [
+        "2NaCl + 2H₂O → H₂ + Cl₂ + 2NaOH.",
+        "1 mol Cl₂ comes with 2 mol NaOH."
+      ],
+      "solution": "1. n(Cl₂) = 2.24 / 22.4 = 0.1 mol.\n2. n(NaOH) = 2 × 0.1 = 0.2 mol.\n3. m = 0.2 × 40 = **8 g**."
+    },
+    {
+      "id": "chem.general.t10.e07",
+      "prompt": "How many grams of copper are deposited when 0.5 mol of electrons passes through copper(II) chloride solution? (Ar(Cu) = 64)",
+      "answer": 16,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.5 / 2 * 64",
+      "hints": ["Cu²⁺ + 2e⁻ → Cu: 2 mol electrons give 1 mol Cu."],
+      "solution": "n(Cu) = 0.5 / 2 = 0.25 mol; m = 0.25 × 64 = **16 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t10.q01",
+      "type": "single",
+      "prompt": "What happens at the cathode during electrolysis?",
+      "options": [
+        {
+          "text": "Reduction: particles gain electrons",
+          "explanation": "Right: the cathode is negative and supplies electrons."
+        },
+        {
+          "text": "Oxidation: particles lose electrons",
+          "explanation": "That happens at the anode."
+        },
+        {
+          "text": "Nothing; only the anode reacts",
+          "explanation": "Both electrodes take part."
+        },
+        {
+          "text": "Anions are attracted and give up electrons",
+          "explanation": "Anions go to the anode."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cathode = reduction, anode = oxidation.",
+      "difficulty": 1,
+      "tags": ["basics"]
+    },
+    {
+      "id": "chem.general.t10.q02",
+      "type": "single",
+      "prompt": "What are the products of the electrolysis of molten sodium chloride?",
+      "options": [
+        {
+          "text": "Sodium at the cathode, chlorine at the anode",
+          "explanation": "Right: 2NaCl → 2Na + Cl₂."
+        },
+        {
+          "text": "Hydrogen at the cathode, chlorine at the anode",
+          "explanation": "That is for a solution; a melt has no water."
+        },
+        {
+          "text": "Sodium at the anode, chlorine at the cathode",
+          "explanation": "Na⁺ goes to the negative cathode, Cl⁻ to the positive anode."
+        },
+        {
+          "text": "Sodium hydroxide and hydrogen",
+          "explanation": "No water is present in a melt."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In a melt only Na⁺ and Cl⁻ are present, so sodium metal and chlorine gas form.",
+      "difficulty": 1,
+      "tags": ["melts"]
+    },
+    {
+      "id": "chem.general.t10.q03",
+      "type": "multiple",
+      "prompt": "In the electrolysis of their salt solutions with inert electrodes, which metals are deposited at the cathode without hydrogen forming? Select all that apply.",
+      "options": [
+        {
+          "text": "Copper",
+          "explanation": "Yes: it is below hydrogen in the activity series."
+        },
+        {
+          "text": "Silver",
+          "explanation": "Yes: it is below hydrogen."
+        },
+        {
+          "text": "Sodium",
+          "explanation": "No: water is reduced to H₂ instead."
+        },
+        {
+          "text": "Potassium",
+          "explanation": "No: water is reduced to H₂ instead."
+        },
+        {
+          "text": "Calcium",
+          "explanation": "No: water is reduced to H₂ instead."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Metals after hydrogen are deposited cleanly; very active metals stay in solution and hydrogen forms.",
+      "difficulty": 2,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t10.q04",
+      "type": "single",
+      "prompt": "What forms in the electrolysis of sodium chloride solution with inert electrodes?",
+      "options": [
+        {
+          "text": "H₂ at the cathode, Cl₂ at the anode, and NaOH in the solution",
+          "explanation": "Right: 2NaCl + 2H₂O → H₂ + Cl₂ + 2NaOH."
+        },
+        {
+          "text": "Na at the cathode and Cl₂ at the anode",
+          "explanation": "Sodium is too active to be deposited from water."
+        },
+        {
+          "text": "H₂ at the cathode and O₂ at the anode",
+          "explanation": "Cl⁻ is oxidised before water at the anode."
+        },
+        {
+          "text": "Na at the cathode and O₂ at the anode",
+          "explanation": "Neither forms from NaCl solution."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water is reduced at the cathode (giving H₂ and OH⁻), chloride is oxidised at the anode, and Na⁺ with OH⁻ remain as NaOH.",
+      "difficulty": 2,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t10.q05",
+      "type": "single",
+      "prompt": "What forms at the electrodes when copper(II) sulfate solution is electrolysed with inert electrodes?",
+      "options": [
+        {
+          "text": "Copper at the cathode, oxygen at the anode",
+          "explanation": "Right: sulfate isn't oxidised, so water gives O₂."
+        },
+        {
+          "text": "Hydrogen at the cathode, oxygen at the anode",
+          "explanation": "Copper is below hydrogen, so copper is deposited."
+        },
+        {
+          "text": "Copper at the cathode, sulfur dioxide at the anode",
+          "explanation": "Sulfate ions aren't oxidised at an inert anode."
+        },
+        {
+          "text": "Copper at the cathode, sulfur at the anode",
+          "explanation": "Sulfate ions aren't oxidised at an inert anode."
+        }
+      ],
+      "answer": 0,
+      "explanation": "2CuSO₄ + 2H₂O → 2Cu + O₂ + 2H₂SO₄.",
+      "difficulty": 2,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t10.q06",
+      "type": "matching",
+      "prompt": "Match each solution (inert electrodes) to its electrode products.",
+      "pairs": [
+        {
+          "left": "CuCl₂",
+          "right": "Cu and Cl₂"
+        },
+        {
+          "left": "Na₂SO₄",
+          "right": "H₂ and O₂"
+        },
+        {
+          "left": "KI",
+          "right": "H₂ and I₂"
+        },
+        {
+          "left": "AgNO₃",
+          "right": "Ag and O₂"
+        }
+      ],
+      "explanation": "Apply the rules: active metals give H₂, metals after H are deposited; halide ions are oxidised, oxygen-containing anions leave water to give O₂.",
+      "difficulty": 3,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t10.q07",
+      "type": "true_false",
+      "prompt": "Sulfate ions are oxidised at an inert anode during electrolysis of a sulfate solution.",
+      "answer": false,
+      "explanation": "False. Oxygen-containing anions such as SO₄²⁻ aren't oxidised; water is oxidised instead, giving O₂.",
+      "difficulty": 1,
+      "tags": ["solutions"]
+    },
+    {
+      "id": "chem.general.t10.q08",
+      "type": "single",
+      "prompt": "When water is electrolysed (for example in Na₂SO₄ solution), what is the ratio of the volumes of hydrogen and oxygen?",
+      "options": [
+        {
+          "text": "2 : 1",
+          "explanation": "Right: 2H₂O → 2H₂ + O₂."
+        },
+        {
+          "text": "1 : 1",
+          "explanation": "Twice as much hydrogen forms."
+        },
+        {
+          "text": "1 : 2",
+          "explanation": "This is the wrong way round."
+        },
+        {
+          "text": "4 : 1",
+          "explanation": "The equation gives 2 : 1."
+        }
+      ],
+      "answer": 0,
+      "explanation": "By Avogadro's law, gas volumes follow the coefficients: 2 H₂ to 1 O₂.",
+      "difficulty": 1,
+      "tags": ["water"]
+    },
+    {
+      "id": "chem.general.t10.q09",
+      "type": "fill_blank",
+      "prompt": "The Faraday constant, the charge of one mole of electrons, is about ___ C/mol.",
+      "answer": ["96500", "96 500", "96,500", "96485"],
+      "explanation": "F ≈ 96,500 C/mol (more precisely 96,485 C/mol).",
+      "difficulty": 1,
+      "tags": ["faraday"]
+    },
+    {
+      "id": "chem.general.t10.q10",
+      "type": "numeric",
+      "prompt": "What mass of silver is deposited when 96,500 C passes through silver nitrate solution? (Ar(Ag) = 108)",
+      "answer": 108,
+      "unit": "g",
+      "tolerance": 0.1,
+      "check": "96500 / 96500 * 108",
+      "explanation": "96,500 C is 1 mol of electrons. Ag⁺ + e⁻ → Ag, so 1 mol (108 g) of silver forms.",
+      "difficulty": 2,
+      "tags": ["faraday"]
+    },
+    {
+      "id": "chem.general.t10.q11",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) forms at the cathode when 1 mol of electrons passes through dilute sulfuric acid?",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "1 / 2 * 22.4",
+      "explanation": "2H⁺ + 2e⁻ → H₂: 1 mol of electrons gives 0.5 mol H₂ = 11.2 L.",
+      "difficulty": 2,
+      "tags": ["faraday"]
+    },
+    {
+      "id": "chem.general.t10.q12",
+      "type": "single",
+      "prompt": "How is aluminium produced industrially?",
+      "options": [
+        {
+          "text": "By electrolysis of Al₂O₃ dissolved in molten cryolite",
+          "explanation": "Right."
+        },
+        {
+          "text": "By electrolysis of aluminium chloride solution",
+          "explanation": "Al is too active: water would give H₂ instead."
+        },
+        {
+          "text": "By heating bauxite with carbon",
+          "explanation": "Carbon can't reduce aluminium oxide at practical temperatures."
+        },
+        {
+          "text": "By displacing it with iron from a salt solution",
+          "explanation": "Iron is less active than aluminium."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cryolite lowers the melting temperature, and the melt is electrolysed to give aluminium at the cathode.",
+      "difficulty": 1,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.general.t10.q13",
+      "type": "true_false",
+      "prompt": "When copper is purified by electrolysis, an anode of impure copper dissolves.",
+      "answer": true,
+      "explanation": "True. With an active copper anode, Cu − 2e⁻ → Cu²⁺; pure copper is deposited at the cathode.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    }
+  ],
+  "sources": ["Electrolysis."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and CODATA Faraday constant)",
+    "reviewedAt": "2026-12-06"
+  }
+}
