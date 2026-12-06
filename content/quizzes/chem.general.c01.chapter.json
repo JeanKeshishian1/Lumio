@@ -1,0 +1,154 @@
+{
+  "id": "chem.general.c01.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.general.t01", "chem.general.t02", "chem.general.t03"],
+  "questions": [
+    {
+      "id": "chem.general.c01.chapter.q01",
+      "type": "numeric",
+      "prompt": "How many protons are in 1 mol of water molecules, H₂O? (Z: H 1, O 8) Give the answer as a number × 10²³.",
+      "answer": 60.22,
+      "unit": "× 10²³ protons",
+      "tolerance": 0.05,
+      "check": "10 * 6.022",
+      "explanation": "One H₂O molecule has 2 × 1 + 8 = 10 protons, so 1 mol of molecules has 10 mol of protons: 10 × 6.022 × 10²³ = 60.22 × 10²³ (6.022 × 10²⁴).",
+      "difficulty": 2,
+      "tags": ["mole", "structure"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q02",
+      "type": "numeric",
+      "prompt": "How many electrons are in 0.1 mol of sodium ions, Na⁺? (Z(Na) = 11) Give the answer as a number × 10²³.",
+      "answer": 6.022,
+      "unit": "× 10²³ electrons",
+      "tolerance": 0.01,
+      "check": "0.1 * 10 * 6.022",
+      "explanation": "Na⁺ has lost one of sodium's 11 electrons, so it has 10. 0.1 mol of ions holds 0.1 × 10 = 1 mol of electrons, 6.022 × 10²³.",
+      "difficulty": 2,
+      "tags": ["mole", "structure"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q03",
+      "type": "numeric",
+      "prompt": "How many neutrons are in 1.8 g of water made only of ¹H and ¹⁶O? Give the answer as a number × 10²³.",
+      "answer": 4.82,
+      "unit": "× 10²³ neutrons",
+      "tolerance": 0.01,
+      "check": "1.8 / 18 * 8 * 6.022",
+      "explanation": "n(H₂O) = 1.8 / 18 = 0.1 mol. ¹H has no neutrons and ¹⁶O has 16 − 8 = 8, so each molecule has 8. 0.1 × 8 = 0.8 mol of neutrons = 0.8 × 6.022 × 10²³ ≈ 4.82 × 10²³.",
+      "difficulty": 3,
+      "tags": ["mole", "structure", "isotopes"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q04",
+      "type": "single",
+      "prompt": "Heavy water is D₂O, where D is deuterium, ²H. What is its relative molecular mass? (Ar: O 16)",
+      "options": [
+        {
+          "text": "20",
+          "explanation": "Right: 2 × 2 + 16 = 20."
+        },
+        {
+          "text": "18",
+          "explanation": "That is ordinary water, with ¹H (mass number 1)."
+        },
+        {
+          "text": "19",
+          "explanation": "Both hydrogen atoms are deuterium, so add 2 × 2, not 2 + 1."
+        },
+        {
+          "text": "22",
+          "explanation": "Deuterium has mass number 2, not 3 (that is tritium)."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Deuterium has one proton and one neutron, so its mass is about 2. Mr(D₂O) = 2 × 2 + 16 = 20.",
+      "difficulty": 2,
+      "tags": ["isotopes", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q05",
+      "type": "numeric",
+      "prompt": "Natural chlorine has Ar = 35.5. What is the mass of 0.25 mol of chlorine gas, Cl₂?",
+      "answer": 17.75,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.25 * 2 * 35.5",
+      "explanation": "M(Cl₂) = 2 × 35.5 = 71 g/mol (the isotope average is already in 35.5), so m = 0.25 × 71 = 17.75 g.",
+      "difficulty": 2,
+      "tags": ["mole", "isotopes"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q06",
+      "type": "true_false",
+      "prompt": "1 mol of ³⁵Cl atoms and 1 mol of ³⁷Cl atoms contain the same number of atoms but have different masses.",
+      "answer": true,
+      "explanation": "True. Any mole holds 6.022 × 10²³ particles, but ³⁷Cl atoms each have two more neutrons, so the masses are about 35 g and 37 g.",
+      "difficulty": 2,
+      "tags": ["mole", "isotopes"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q07",
+      "type": "single",
+      "prompt": "An element X has the electron configuration 1s² 2s² 2p⁶ 3s² 3p⁴. What is the relative molecular mass of its oxide XO₂? (Ar: Si 28, S 32, O 16)",
+      "options": [
+        {
+          "text": "64",
+          "explanation": "Right: X has 16 electrons, so it is sulfur, and Mr(SO₂) = 32 + 2 × 16 = 64."
+        },
+        {
+          "text": "60",
+          "explanation": "That is SiO₂, but silicon (Z = 14) ends in 3p², not 3p⁴."
+        },
+        {
+          "text": "80",
+          "explanation": "That is SO₃; the formula given is XO₂."
+        },
+        {
+          "text": "44",
+          "explanation": "That is CO₂, but carbon has only 6 electrons."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Count the electrons: 2 + 2 + 6 + 2 + 4 = 16, so Z = 16 and X is sulfur. Mr(SO₂) = 32 + 32 = 64.",
+      "difficulty": 3,
+      "tags": ["configuration", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.chapter.q08",
+      "type": "multiple",
+      "prompt": "Compare 1 mol of carbon-12 atoms with 1 mol of carbon-14 atoms. Which are the same? Select all that apply.",
+      "options": [
+        {
+          "text": "The number of atoms",
+          "explanation": "Same: one mole is always 6.022 × 10²³ particles."
+        },
+        {
+          "text": "The number of protons",
+          "explanation": "Same: both are carbon, 6 protons per atom."
+        },
+        {
+          "text": "The number of electrons",
+          "explanation": "Same: neutral carbon atoms have 6 electrons each."
+        },
+        {
+          "text": "The number of neutrons",
+          "explanation": "Different: 6 per atom in ¹²C, 8 in ¹⁴C."
+        },
+        {
+          "text": "The mass",
+          "explanation": "Different: about 12 g versus 14 g."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Isotopes differ only in neutrons, so with equal numbers of atoms the protons and electrons match, while neutrons and mass don't.",
+      "difficulty": 3,
+      "tags": ["mole", "isotopes", "structure"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}

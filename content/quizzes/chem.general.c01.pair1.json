@@ -1,0 +1,96 @@
+{
+  "id": "chem.general.c01.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.general.t01", "chem.general.t02"],
+  "questions": [
+    {
+      "id": "chem.general.c01.pair1.q01",
+      "type": "numeric",
+      "prompt": "What is the mass of 0.5 mol of sulfuric acid, H₂SO₄? (Ar: H 1, S 32, O 16)",
+      "answer": 49,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "0.5 * (2 * 1 + 32 + 4 * 16)",
+      "explanation": "Mr(H₂SO₄) = 2 + 32 + 64 = 98, so M = 98 g/mol. Then m = n × M = 0.5 × 98 = 49 g.",
+      "difficulty": 2,
+      "tags": ["mole", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.pair1.q02",
+      "type": "numeric",
+      "prompt": "How many molecules are in 22 g of carbon dioxide, CO₂? (Ar: C 12, O 16) Give the answer as a number × 10²³.",
+      "answer": 3.01,
+      "unit": "× 10²³ molecules",
+      "tolerance": 0.01,
+      "check": "22 / 44 * 6.022",
+      "explanation": "M(CO₂) = 12 + 2 × 16 = 44 g/mol, so n = 22 / 44 = 0.5 mol, and N = 0.5 × 6.022 × 10²³ ≈ 3.01 × 10²³ molecules.",
+      "difficulty": 2,
+      "tags": ["mole", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.pair1.q03",
+      "type": "numeric",
+      "prompt": "What volume does 3.4 g of ammonia, NH₃, take up at STP? (Ar: N 14, H 1)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "3.4 / 17 * 22.4",
+      "explanation": "M(NH₃) = 14 + 3 = 17 g/mol, so n = 3.4 / 17 = 0.2 mol, and V = 0.2 × 22.4 = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["avogadro", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.pair1.q04",
+      "type": "single",
+      "prompt": "Which sample has the greatest mass? (Ar: H 1, C 12, O 16, S 32)",
+      "options": [
+        {
+          "text": "0.5 mol of CO₂",
+          "explanation": "Right: 0.5 × 44 = 22 g, the largest of the four."
+        },
+        {
+          "text": "1 mol of H₂O",
+          "explanation": "1 × 18 = 18 g, less than 0.5 mol of CO₂."
+        },
+        {
+          "text": "2 mol of H₂",
+          "explanation": "2 × 2 = 4 g: the most moles, but the lightest molecules."
+        },
+        {
+          "text": "0.1 mol of H₂SO₄",
+          "explanation": "0.1 × 98 = 9.8 g."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Compare masses, not moles: m = n × M gives 22 g (CO₂), 18 g (H₂O), 4 g (H₂) and 9.8 g (H₂SO₄).",
+      "difficulty": 2,
+      "tags": ["mole", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.pair1.q05",
+      "type": "true_false",
+      "prompt": "1 mol of oxygen, O₂, and 1 mol of ozone, O₃, have the same mass.",
+      "answer": false,
+      "explanation": "False. They hold the same number of molecules (6.022 × 10²³), but M(O₂) = 32 g/mol and M(O₃) = 48 g/mol, so the masses are 32 g and 48 g.",
+      "difficulty": 1,
+      "tags": ["mole", "relative mass"]
+    },
+    {
+      "id": "chem.general.c01.pair1.q06",
+      "type": "numeric",
+      "prompt": "What mass of oxygen is contained in 2 mol of carbon dioxide, CO₂? (Ar: O 16)",
+      "answer": 64,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "2 * 2 * 16",
+      "explanation": "Each CO₂ has 2 O atoms, so 2 mol of CO₂ holds 4 mol of O atoms: 4 × 16 = 64 g.",
+      "difficulty": 2,
+      "tags": ["mole", "formulas"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
