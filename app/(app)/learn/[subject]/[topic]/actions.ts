@@ -9,9 +9,7 @@ import {
   explanationStepKeys,
   isSectionNumber,
 } from "@/lib/learn/steps";
-import { isPass, score } from "@/lib/quiz/draw";
-import { grade, isPlayable } from "@/lib/quiz/grade";
-import { SubmittedAnswersSchema } from "@/lib/quiz/given";
+import { gradeSubmission } from "@/lib/quiz/submit";
 import {
   completeTopicIfDone,
   markTopicStep,
@@ -71,22 +69,11 @@ export async function submitTopicQuiz(
 ): Promise<QuizResult> {
   const topic = getTopicEntry(topicId) ? await loadTopic(topicId) : undefined;
   if (!topic) throw new Error("Unknown topic.");
-  const answers = SubmittedAnswersSchema.parse(submitted);
-
-  const byId = new Map(topic.questions.map((q) => [q.id, q]));
-  const graded = answers.map(({ questionId, given }) => {
-    const question = byId.get(questionId);
-    if (!question || question.retired || !isPlayable(question)) {
-      throw new Error("Unknown question.");
-    }
-    return { questionId, given, correct: grade(question, given).correct };
-  });
-  if (new Set(graded.map((a) => a.questionId)).size !== graded.length) {
-    throw new Error("A question was answered twice.");
-  }
-
-  const fraction = score(graded.map((a) => a.correct));
-  const passed = isPass(fraction);
+  const {
+    graded,
+    score: fraction,
+    passed,
+  } = gradeSubmission(topic.questions, submitted);
   await saveQuizAttempt({
     kind: "topic",
     scopeId: topicId,
