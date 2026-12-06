@@ -76,6 +76,28 @@ export type Database = {
         };
         Relationships: [];
       };
+      step_progress: {
+        Row: {
+          done_at: string;
+          step_key: string;
+          topic_id: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          done_at?: string;
+          step_key: string;
+          topic_id: string;
+          user_id: string;
+        };
+        Update: {
+          done_at?: string;
+          step_key?: string;
+          topic_id?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       topic_progress: {
         Row: {
           best_quiz_score: number | null;
