@@ -1,0 +1,421 @@
+{
+  "id": "bio.zoology.t05",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c02",
+  "number": 5,
+  "title": "Ringed worms: the earthworm",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Ringed worms",
+        "body": "**Ringed worms** (annelids) have a long body made of many similar rings, the **segments**. They are more complex than flatworms:\n\n- a **body cavity** (the secondary cavity, or coelom) filled with fluid, divided between segments by thin walls;\n- a **through gut** with a mouth at the front and an anus at the back;\n- a **closed circulatory system**;\n- a **ventral nerve cord** with a ganglion in every segment.\n\nThe **earthworm** is the best-known example. It is 10 to 30 cm long and lives in moist soil rich in rotting plant matter. Its front end is pointed, and in adults a thickened band, the **clitellum** (girdle), is visible about a third of the way along."
+      },
+      {
+        "heading": "Body wall and movement",
+        "body": "The earthworm's skin is covered with a thin cuticle and kept moist by mucus from skin glands. Under it lie two layers of muscle, **circular** and **longitudinal**, forming a skin-muscle sac.\n\nThe worm moves in waves. Circular muscles squeeze a section thinner and longer, pushing the front forward; then longitudinal muscles make it shorter and thicker, pulling the back along. Small bristles, the **setae** (eight on each segment), grip the soil so the body doesn't slip back. The fluid in the body cavity acts as a water skeleton that the muscles push against."
+      },
+      {
+        "heading": "Feeding and circulation",
+        "body": "The earthworm swallows soil with rotting leaves. Food passes through the **mouth → pharynx → oesophagus → crop** (where it is stored) **→ gizzard** (a muscular stomach that grinds it) **→ intestine** (where it is digested and absorbed) **→ anus**.\n\nIn the **closed circulatory system**, blood always stays inside vessels. It flows forward in the **dorsal vessel** and backward in the **ventral vessel**. In the front segments, several pairs of thick **ring vessels**, the \"hearts\", contract and pump the blood. The blood is red, because haemoglobin is dissolved in it."
+      },
+      {
+        "heading": "Breathing, excretion and nerves",
+        "body": "- **Breathing:** oxygen dissolves in the moist skin and passes into a dense network of capillaries. If the skin dries out, the worm suffocates. After heavy rain, water fills the burrows and air runs short, which is the usual explanation for worms coming to the surface (moving across wet ground more easily probably plays a part too).\n- **Excretion:** most segments have a pair of coiled tubes, the **nephridia**, which collect waste from the body cavity and release it through pores.\n- **Nervous system:** a pair of ganglia above the pharynx (the brain) joins a **nerve ring** around the pharynx and a **ventral nerve cord** with a ganglion in each segment. The earthworm has no eyes, but cells in its skin sense light and touch."
+      },
+      {
+        "heading": "Reproduction and importance",
+        "body": "Earthworms are **hermaphrodites**, but two worms exchange sperm (**cross-fertilisation**). The clitellum then makes a mucus band that slips off over the head and closes into a **cocoon** holding the eggs. Young worms hatch directly from it. Earthworms can also regenerate lost body parts.\n\nEarthworms are vital for soil. Their burrows let air and water reach plant roots, and they drag leaves underground and mix them with the soil, making it richer in humus. Charles Darwin wrote a whole book about their work."
+      }
+    ],
+    "keyPoints": [
+      "Ringed worms have segments, a fluid-filled body cavity, a through gut with an anus, a closed circulatory system and a ventral nerve cord.",
+      "The earthworm crawls by waves of circular and longitudinal muscles, with setae gripping the soil.",
+      "Food path: mouth → pharynx → oesophagus → crop → gizzard → intestine → anus.",
+      "Blood flows forward in the dorsal vessel and back in the ventral vessel, pumped by ring vessels ('hearts').",
+      "It breathes through moist skin and excretes through a pair of nephridia in most segments.",
+      "Earthworms are hermaphrodites with cross-fertilisation; the clitellum forms the cocoon. They loosen and enrich soil."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t05.f01",
+      "front": "Main features of ringed worms",
+      "back": "Segmented body, fluid-filled body cavity, through gut with anus, closed circulatory system, ventral nerve cord."
+    },
+    {
+      "id": "bio.zoology.t05.f02",
+      "front": "Setae",
+      "back": "Bristles on each segment (eight in the earthworm) that grip the soil during crawling."
+    },
+    {
+      "id": "bio.zoology.t05.f03",
+      "front": "How the earthworm moves",
+      "back": "Circular muscles lengthen a section, longitudinal muscles shorten it; setae stop it slipping back."
+    },
+    {
+      "id": "bio.zoology.t05.f04",
+      "front": "Earthworm food path",
+      "back": "Mouth → pharynx → oesophagus → crop → gizzard → intestine → anus."
+    },
+    {
+      "id": "bio.zoology.t05.f05",
+      "front": "Gizzard",
+      "back": "A muscular part of the gut that grinds food."
+    },
+    {
+      "id": "bio.zoology.t05.f06",
+      "front": "Closed circulatory system",
+      "back": "Blood always stays inside vessels."
+    },
+    {
+      "id": "bio.zoology.t05.f07",
+      "front": "Dorsal and ventral vessels",
+      "back": "Blood flows forward in the dorsal vessel and backward in the ventral vessel."
+    },
+    {
+      "id": "bio.zoology.t05.f08",
+      "front": "Earthworm 'hearts'",
+      "back": "Thick ring vessels in the front segments that contract to pump blood."
+    },
+    {
+      "id": "bio.zoology.t05.f09",
+      "front": "How the earthworm breathes",
+      "back": "Through its moist skin, into a network of capillaries."
+    },
+    {
+      "id": "bio.zoology.t05.f10",
+      "front": "Nephridia",
+      "back": "Paired excretory tubes in most segments of a ringed worm."
+    },
+    {
+      "id": "bio.zoology.t05.f11",
+      "front": "Nervous system of the earthworm",
+      "back": "Brain ganglia above the pharynx, a nerve ring, and a ventral nerve cord with a ganglion in each segment."
+    },
+    {
+      "id": "bio.zoology.t05.f12",
+      "front": "Clitellum",
+      "back": "The thickened band on an adult earthworm that forms the egg cocoon."
+    },
+    {
+      "id": "bio.zoology.t05.f13",
+      "front": "Importance of earthworms",
+      "back": "They aerate and drain the soil and mix plant remains into it, making humus."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t05.q01",
+      "type": "multiple",
+      "prompt": "Which features do ringed worms have? Select all that apply.",
+      "options": [
+        {
+          "text": "A body made of segments",
+          "explanation": "Yes: that is where the name comes from."
+        },
+        {
+          "text": "A fluid-filled body cavity",
+          "explanation": "Yes: the secondary body cavity, divided between segments."
+        },
+        {
+          "text": "A closed circulatory system",
+          "explanation": "Yes: blood stays in vessels."
+        },
+        {
+          "text": "A branched, blind gut",
+          "explanation": "No: that is a flatworm feature; ringed worms have a through gut with an anus."
+        },
+        {
+          "text": "Protonephridia with flame cells",
+          "explanation": "No: ringed worms have nephridia in their segments."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Segments, a body cavity and a closed circulatory system set ringed worms apart from flatworms.",
+      "difficulty": 1,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.zoology.t05.q02",
+      "type": "ordering",
+      "prompt": "Put the parts of the earthworm's gut in the order food passes through them.",
+      "items": [
+        "Mouth",
+        "Pharynx",
+        "Oesophagus",
+        "Crop",
+        "Gizzard",
+        "Intestine",
+        "Anus"
+      ],
+      "explanation": "Food is stored in the crop, ground in the gizzard, and digested and absorbed in the intestine.",
+      "difficulty": 2,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "bio.zoology.t05.q03",
+      "type": "single",
+      "prompt": "What is the job of the earthworm's setae?",
+      "options": [
+        {
+          "text": "To grip the soil so the body doesn't slip back",
+          "explanation": "Right: they anchor each section as the worm crawls."
+        },
+        {
+          "text": "To sense light",
+          "explanation": "Light is sensed by cells in the skin."
+        },
+        {
+          "text": "To breathe",
+          "explanation": "The worm breathes through its skin."
+        },
+        {
+          "text": "To dig by cutting the soil",
+          "explanation": "The worm pushes through soil with its pointed front end and swallows it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Setae hold part of the body in place while the muscles stretch or pull the rest along.",
+      "difficulty": 1,
+      "tags": ["movement"]
+    },
+    {
+      "id": "bio.zoology.t05.q04",
+      "type": "single",
+      "prompt": "What type of circulatory system does the earthworm have?",
+      "options": [
+        {
+          "text": "Closed: blood always stays inside vessels",
+          "explanation": "Right."
+        },
+        {
+          "text": "Open: blood flows freely around the organs",
+          "explanation": "Open systems are found in molluscs and arthropods."
+        },
+        {
+          "text": "None",
+          "explanation": "Flatworms have none; ringed worms do."
+        },
+        {
+          "text": "A four-chambered heart",
+          "explanation": "That is found in birds and mammals."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In the earthworm, blood moves through dorsal, ventral and ring vessels and never leaves them.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t05.q05",
+      "type": "matching",
+      "prompt": "Match each structure of the earthworm to its job.",
+      "pairs": [
+        {
+          "left": "Dorsal vessel",
+          "right": "Carries blood towards the head"
+        },
+        {
+          "left": "Ring vessels ('hearts')",
+          "right": "Pump the blood"
+        },
+        {
+          "left": "Nephridia",
+          "right": "Remove waste"
+        },
+        {
+          "left": "Clitellum",
+          "right": "Forms the egg cocoon"
+        },
+        {
+          "left": "Gizzard",
+          "right": "Grinds food"
+        }
+      ],
+      "explanation": "Each structure has its own job; the nephridia and ganglia repeat in nearly every segment.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t05.q06",
+      "type": "true_false",
+      "prompt": "The earthworm breathes through its moist skin.",
+      "answer": true,
+      "explanation": "True. Oxygen dissolves in the moist skin and passes into blood capillaries. A dried-out worm can't breathe.",
+      "difficulty": 1,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t05.q07",
+      "type": "single",
+      "prompt": "Why do earthworms come to the surface after heavy rain?",
+      "options": [
+        {
+          "text": "Water fills their burrows, so air runs short",
+          "explanation": "Right: this is the usual explanation."
+        },
+        {
+          "text": "They come out to drink",
+          "explanation": "They take in water through the skin and food, not by drinking at the surface."
+        },
+        {
+          "text": "Rain washes their food to the surface",
+          "explanation": "They feed on soil and leaves underground."
+        },
+        {
+          "text": "They come out to lay eggs",
+          "explanation": "Cocoons are left in the soil."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flooded soil holds little air, so the worms crawl out. Scientists think wet ground also makes it easier for them to travel to new places.",
+      "difficulty": 1,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t05.q08",
+      "type": "single",
+      "prompt": "What is the earthworm's nervous system like?",
+      "options": [
+        {
+          "text": "Brain ganglia, a ring around the pharynx and a ventral nerve cord with a ganglion in each segment",
+          "explanation": "Right."
+        },
+        {
+          "text": "A diffuse nerve net",
+          "explanation": "That is the hydra's system."
+        },
+        {
+          "text": "A head ganglion with two ladder-like cords",
+          "explanation": "That is the planaria's system."
+        },
+        {
+          "text": "A brain and spinal cord along the back",
+          "explanation": "That is the vertebrate system."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ringed worms have a ventral nerve chain: one ganglion per segment, linked to the brain by a nerve ring.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.zoology.t05.q09",
+      "type": "fill_blank",
+      "prompt": "The thickened band on an adult earthworm that forms the egg cocoon is called the ___.",
+      "answer": ["clitellum", "girdle"],
+      "explanation": "The clitellum makes a mucus band that slides off over the head and closes into a cocoon.",
+      "difficulty": 1,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t05.q10",
+      "type": "true_false",
+      "prompt": "Earthworms are hermaphrodites that fertilise their own eggs.",
+      "answer": false,
+      "explanation": "False. They are hermaphrodites, but two worms exchange sperm: cross-fertilisation.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t05.q11",
+      "type": "single",
+      "prompt": "What are the earthworm's excretory organs?",
+      "options": [
+        {
+          "text": "A pair of nephridia in most segments",
+          "explanation": "Right."
+        },
+        {
+          "text": "Protonephridia with flame cells",
+          "explanation": "Those belong to flatworms."
+        },
+        {
+          "text": "Contractile vacuoles",
+          "explanation": "Those belong to protozoa."
+        },
+        {
+          "text": "A pair of kidneys",
+          "explanation": "Kidneys belong to vertebrates."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each nephridium collects waste from the body cavity and releases it through a pore.",
+      "difficulty": 1,
+      "tags": ["excretion"]
+    },
+    {
+      "id": "bio.zoology.t05.q12",
+      "type": "single",
+      "prompt": "How do earthworms help the soil?",
+      "options": [
+        {
+          "text": "Their burrows let in air and water, and they mix plant remains into the soil",
+          "explanation": "Right: they make soil looser and richer in humus."
+        },
+        {
+          "text": "They kill plant roots",
+          "explanation": "Earthworms feed on dead plant matter, not living roots."
+        },
+        {
+          "text": "They make the soil more compact",
+          "explanation": "Their burrowing loosens soil."
+        },
+        {
+          "text": "They remove all organic matter from the soil",
+          "explanation": "They return it to the soil as humus."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Earthworms aerate, drain and enrich the soil, which helps plants grow.",
+      "difficulty": 1,
+      "tags": ["importance"]
+    },
+    {
+      "id": "bio.zoology.t05.q13",
+      "type": "single",
+      "prompt": "Which new features appear in ringed worms compared with flatworms?",
+      "options": [
+        {
+          "text": "A body cavity, a gut with an anus and a circulatory system",
+          "explanation": "Right."
+        },
+        {
+          "text": "Bilateral symmetry and three germ layers",
+          "explanation": "These already appeared in flatworms."
+        },
+        {
+          "text": "Stinging cells and a nerve net",
+          "explanation": "These are coelenterate features."
+        },
+        {
+          "text": "A shell and a foot",
+          "explanation": "These are mollusc features."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ringed worms add a body cavity, a through gut and a closed circulatory system, as well as segmentation.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    }
+  ],
+  "sources": ["Phylum Ringed worms: Rainworm."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
