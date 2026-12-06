@@ -1,0 +1,1240 @@
+{
+  "version": 1,
+  "subjects": [
+    {
+      "id": "bio",
+      "title": "Biology",
+      "source": "YSMU-Biology.pdf",
+      "sections": [
+        {
+          "id": "bio.botany",
+          "title": "Botany",
+          "pdfHeading": "Botany",
+          "chapters": [
+            {
+              "id": "bio.botany.c01",
+              "title": "Fungi and flowering plants",
+              "topics": [
+                {
+                  "id": "bio.botany.t01",
+                  "number": 1,
+                  "title": "Fungi",
+                  "pdfText": "Fungi. Cap mushrooms. Mold mushrooms. Parasitic fungi.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.botany.t02",
+                  "number": 2,
+                  "title": "Angiosperms: monocots and dicots",
+                  "pdfText": "Angiosperms. Monocots and Dicots Plants.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio.zoology",
+          "title": "Zoology",
+          "pdfHeading": "Zoology",
+          "chapters": [
+            {
+              "id": "bio.zoology.c01",
+              "title": "Animals and simple invertebrates",
+              "topics": [
+                {
+                  "id": "bio.zoology.t01",
+                  "number": 1,
+                  "title": "General characteristics of animals",
+                  "pdfText": "General characteristics of animals.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t02",
+                  "number": 2,
+                  "title": "Protozoa: ciliates",
+                  "pdfText": "Phylum Protozoa. Class Ciliata: Infusoria.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t03",
+                  "number": 3,
+                  "title": "Coelenterates: the hydra",
+                  "pdfText": "Phylum Coelenterates: Polyp Hydra.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.zoology.c02",
+              "title": "Worms and mollusks",
+              "topics": [
+                {
+                  "id": "bio.zoology.t04",
+                  "number": 4,
+                  "title": "Flatworms: planaria",
+                  "pdfText": "Phylum Platyhelminthes. Class Turbellaria: Planaria.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t05",
+                  "number": 5,
+                  "title": "Ringed worms: the earthworm",
+                  "pdfText": "Phylum Ringed worms: Rainworm.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t06",
+                  "number": 6,
+                  "title": "Mollusks: the grape snail",
+                  "pdfText": "Type of mollusks. Grape Snail.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.zoology.c03",
+              "title": "Arthropods to fishes",
+              "topics": [
+                {
+                  "id": "bio.zoology.t07",
+                  "number": 7,
+                  "title": "Arthropods: insects and crustaceans",
+                  "pdfText": "Type of arthropods. Insects and crustaceans.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t08",
+                  "number": 8,
+                  "title": "Chordates: the lancelet",
+                  "pdfText": "Type of Chordates: Lancelet.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t09",
+                  "number": 9,
+                  "title": "Fishes",
+                  "pdfText": "Class Fishes.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.zoology.c04",
+              "title": "Land vertebrates",
+              "topics": [
+                {
+                  "id": "bio.zoology.t10",
+                  "number": 10,
+                  "title": "Amphibians",
+                  "pdfText": "Class Amphibians.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t11",
+                  "number": 11,
+                  "title": "Reptiles",
+                  "pdfText": "Class Reptiles.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t12",
+                  "number": 12,
+                  "title": "Birds",
+                  "pdfText": "Class Birds.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.zoology.t13",
+                  "number": 13,
+                  "title": "Mammals",
+                  "pdfText": "Class Mammals.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio.body",
+          "title": "Human body",
+          "pdfHeading": "Structure and function of the human body",
+          "chapters": [
+            {
+              "id": "bio.body.c01",
+              "title": "Tissues, hormones and nerves",
+              "topics": [
+                {
+                  "id": "bio.body.t01",
+                  "number": 1,
+                  "title": "Tissues and their types",
+                  "pdfText": "Body tissue and its types.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.body.t02",
+                  "number": 2,
+                  "title": "Endocrine glands",
+                  "pdfText": "Endocrine glands.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.body.t03",
+                  "number": 3,
+                  "title": "Nervous system",
+                  "pdfText": "Nervous system:",
+                  "subtopics": [
+                    "Central nervous system (CNS): brain and spinal cord",
+                    "Peripheral nervous system (PNS)."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio.body.c02",
+              "title": "Senses and skeleton",
+              "topics": [
+                {
+                  "id": "bio.body.t04",
+                  "number": 4,
+                  "title": "The eye",
+                  "pdfText": "Structure and physiology of human eye.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.body.t05",
+                  "number": 5,
+                  "title": "The ear",
+                  "pdfText": "Structure and physiology of human ear.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.body.t06",
+                  "number": 6,
+                  "title": "The skeleton",
+                  "pdfText": "Musculoskeletal system and its function:",
+                  "subtopics": ["Structure of the human skeleton."]
+                }
+              ]
+            },
+            {
+              "id": "bio.body.c03",
+              "title": "Muscles, blood and heart",
+              "topics": [
+                {
+                  "id": "bio.body.t07",
+                  "number": 7,
+                  "title": "Muscular system",
+                  "pdfText": "Muscular system:",
+                  "subtopics": ["Smooth muscles.", "Striated muscles."]
+                },
+                {
+                  "id": "bio.body.t08",
+                  "number": 8,
+                  "title": "Blood",
+                  "pdfText": "Blood:",
+                  "subtopics": ["Blood cells.", "Blood clotting."]
+                },
+                {
+                  "id": "bio.body.t09",
+                  "number": 9,
+                  "title": "Cardiovascular system",
+                  "pdfText": "Cardiovascular system:",
+                  "subtopics": [
+                    "The heart structures.",
+                    "Large and small circulations."
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bio.body.c04",
+              "title": "Breathing, digestion and excretion",
+              "topics": [
+                {
+                  "id": "bio.body.t10",
+                  "number": 10,
+                  "title": "Respiratory system",
+                  "pdfText": "Respiratory system structure and functions:",
+                  "subtopics": ["Airways.", "Lungs."]
+                },
+                {
+                  "id": "bio.body.t11",
+                  "number": 11,
+                  "title": "Digestive system",
+                  "pdfText": "Digestive system structure and functions:",
+                  "subtopics": [
+                    "Digestion in the mouth.",
+                    "Digestion in the stomach.",
+                    "Digestion in the small intestine.",
+                    "The role of the liver in the digestive process."
+                  ]
+                },
+                {
+                  "id": "bio.body.t12",
+                  "number": 12,
+                  "title": "Excretory system",
+                  "pdfText": "Excretory system organs and their functions.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.body.c05",
+              "title": "Skin and reproduction",
+              "topics": [
+                {
+                  "id": "bio.body.t13",
+                  "number": 13,
+                  "title": "Skin",
+                  "pdfText": "Skin structure and function.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.body.t14",
+                  "number": 14,
+                  "title": "Reproductive system",
+                  "pdfText": "Reproductive system.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bio.general",
+          "title": "General Biology",
+          "pdfHeading": "General Biology",
+          "chapters": [
+            {
+              "id": "bio.general.c01",
+              "title": "Chemistry of life",
+              "topics": [
+                {
+                  "id": "bio.general.t01",
+                  "number": 1,
+                  "title": "Chemical composition of the cell",
+                  "pdfText": "Chemical composition of living organisms. Chemical elements of the cell. Inorganic substances of the cell.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t02",
+                  "number": 2,
+                  "title": "Organic substances of the cell",
+                  "pdfText": "Organic substances of the cell (proteins, lipids, carbohydrates). Structure and functions.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t03",
+                  "number": 3,
+                  "title": "Nucleic acids: DNA and RNA",
+                  "pdfText": "Nucleic acids. DNA and RNA. Structure and functions.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c02",
+              "title": "Forms of life",
+              "topics": [
+                {
+                  "id": "bio.general.t04",
+                  "number": 4,
+                  "title": "The cell as the unit of life",
+                  "pdfText": "Cell as a structural, functional and developmental unit of living substance.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t05",
+                  "number": 5,
+                  "title": "Viruses and bacteriophages",
+                  "pdfText": "Non-cellular forms of life (viruses and bacteriophages).",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t06",
+                  "number": 6,
+                  "title": "Prokaryotes and eukaryotes",
+                  "pdfText": "Cellular forms of life (prokaryotes and eukaryotes).",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c03",
+              "title": "Cell structure and membrane",
+              "topics": [
+                {
+                  "id": "bio.general.t07",
+                  "number": 7,
+                  "title": "Plant and animal cells",
+                  "pdfText": "Plant and animal cells.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t08",
+                  "number": 8,
+                  "title": "Cell structure",
+                  "pdfText": "Cell structure.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t09",
+                  "number": 9,
+                  "title": "Cell membrane",
+                  "pdfText": "Cell membrane. Structure and functions.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c04",
+              "title": "Organelles",
+              "topics": [
+                {
+                  "id": "bio.general.t10",
+                  "number": 10,
+                  "title": "Phagocytosis and pinocytosis",
+                  "pdfText": "Phagocytosis and pinocytosis.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t11",
+                  "number": 11,
+                  "title": "Membranous organelles",
+                  "pdfText": "Membranous organelles of the cell (endoplasmic reticulum, Golgi complex, lysosomes, mitochondria, plastids). Structure and functions.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t12",
+                  "number": 12,
+                  "title": "Non-membranous organelles",
+                  "pdfText": "Non-membranous organelles (ribosome, microtubules, microfilaments, cell center). Structure and functions.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c05",
+              "title": "Nucleus and chromosomes",
+              "topics": [
+                {
+                  "id": "bio.general.t13",
+                  "number": 13,
+                  "title": "Cell inclusions",
+                  "pdfText": "Cell inclusions.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t14",
+                  "number": 14,
+                  "title": "Cell nucleus",
+                  "pdfText": "Cell nucleus (nuclear membrane, karyoplasm, nucleolus, chromatin).",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t15",
+                  "number": 15,
+                  "title": "Chromosome structure",
+                  "pdfText": "Chromosome structure.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c06",
+              "title": "From chromosomes to code",
+              "topics": [
+                {
+                  "id": "bio.general.t16",
+                  "number": 16,
+                  "title": "Chromosome rules",
+                  "pdfText": "Chromosome rules.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t17",
+                  "number": 17,
+                  "title": "Genetic code",
+                  "pdfText": "Genetic code and its characteristics.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t18",
+                  "number": 18,
+                  "title": "Transcription",
+                  "pdfText": "Transcription.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c07",
+              "title": "Protein synthesis and mitosis",
+              "topics": [
+                {
+                  "id": "bio.general.t19",
+                  "number": 19,
+                  "title": "Translation",
+                  "pdfText": "Translation.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t20",
+                  "number": 20,
+                  "title": "Cell division",
+                  "pdfText": "Cell division. Direct and indirect divisions.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t21",
+                  "number": 21,
+                  "title": "Mitosis",
+                  "pdfText": "Mitosis. Biological significance of mitosis.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c08",
+              "title": "Reproduction",
+              "topics": [
+                {
+                  "id": "bio.general.t22",
+                  "number": 22,
+                  "title": "Sexual and asexual reproduction",
+                  "pdfText": "Reproduction. Sexual and asexual reproduction.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t23",
+                  "number": 23,
+                  "title": "Asexual reproduction",
+                  "pdfText": "Asexual reproduction in unicellular and multicellular organisms.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t24",
+                  "number": 24,
+                  "title": "Sexual reproduction",
+                  "pdfText": "Sexual reproduction in unicellular and multicellular organisms.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c09",
+              "title": "Germ cells and meiosis",
+              "topics": [
+                {
+                  "id": "bio.general.t25",
+                  "number": 25,
+                  "title": "Germ cells: ovum and sperm",
+                  "pdfText": "Germ cells. Ovum and sperm cell. Structure.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t26",
+                  "number": 26,
+                  "title": "Gametogenesis",
+                  "pdfText": "Gametogenesis.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t27",
+                  "number": 27,
+                  "title": "Meiosis",
+                  "pdfText": "Meiosis, biological significance.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c10",
+              "title": "Fertilization",
+              "topics": [
+                {
+                  "id": "bio.general.t28",
+                  "number": 28,
+                  "title": "Spermatogenesis vs oogenesis",
+                  "pdfText": "Differences of spermatogenesis and oogenesis.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t29",
+                  "number": 29,
+                  "title": "Fertilization",
+                  "pdfText": "Fertilization, biological significance.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t30",
+                  "number": 30,
+                  "title": "Parthenogenesis",
+                  "pdfText": "Parthenogenesis.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c11",
+              "title": "Development and genetics basics",
+              "topics": [
+                {
+                  "id": "bio.general.t31",
+                  "number": 31,
+                  "title": "Individual development",
+                  "pdfText": "Individual development of the organism. Embryonic development. Postembryonic development.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t32",
+                  "number": 32,
+                  "title": "Main terms of genetics",
+                  "pdfText": "Main terminology of Genetics (heredity, variation, gen, genotype, phenotype, genome, allelic genes, homozygous, heterozygous, dominant and recessive genes).",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t33",
+                  "number": 33,
+                  "title": "Types of inheritance",
+                  "pdfText": "Heredity and inheritance. Types of inheritance (nuclear, cytoplasmic, monogenic, polygenic, autosomal, sex-linked).",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c12",
+              "title": "Mendel's first laws",
+              "topics": [
+                {
+                  "id": "bio.general.t34",
+                  "number": 34,
+                  "title": "Monohybrid cross: Mendel's first and second laws",
+                  "pdfText": "Monohybrid cross. First and second laws of Mendel.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t35",
+                  "number": 35,
+                  "title": "Test cross",
+                  "pdfText": "Test cross.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t36",
+                  "number": 36,
+                  "title": "Lethal and sublethal genes",
+                  "pdfText": "Lethal and sublethal genes.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c13",
+              "title": "Blood groups and dihybrid crosses",
+              "topics": [
+                {
+                  "id": "bio.general.t37",
+                  "number": 37,
+                  "title": "Multiple alleles: ABO blood groups",
+                  "pdfText": "Multiple alleles. ABO blood groups.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t38",
+                  "number": 38,
+                  "title": "Rh factor and Rh conflict",
+                  "pdfText": "Rh factor. Rh conflict.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t39",
+                  "number": 39,
+                  "title": "Dihybrid cross: independent assortment",
+                  "pdfText": "Dihybrid cross. Mendel’s Law of Independent Assortment.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c14",
+              "title": "Linkage and sex",
+              "topics": [
+                {
+                  "id": "bio.general.t40",
+                  "number": 40,
+                  "title": "Linked inheritance: Morgan's law",
+                  "pdfText": "Linked inheritance. Morgan’s law.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t41",
+                  "number": 41,
+                  "title": "Inheritance of sex",
+                  "pdfText": "Inheritance of sex. Homogametic and heterogametic sex.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t42",
+                  "number": 42,
+                  "title": "Sex-linked inheritance",
+                  "pdfText": "Sex-linked inheritance.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c15",
+              "title": "Gene interactions",
+              "topics": [
+                {
+                  "id": "bio.general.t43",
+                  "number": 43,
+                  "title": "The gene and its properties",
+                  "pdfText": "Gene and its properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t44",
+                  "number": 44,
+                  "title": "Interactions of allelic genes",
+                  "pdfText": "Interactions between allelic genes (complete and incomplete dominance, codominance, superdominance).",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t45",
+                  "number": 45,
+                  "title": "Interactions of non-allelic genes",
+                  "pdfText": "Interactions between non-allelic genes (complementarity, epistasis, polymery).",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c16",
+              "title": "Variation",
+              "topics": [
+                {
+                  "id": "bio.general.t46",
+                  "number": 46,
+                  "title": "Modification variation",
+                  "pdfText": "Modification variation.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t47",
+                  "number": 47,
+                  "title": "Recombinative variation",
+                  "pdfText": "Recombinative variation.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t48",
+                  "number": 48,
+                  "title": "Mutation variation",
+                  "pdfText": "Mutation variation, types of mutations (genome, chromosomal, gene).",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c17",
+              "title": "Human genetics and Darwin",
+              "topics": [
+                {
+                  "id": "bio.general.t49",
+                  "number": 49,
+                  "title": "Methods of human genetics",
+                  "pdfText": "Human genetics investigation methods (genealogical, twins, biochemical, cytogenetic).",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t50",
+                  "number": 50,
+                  "title": "Darwin's theory and natural selection",
+                  "pdfText": "Darwin's evolutionary theory. Struggle for existence. Natural selection.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t51",
+                  "number": 51,
+                  "title": "Species and populations",
+                  "pdfText": "Species as a unit of evolution. Species criteria. Population as a structural unit of a species.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c18",
+              "title": "How species change",
+              "topics": [
+                {
+                  "id": "bio.general.t52",
+                  "number": 52,
+                  "title": "Adaptations and their relative nature",
+                  "pdfText": "Adaptability of organisms as a result of natural selection and its relative nature.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t53",
+                  "number": 53,
+                  "title": "Speciation",
+                  "pdfText": "Speciation as a result of evolution.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t54",
+                  "number": 54,
+                  "title": "Evidence of evolution",
+                  "pdfText": "Common origin of wildlife and evidence of evolution. Homologous organs, vestiges and atavisms.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c19",
+              "title": "Evolution paths and ecology",
+              "topics": [
+                {
+                  "id": "bio.general.t55",
+                  "number": 55,
+                  "title": "Main paths of evolution",
+                  "pdfText": "Main paths of evolution. Aromorphoses. Idioadaptation. Degeneration.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t56",
+                  "number": 56,
+                  "title": "Ecology and ecological factors",
+                  "pdfText": "Ecology. Ecological factors.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t57",
+                  "number": 57,
+                  "title": "Ecosystems",
+                  "pdfText": "Ecological systems, their composition.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "bio.general.c20",
+              "title": "Biosphere and relationships",
+              "topics": [
+                {
+                  "id": "bio.general.t58",
+                  "number": 58,
+                  "title": "The biosphere",
+                  "pdfText": "Biosphere. Structure and functions.",
+                  "subtopics": []
+                },
+                {
+                  "id": "bio.general.t59",
+                  "number": 59,
+                  "title": "Relationships between organisms",
+                  "pdfText": "Type of relationship between organisms: parasitism, competition, symbiosis, predation.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "title": "Chemistry",
+      "source": "YSMU-Chemistry.pdf",
+      "sections": [
+        {
+          "id": "chem.general",
+          "title": "General chemistry",
+          "pdfHeading": "General chemistry",
+          "chapters": [
+            {
+              "id": "chem.general.c01",
+              "title": "Atoms and the mole",
+              "topics": [
+                {
+                  "id": "chem.general.t01",
+                  "number": 1,
+                  "title": "Matter, the mole and Avogadro's law",
+                  "pdfText": "General ideas of Chemistry. Matter, physical states of matter. Avogadro’s law. Mole. Chemical formulas.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t02",
+                  "number": 2,
+                  "title": "Atoms, molecules and relative masses",
+                  "pdfText": "Atom. Molecule. Relative atomic & molecular masses.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t03",
+                  "number": 3,
+                  "title": "Atomic structure and isotopes",
+                  "pdfText": "Atomic structure. AO. Quantum numbers. Isotopes. Nuclear reactions. Properties of atom.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.general.c02",
+              "title": "Bonds and gases",
+              "topics": [
+                {
+                  "id": "chem.general.t04",
+                  "number": 4,
+                  "title": "Covalent bonding",
+                  "pdfText": "Chemical bonding. Covalent bond, σ- and π- bonds. Single, double and triple bonds. Properties of covalent bond.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t05",
+                  "number": 5,
+                  "title": "Ionic, metallic and hydrogen bonds",
+                  "pdfText": "Ionic, metallic and hydrogen bonds. Valence and oxidation number.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t06",
+                  "number": 6,
+                  "title": "Gases and molar volume",
+                  "pdfText": "Gas state. Molar volume.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.general.c03",
+              "title": "Solutions and redox",
+              "topics": [
+                {
+                  "id": "chem.general.t07",
+                  "number": 7,
+                  "title": "Solutions and concentration",
+                  "pdfText": "Solutions. Solubility. Methods of expression of concentration.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t08",
+                  "number": 8,
+                  "title": "Electrolytic dissociation",
+                  "pdfText": "Electrolytes and electrolytic dissociation. Ionic equations.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t09",
+                  "number": 9,
+                  "title": "Oxidation-reduction reactions",
+                  "pdfText": "Oxidation- reduction reactions. Oxidation and reduction.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.general.c04",
+              "title": "Electrolysis, rates and compound classes",
+              "topics": [
+                {
+                  "id": "chem.general.t10",
+                  "number": 10,
+                  "title": "Electrolysis",
+                  "pdfText": "Electrolysis.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t11",
+                  "number": 11,
+                  "title": "Reaction rates and equilibrium",
+                  "pdfText": "Rate of chemical reactions and chemical equilibrium.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.general.t12",
+                  "number": 12,
+                  "title": "Classes of inorganic compounds",
+                  "pdfText": "Main classes of inorganic compounds: oxides, acids, bases and salts. Hydrolysis of salts.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem.inorganic",
+          "title": "Inorganic chemistry",
+          "pdfHeading": "Inorganic chemistry",
+          "chapters": [
+            {
+              "id": "chem.inorganic.c01",
+              "title": "Hydrogen, halogens and oxygen",
+              "topics": [
+                {
+                  "id": "chem.inorganic.t13",
+                  "number": 13,
+                  "title": "Hydrogen, water and hydrogen peroxide",
+                  "pdfText": "Hydrogen, water, hydrogen peroxide. Preparing methods, physical and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t14",
+                  "number": 14,
+                  "title": "Halogens and chlorine",
+                  "pdfText": "Subgroup of halogens, general description. Chlorine, preparing methods, physical and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t15",
+                  "number": 15,
+                  "title": "Oxygen group: oxygen and ozone",
+                  "pdfText": "Subgroup of oxygen, general description. Oxygen, preparing methods, chemical properties. Ozone.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.inorganic.c02",
+              "title": "Sulfur, nitrogen and phosphorus",
+              "topics": [
+                {
+                  "id": "chem.inorganic.t16",
+                  "number": 16,
+                  "title": "Sulfur and its compounds",
+                  "pdfText": "Sulfur, preparing methods, chemical properties. Compounds of sulfur.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t17",
+                  "number": 17,
+                  "title": "Nitrogen group: nitrogen",
+                  "pdfText": "Subgroup of nitrogen, general description. Nitrogen and its hydrogen and oxygen compounds.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t18",
+                  "number": 18,
+                  "title": "Phosphorus",
+                  "pdfText": "Phosphorus, compounds.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.inorganic.c03",
+              "title": "Carbon, silicon and metals",
+              "topics": [
+                {
+                  "id": "chem.inorganic.t19",
+                  "number": 19,
+                  "title": "Carbon group: carbon",
+                  "pdfText": "Subgroup of carbon, general description. Carbon and its hydrogen and oxygen compounds.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t20",
+                  "number": 20,
+                  "title": "Silicon",
+                  "pdfText": "Silicon. Physical and chemical properties, oxygen compounds, silicides.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t21",
+                  "number": 21,
+                  "title": "General description of metals",
+                  "pdfText": "General description of metals.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.inorganic.c04",
+              "title": "Metals",
+              "topics": [
+                {
+                  "id": "chem.inorganic.t22",
+                  "number": 22,
+                  "title": "Metallic bonding and properties",
+                  "pdfText": "Metallic bond. Physical and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t23",
+                  "number": 23,
+                  "title": "Alkali metals",
+                  "pdfText": "Alkaline metals. Oxides and hydroxides.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t24",
+                  "number": 24,
+                  "title": "Alkaline earth metals",
+                  "pdfText": "Alkaline - earth metals. Physical and chemical properties, preparing methods Oxides and hydroxides.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.inorganic.t25",
+                  "number": 25,
+                  "title": "Aluminum and iron",
+                  "pdfText": "Aluminum and iron. Chemical properties.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chem.organic",
+          "title": "Organic chemistry",
+          "pdfHeading": "Organic chemistry",
+          "chapters": [
+            {
+              "id": "chem.organic.c01",
+              "title": "Structure and alkanes",
+              "topics": [
+                {
+                  "id": "chem.organic.t26",
+                  "number": 26,
+                  "title": "Organic compounds and structural theory",
+                  "pdfText": "General description of organic compounds. Structural theory.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t27",
+                  "number": 27,
+                  "title": "Alkanes",
+                  "pdfText": "Alkanes, structure, isomerism, nomenclature. Preparing methods and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t28",
+                  "number": 28,
+                  "title": "Cycloalkanes",
+                  "pdfText": "Cycloalkanes. Structure, isomerism, nomenclature. Preparing methods and chemical properties.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.organic.c02",
+              "title": "Unsaturated hydrocarbons",
+              "topics": [
+                {
+                  "id": "chem.organic.t29",
+                  "number": 29,
+                  "title": "Alkenes",
+                  "pdfText": "Alkenes, structure, isomerism, nomenclature. Preparing methods and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t30",
+                  "number": 30,
+                  "title": "Alkadienes",
+                  "pdfText": "Alkadienes, structure, isomerism, nomenclature. Preparing methods and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t31",
+                  "number": 31,
+                  "title": "Alkynes",
+                  "pdfText": "Alkynes. Structure, isomerism, nomenclature. Preparing methods and chemical properties.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.organic.c03",
+              "title": "Benzene and alcohols",
+              "topics": [
+                {
+                  "id": "chem.organic.t32",
+                  "number": 32,
+                  "title": "Aromatic hydrocarbons: benzene",
+                  "pdfText": "Aromatic hydrocarbons. Benzene, structure, isomerism of derivatives, preparing methods and chemical properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t33",
+                  "number": 33,
+                  "title": "Monohydric alcohols",
+                  "pdfText": "Monatomic alcohols, preparing methods and chemical properties, uses.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t34",
+                  "number": 34,
+                  "title": "Diols, triols and phenol",
+                  "pdfText": "Di- and tri- atomic alcohols. Preparing methods, chemical properties and uses. Phenol.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.organic.c04",
+              "title": "Aldehydes, acids and fats",
+              "topics": [
+                {
+                  "id": "chem.organic.t35",
+                  "number": 35,
+                  "title": "Aldehydes",
+                  "pdfText": "Aldehydes, structure, preparing methods and properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t36",
+                  "number": 36,
+                  "title": "Carboxylic acids",
+                  "pdfText": "Carboxylic acids, structure, preparing methods and properties. Representatives.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t37",
+                  "number": 37,
+                  "title": "Fats",
+                  "pdfText": "Fats, properties, uses.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "id": "chem.organic.c05",
+              "title": "Carbohydrates, amines and proteins",
+              "topics": [
+                {
+                  "id": "chem.organic.t38",
+                  "number": 38,
+                  "title": "Glucose and carbohydrates",
+                  "pdfText": "Carbohydrates. Glucose, structure, properties, uses.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t39",
+                  "number": 39,
+                  "title": "Disaccharides and polysaccharides",
+                  "pdfText": "Di- and polysaccharides, properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t40",
+                  "number": 40,
+                  "title": "Amines and aniline",
+                  "pdfText": "Amines. Aniline, preparing methods and properties.",
+                  "subtopics": []
+                },
+                {
+                  "id": "chem.organic.t41",
+                  "number": 41,
+                  "title": "Amino acids and proteins",
+                  "pdfText": "Amino acids and proteins.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
