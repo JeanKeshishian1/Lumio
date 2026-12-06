@@ -358,6 +358,9 @@ Question = common fields { id, type, prompt, explanation, difficulty: 1 | 2 | 3,
   multi_step    steps: { prompt, answer, unit, tolerance, check }[]
 QuizBank { id, kind: 'pair' | 'chapter' | 'exam', topicIds, questions: Question[], review }
 ```
+Text fields marked Markdown use a small subset read by `lib/content/markdown.ts`
+(paragraphs, bullet and numbered lists, tables, **bold**, *italic*); it is
+rendered as React elements, never as raw HTML.
 Every choice option carries its own explanation, so wrong options are always
 explained. Numeric answers carry `check`, the arithmetic they come from
 (e.g. `"0.5 * 22.4"`), which `content:check` recomputes. Tolerances are absolute.
@@ -373,7 +376,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 |---|---|
 | `profile` | time zone, accent, theme mode, reminder window/count, exam deadlines per subject, weekly hours per weekday, pomodoro settings, xp, level |
 | `topic_progress` | topic_id, explanation_read_at, exercises_done_at, best_quiz_score, completed_at |
-| `step_progress` | topic_id, step key (explanation section, exercise id), done_at, for fine checkboxes |
+| `step_progress` | topic_id, step key (`explanation.<n>` for the nth section; exercise steps later), done_at, for fine checkboxes |
 | `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope ids, started_at, finished_at, score |
 | `answers` | attempt_id, question_id, given, correct, answered_at |
 | `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result |
