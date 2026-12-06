@@ -319,30 +319,54 @@ with lots of white space, rounded cards and soft fills; plus a warm cream
 ### 5.1 Content (in repo, read-only at runtime)
 ```
 content/
-  syllabus.json                       # subjects → sections → chapters → topic ids + titles
-  biology/<section>/<topic-id>.json
+  syllabus.json                       # subjects → sections → chapters → topics, in PDF order
+  biology/<section>/<topic-id>.json   # e.g. biology/zoology/bio.zoology.t07.json
   chemistry/<section>/<topic-id>.json
-  quizzes/<chapter-id>.json           # pair, chapter and section-exam question banks
+  quizzes/<bank-id>.json              # ladder banks: <chapter>.pair1|pair2|chapter, <section>.exam
+  figures/<name>.svg                  # line-art figures for explanations and diagram labeling
 ```
-Each topic file (validated with Zod in `lib/content/schema.ts`):
+Section folders and IDs: Biology `botany`, `zoology`, `body` (Structure and
+function of the human body), `general`; Chemistry `general`, `inorganic`,
+`organic`. Chemistry topics keep the PDF's running numbers (t01 to t41) across
+sections. Every syllabus topic keeps its PDF line verbatim (`pdfText`) next to a
+short app `title`, plus the PDF's bullet points as `subtopics`.
+
+The schemas live in `lib/content/schema.ts` (Zod). A topic file:
 ```ts
 Topic {
   id, subjectId, sectionId, chapterId, number, title, subtopics: string[],
-  hasCalculations: boolean,
+  hasCalculations: boolean,              // true → 5 to 8 exercises, false → none
   effort: 'light' | 'medium' | 'heavy',  // drives the study schedule
   quizFormat: QuestionType[],            // the formats this topic's quizzes use
   explanation: { sections: { heading, body /* markdown */, figure? }[], keyPoints: string[] },
-  flashcards: { id, front, back }[],
-  exercises: { id, prompt, answer: number, unit, tolerance, hints: string[], solution }[],
-  questions: Question[],             // topic quiz bank, 10 to 15 so quizzes vary
-  sources: string[],                 // which PDF line(s) it covers
+  flashcards: { id, front, back }[],     // 6 to 15
+  exercises: { id, prompt, answer, unit, tolerance, check, hints: string[] /* ≤ 2 */, solution }[],
+  questions: Question[],                 // topic quiz bank, 10 to 15 active questions
+  sources: string[],                     // which PDF line(s) it covers
   review: { status: 'draft' | 'reviewed', reviewedBy?, reviewedAt? }
 }
-Question {
-  id, type, prompt, options?, answer, explanation, optionExplanations?,
-  difficulty: 1 | 2 | 3, tags: string[]
-}
+Question = common fields { id, type, prompt, explanation, difficulty: 1 | 2 | 3, tags, retired? }
+  + one shape per type:
+  single        options: { text, explanation }[], answer: index
+  multiple      options: { text, explanation }[], answer: index[]
+  true_false    answer: boolean
+  matching      pairs: { left, right }[]           (app shuffles the right side)
+  ordering      items: string[] in correct order   (app shuffles)
+  fill_blank    prompt with "___", answer: accepted strings
+  numeric       answer, unit, tolerance, check
+  diagram_label figure, parts: { region, label }[]
+  multi_step    steps: { prompt, answer, unit, tolerance, check }[]
+QuizBank { id, kind: 'pair' | 'chapter' | 'exam', topicIds, questions: Question[], review }
 ```
+Every choice option carries its own explanation, so wrong options are always
+explained. Numeric answers carry `check`, the arithmetic they come from
+(e.g. `"0.5 * 22.4"`), which `content:check` recomputes. Tolerances are absolute.
+Retired questions stay in the file with `retired: true` and don't count toward bank sizes.
+
+Loading: `lib/content` validates `syllabus.json` once and exposes lookups
+(`getTopicEntry`, `listTopics`, `nextTopic`, ...). Topic files and quiz banks are
+listed in `lib/content/registry.ts` as static imports (Workers has no file
+system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`).
 
 ### 5.2 Learner data (Supabase Postgres, all rows owned by the one user, RLS on)
 | Table | Purpose |
