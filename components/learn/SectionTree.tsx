@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { toPercent } from "@/lib/domain/progress";
-import type { SectionNode, TopicNode } from "@/lib/learn/tree";
+import type { LadderNode, SectionNode, TopicNode } from "@/lib/learn/tree";
 
 import { TopicCheck } from "./TopicCheck";
 
@@ -74,7 +74,13 @@ export function SectionTree({
             </div>
             <ul className="flex flex-col">
               {chapter.topics.map((topic) => (
-                <TopicRow key={topic.id} topic={topic} href={hrefFor(topic)} />
+                <ChapterRows
+                  key={topic.id}
+                  topic={topic}
+                  ladder={chapter.ladder.filter(
+                    (step) => step.topicIds.at(-1) === topic.id,
+                  )}
+                />
               ))}
             </ul>
           </li>
@@ -86,6 +92,88 @@ export function SectionTree({
 
 function hrefFor(topic: TopicNode): string {
   return `/learn/${topic.id.split(".")[0]}/${topic.id}`;
+}
+
+/** A topic, then any ladder quiz that its topic quiz completes. */
+function ChapterRows({
+  topic,
+  ladder,
+}: {
+  topic: TopicNode;
+  ladder: LadderNode[];
+}) {
+  return (
+    <>
+      <TopicRow topic={topic} href={hrefFor(topic)} />
+      {ladder.map((step) => (
+        <LadderRow key={step.bankId} step={step} />
+      ))}
+    </>
+  );
+}
+
+function LadderRow({ step }: { step: LadderNode }) {
+  const title = step.quiz === "chapter" ? "Chapter quiz" : "Pair quiz";
+  const badge = !step.written
+    ? "Soon"
+    : step.passed
+      ? "Passed"
+      : step.unlocked
+        ? "Open"
+        : "Locked";
+  const status = step.passed
+    ? "passed"
+    : !step.written
+      ? "coming soon"
+      : step.unlocked
+        ? "open"
+        : "locked until its topic quizzes are passed";
+  return (
+    <li>
+      <Link
+        href={`/learn/${step.bankId.split(".")[0]}/ladder/${step.bankId}`}
+        className="hover:bg-surface-sunken -mx-2 flex min-h-11 items-center gap-3 rounded-2xl px-2 py-1"
+      >
+        <span
+          aria-hidden="true"
+          className={`flex size-7 shrink-0 items-center justify-center rounded-full ${
+            step.passed
+              ? "bg-accent text-accent-contrast"
+              : "bg-accent-soft text-accent-strong"
+          }`}
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16">
+            <path
+              d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </span>
+        <span
+          className={`flex-1 font-semibold ${
+            step.written && (step.unlocked || step.passed) ? "" : "text-muted"
+          }`}
+        >
+          {title}
+          <span className="sr-only">, {status}</span>
+        </span>
+        <span
+          aria-hidden="true"
+          className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+            badge === "Open"
+              ? "bg-accent-soft text-accent-strong"
+              : "bg-surface-sunken text-muted"
+          }`}
+        >
+          {badge}
+        </span>
+      </Link>
+    </li>
+  );
 }
 
 function TopicRow({ topic, href }: { topic: TopicNode; href: string }) {
