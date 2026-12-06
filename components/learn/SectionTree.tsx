@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { toPercent } from "@/lib/domain/progress";
 import type { SectionNode, TopicNode } from "@/lib/learn/tree";
@@ -72,7 +74,7 @@ export function SectionTree({
             </div>
             <ul className="flex flex-col">
               {chapter.topics.map((topic) => (
-                <TopicRow key={topic.id} topic={topic} />
+                <TopicRow key={topic.id} topic={topic} href={hrefFor(topic)} />
               ))}
             </ul>
           </li>
@@ -82,7 +84,11 @@ export function SectionTree({
   );
 }
 
-function TopicRow({ topic }: { topic: TopicNode }) {
+function hrefFor(topic: TopicNode): string {
+  return `/learn/${topic.id.split(".")[0]}/${topic.id}`;
+}
+
+function TopicRow({ topic, href }: { topic: TopicNode; href: string }) {
   const status = topic.complete
     ? "done"
     : topic.fraction > 0
@@ -91,23 +97,28 @@ function TopicRow({ topic }: { topic: TopicNode }) {
         ? "not started"
         : "coming soon";
   return (
-    <li className="flex min-h-11 items-center gap-3 py-1">
-      <TopicCheck fraction={topic.fraction} complete={topic.complete} />
-      <span className="flex flex-1 flex-col">
-        <span className={topic.written ? "" : "text-muted"}>
-          <span className="text-muted tabular-nums">{topic.number}. </span>
-          {topic.title}
+    <li>
+      <Link
+        href={href}
+        className="hover:bg-surface-sunken -mx-2 flex min-h-11 items-center gap-3 rounded-2xl px-2 py-1"
+      >
+        <TopicCheck fraction={topic.fraction} complete={topic.complete} />
+        <span className="flex flex-1 flex-col">
+          <span className={topic.written ? "" : "text-muted"}>
+            <span className="text-muted tabular-nums">{topic.number}. </span>
+            {topic.title}
+          </span>
+          <span className="sr-only">, {status}</span>
         </span>
-        <span className="sr-only">, {status}</span>
-      </span>
-      {!topic.written ? (
-        <span
-          aria-hidden="true"
-          className="bg-surface-sunken text-muted rounded-full px-2.5 py-0.5 text-xs font-semibold"
-        >
-          Soon
-        </span>
-      ) : null}
+        {!topic.written ? (
+          <span
+            aria-hidden="true"
+            className="bg-surface-sunken text-muted rounded-full px-2.5 py-0.5 text-xs font-semibold"
+          >
+            Soon
+          </span>
+        ) : null}
+      </Link>
     </li>
   );
 }
