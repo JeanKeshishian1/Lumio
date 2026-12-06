@@ -1,0 +1,115 @@
+{
+  "id": "chem.general.c02.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.general.t04", "chem.general.t05"],
+  "questions": [
+    {
+      "id": "chem.general.c02.pair1.q01",
+      "type": "single",
+      "prompt": "Which kinds of bond are present in ammonium chloride, NH₄Cl?",
+      "options": [
+        {
+          "text": "Ionic and polar covalent",
+          "explanation": "Right: NH₄⁺ and Cl⁻ attract ionically, and the N–H bonds inside NH₄⁺ are polar covalent."
+        },
+        {
+          "text": "Only ionic",
+          "explanation": "The N–H bonds inside the ammonium ion are covalent."
+        },
+        {
+          "text": "Only covalent",
+          "explanation": "NH₄⁺ and Cl⁻ are ions held together by ionic attraction."
+        },
+        {
+          "text": "Metallic and ionic",
+          "explanation": "There is no metal in NH₄Cl."
+        }
+      ],
+      "answer": 0,
+      "explanation": "NH₄Cl is an ionic compound made of a complex ion. Inside NH₄⁺, four polar covalent N–H bonds hold the atoms, one of them formed by the donor–acceptor mechanism.",
+      "difficulty": 2,
+      "tags": ["bond types"]
+    },
+    {
+      "id": "chem.general.c02.pair1.q02",
+      "type": "multiple",
+      "prompt": "Which statements about the N₂ molecule are true? Select all that apply.",
+      "options": [
+        {
+          "text": "It has one σ bond and two π bonds",
+          "explanation": "True: N≡N is a triple bond."
+        },
+        {
+          "text": "Each nitrogen has valence III",
+          "explanation": "True: each N forms three bonds."
+        },
+        {
+          "text": "Each nitrogen has oxidation number 0",
+          "explanation": "True: it is a simple substance."
+        },
+        {
+          "text": "The bond is ionic",
+          "explanation": "False: two identical atoms share electrons equally."
+        },
+        {
+          "text": "The bond is polar",
+          "explanation": "False: identical atoms make a non-polar bond."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "N₂ is a non-polar triple bond (1σ + 2π). Valence counts the three bonds; the oxidation number is 0 as in any simple substance.",
+      "difficulty": 2,
+      "tags": ["covalent", "oxidation number"]
+    },
+    {
+      "id": "chem.general.c02.pair1.q03",
+      "type": "ordering",
+      "prompt": "Put these substances in order from the most ionic bond to the non-polar covalent bond.",
+      "items": ["NaCl", "HCl", "Cl₂"],
+      "explanation": "NaCl: a metal and a non-metal, ionic. HCl: two different non-metals, polar covalent. Cl₂: identical atoms, non-polar covalent.",
+      "difficulty": 2,
+      "tags": ["bond types"]
+    },
+    {
+      "id": "chem.general.c02.pair1.q04",
+      "type": "single",
+      "prompt": "In hydrogen peroxide, H–O–O–H, what are oxygen's valence and oxidation number?",
+      "options": [
+        {
+          "text": "Valence II, oxidation number −1",
+          "explanation": "Right: each O forms two bonds, but one of them is to another O, so it gains charge only from one H."
+        },
+        {
+          "text": "Valence II, oxidation number −2",
+          "explanation": "−2 would be the value if each O were bonded to two hydrogens, as in water."
+        },
+        {
+          "text": "Valence I, oxidation number −1",
+          "explanation": "Each O forms two bonds (O–H and O–O), so its valence is II."
+        },
+        {
+          "text": "Valence IV, oxidation number +2",
+          "explanation": "These don't fit oxygen in H₂O₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Valence counts bonds: two per O. Oxidation number counts charge: 2(+1) + 2x = 0, x = −1. This is a classic case where they differ.",
+      "difficulty": 2,
+      "tags": ["valence", "oxidation number"]
+    },
+    {
+      "id": "chem.general.c02.pair1.q05",
+      "type": "true_false",
+      "prompt": "A hydrogen bond is as strong as a covalent bond.",
+      "answer": false,
+      "explanation": "False. A hydrogen bond is roughly 5 to 40 kJ/mol, while covalent bonds are hundreds of kJ/mol. It is an attraction between molecules (or parts of one), not a shared pair.",
+      "difficulty": 1,
+      "tags": ["hydrogen bond"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}

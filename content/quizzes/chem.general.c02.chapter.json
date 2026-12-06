@@ -1,0 +1,142 @@
+{
+  "id": "chem.general.c02.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.general.t04", "chem.general.t05", "chem.general.t06"],
+  "questions": [
+    {
+      "id": "chem.general.c02.chapter.q01",
+      "type": "single",
+      "prompt": "Ammonia (M = 17) is a gas at room temperature, but water (M = 18) is a liquid. What is the main reason?",
+      "options": [
+        {
+          "text": "Water forms more and stronger hydrogen bonds than ammonia",
+          "explanation": "Right: O is more electronegative than N, and each water molecule can form up to four hydrogen bonds."
+        },
+        {
+          "text": "Ammonia has no hydrogen bonds at all",
+          "explanation": "Ammonia does form hydrogen bonds, just weaker and fewer than water's."
+        },
+        {
+          "text": "Water molecules are much heavier",
+          "explanation": "Their molar masses are almost the same (18 vs 17)."
+        },
+        {
+          "text": "Water has ionic bonds",
+          "explanation": "Water's bonds are polar covalent."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Molar mass can't explain the difference. The stronger, more numerous hydrogen bonds between water molecules keep it liquid until 100 °C.",
+      "difficulty": 2,
+      "tags": ["hydrogen bond", "gases"]
+    },
+    {
+      "id": "chem.general.c02.chapter.q02",
+      "type": "numeric",
+      "prompt": "What is the relative density of ammonia, NH₃, compared with hydrogen? (Ar: N 14, H 1)",
+      "answer": 8.5,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "17 / 2",
+      "explanation": "D(H₂) = M(NH₃) / 2 = 17 / 2 = 8.5.",
+      "difficulty": 1,
+      "tags": ["gases", "relative density"]
+    },
+    {
+      "id": "chem.general.c02.chapter.q03",
+      "type": "numeric",
+      "prompt": "What volume of nitrogen gas, N₂, at STP contains 1 mol of π bonds?",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "1 / 2 * 22.4",
+      "explanation": "Each N≡N molecule has 2 π bonds, so 1 mol of π bonds is in 0.5 mol of N₂: 0.5 × 22.4 = 11.2 L.",
+      "difficulty": 3,
+      "tags": ["covalent", "gases"]
+    },
+    {
+      "id": "chem.general.c02.chapter.q04",
+      "type": "numeric",
+      "prompt": "How many σ bonds are in 2.24 L of methane, CH₄, at STP? Give the answer as a number × 10²³.",
+      "answer": 2.41,
+      "unit": "× 10²³ σ bonds",
+      "tolerance": 0.01,
+      "check": "2.24 / 22.4 * 4 * 6.022",
+      "explanation": "n(CH₄) = 2.24 / 22.4 = 0.1 mol. Each molecule has 4 C–H σ bonds, so 0.4 mol of bonds = 0.4 × 6.022 × 10²³ ≈ 2.41 × 10²³.",
+      "difficulty": 3,
+      "tags": ["covalent", "gases"]
+    },
+    {
+      "id": "chem.general.c02.chapter.q05",
+      "type": "single",
+      "prompt": "Which gas is heavier than air, has polar covalent bonds, and contains sulfur with oxidation number +4?",
+      "options": [
+        {
+          "text": "SO₂",
+          "explanation": "Right: M = 64 > 29, and x + 2(−2) = 0 gives S = +4."
+        },
+        {
+          "text": "SO₃",
+          "explanation": "In SO₃ sulfur is +6."
+        },
+        {
+          "text": "H₂S",
+          "explanation": "In H₂S sulfur is −2."
+        },
+        {
+          "text": "CH₄",
+          "explanation": "Methane has no sulfur and is lighter than air."
+        }
+      ],
+      "answer": 0,
+      "explanation": "SO₂: polar S–O bonds, M = 64 g/mol (heavier than air's 29), and sulfur +4.",
+      "difficulty": 2,
+      "tags": ["oxidation number", "gases"]
+    },
+    {
+      "id": "chem.general.c02.chapter.q06",
+      "type": "multi_step",
+      "prompt": "Chlorine gas, Cl₂, is made of molecules with a non-polar covalent bond. (Ar: Cl 35.5)",
+      "steps": [
+        {
+          "prompt": "What is its molar mass?",
+          "answer": 71,
+          "unit": "g/mol",
+          "tolerance": 0.1,
+          "check": "2 * 35.5"
+        },
+        {
+          "prompt": "What is its relative density compared with air? (2 decimal places)",
+          "answer": 2.45,
+          "unit": "",
+          "tolerance": 0.01,
+          "check": "71 / 29"
+        },
+        {
+          "prompt": "What is the mass of 2.24 L of chlorine at STP?",
+          "answer": 7.1,
+          "unit": "g",
+          "tolerance": 0.05,
+          "check": "2.24 / 22.4 * 71"
+        }
+      ],
+      "explanation": "1. M = 2 × 35.5 = 71 g/mol.\n2. D(air) = 71 / 29 ≈ 2.45, so chlorine sinks in air.\n3. n = 2.24 / 22.4 = 0.1 mol; m = 0.1 × 71 = 7.1 g.",
+      "difficulty": 3,
+      "tags": ["gases", "relative density"]
+    },
+    {
+      "id": "chem.general.c02.chapter.q07",
+      "type": "true_false",
+      "prompt": "One mole of sodium chloride takes up 22.4 L at STP.",
+      "answer": false,
+      "explanation": "False. The molar volume of 22.4 L applies only to gases. NaCl is an ionic solid; one mole (58.5 g) takes up only about 27 cm³.",
+      "difficulty": 2,
+      "tags": ["gases", "ionic"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
