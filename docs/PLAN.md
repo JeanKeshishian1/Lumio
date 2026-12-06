@@ -129,7 +129,9 @@ after answering.
 
 ### 3.3 Calculation practice
 Topics flagged `hasCalculations` get 5 to 8 worked exercises before the quiz:
-numeric input, unit, tolerance, up to 2 hints, then a step-by-step solution.
+numeric input, unit, tolerance, up to 2 hints, then a step-by-step solution
+(shown once solved, on request after a try, or after 3 wrong tries). Typed
+numbers accept a comma or dot decimal mark and powers of ten (`6.02×10^23`).
 Expected calculation topics include:
 - Chemistry: mole and Avogadro's law (t01), relative masses (t02), gas state and
   molar volume (t06), concentration (t07), redox balancing (t09), electrolysis (t10),
