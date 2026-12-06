@@ -1,0 +1,507 @@
+{
+  "id": "chem.general.t01",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c01",
+  "number": 1,
+  "title": "Matter, the mole and Avogadro's law",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What chemistry studies",
+        "body": "**Chemistry** is the science of substances: what they are made of, how they are built, what properties they have and how they turn into other substances.\n\n**Matter** is anything that has mass and takes up space. A **substance** is one particular kind of matter with constant composition and properties, such as water, iron or oxygen.\n\n- A **simple substance** (element) is made of atoms of one element only: O₂, Fe, S.\n- A **complex substance** (compound) is made of atoms of two or more elements bonded together: H₂O, NaCl, CO₂.\n- A **mixture** contains two or more substances that keep their own properties, like air or salt water. Mixtures can be separated by physical methods (filtering, evaporation, distillation).\n\nChanges are of two kinds. In a **physical change** the substance stays the same and only its state or shape changes (melting ice, grinding sugar). In a **chemical change**, or chemical reaction, new substances form (burning wood, rusting iron). Signs of a reaction include a colour change, a gas, a precipitate, or heat and light."
+      },
+      {
+        "heading": "Physical states of matter",
+        "body": "Most substances can exist in three states, depending on temperature and pressure.\n\n- **Solid:** particles are packed closely and only vibrate in place, so a solid keeps its own shape and volume.\n- **Liquid:** particles are close but slide past each other, so a liquid keeps its volume but takes the shape of its container.\n- **Gas:** particles are far apart and move fast and freely, so a gas fills its whole container and is easy to compress.\n\nThe changes between states have names: melting (solid → liquid), freezing (liquid → solid), evaporation or boiling (liquid → gas), condensation (gas → liquid), sublimation (solid → gas, like iodine or dry ice) and deposition (gas → solid). These are all physical changes. A fourth state, plasma (an ionised gas), exists at very high temperatures."
+      },
+      {
+        "heading": "Chemical formulas",
+        "body": "A **chemical formula** shows which elements a substance contains and in what ratio. In H₂SO₄, the **subscripts** say that one unit holds 2 H, 1 S and 4 O atoms, 7 atoms in all. A subscript of 1 is not written.\n\nA **coefficient** in front of a formula counts whole units: 3H₂O means three water molecules, which contain 6 H and 3 O atoms.\n\nThe **molecular formula** gives the real number of atoms in a molecule (glucose, C₆H₁₂O₆). The **empirical (simplest) formula** gives only the smallest whole-number ratio (CH₂O). Ionic substances such as NaCl are not made of molecules, so their formula describes the ratio of ions in the crystal (a formula unit)."
+      },
+      {
+        "heading": "The mole",
+        "body": "Atoms and molecules are far too small to count one by one, so chemists count them in batches. The **mole** (mol) is the SI unit of **amount of substance** (n). One mole contains 6.022 × 10²³ particles (exactly 6.02214076 × 10²³ since 2019); this number is the **Avogadro constant**, N_A = 6.022 × 10²³ mol⁻¹.\n\nThe **molar mass** (M) is the mass of one mole, in g/mol. It equals the relative molecular mass in number: water has M = 18 g/mol (topic 2 shows how to work it out).\n\nTwo formulas connect everything:\n\n- n = m / M (moles from mass)\n- N = n × N_A (number of particles from moles)\n\n*Example:* 9 g of water is 9 / 18 = 0.5 mol, which is 0.5 × 6.022 × 10²³ ≈ 3.01 × 10²³ molecules."
+      },
+      {
+        "heading": "Avogadro's law",
+        "body": "**Avogadro's law** says that equal volumes of different gases, at the same temperature and pressure, contain the same number of molecules.\n\nIt has two useful consequences:\n\n1. At the same conditions, one mole of any gas takes up the same volume, the **molar volume** (V_m). At standard conditions (0 °C and 101.3 kPa) V_m = 22.4 L/mol, so V = n × V_m. Some newer books define STP at 100 kPa, where V_m is 22.7 L/mol; this course uses 22.4 L/mol. Topic 6 covers gases in more depth.\n2. In reactions between gases, the volumes are in the same ratio as the coefficients. In 2H₂ + O₂ → 2H₂O (steam), 2 L of hydrogen react with 1 L of oxygen to give 2 L of steam."
+      }
+    ],
+    "keyPoints": [
+      "Pure substances are simple (one element) or complex (compounds); mixtures keep the properties of their parts.",
+      "A physical change keeps the substance the same; a chemical change makes new substances.",
+      "Solids keep shape and volume, liquids keep only volume, gases keep neither.",
+      "Subscripts count atoms inside one formula unit; coefficients count whole formula units.",
+      "One mole is 6.022 × 10²³ particles: n = m / M and N = n × N_A.",
+      "Avogadro's law: equal gas volumes at the same T and P hold equal numbers of molecules, so 1 mol of any gas takes up 22.4 L at STP."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t01.f01",
+      "front": "Matter",
+      "back": "Anything that has mass and takes up space."
+    },
+    {
+      "id": "chem.general.t01.f02",
+      "front": "Simple substance vs complex substance",
+      "back": "A simple substance is made of one element (O₂, Fe); a complex substance (compound) is made of two or more elements bonded together (H₂O)."
+    },
+    {
+      "id": "chem.general.t01.f03",
+      "front": "Mixture",
+      "back": "Two or more substances that keep their own properties and can be separated by physical methods, e.g. air or salt water."
+    },
+    {
+      "id": "chem.general.t01.f04",
+      "front": "Physical change vs chemical change",
+      "back": "A physical change alters only state or shape; a chemical change (reaction) produces new substances."
+    },
+    {
+      "id": "chem.general.t01.f05",
+      "front": "Sublimation",
+      "back": "A solid turning straight into a gas without melting, e.g. iodine or dry ice."
+    },
+    {
+      "id": "chem.general.t01.f06",
+      "front": "Subscript vs coefficient in a formula",
+      "back": "A subscript counts atoms inside one unit (H₂ = 2 H atoms); a coefficient counts whole units (3H₂O = 3 molecules)."
+    },
+    {
+      "id": "chem.general.t01.f07",
+      "front": "Empirical formula",
+      "back": "The simplest whole-number ratio of atoms in a compound, e.g. CH₂O for glucose (C₆H₁₂O₆)."
+    },
+    {
+      "id": "chem.general.t01.f08",
+      "front": "Mole",
+      "back": "The SI unit of amount of substance: 6.022 × 10²³ particles (exactly 6.02214076 × 10²³)."
+    },
+    {
+      "id": "chem.general.t01.f09",
+      "front": "Avogadro constant (N_A)",
+      "back": "6.022 × 10²³ mol⁻¹, the number of particles in one mole."
+    },
+    {
+      "id": "chem.general.t01.f10",
+      "front": "Molar mass (M)",
+      "back": "The mass of one mole of a substance in g/mol; numerically equal to its relative molecular mass."
+    },
+    {
+      "id": "chem.general.t01.f11",
+      "front": "Formula linking mass and moles",
+      "back": "n = m / M"
+    },
+    {
+      "id": "chem.general.t01.f12",
+      "front": "Formula linking moles and particles",
+      "back": "N = n × N_A"
+    },
+    {
+      "id": "chem.general.t01.f13",
+      "front": "Avogadro's law",
+      "back": "Equal volumes of gases at the same temperature and pressure contain equal numbers of molecules."
+    },
+    {
+      "id": "chem.general.t01.f14",
+      "front": "Molar volume of a gas at STP",
+      "back": "22.4 L/mol at 0 °C and 101.3 kPa, for any gas."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t01.e01",
+      "prompt": "How many moles of water are in 36 g of water? (M(H₂O) = 18 g/mol)",
+      "answer": 2,
+      "unit": "mol",
+      "tolerance": 0.01,
+      "check": "36 / 18",
+      "hints": ["Use n = m / M."],
+      "solution": "Use **n = m / M**.\n\nn = 36 g ÷ 18 g/mol = **2 mol**."
+    },
+    {
+      "id": "chem.general.t01.e02",
+      "prompt": "What is the mass of 3 mol of oxygen, O₂? (M(O₂) = 32 g/mol)",
+      "answer": 96,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "3 * 32",
+      "hints": ["Rearrange n = m / M to find m."],
+      "solution": "From n = m / M, the mass is **m = n × M**.\n\nm = 3 mol × 32 g/mol = **96 g**."
+    },
+    {
+      "id": "chem.general.t01.e03",
+      "prompt": "How many moles of sodium chloride are in 11.7 g of NaCl? (M(NaCl) = 58.5 g/mol)",
+      "answer": 0.2,
+      "unit": "mol",
+      "tolerance": 0.005,
+      "check": "11.7 / 58.5",
+      "hints": ["Use n = m / M."],
+      "solution": "Use **n = m / M**.\n\nn = 11.7 g ÷ 58.5 g/mol = **0.2 mol**."
+    },
+    {
+      "id": "chem.general.t01.e04",
+      "prompt": "How many molecules are in 0.25 mol of carbon dioxide? Give the answer as a number × 10²³.",
+      "answer": 1.51,
+      "unit": "× 10²³ molecules",
+      "tolerance": 0.01,
+      "check": "0.25 * 6.022",
+      "hints": ["Use N = n × N_A.", "N_A = 6.022 × 10²³ mol⁻¹."],
+      "solution": "Use **N = n × N_A**.\n\nN = 0.25 mol × 6.022 × 10²³ mol⁻¹ = 1.5055 × 10²³ ≈ **1.51 × 10²³ molecules**."
+    },
+    {
+      "id": "chem.general.t01.e05",
+      "prompt": "What volume does 0.5 mol of nitrogen, N₂, take up at standard conditions (STP)?",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "0.5 * 22.4",
+      "hints": ["By Avogadro's law, 1 mol of any gas takes up 22.4 L at STP."],
+      "solution": "At STP one mole of any gas takes up **V_m = 22.4 L/mol**, so **V = n × V_m**.\n\nV = 0.5 mol × 22.4 L/mol = **11.2 L**."
+    },
+    {
+      "id": "chem.general.t01.e06",
+      "prompt": "How many hydrogen atoms are in 0.5 mol of water, H₂O? Give the answer as a number × 10²³.",
+      "answer": 6.022,
+      "unit": "× 10²³ atoms",
+      "tolerance": 0.01,
+      "check": "0.5 * 2 * 6.022",
+      "hints": [
+        "First find the number of molecules.",
+        "Each H₂O molecule contains 2 hydrogen atoms."
+      ],
+      "solution": "1. Molecules: N = n × N_A = 0.5 × 6.022 × 10²³ = 3.011 × 10²³.\n2. Each molecule has 2 H atoms: 2 × 3.011 × 10²³ = **6.022 × 10²³ H atoms**.\n\nShortcut: 0.5 mol of H₂O contains 1 mol of H atoms."
+    },
+    {
+      "id": "chem.general.t01.e07",
+      "prompt": "How many methane molecules are in 4.48 L of methane, CH₄, at STP? Give the answer as a number × 10²³.",
+      "answer": 1.2,
+      "unit": "× 10²³ molecules",
+      "tolerance": 0.01,
+      "check": "4.48 / 22.4 * 6.022",
+      "hints": ["First find the moles: n = V / V_m.", "Then use N = n × N_A."],
+      "solution": "1. Moles: **n = V / V_m** = 4.48 L ÷ 22.4 L/mol = 0.2 mol.\n2. Molecules: **N = n × N_A** = 0.2 × 6.022 × 10²³ = 1.2044 × 10²³ ≈ **1.20 × 10²³ molecules**."
+    },
+    {
+      "id": "chem.general.t01.e08",
+      "prompt": "What mass of glucose, C₆H₁₂O₆, contains 3.011 × 10²³ molecules? (M(C₆H₁₂O₆) = 180 g/mol)",
+      "answer": 90,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "3.011 / 6.022 * 180",
+      "hints": [
+        "Turn the number of molecules into moles: n = N / N_A.",
+        "Then m = n × M."
+      ],
+      "solution": "1. Moles: **n = N / N_A** = 3.011 × 10²³ ÷ 6.022 × 10²³ mol⁻¹ = 0.5 mol.\n2. Mass: **m = n × M** = 0.5 mol × 180 g/mol = **90 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t01.q01",
+      "type": "single",
+      "prompt": "Which of these is a pure complex substance (a compound)?",
+      "options": [
+        {
+          "text": "Air",
+          "explanation": "Air is a mixture of nitrogen, oxygen and other gases."
+        },
+        {
+          "text": "Distilled water",
+          "explanation": "Right: water, H₂O, is one substance made of two elements, hydrogen and oxygen."
+        },
+        {
+          "text": "Sea water",
+          "explanation": "Sea water is a mixture of water with dissolved salts."
+        },
+        {
+          "text": "Iron",
+          "explanation": "Iron is a pure substance, but a simple one: it contains only one element."
+        }
+      ],
+      "answer": 1,
+      "explanation": "A compound is a single substance made of two or more elements bonded together. Distilled water (H₂O) fits; air and sea water are mixtures, and iron is a simple substance.",
+      "difficulty": 1,
+      "tags": ["substances"]
+    },
+    {
+      "id": "chem.general.t01.q02",
+      "type": "single",
+      "prompt": "Which of these is a simple substance?",
+      "options": [
+        {
+          "text": "Ozone, O₃",
+          "explanation": "Right: ozone is made of oxygen atoms only, so it is a simple substance even though each molecule has 3 atoms."
+        },
+        {
+          "text": "Carbon monoxide, CO",
+          "explanation": "CO contains two elements, carbon and oxygen, so it is a compound."
+        },
+        {
+          "text": "Water, H₂O",
+          "explanation": "Water contains hydrogen and oxygen, so it is a compound."
+        },
+        {
+          "text": "Sodium chloride, NaCl",
+          "explanation": "NaCl contains sodium and chlorine, so it is a compound."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A simple substance contains atoms of only one element. The number of atoms per molecule doesn't matter: O₂ and O₃ are both simple substances of oxygen.",
+      "difficulty": 1,
+      "tags": ["substances"]
+    },
+    {
+      "id": "chem.general.t01.q03",
+      "type": "multiple",
+      "prompt": "Which of these are physical changes? Select all that apply.",
+      "options": [
+        {
+          "text": "A glass breaking",
+          "explanation": "Physical: the pieces are still the same glass, only the shape has changed."
+        },
+        {
+          "text": "Iron rusting",
+          "explanation": "Chemical: iron reacts with oxygen and water to form a new substance, rust."
+        },
+        {
+          "text": "Wood burning",
+          "explanation": "Chemical: wood reacts with oxygen to form carbon dioxide, water and ash."
+        },
+        {
+          "text": "Alcohol evaporating",
+          "explanation": "Physical: liquid alcohol only turns into alcohol vapour."
+        },
+        {
+          "text": "Butter melting",
+          "explanation": "Physical: only the state changes, from solid to liquid."
+        }
+      ],
+      "answer": [0, 3, 4],
+      "explanation": "In a physical change no new substance forms; only the state, shape or mixing changes. Rusting and burning make new substances, so they are chemical changes.",
+      "difficulty": 2,
+      "tags": ["changes"]
+    },
+    {
+      "id": "chem.general.t01.q04",
+      "type": "true_false",
+      "prompt": "Boiling water is a chemical change, because a gas is formed.",
+      "answer": false,
+      "explanation": "False. Steam is still H₂O, so boiling is a physical change (a change of state). A gas given off is a sign of a reaction only when it is a new substance.",
+      "difficulty": 1,
+      "tags": ["changes"]
+    },
+    {
+      "id": "chem.general.t01.q05",
+      "type": "matching",
+      "prompt": "Match each state of matter to its description.",
+      "pairs": [
+        {
+          "left": "Solid",
+          "right": "Keeps its own shape and volume"
+        },
+        {
+          "left": "Liquid",
+          "right": "Keeps its volume but takes the shape of its container"
+        },
+        {
+          "left": "Gas",
+          "right": "Fills the whole container and is easy to compress"
+        }
+      ],
+      "explanation": "Particles in a solid only vibrate in place; in a liquid they slide past each other; in a gas they are far apart and move freely.",
+      "difficulty": 1,
+      "tags": ["states"]
+    },
+    {
+      "id": "chem.general.t01.q06",
+      "type": "matching",
+      "prompt": "Match each change of state to its name.",
+      "pairs": [
+        {
+          "left": "Solid → liquid",
+          "right": "Melting"
+        },
+        {
+          "left": "Liquid → gas",
+          "right": "Evaporation"
+        },
+        {
+          "left": "Gas → liquid",
+          "right": "Condensation"
+        },
+        {
+          "left": "Solid → gas",
+          "right": "Sublimation"
+        }
+      ],
+      "explanation": "Melting and evaporation take in energy; condensation gives it out. Sublimation skips the liquid state, as with iodine or dry ice.",
+      "difficulty": 2,
+      "tags": ["states"]
+    },
+    {
+      "id": "chem.general.t01.q07",
+      "type": "single",
+      "prompt": "How many atoms are in one molecule of sulfuric acid, H₂SO₄?",
+      "options": [
+        {
+          "text": "3",
+          "explanation": "3 is the number of different elements (H, S, O), not the number of atoms."
+        },
+        {
+          "text": "4",
+          "explanation": "4 is only the number of oxygen atoms."
+        },
+        {
+          "text": "7",
+          "explanation": "Right: 2 H + 1 S + 4 O = 7 atoms."
+        },
+        {
+          "text": "8",
+          "explanation": "Check the subscripts again: there is no subscript after S, which means 1."
+        }
+      ],
+      "answer": 2,
+      "explanation": "Add the subscripts, counting a missing subscript as 1: 2 (H) + 1 (S) + 4 (O) = 7.",
+      "difficulty": 1,
+      "tags": ["formulas"]
+    },
+    {
+      "id": "chem.general.t01.q08",
+      "type": "single",
+      "prompt": "What does 3H₂O mean?",
+      "options": [
+        {
+          "text": "Three water molecules, with 6 H and 3 O atoms in total",
+          "explanation": "Right: the coefficient 3 multiplies the whole formula."
+        },
+        {
+          "text": "One molecule with 3 H atoms and 2 O atoms",
+          "explanation": "This mixes up the coefficient and the subscript."
+        },
+        {
+          "text": "One water molecule containing 3 hydrogen atoms",
+          "explanation": "The coefficient counts molecules, not atoms inside one molecule."
+        },
+        {
+          "text": "Three water molecules, with 2 H and 1 O atom in total",
+          "explanation": "Each of the three molecules has 2 H and 1 O, so the totals are 6 H and 3 O."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A coefficient counts whole formula units. Three H₂O molecules contain 3 × 2 = 6 hydrogen atoms and 3 × 1 = 3 oxygen atoms.",
+      "difficulty": 2,
+      "tags": ["formulas"]
+    },
+    {
+      "id": "chem.general.t01.q09",
+      "type": "fill_blank",
+      "prompt": "The SI unit of amount of substance is the ___.",
+      "answer": ["mole", "mol"],
+      "explanation": "Amount of substance (n) is measured in moles (mol). One mole holds 6.022 × 10²³ particles.",
+      "difficulty": 1,
+      "tags": ["mole"]
+    },
+    {
+      "id": "chem.general.t01.q10",
+      "type": "fill_blank",
+      "prompt": "The number of particles in one mole, 6.022 × 10²³ mol⁻¹, is called the ___ constant.",
+      "answer": ["Avogadro", "Avogadro's", "Avogadro’s"],
+      "explanation": "It is the Avogadro constant, N_A, named after Amedeo Avogadro.",
+      "difficulty": 1,
+      "tags": ["mole"]
+    },
+    {
+      "id": "chem.general.t01.q11",
+      "type": "numeric",
+      "prompt": "How many moles are in 88 g of carbon dioxide, CO₂? (M(CO₂) = 44 g/mol)",
+      "answer": 2,
+      "unit": "mol",
+      "tolerance": 0.01,
+      "check": "88 / 44",
+      "explanation": "n = m / M = 88 g ÷ 44 g/mol = 2 mol.",
+      "difficulty": 1,
+      "tags": ["mole"]
+    },
+    {
+      "id": "chem.general.t01.q12",
+      "type": "numeric",
+      "prompt": "How many atoms in total are in 2 mol of ammonia, NH₃? Give the answer as a number × 10²³.",
+      "answer": 48.18,
+      "unit": "× 10²³ atoms",
+      "tolerance": 0.05,
+      "check": "2 * 4 * 6.022",
+      "explanation": "Each NH₃ molecule has 4 atoms (1 N + 3 H). 2 mol of molecules hold 2 × 4 = 8 mol of atoms, and 8 × 6.022 × 10²³ = 48.18 × 10²³ (4.818 × 10²⁴) atoms.",
+      "difficulty": 3,
+      "tags": ["mole", "formulas"]
+    },
+    {
+      "id": "chem.general.t01.q13",
+      "type": "single",
+      "prompt": "Each sample below has a mass of 1 g. Which one contains the most molecules? (M: H₂ 2, N₂ 28, O₂ 32, CO₂ 44 g/mol)",
+      "options": [
+        {
+          "text": "Hydrogen, H₂",
+          "explanation": "Right: 1 g ÷ 2 g/mol = 0.5 mol, the largest amount, so the most molecules."
+        },
+        {
+          "text": "Nitrogen, N₂",
+          "explanation": "1 g ÷ 28 g/mol ≈ 0.036 mol, far fewer molecules than in 1 g of H₂."
+        },
+        {
+          "text": "Oxygen, O₂",
+          "explanation": "1 g ÷ 32 g/mol ≈ 0.031 mol, fewer molecules than in 1 g of H₂."
+        },
+        {
+          "text": "Carbon dioxide, CO₂",
+          "explanation": "1 g ÷ 44 g/mol ≈ 0.023 mol, the fewest molecules of the four."
+        }
+      ],
+      "answer": 0,
+      "explanation": "For equal masses, the substance with the smallest molar mass has the most moles (n = m / M), and so the most molecules.",
+      "difficulty": 2,
+      "tags": ["mole"]
+    },
+    {
+      "id": "chem.general.t01.q14",
+      "type": "true_false",
+      "prompt": "At the same temperature and pressure, 1 L of hydrogen and 1 L of chlorine contain the same number of molecules.",
+      "answer": true,
+      "explanation": "True. This is Avogadro's law: equal volumes of any gases at the same temperature and pressure hold equal numbers of molecules, whatever the gas.",
+      "difficulty": 1,
+      "tags": ["avogadro"]
+    },
+    {
+      "id": "chem.general.t01.q15",
+      "type": "numeric",
+      "prompt": "Hydrogen burns in oxygen: 2H₂ + O₂ → 2H₂O (steam). What volume of oxygen, in litres, reacts with 6 L of hydrogen at the same conditions?",
+      "answer": 3,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6 / 2",
+      "explanation": "By Avogadro's law, gas volumes react in the ratio of their coefficients. H₂ : O₂ = 2 : 1, so 6 L of H₂ needs 6 ÷ 2 = 3 L of O₂.",
+      "difficulty": 2,
+      "tags": ["avogadro"]
+    }
+  ],
+  "sources": [
+    "General ideas of Chemistry. Matter, physical states of matter. Avogadro’s law. Mole. Chemical formulas."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}

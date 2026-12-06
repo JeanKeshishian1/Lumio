@@ -97,7 +97,7 @@ app/            routes and layouts; globals.css holds the theme tokens
                 (sign-in at app/sign-in, email link at app/auth/confirm)
 components/     UI components (theme/ has the accent and mode picker)
 lib/theme/      color math, theme prefs and their tests
-content/        study content: syllabus.json (both PDFs), later topic files and quiz banks
+content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, later quiz banks
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
 scripts/        dev scripts (content:check)
 lib/supabase/   Supabase clients, config and generated database types
