@@ -1,0 +1,409 @@
+{
+  "id": "bio.zoology.t06",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c02",
+  "number": 6,
+  "title": "Mollusks: the grape snail",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Molluscs",
+        "body": "**Molluscs** are soft-bodied animals whose body is **not segmented**. It has three parts: the **head**, the muscular **foot** and the **body** holding the internal organs. A fold of skin, the **mantle**, covers the body and **secretes the shell**; the space between the mantle and the body is the **mantle cavity**. Molluscs have an **open circulatory system** with a heart, and their body cavity is reduced to a small space around the heart.\n\nThe main classes are:\n\n- **gastropods**: snails and slugs, usually with a coiled shell;\n- **bivalves**: mussels and oysters, with a shell of two halves;\n- **cephalopods**: octopuses, squids and cuttlefish, with tentacles around the head.\n\nThe **grape snail** (*Helix pomatia*) is a large land gastropod of gardens and vineyards, with a spiral shell about 3 to 5 cm across. It is protected in parts of Europe."
+      },
+      {
+        "heading": "Body and movement",
+        "body": "The snail's head carries **two pairs of tentacles**: the long upper pair has the **eyes** at their tips, and the short lower pair is used for touch and smell. Touch them and they pull in.\n\nThe broad, flat **foot** moves the snail. Waves of muscle contraction run along its sole while glands release **slime**, so the snail glides smoothly even over sharp edges. When disturbed, the snail pulls its whole body into the shell."
+      },
+      {
+        "heading": "Feeding, breathing and circulation",
+        "body": "The grape snail is a herbivore and eats the soft leaves of plants, so in gardens and vineyards it can damage crops. In its pharynx is a **radula**, a horny ribbon covered with rows of tiny teeth, which grates the leaves like a file. Food passes on to the stomach and intestine; a large **digestive gland** (liver) helps digest it.\n\nOn land the snail breathes with a **lung**: the mantle cavity, its wall packed with blood vessels, opens to the air through a **breathing hole** on the right side of the body.\n\nThe circulatory system is **open**: a heart with one **atrium** and one **ventricle** pumps blood into vessels, which pour it into spaces between the organs; then it collects and returns to the heart through the lung. A single **kidney** removes waste. The nervous system is made of several pairs of ganglia joined by nerves."
+      },
+      {
+        "heading": "Reproduction and survival",
+        "body": "Grape snails are **hermaphrodites**, but two snails fertilise each other. They lay their eggs in a pit in moist soil, and small snails with thin shells hatch directly.\n\nTo survive winter, the snail burrows into the soil, draws into its shell and seals the opening with a hard lid of dried slime and lime, then hibernates until spring. It can do the same in a dry summer. People in many countries also eat grape snails."
+      }
+    ],
+    "keyPoints": [
+      "Molluscs have a soft, unsegmented body (head, foot, body), a mantle that secretes the shell, and an open circulatory system.",
+      "The main classes are gastropods, bivalves and cephalopods.",
+      "The grape snail has eyes on its upper tentacles and glides on a slimy muscular foot.",
+      "It grates leaves with a toothed radula and breathes with a lung formed by the mantle cavity.",
+      "Its heart has one atrium and one ventricle; it has one kidney.",
+      "It is a hermaphrodite with cross-fertilisation and survives winter sealed in its shell."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t06.f01",
+      "front": "Main features of molluscs",
+      "back": "Soft, unsegmented body of head, foot and body; a mantle; usually a shell; open circulatory system."
+    },
+    {
+      "id": "bio.zoology.t06.f02",
+      "front": "Mantle",
+      "back": "A fold of skin covering the mollusc's body that secretes the shell."
+    },
+    {
+      "id": "bio.zoology.t06.f03",
+      "front": "Mantle cavity",
+      "back": "The space between the mantle and the body; in land snails it works as a lung."
+    },
+    {
+      "id": "bio.zoology.t06.f04",
+      "front": "Classes of molluscs",
+      "back": "Gastropods (snails), bivalves (mussels), cephalopods (octopuses, squids)."
+    },
+    {
+      "id": "bio.zoology.t06.f05",
+      "front": "Tentacles of the grape snail",
+      "back": "Upper, longer pair with eyes at the tips; lower, shorter pair for touch and smell."
+    },
+    {
+      "id": "bio.zoology.t06.f06",
+      "front": "How a snail moves",
+      "back": "Waves of muscle contraction along the sole of its foot, gliding on slime."
+    },
+    {
+      "id": "bio.zoology.t06.f07",
+      "front": "Radula",
+      "back": "A horny ribbon with rows of tiny teeth that grates food."
+    },
+    {
+      "id": "bio.zoology.t06.f08",
+      "front": "How the grape snail breathes",
+      "back": "With a lung: the mantle cavity, opening through a breathing hole on the right side."
+    },
+    {
+      "id": "bio.zoology.t06.f09",
+      "front": "Open circulatory system",
+      "back": "Blood leaves the vessels and flows through spaces between the organs."
+    },
+    {
+      "id": "bio.zoology.t06.f10",
+      "front": "Heart of the grape snail",
+      "back": "Two chambers: one atrium and one ventricle."
+    },
+    {
+      "id": "bio.zoology.t06.f11",
+      "front": "Reproduction of the grape snail",
+      "back": "Hermaphrodite with cross-fertilisation; eggs laid in moist soil; direct development."
+    },
+    {
+      "id": "bio.zoology.t06.f12",
+      "front": "How the grape snail survives winter",
+      "back": "Burrows, seals its shell with a lid of dried slime and lime, and hibernates."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t06.q01",
+      "type": "multiple",
+      "prompt": "Which features are typical of molluscs? Select all that apply.",
+      "options": [
+        {
+          "text": "A soft body that isn't segmented",
+          "explanation": "Yes: head, foot and body."
+        },
+        {
+          "text": "A mantle that secretes the shell",
+          "explanation": "Yes: a fold of skin over the body."
+        },
+        {
+          "text": "An open circulatory system",
+          "explanation": "Yes: blood flows through spaces between organs."
+        },
+        {
+          "text": "A body made of many segments",
+          "explanation": "No: that is typical of ringed worms."
+        },
+        {
+          "text": "Setae on every segment",
+          "explanation": "No: setae belong to ringed worms."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Molluscs have soft, unsegmented bodies, a mantle and usually a shell, and an open circulatory system.",
+      "difficulty": 1,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.zoology.t06.q02",
+      "type": "single",
+      "prompt": "Which part of a mollusc secretes the shell?",
+      "options": [
+        {
+          "text": "The mantle",
+          "explanation": "Right: the fold of skin that covers the body."
+        },
+        {
+          "text": "The foot",
+          "explanation": "The foot is for moving."
+        },
+        {
+          "text": "The radula",
+          "explanation": "The radula grates food."
+        },
+        {
+          "text": "The kidney",
+          "explanation": "The kidney removes waste."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The mantle lays down the shell, adding to its edge as the animal grows.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t06.q03",
+      "type": "matching",
+      "prompt": "Match each part of the grape snail to its job.",
+      "pairs": [
+        {
+          "left": "Upper tentacles",
+          "right": "Carry the eyes"
+        },
+        {
+          "left": "Lower tentacles",
+          "right": "Touch and smell"
+        },
+        {
+          "left": "Foot",
+          "right": "Moves the snail on a layer of slime"
+        },
+        {
+          "left": "Mantle",
+          "right": "Secretes the shell"
+        },
+        {
+          "left": "Radula",
+          "right": "Grates food"
+        }
+      ],
+      "explanation": "These parts let the snail sense its surroundings, move, protect itself and feed.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t06.q04",
+      "type": "fill_blank",
+      "prompt": "The horny ribbon with rows of tiny teeth that a snail uses to grate leaves is the ___.",
+      "answer": ["radula"],
+      "explanation": "The radula works like a file, scraping off bits of leaf.",
+      "difficulty": 1,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t06.q05",
+      "type": "single",
+      "prompt": "How does the grape snail breathe?",
+      "options": [
+        {
+          "text": "With a lung formed by the mantle cavity",
+          "explanation": "Right: air enters through a breathing hole on the right side."
+        },
+        {
+          "text": "With gills",
+          "explanation": "Water snails and bivalves often have gills, but the grape snail lives on land."
+        },
+        {
+          "text": "Only through its skin",
+          "explanation": "Its main breathing organ is the lung."
+        },
+        {
+          "text": "With tracheae",
+          "explanation": "Tracheae are found in insects."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The wall of the mantle cavity is packed with blood vessels, so it works as a lung.",
+      "difficulty": 1,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t06.q06",
+      "type": "true_false",
+      "prompt": "The grape snail has a closed circulatory system, like the earthworm.",
+      "answer": false,
+      "explanation": "False. Molluscs have an open circulatory system: blood flows out of the vessels into spaces between the organs.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t06.q07",
+      "type": "single",
+      "prompt": "How many chambers does the grape snail's heart have?",
+      "options": [
+        {
+          "text": "Two: one atrium and one ventricle",
+          "explanation": "Right."
+        },
+        {
+          "text": "One",
+          "explanation": "The heart has two chambers."
+        },
+        {
+          "text": "Three",
+          "explanation": "Three chambers (two atria, one ventricle) are found in amphibians."
+        },
+        {
+          "text": "Four",
+          "explanation": "Four chambers are found in birds and mammals."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The atrium receives blood from the lung, and the ventricle pumps it out to the body.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t06.q08",
+      "type": "single",
+      "prompt": "How does the grape snail survive the winter?",
+      "options": [
+        {
+          "text": "It seals its shell with a lid of dried slime and lime and hibernates in the soil",
+          "explanation": "Right."
+        },
+        {
+          "text": "It migrates south",
+          "explanation": "Snails can't travel such distances."
+        },
+        {
+          "text": "It stays active under the snow",
+          "explanation": "It stops all activity until spring."
+        },
+        {
+          "text": "Only its eggs survive; the adults die",
+          "explanation": "The adults survive by hibernating."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A sealed shell keeps the snail from drying out and protects it during winter (and in a dry summer).",
+      "difficulty": 1,
+      "tags": ["survival"]
+    },
+    {
+      "id": "bio.zoology.t06.q09",
+      "type": "true_false",
+      "prompt": "Grape snails are hermaphrodites, but two snails fertilise each other.",
+      "answer": true,
+      "explanation": "True. Each snail has male and female organs, and they practise cross-fertilisation, like earthworms.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t06.q10",
+      "type": "single",
+      "prompt": "Which of these molluscs is a cephalopod?",
+      "options": [
+        {
+          "text": "Octopus",
+          "explanation": "Right: its tentacles surround the head."
+        },
+        {
+          "text": "Mussel",
+          "explanation": "Mussels are bivalves."
+        },
+        {
+          "text": "Grape snail",
+          "explanation": "Snails are gastropods."
+        },
+        {
+          "text": "Slug",
+          "explanation": "Slugs are gastropods without an outer shell."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cephalopods (octopuses, squids, cuttlefish) are the most active and intelligent molluscs.",
+      "difficulty": 1,
+      "tags": ["diversity"]
+    },
+    {
+      "id": "bio.zoology.t06.q11",
+      "type": "single",
+      "prompt": "Why can the grape snail be a pest?",
+      "options": [
+        {
+          "text": "It eats the leaves of crops such as grapevines",
+          "explanation": "Right."
+        },
+        {
+          "text": "It sucks the blood of farm animals",
+          "explanation": "It is a herbivore."
+        },
+        {
+          "text": "It spreads stinging cells",
+          "explanation": "Stinging cells belong to coelenterates."
+        },
+        {
+          "text": "It drills into wood",
+          "explanation": "It feeds on soft leaves, not wood."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Grape snails feed on soft leaves and can damage vineyards and gardens; in some countries they are also eaten.",
+      "difficulty": 1,
+      "tags": ["importance"]
+    },
+    {
+      "id": "bio.zoology.t06.q12",
+      "type": "single",
+      "prompt": "How does the grape snail differ from the earthworm?",
+      "options": [
+        {
+          "text": "Its body isn't segmented and its circulatory system is open",
+          "explanation": "Right."
+        },
+        {
+          "text": "It has no body cavity at all and no anus",
+          "explanation": "Snails have a reduced body cavity and do have an anus."
+        },
+        {
+          "text": "It breathes through its skin only",
+          "explanation": "The snail has a lung."
+        },
+        {
+          "text": "It has a nerve net instead of ganglia",
+          "explanation": "Snails have several pairs of ganglia."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Molluscs lost segmentation and have an open circulation, but gained a shell, a mantle and a radula.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.t06.q13",
+      "type": "ordering",
+      "prompt": "Put the path of air in the grape snail's breathing in order.",
+      "items": [
+        "Air enters through the breathing hole",
+        "Air fills the mantle cavity (the lung)",
+        "Oxygen passes into blood vessels in the lung wall",
+        "Blood carries oxygen to the heart and body"
+      ],
+      "explanation": "The mantle cavity works as a lung; oxygenated blood returns to the atrium and is pumped out by the ventricle.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    }
+  ],
+  "sources": ["Type of mollusks. Grape Snail."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Helix pomatia references)",
+    "reviewedAt": "2026-12-06"
+  }
+}
