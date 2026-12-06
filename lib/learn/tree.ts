@@ -1,0 +1,130 @@
+import {
+  chapterFraction,
+  isChapterComplete,
+  isTopicComplete,
+  ladderQuizzes,
+  sectionFraction,
+  subjectFraction,
+  topicFraction,
+  type TopicFacts,
+} from "@/lib/domain/progress";
+import type { Subject } from "@/lib/content";
+
+/** What the Learn screen shows for one topic. */
+export type TopicNode = {
+  id: string;
+  number: number;
+  title: string;
+  fraction: number;
+  complete: boolean;
+  /** Its content file exists, so it can be opened. */
+  written: boolean;
+};
+
+export type ChapterNode = {
+  id: string;
+  title: string;
+  fraction: number;
+  complete: boolean;
+  topics: TopicNode[];
+};
+
+export type SectionNode = {
+  id: string;
+  title: string;
+  fraction: number;
+  topicCount: number;
+  topicsDone: number;
+  chapters: ChapterNode[];
+};
+
+export type SubjectNode = {
+  id: string;
+  title: string;
+  fraction: number;
+  topicCount: number;
+  topicsDone: number;
+  sections: SectionNode[];
+  /** The first written topic, in PDF order, that isn't complete yet. */
+  upNext: TopicNode | undefined;
+};
+
+/** What the tree needs to know besides the syllabus. */
+export type LearnerState = {
+  facts: ReadonlyMap<string, TopicFacts>;
+  /** Topics that have a content file. */
+  written: ReadonlySet<string>;
+  /** Written topics flagged hasCalculations (they get an exercises step). */
+  calculations: ReadonlySet<string>;
+  /** Ladder quizzes passed, as quiz bank IDs (e.g. bio.botany.c01.chapter). */
+  ladderPassed: ReadonlySet<string>;
+  /** Section exams passed, as section IDs. */
+  examsPassed: ReadonlySet<string>;
+};
+
+/** Builds a subject's progress tree, ready to render. */
+export function buildSubjectTree(
+  subject: Subject,
+  state: LearnerState,
+): SubjectNode {
+  const sections = subject.sections.map((section): SectionNode => {
+    const chapters = section.chapters.map((chapter): ChapterNode => {
+      const topics = chapter.topics.map((topic): TopicNode => {
+        const facts = state.facts.get(topic.id);
+        const calc = state.calculations.has(topic.id);
+        return {
+          id: topic.id,
+          number: topic.number,
+          title: topic.title,
+          fraction: topicFraction(facts, calc),
+          complete: isTopicComplete(facts, calc),
+          written: state.written.has(topic.id),
+        };
+      });
+      const ladder = ladderQuizzes(topics.length).map((quiz) =>
+        state.ladderPassed.has(`${chapter.id}.${quiz}`),
+      );
+      return {
+        id: chapter.id,
+        title: chapter.title,
+        fraction: chapterFraction(
+          topics.map((t) => t.fraction),
+          ladder,
+        ),
+        complete: isChapterComplete(
+          topics.map((t) => t.complete),
+          ladder,
+        ),
+        topics,
+      };
+    });
+    const all = chapters.flatMap((c) => c.topics);
+    return {
+      id: section.id,
+      title: section.title,
+      fraction: sectionFraction(
+        chapters.map((c) => ({
+          fraction: c.fraction,
+          topics: c.topics.length,
+        })),
+        state.examsPassed.has(section.id),
+      ),
+      topicCount: all.length,
+      topicsDone: all.filter((t) => t.complete).length,
+      chapters,
+    };
+  });
+
+  const all = sections.flatMap((s) => s.chapters.flatMap((c) => c.topics));
+  return {
+    id: subject.id,
+    title: subject.title,
+    fraction: subjectFraction(
+      sections.map((s) => ({ fraction: s.fraction, topics: s.topicCount })),
+    ),
+    topicCount: all.length,
+    topicsDone: all.filter((t) => t.complete).length,
+    sections,
+    upNext: all.find((t) => t.written && !t.complete),
+  };
+}
