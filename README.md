@@ -94,8 +94,11 @@ on a phone, where tapping a link would open the browser instead of the app.
 
 ```
 app/            routes and layouts; globals.css holds the theme tokens
-                (sign-in at app/sign-in, email link at app/auth/confirm)
-components/     UI components (theme/ has the accent and mode picker)
+  (app)/        the signed-in screens inside the app shell: Today (/), learn,
+                review, progress, me (settings such as me/appearance)
+  sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
+components/     UI components (shell/ has the tab bar, side rail and page
+                header; theme/ has the accent and mode picker)
 lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), later topic files and quiz banks
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
