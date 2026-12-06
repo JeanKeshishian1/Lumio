@@ -101,7 +101,10 @@ Ladder quizzes become available when their topic quizzes are passed. A chapter i
 complete when all its topics are complete and its chapter quiz is passed (70%).
 Quiz questions are drawn from a fixed bank per topic; pair/chapter quizzes use
 dedicated cross-topic questions plus a sample from each topic bank, so they
-don't just repeat the topic quizzes.
+don't just repeat the topic quizzes: up to half the questions come from the
+dedicated bank, the rest round-robin from the covered topics' banks. On the
+Learn tree each ladder quiz sits right after the topic that completes it, marked
+Locked, Open, Passed or Soon (bank not written yet).
 
 **Question types** (diagram labeling is drawn into quizzes once its figures exist): single choice, multiple select, true/false, matching, ordering
 (e.g. stages of mitosis), fill in the blank, numeric (with tolerance and unit),
