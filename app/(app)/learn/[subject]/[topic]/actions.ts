@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 
 import { getTopicEntry, loadTopic } from "@/lib/content";
 import {
+  FLASHCARDS_STEP,
   explanationStepKey,
   explanationStepKeys,
   isSectionNumber,
@@ -25,6 +26,15 @@ export async function finishExplanation(formData: FormData): Promise<void> {
   await tickSteps(topicId, explanationStepKeys(sections));
   await markTopicStep(topicId, "explanation_read_at");
   revalidate(topicId);
+}
+
+/** A round of flashcards is finished: ticks the flashcards step. */
+export async function finishFlashcards(topicId: string): Promise<void> {
+  const formData = new FormData();
+  formData.set("topic", topicId);
+  const topic = await readTopic(formData);
+  await tickSteps(topic.topicId, [FLASHCARDS_STEP]);
+  revalidate(topic.topicId);
 }
 
 /** Server actions are public endpoints: only accept real, written topics. */

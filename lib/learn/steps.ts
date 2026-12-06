@@ -15,3 +15,6 @@ export function explanationStepKeys(sections: number): string[] {
 export function isSectionNumber(section: number, sections: number): boolean {
   return Number.isInteger(section) && section >= 1 && section <= sections;
 }
+
+/** Ticked when the learner finishes a round of the topic's flashcards. */
+export const FLASHCARDS_STEP = "flashcards.done";
