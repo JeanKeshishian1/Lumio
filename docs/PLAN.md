@@ -376,7 +376,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 |---|---|
 | `profile` | time zone, accent, theme mode, reminder window/count, exam deadlines per subject, weekly hours per weekday, pomodoro settings, xp, level |
 | `topic_progress` | topic_id, explanation_read_at, exercises_done_at, best_quiz_score, completed_at |
-| `step_progress` | topic_id, step key (`explanation.<n>` for the nth section; exercise steps later), done_at, for fine checkboxes |
+| `step_progress` | topic_id, step key (`explanation.<n>` for the nth section, `flashcards.done` after a full round; exercise steps later), done_at, for fine checkboxes |
 | `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope ids, started_at, finished_at, score |
 | `answers` | attempt_id, question_id, given, correct, answered_at |
 | `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result |
