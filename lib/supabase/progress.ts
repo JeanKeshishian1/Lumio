@@ -1,6 +1,6 @@
 import { connection } from "next/server";
 
-import type { TopicFacts } from "@/lib/domain/progress";
+import { isTopicComplete, type TopicFacts } from "@/lib/domain/progress";
 
 import { createClient } from "./server";
 
@@ -109,11 +109,80 @@ function stamp(column: TopicStep, at: string) {
   }
 }
 
-async function signedIn() {
+/** The Supabase client and user ID of the signed-in learner, or throws. */
+export async function signedIn() {
   const supabase = await createClient();
   if (!supabase) throw new Error("Sign-in isn't set up.");
   const { data } = await supabase.auth.getClaims();
   const userId = data?.claims?.sub;
   if (!userId) throw new Error("Not signed in.");
   return { supabase, userId };
+}
+
+/**
+ * Records a finished topic quiz: keeps the best score, and stamps
+ * quiz_passed_at the first time it's passed.
+ */
+export async function recordTopicQuiz(
+  topicId: string,
+  score: number,
+  passed: boolean,
+): Promise<void> {
+  const { supabase, userId } = await signedIn();
+  const { data, error } = await supabase
+    .from("topic_progress")
+    .select("best_quiz_score")
+    .eq("topic_id", topicId)
+    .maybeSingle();
+  if (error) throw new Error(`Loading topic progress failed: ${error.message}`);
+
+  const best = Math.max(score, data?.best_quiz_score ?? 0);
+  const saved = await supabase
+    .from("topic_progress")
+    .upsert(
+      { user_id: userId, topic_id: topicId, best_quiz_score: best },
+      { onConflict: "user_id,topic_id" },
+    );
+  if (saved.error) {
+    throw new Error(`Saving topic progress failed: ${saved.error.message}`);
+  }
+  if (passed) await markTopicStep(topicId, "quiz_passed_at");
+}
+
+/**
+ * Stamps completed_at once every step of the topic is done (PLAN 3.1).
+ * Returns true when this call completed the topic, for the celebration.
+ */
+export async function completeTopicIfDone(
+  topicId: string,
+  hasCalculations: boolean,
+): Promise<boolean> {
+  const { supabase, userId } = await signedIn();
+  const { data, error } = await supabase
+    .from("topic_progress")
+    .select(
+      "explanation_read_at, exercises_done_at, quiz_passed_at, completed_at",
+    )
+    .eq("topic_id", topicId)
+    .maybeSingle();
+  if (error) throw new Error(`Loading topic progress failed: ${error.message}`);
+  if (!data || data.completed_at) return false;
+
+  const facts = {
+    explanationRead: data.explanation_read_at !== null,
+    exercisesDone: data.exercises_done_at !== null,
+    quizPassed: data.quiz_passed_at !== null,
+  };
+  if (!isTopicComplete(facts, hasCalculations)) return false;
+
+  const updated = await supabase
+    .from("topic_progress")
+    .update({ completed_at: new Date().toISOString() })
+    .eq("user_id", userId)
+    .eq("topic_id", topicId)
+    .is("completed_at", null);
+  if (updated.error) {
+    throw new Error(`Saving topic progress failed: ${updated.error.message}`);
+  }
+  return true;
 }
