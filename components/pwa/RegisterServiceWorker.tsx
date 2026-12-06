@@ -2,6 +2,10 @@
 
 import { useEffect } from "react";
 
+// Loaded on every page so the browser's one-time install offer is caught
+// early, whichever page the learner opens first.
+import "@/lib/pwa/install-store";
+
 /**
  * Registers public/sw.js, which keeps an offline page ready and caches the
  * app's static files. Skipped in development, where it would fight with hot

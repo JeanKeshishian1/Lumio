@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { connection } from "next/server";
 
+import { InstallCard } from "@/components/pwa/InstallCard";
 import { ComingSoon } from "@/components/shell/ComingSoon";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { signOut } from "@/app/sign-in/actions";
@@ -24,6 +25,8 @@ export default async function MePage() {
       <ComingSoon>
         Your level, XP and badges will collect here as you learn.
       </ComingSoon>
+
+      <InstallCard />
 
       <section aria-labelledby="settings" className="flex flex-col gap-3">
         <h2 id="settings" className="text-lg font-bold">
