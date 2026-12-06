@@ -1,0 +1,344 @@
+# Lumio: product and build plan
+
+Lumio is a mobile-first, installable web app that helps one learner work through
+two fixed curricula (YSMU Biology and YSMU Chemistry) with explanations, practice,
+a quiz ladder, spaced review and daily nudges. It should feel soothing, light and fun.
+
+Status: plan only. No app code yet. See `CLAUDE.md` for conventions.
+
+---
+
+## 1. Decisions already made
+
+| Topic | Decision |
+|---|---|
+| Users | Exactly one learner. No multi-tenant features, no social features. |
+| Content | Generated from the two YSMU PDFs **ahead of time**, reviewed, committed to the repo and kept fixed. No live AI calls at runtime. |
+| Stack | Next.js (App Router, TypeScript) + Tailwind CSS + Supabase (Postgres, Auth, Edge Functions, pg_cron). Deployed on Vercel. Installable PWA with Web Push. |
+| Look | Pastel, soothing, simple, line-illustration style. Light and dark modes. Learner-selectable accent color. |
+
+Why this stack: Next.js gives a fast PWA with static topic pages; Supabase gives
+Postgres, auth and scheduled jobs (needed for reminders and the midnight streak
+check) without running our own server. Content lives in the repo, so it is
+versioned and reviewable, and the database only stores the learner's progress.
+
+---
+
+## 2. Curriculum structure
+
+The PDFs list topics grouped into sections. Lumio uses this hierarchy:
+
+```
+Subject (material)   Biology | Chemistry
+└─ Section           e.g. "Zoology", "Organic chemistry"
+   └─ Chapter        a run of ~3 consecutive topics inside a section (Lumio-defined)
+      └─ Topic       one numbered line from the PDF
+         └─ Subtopic optional, from the PDF's bullet points
+```
+
+| Subject | Section | Topics |
+|---|---|---|
+| Biology | Botany | 2 |
+| Biology | Zoology | 13 |
+| Biology | Structure and function of the human body | 14 (several with bullet subtopics) |
+| Biology | General Biology | 59 |
+| Chemistry | General chemistry | 12 |
+| Chemistry | Inorganic chemistry | 13 |
+| Chemistry | Organic chemistry | 15 |
+| **Total** | | **128 topics** |
+
+**Chapters.** The PDFs have no chapter level, so Lumio splits every section into
+chapters of 3 consecutive topics. If a section leaves a remainder of 1, that topic
+joins the previous chapter (chapter of 4). A remainder of 2 forms its own chapter
+of 2. Botany (2 topics) is one chapter of 2. Chapters get friendly titles during
+content generation (e.g. "Cell organelles").
+
+**IDs.** Stable, human-readable slugs used everywhere (content files, DB rows, URLs):
+`bio.zoology.t07`, `chem.organic.t32`, chapter `bio.general.c04`. Topic numbers
+follow the PDF numbering within each section. IDs never change once published;
+progress depends on them.
+
+---
+
+## 3. Features
+
+### 3.1 Learning a topic
+Each topic page has, in order, with a checkbox next to each step:
+1. **Explanation**: short sections (300 to 900 words total), headings, key-term
+   highlights, diagrams as simple SVG/line art where useful, a "Key points" summary.
+   Marked done when the learner scrolls to the end and taps "I've read this".
+2. **Flashcards** for the topic (key terms, formulas, structures): 6 to 15 per topic.
+3. **Practice exercises** (only for calculation topics, see 3.3).
+4. **Topic quiz**: 6 to 10 questions. Passed at 70% or more.
+
+A topic is **complete** when its explanation is read, its exercises (if any) are
+done, and its topic quiz is passed. Completion fills the checkbox with confetti.
+
+Topics are never hard-locked; the learner can open any topic. The app suggests
+the next topic in order.
+
+### 3.2 Quiz ladder
+Within each chapter of topics T1, T2, T3:
+- After T1: topic quiz (T1).
+- After T2: topic quiz (T2) **and** a **pair quiz** (T1 + T2, ~10 questions).
+- After T3: topic quiz (T3) **and** a **chapter quiz** (T1 to T3, ~15 questions,
+  includes harder "connect the ideas" questions).
+- Chapter of 4: pair quizzes after T2 and T4 (T3+T4), chapter quiz after T4 covering all 4.
+- Chapter of 2: the pair quiz doubles as the chapter quiz.
+
+On top of the ladder:
+- **Section exam** once every chapter in a section is complete (~25 questions,
+  drawn from all chapters, weighted to past mistakes).
+- **Subject mock exam** on demand from the Progress screen (~40 questions, timed,
+  mirrors the real exam as far as known).
+
+Ladder quizzes become available when their topic quizzes are passed. A chapter is
+complete when all its topics are complete and its chapter quiz is passed (70%).
+Quiz questions are drawn from a fixed bank per topic; pair/chapter quizzes use
+dedicated cross-topic questions plus a sample from each topic bank, so they
+don't just repeat the topic quizzes.
+
+**Question types:** single choice, multiple select, true/false, matching, ordering
+(e.g. stages of mitosis), fill in the blank, numeric (with tolerance and unit).
+Every question has an explanation of why the right answer is right and, for
+choice questions, why each wrong option is wrong. Explanations show instantly
+after answering.
+
+### 3.3 Calculation practice
+Topics flagged `hasCalculations` get 5 to 8 worked exercises before the quiz:
+numeric input, unit, tolerance, up to 2 hints, then a step-by-step solution.
+Expected calculation topics include:
+- Chemistry: mole and Avogadro's law (t01), relative masses (t02), gas state and
+  molar volume (t06), concentration (t07), redox balancing (t09), electrolysis (t10),
+  rates and equilibrium (t11), plus mass/yield problems in inorganic and organic topics.
+- Biology: genetics problems: monohybrid, test cross, lethal genes, ABO, Rh,
+  dihybrid, linked and sex-linked inheritance, gene interactions (General Biology t34 to t45).
+
+The final flags are set during content generation.
+
+### 3.4 Spaced review and mistakes notebook
+- Any question answered wrong (anywhere) becomes a **review item** due in 1 day.
+- Correct on review moves it 1 → 3 → 7 days. Correct after the 7-day step marks it
+  **mastered**. Wrong at any step resets it to 1 day.
+- **Mistakes notebook**: every missed question with the learner's answer, the
+  correct answer and the explanation, filterable by subject/section/topic, with a
+  "mastered" badge once cleared. One tap starts a review of the filtered set.
+- **Flashcards** use the same schedule with an "again / got it" choice, then
+  extend to 14 and 30 days after mastering so they keep resurfacing lightly.
+
+### 3.5 Daily reminders
+- The learner sets a window (default 09:00 to 21:00) and a count (default 3/day).
+- Each day just after local midnight, the scheduler picks that many **random
+  times** inside the window, at least 90 minutes apart, and stores them.
+- A job every 5 minutes sends due reminders as Web Push notifications.
+- Each reminder points to one small task, chosen in this order: a due review
+  item, the next unread part of today's topic, a calculation exercise, a flashcard.
+  Tapping opens a focused one-question screen (`/quick/[id]`).
+- **Streak saver**: if nothing counted today by 21:00 local, one extra nudge.
+- Nothing is sent outside the window; reminders already handled in-app are skipped.
+
+Note: on iPhone, web push only works once the app is added to the Home Screen
+(iOS 16.4+). Onboarding walks the learner through installing first.
+
+### 3.6 Streak and freezes
+- **Day** = calendar day in the learner's time zone (stored IANA zone, e.g. `Asia/Beirut`).
+- A day **counts** when at least one of these happens: read a topic explanation
+  section, finish a quiz, finish a review session (5+ items or all due), solve a
+  reminder question, or finish an exercise set.
+- **Freezes**: 2 per calendar month (learner's time zone). They don't roll over.
+- At local midnight the day is closed:
+  - counted → streak + 1, day = `active`;
+  - not counted, freeze available → freeze used automatically, day = `frozen`,
+    streak kept (not increased); the learner sees a gentle "Lumi used a freeze" card;
+  - not counted, no freezes → day = `missed`, streak resets to 0.
+- The close runs from an hourly cron and is idempotent (keyed by date). The app
+  also runs the same check on open, so a missed cron run can't lose a streak.
+- Longest streak is kept for badges.
+
+### 3.7 Fun layer
+- **XP**: +5 per explanation section read, +10 per correct quiz answer, +20 per
+  topic completed, +50 per chapter quiz passed, +100 per section exam passed,
+  +5 per review item cleared, +15 per pomodoro finished.
+- **Levels**: level n needs `round(100 * n^1.5)` total XP. Level-up animation.
+- **Badges** (examples): First topic, First chapter, Section done, Subject done,
+  3/7/30/100-day streak, Perfect quiz, 10 mistakes mastered, Night owl, Early bird,
+  Calculator (all exercises in a topic without hints), Comeback (streak rebuilt after a miss).
+- **Confetti** on checkbox fills, level-ups and badges (respects reduced motion).
+- **Mascot "Lumi"**: an original pastel firefly in line-art style. Moods: glowing
+  (streak alive), sleepy (nothing done yet today), wrapped in a blanket (freeze used),
+  party hat (badge/level). Appears on Today, results screens and empty states.
+
+### 3.8 Today screen (home)
+Inspired by the warm "summary card" reference:
+- Date, greeting, mascot, streak flame with freezes left this month.
+- Big card: today's topic with progress and "Continue".
+- Review card: "N items due" with "Start review".
+- Daily goal ring (from exam countdown), XP bar and level.
+- Next reminder time, exam countdown chip.
+
+### 3.9 Practical tools
+- **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
+  counts toward XP; optional gentle sound.
+- **Exam countdown**: exam date per subject. Daily goal =
+  remaining topics ÷ (days left − review buffer), where the buffer is the last
+  10% of days (min 3) reserved for mock exams and review. Shown on Today and Progress.
+- **Progress screen**: bars for each subject, section, chapter and topic; a checklist
+  view of the whole syllabus; weekly activity chart; mistakes by section.
+- **Settings**: accent color, light/dark/system, time zone, reminder window and count,
+  exam dates, pomodoro lengths, sound on/off.
+
+### 3.10 Navigation
+Bottom tab bar (mobile) / side rail (desktop): **Today · Learn · Review · Progress · Me**.
+- Learn: subject → section → chapter → topic, each with its bar and checkboxes.
+- Review: due items, flashcards, mistakes notebook.
+- Me: badges, level, settings.
+
+---
+
+## 4. UI and theme system
+
+Direction from the reference images: lavender/purple line-illustration screens
+with lots of white space, rounded cards and soft fills; plus a warm cream
+"summary card" layout with a large number, a short sentence and a clear button.
+
+- **Tokens as CSS variables** (`--bg`, `--surface`, `--text`, `--muted`,
+  `--accent`, `--accent-soft`, `--accent-contrast`, `--success`, `--warn`, `--danger`).
+  Tailwind reads them, so no component hardcodes a color.
+- **Accent picker**: presets Lavender (default), Mint, Peach, Sky, Rose, Butter, plus
+  a custom hue slider. Tints and the soft variant are derived in OKLCH so every
+  accent keeps the same lightness and passes WCAG AA for text on buttons.
+- **Light mode**: warm off-white/cream background, white cards.
+  **Dark mode**: deep plum-navy background, slightly lifted cards, accents
+  softened. Follows system by default.
+- **Shape and type**: 20 to 24px card radius, pill buttons, generous spacing;
+  a friendly rounded sans for UI (e.g. Nunito or Plus Jakarta Sans) and a soft
+  serif for big headings (e.g. Fraunces), like the summary-card reference.
+- **Illustrations**: simple line art with a single accent fill, recolored by the accent.
+- **Motion**: short, springy, subtle. All motion respects `prefers-reduced-motion`.
+- **Accessibility**: AA contrast, 44px touch targets, full keyboard support, labels on all controls.
+
+---
+
+## 5. Data model
+
+### 5.1 Content (in repo, read-only at runtime)
+```
+content/
+  syllabus.json                       # subjects → sections → chapters → topic ids + titles
+  biology/<section>/<topic-id>.json
+  chemistry/<section>/<topic-id>.json
+  quizzes/<chapter-id>.json           # pair, chapter and section-exam question banks
+```
+Each topic file (validated with Zod in `lib/content/schema.ts`):
+```ts
+Topic {
+  id, subjectId, sectionId, chapterId, number, title, subtopics: string[],
+  hasCalculations: boolean,
+  explanation: { sections: { heading, body /* markdown */, figure? }[], keyPoints: string[] },
+  flashcards: { id, front, back }[],
+  exercises: { id, prompt, answer: number, unit, tolerance, hints: string[], solution }[],
+  questions: Question[],             // topic quiz bank, 10 to 15 so quizzes vary
+  sources: string[],                 // which PDF line(s) it covers
+  review: { status: 'draft' | 'reviewed', reviewedBy?, reviewedAt? }
+}
+Question {
+  id, type, prompt, options?, answer, explanation, optionExplanations?,
+  difficulty: 1 | 2 | 3, tags: string[]
+}
+```
+
+### 5.2 Learner data (Supabase Postgres, all rows owned by the one user, RLS on)
+| Table | Purpose |
+|---|---|
+| `profile` | time zone, accent, theme mode, reminder window/count, exam dates, pomodoro settings, xp, level |
+| `topic_progress` | topic_id, explanation_read_at, exercises_done_at, best_quiz_score, completed_at |
+| `step_progress` | topic_id, step key (explanation section, exercise id), done_at, for fine checkboxes |
+| `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope ids, started_at, finished_at, score |
+| `answers` | attempt_id, question_id, given, correct, answered_at |
+| `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result |
+| `streak_days` | local_date (PK), status (active/frozen/missed), counted_events |
+| `streak_state` | current, longest, freezes_used_this_month, month_key |
+| `xp_events` | source, amount, created_at |
+| `badges` | badge_id, earned_at |
+| `push_subscriptions` | endpoint, keys, created_at |
+| `scheduled_reminders` | id, send_at (UTC), local_date, task ref, sent_at, opened_at, skipped |
+| `pomodoro_sessions` | started_at, minutes, completed |
+
+Progress percentages are computed, not stored: topic = steps done / steps;
+chapter/section/subject = average of child topics, with ladder quizzes counted as
+extra steps at their level.
+
+---
+
+## 6. Content pipeline (PDF → app)
+
+1. **Extract syllabus**: `pdftotext` the two PDFs, hand-check, write
+   `content/syllabus.json` (subjects, sections, numbered topics, subtopics, chapters).
+2. **Generate**: in dev sessions, Claude writes one topic file at a time from the
+   syllabus line, following a fixed prompt kept in `content/PROMPT.md` (level:
+   pre-medical entrance exam; English; neutral tone; no copyrighted text copied).
+3. **Validate**: `npm run content:check` validates every file against the Zod
+   schema, checks ID uniqueness, that every syllabus topic has a file, answer
+   indexes are in range, numeric answers recompute from the stated solution, and
+   ladder banks have enough questions.
+4. **Review**: each file starts `review.status = 'draft'`. Facts and answers are
+   checked (spot-check against standard textbooks; numeric answers re-solved),
+   then set to `reviewed`. The app shows a small "draft" chip on unreviewed topics.
+5. **Ship**: content is bundled at build time (static import), so pages load
+   offline once cached by the service worker.
+6. **Edit later**: fix a file, rerun the check, commit. Question IDs stay stable so
+   history and review items keep working; a removed question is marked `retired`
+   rather than deleted.
+
+Generation order: one pilot chapter first (Chemistry, General chemistry t01 to t03,
+which includes calculations) to settle tone and format, then section by section.
+
+---
+
+## 7. Scheduled jobs (Supabase pg_cron → Edge Functions)
+
+| Job | Schedule | Does |
+|---|---|---|
+| `close-day` | hourly | If the learner's local date has rolled over, close every unclosed past day (streak/freeze rules in 3.6). Idempotent. |
+| `plan-reminders` | hourly | If today's local reminders aren't planned yet, pick random times in the window and insert rows. |
+| `send-reminders` | every 5 min | Send due, unsent, unskipped reminders via Web Push (VAPID); pick the task at send time. |
+| `streak-saver` | every 15 min | At ~21:00 local, if nothing counted today and none sent yet, send one nudge. |
+
+All rule logic (streak close, freeze use, reminder time picking, review scheduling,
+ladder unlocks, XP/levels) lives in pure TypeScript functions in `lib/domain/`,
+shared by the app and the Edge Functions, and covered by unit tests with fixed
+clocks and time zones (including DST changes).
+
+---
+
+## 8. Build phases
+
+Each phase ends in a working, deployed app and its own PR(s).
+
+0. **Scaffold**: Next.js + TypeScript + Tailwind + Supabase client, theme tokens,
+   accent picker and light/dark, app shell with bottom nav, PWA manifest and
+   service worker, lint/typecheck/test in CI. Single-user magic-link auth with
+   sign-ups disabled.
+1. **Content foundation**: `syllabus.json` for both subjects, Zod schema,
+   `content:check`, generation prompt, pilot chapter (chem general t01 to t03) reviewed.
+2. **Learn flow**: Learn tree with bars and checkboxes, topic page (explanation,
+   flashcards, exercises, topic quiz with instant explanations), topic completion, confetti.
+3. **Quiz ladder and review**: pair/chapter quizzes, section exams, mock exam,
+   mistakes notebook, spaced review queue, flashcard scheduling.
+4. **Motivation**: Today screen, streak + automatic freezes, XP/levels/badges, mascot moods.
+5. **Reminders**: push subscription and install onboarding, reminder planning and
+   sending, quick-question screen, streak saver, reminder settings.
+6. **Tools and polish**: pomodoro, exam countdown and daily goal, Progress screen
+   charts, accessibility pass, empty states, offline handling.
+7. **Content rollout**: generate and review the remaining topics in batches
+   (one section per batch), in the order the learner wants to study.
+
+Phases 2 to 6 can start with the pilot chapter while phase 7 continues in parallel.
+
+---
+
+## 9. Open questions (to confirm later, not blocking)
+- Exam dates for each subject (needed for the countdown/daily goal).
+- Study language: English only (as in the PDFs), or extra languages for key terms?
+- Real exam question format, so the mock exam can mirror it.
+- Which subject/section to study first (sets the content generation order).
