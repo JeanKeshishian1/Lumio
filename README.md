@@ -94,12 +94,14 @@ on a phone, where tapping a link would open the browser instead of the app.
 
 ```
 app/            routes and layouts; globals.css holds the theme tokens
-  (app)/        the signed-in screens inside the app shell: Today (/), learn,
-                review, progress, me (settings such as me/appearance)
+  (app)/        the signed-in screens inside the app shell: Today (/), learn
+                (learn/[subject] is the syllabus tree), review, progress, me
+                (settings such as me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Lumio can be added to the home screen
-components/     UI components (shell/ has the tab bar, side rail and page
+components/     UI components (ui/ has primitives such as ProgressBar; learn/
+                the syllabus tree; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration and the install card)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
@@ -110,6 +112,8 @@ lib/content/    content schema (Zod), ID formats, loaders and the content:check 
 scripts/        dev scripts (content:check)
 lib/supabase/   Supabase clients, config and generated database types
 lib/auth/       small pure helpers for the sign-in flow
+lib/domain/     pure rule logic with tests (progress math so far)
+lib/learn/      builds the Learn tree from the syllabus and the learner's progress
 lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
@@ -117,5 +121,5 @@ docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
 
-More folders (`lib/domain/`, `jobs/`)
+More folders (`jobs/`)
 arrive with the PRs that need them; see the layout in `CLAUDE.md`.

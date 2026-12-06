@@ -385,9 +385,12 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `scheduled_reminders` | id, send_at (UTC), local_date, task ref, sent_at, opened_at, skipped |
 | `pomodoro_sessions` | started_at, minutes, completed |
 
-Progress percentages are computed, not stored: topic = steps done / steps;
-chapter/section/subject = average of child topics, with ladder quizzes counted as
-extra steps at their level.
+Progress percentages are computed, not stored (`lib/domain/progress.ts`):
+- topic = steps done / steps (explanation, exercises if it has calculations, quiz);
+- chapter = (sum of its topics' fractions + ladder quizzes passed) / (topics + ladder quizzes);
+- section = chapters weighted by topic count, plus the section exam as one extra
+  step worth one topic;
+- subject = sections weighted by topic count (mock exams are practice, not a step).
 
 ### 5.3 Sign-in
 - Email only, no password. The email carries a link and a 6+ digit code; the code
