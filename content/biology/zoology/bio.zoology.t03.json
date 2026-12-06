@@ -1,0 +1,416 @@
+{
+  "id": "bio.zoology.t03",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c01",
+  "number": 3,
+  "title": "Coelenterates: the hydra",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Coelenterates",
+        "body": "**Coelenterates** (cnidarians) are simple multicellular animals that live in water: hydras, jellyfish, sea anemones and corals. They share these features:\n\n- **radial symmetry**;\n- a body wall of **two cell layers**, the outer **ectoderm** and the inner **endoderm**, with a jelly-like, non-cellular layer, the **mesoglea**, between them;\n- a **gastric (gut) cavity** with one opening, the **mouth**, surrounded by tentacles;\n- **stinging cells** used to catch prey and for defence.\n\nThe freshwater **hydra** is the classic example. It is about 1 cm long (up to about 3 cm when stretched) and lives in clean ponds and lakes, attached to water plants by its **sole** (basal disc). Its body is a tube with a mouth at the top, ringed by tentacles, often 6 to 12 of them."
+      },
+      {
+        "heading": "The ectoderm",
+        "body": "The ectoderm contains several kinds of cells:\n\n- **Epithelial-muscle cells** cover the body, and their muscle fibres, running along the body, let the hydra shorten and bend.\n- **Stinging cells** are mostly on the tentacles. Each has a capsule with a coiled thread and a sensitive hair on the outside. When prey touches the hair, the thread shoots out and pierces or wraps the prey, injecting a paralysing poison.\n- **Nerve cells** are star-shaped and join into a **nerve net** spread through the whole body (a diffuse nervous system). Touch a hydra and the signal spreads through the net: the whole animal shrinks into a ball. This is a simple reflex.\n- **Intermediate cells** are small, unspecialised cells that can turn into any other cell type. They replace worn-out cells and make **regeneration** possible."
+      },
+      {
+        "heading": "The endoderm and digestion",
+        "body": "The hydra is a predator. Its tentacles catch small crustaceans such as water fleas (daphnia) and cyclops, paralyse them with stinging cells and push them through the mouth into the gastric cavity.\n\nThe endoderm lines this cavity:\n\n- **Glandular cells** release digestive enzymes into the cavity, where food starts to break down (digestion outside the cells).\n- **Digestive-muscle cells** have flagella that stir the contents and pseudopods that take in food particles, which are then digested inside the cells. Their muscle fibres run around the body.\n\nSo the hydra digests food both in its cavity and inside its cells. There is no anus: undigested remains are pushed out through the mouth. The hydra breathes through its whole body surface."
+      },
+      {
+        "heading": "Reproduction and regeneration",
+        "body": "In warm months the hydra reproduces asexually by **budding**: a bulge grows on the side of the body, forms a mouth and tentacles, and then separates as a new hydra.\n\nWhen the water cools in autumn, it reproduces sexually. Sex cells form in the ectoderm from intermediate cells: sperm in bumps nearer the mouth and eggs in bumps nearer the sole. Depending on the species, one hydra produces sperm, eggs, or both (a **hermaphrodite**). A sperm cell swims to an egg and fertilises it. The **zygote** covers itself with a tough shell and spends the winter on the bottom, while the adult hydras die. In spring a young hydra comes out.\n\nThe hydra has an amazing power of **regeneration**: it can rebuild its whole body from a small piece, thanks to its intermediate cells."
+      }
+    ],
+    "keyPoints": [
+      "Coelenterates are radially symmetrical, two-layered animals (ectoderm and endoderm, with mesoglea between) with a gut cavity that has only a mouth.",
+      "Ectoderm cells: epithelial-muscle, stinging, nerve and intermediate cells.",
+      "Stinging cells shoot out a thread that paralyses prey such as daphnia.",
+      "The hydra's nervous system is a diffuse nerve net; touching it triggers a reflex.",
+      "Digestion happens both in the gastric cavity (glandular enzymes) and inside endoderm cells; remains leave through the mouth.",
+      "Hydras bud in summer, reproduce sexually in autumn (the zygote overwinters) and can regenerate from small pieces."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t03.f01",
+      "front": "Main features of coelenterates",
+      "back": "Radial symmetry, two cell layers, a gastric cavity with one opening, stinging cells; they live in water."
+    },
+    {
+      "id": "bio.zoology.t03.f02",
+      "front": "Ectoderm and endoderm",
+      "back": "The outer and inner cell layers of a coelenterate's body wall."
+    },
+    {
+      "id": "bio.zoology.t03.f03",
+      "front": "Mesoglea",
+      "back": "The non-cellular, jelly-like layer between the ectoderm and endoderm."
+    },
+    {
+      "id": "bio.zoology.t03.f04",
+      "front": "Stinging cell",
+      "back": "A cell with a capsule and coiled thread that shoots out when its hair is touched, paralysing prey."
+    },
+    {
+      "id": "bio.zoology.t03.f05",
+      "front": "Epithelial-muscle cells",
+      "back": "Ectoderm cells that cover the body and contract to shorten it."
+    },
+    {
+      "id": "bio.zoology.t03.f06",
+      "front": "Intermediate (interstitial) cells",
+      "back": "Unspecialised cells that can become any other cell type; they allow regeneration."
+    },
+    {
+      "id": "bio.zoology.t03.f07",
+      "front": "Nervous system of the hydra",
+      "back": "A diffuse nerve net of star-shaped nerve cells spread through the body."
+    },
+    {
+      "id": "bio.zoology.t03.f08",
+      "front": "Glandular cells",
+      "back": "Endoderm cells that release digestive enzymes into the gastric cavity."
+    },
+    {
+      "id": "bio.zoology.t03.f09",
+      "front": "Digestive-muscle cells",
+      "back": "Endoderm cells with flagella and pseudopods that take in food particles and digest them inside the cell."
+    },
+    {
+      "id": "bio.zoology.t03.f10",
+      "front": "How does the hydra get rid of undigested remains?",
+      "back": "Through its mouth: it has no anus."
+    },
+    {
+      "id": "bio.zoology.t03.f11",
+      "front": "Budding",
+      "back": "Asexual reproduction in which a new hydra grows as an outgrowth of the parent's body."
+    },
+    {
+      "id": "bio.zoology.t03.f12",
+      "front": "Sexual reproduction of the hydra",
+      "back": "In autumn; the zygote forms a shell and overwinters while the adults die."
+    },
+    {
+      "id": "bio.zoology.t03.f13",
+      "front": "Regeneration",
+      "back": "Rebuilding lost body parts; a hydra can regrow its whole body from a small piece."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t03.q01",
+      "type": "single",
+      "prompt": "How many cell layers form the hydra's body wall?",
+      "options": [
+        {
+          "text": "Two: ectoderm and endoderm",
+          "explanation": "Right: with a non-cellular mesoglea between them."
+        },
+        {
+          "text": "One",
+          "explanation": "The hydra has an outer and an inner cell layer."
+        },
+        {
+          "text": "Three: ectoderm, mesoderm and endoderm",
+          "explanation": "A third germ layer appears only from flatworms onwards."
+        },
+        {
+          "text": "Four",
+          "explanation": "No animal body wall is described as four germ layers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Coelenterates are two-layered animals: ectoderm outside, endoderm inside, with mesoglea between.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t03.q02",
+      "type": "single",
+      "prompt": "What kind of symmetry does the hydra have?",
+      "options": [
+        {
+          "text": "Radial",
+          "explanation": "Right: its body is arranged around a central axis, with tentacles all around the mouth."
+        },
+        {
+          "text": "Bilateral",
+          "explanation": "Bilateral symmetry appears in worms and later groups."
+        },
+        {
+          "text": "None",
+          "explanation": "The hydra's body is regularly arranged around an axis."
+        },
+        {
+          "text": "Spherical",
+          "explanation": "Spherical symmetry occurs in some protozoa, not the hydra."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Coelenterates are radially symmetrical, which suits animals that stay in one place or drift.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t03.q03",
+      "type": "single",
+      "prompt": "What lies between the ectoderm and the endoderm of the hydra?",
+      "options": [
+        {
+          "text": "The mesoglea, a non-cellular layer",
+          "explanation": "Right: a thin jelly-like layer without cells."
+        },
+        {
+          "text": "The mesoderm, a third cell layer",
+          "explanation": "Coelenterates have no mesoderm."
+        },
+        {
+          "text": "The gastric cavity",
+          "explanation": "The gastric cavity is inside the endoderm, not between the layers."
+        },
+        {
+          "text": "A skeleton",
+          "explanation": "The hydra has no skeleton."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The mesoglea supports the two cell layers. In jellyfish it is thick and makes up most of the body.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t03.q04",
+      "type": "matching",
+      "prompt": "Match each cell type of the hydra to its job.",
+      "pairs": [
+        {
+          "left": "Stinging cells",
+          "right": "Paralyse prey and defend"
+        },
+        {
+          "left": "Epithelial-muscle cells",
+          "right": "Cover the body and shorten it"
+        },
+        {
+          "left": "Nerve cells",
+          "right": "Form a net that carries signals"
+        },
+        {
+          "left": "Intermediate cells",
+          "right": "Turn into other cells and allow regeneration"
+        },
+        {
+          "left": "Glandular cells",
+          "right": "Release digestive enzymes"
+        }
+      ],
+      "explanation": "The first four are in the ectoderm; glandular cells are in the endoderm.",
+      "difficulty": 2,
+      "tags": ["cells"]
+    },
+    {
+      "id": "bio.zoology.t03.q05",
+      "type": "ordering",
+      "prompt": "Put the steps of how a hydra catches and digests a water flea in order.",
+      "items": [
+        "The water flea touches a tentacle",
+        "Stinging cells shoot out their threads",
+        "Tentacles push the prey into the mouth",
+        "Glandular cells release enzymes into the gastric cavity",
+        "Digestive-muscle cells take in particles and finish digestion",
+        "Remains are pushed out through the mouth"
+      ],
+      "explanation": "Catch, paralyse, swallow, digest in the cavity, digest inside cells, and push out the remains through the mouth.",
+      "difficulty": 2,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t03.q06",
+      "type": "true_false",
+      "prompt": "The hydra gets rid of undigested food through an anus.",
+      "answer": false,
+      "explanation": "False. The hydra's gastric cavity has only one opening, the mouth, which takes in food and lets out the remains.",
+      "difficulty": 1,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t03.q07",
+      "type": "true_false",
+      "prompt": "The hydra digests food both in its gastric cavity and inside the cells of its endoderm.",
+      "answer": true,
+      "explanation": "True. Enzymes from glandular cells start digestion in the cavity; digestive-muscle cells take in particles and finish it inside the cell.",
+      "difficulty": 2,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t03.q08",
+      "type": "single",
+      "prompt": "What does the hydra mainly feed on?",
+      "options": [
+        {
+          "text": "Small crustaceans such as daphnia and cyclops",
+          "explanation": "Right: it catches them with its tentacles."
+        },
+        {
+          "text": "Water plants",
+          "explanation": "The hydra is a predator, not a herbivore."
+        },
+        {
+          "text": "Dead leaves on the bottom",
+          "explanation": "It catches live prey."
+        },
+        {
+          "text": "It makes its own food by photosynthesis",
+          "explanation": "The hydra is an animal, so it is a heterotroph."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The hydra is a predator. It can also catch small fish fry and worms.",
+      "difficulty": 1,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t03.q09",
+      "type": "single",
+      "prompt": "What kind of nervous system does the hydra have?",
+      "options": [
+        {
+          "text": "A diffuse nerve net",
+          "explanation": "Right: nerve cells are spread through the body and linked into a net."
+        },
+        {
+          "text": "A brain and a nerve cord",
+          "explanation": "That is found in more complex animals."
+        },
+        {
+          "text": "A chain of ganglia along the belly",
+          "explanation": "That is the ventral nerve cord of ringed worms and arthropods."
+        },
+        {
+          "text": "No nerve cells at all",
+          "explanation": "The hydra has nerve cells in its ectoderm."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The hydra's nerve cells form a net with no centre, so a strong touch makes the whole body contract.",
+      "difficulty": 1,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.zoology.t03.q10",
+      "type": "single",
+      "prompt": "How does the hydra reproduce asexually?",
+      "options": [
+        {
+          "text": "By budding",
+          "explanation": "Right: a new hydra grows from the parent's side and separates."
+        },
+        {
+          "text": "By binary fission",
+          "explanation": "Binary fission is how single-celled organisms such as the paramecium divide."
+        },
+        {
+          "text": "By spores",
+          "explanation": "Spores are how fungi and mosses spread."
+        },
+        {
+          "text": "By conjugation",
+          "explanation": "Conjugation is a sexual process of ciliates."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In warm months a bud forms on the body, grows a mouth and tentacles, and breaks off as a new hydra.",
+      "difficulty": 1,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t03.q11",
+      "type": "multiple",
+      "prompt": "What happens to hydras in autumn? Select all that apply.",
+      "options": [
+        {
+          "text": "Sex cells form in the ectoderm",
+          "explanation": "True: sexual reproduction begins as the water cools."
+        },
+        {
+          "text": "The zygote, protected by a shell, survives the winter",
+          "explanation": "True: it sinks to the bottom and develops in spring."
+        },
+        {
+          "text": "The adult hydras die",
+          "explanation": "True: only the protected zygotes survive the winter."
+        },
+        {
+          "text": "Hydras reproduce mainly by budding",
+          "explanation": "False: budding is the warm-season method."
+        },
+        {
+          "text": "Adult hydras hibernate in the mud",
+          "explanation": "False: the adults die; the zygotes overwinter."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "In autumn hydras switch to sexual reproduction. Shelled zygotes survive the winter, and the adults die.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t03.q12",
+      "type": "fill_blank",
+      "prompt": "The unspecialised cells of the hydra that turn into other cells and allow regeneration are called ___ cells.",
+      "answer": ["intermediate", "interstitial"],
+      "explanation": "Intermediate (interstitial) cells replace worn-out cells, form sex cells and make regeneration possible.",
+      "difficulty": 2,
+      "tags": ["cells"]
+    },
+    {
+      "id": "bio.zoology.t03.q13",
+      "type": "single",
+      "prompt": "Which of these animals is also a coelenterate?",
+      "options": [
+        {
+          "text": "Jellyfish",
+          "explanation": "Right: like the hydra, it has stinging cells, two layers and radial symmetry."
+        },
+        {
+          "text": "Starfish",
+          "explanation": "Starfish are echinoderms, despite the name and shape."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "Planaria is a flatworm, with bilateral symmetry and three germ layers."
+        },
+        {
+          "text": "Sponge",
+          "explanation": "Sponges are a separate, even simpler phylum without true tissues or stinging cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Coelenterates include hydras, jellyfish, sea anemones and corals.",
+      "difficulty": 2,
+      "tags": ["diversity"]
+    }
+  ],
+  "sources": ["Phylum Coelenterates: Polyp Hydra."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
