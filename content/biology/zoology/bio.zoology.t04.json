@@ -1,0 +1,404 @@
+{
+  "id": "bio.zoology.t04",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c02",
+  "number": 4,
+  "title": "Flatworms: planaria",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Flatworms",
+        "body": "**Flatworms** (phylum Platyhelminthes) are the simplest animals with **bilateral symmetry**. Their body is flattened from top to bottom, with a clear head end, tail end, back and belly.\n\nCompared with coelenterates, they have important new features:\n\n- **three germ layers**: a middle layer, the mesoderm, appears and gives rise to muscles and organs;\n- **organ systems**: digestive, excretory, nervous and reproductive;\n- **no body cavity**: the space between organs is filled with loose tissue, the **parenchyma**.\n\nThe body wall is a **skin-muscle sac**: a single layer of skin (epithelium) joined to layers of circular, longitudinal and diagonal muscles, so the worm can stretch, shorten and bend.\n\nThe free-living **planaria** belongs to the class Turbellaria (ciliated worms). The milk-white planaria, 1 to 2.5 cm long, lives under stones and plants in ponds and streams. Cilia on its belly let it glide smoothly over surfaces."
+      },
+      {
+        "heading": "Feeding and digestion",
+        "body": "The planaria is a predator that hunts small crustaceans, worms and snails. Its **mouth** is on the underside, near the middle of the body. Through it the worm pushes out a muscular **pharynx**, which grips the prey and sucks it in.\n\nFood passes into a **branched gut** that reaches every part of the flat body, so nutrients don't have far to travel. The gut is blind: there is **no anus**, and undigested remains leave through the mouth."
+      },
+      {
+        "heading": "Excretion, breathing and the nervous system",
+        "body": "- **Excretion:** a network of fine tubes, the **protonephridia**, runs through the body. They start with **flame cells**, whose beating bundle of cilia drives fluid with waste into the tubes and out through pores on the body surface.\n- **Breathing:** oxygen enters across the whole body surface; there are no breathing or circulatory organs.\n- **Nervous system:** a pair of nerve knots in the head, the **head ganglion**, sends two long **nerve cords** down the body, joined by cross-links like a ladder. This is more centralised than the hydra's nerve net. At the head end are **eyes** that sense light and touch-sensitive lobes."
+      },
+      {
+        "heading": "Reproduction and regeneration",
+        "body": "Planarias are **hermaphrodites**: each worm has both male and female organs. Still, two worms fertilise each other (**cross-fertilisation**). Fertilised eggs are laid in a cocoon, and small planarias hatch directly, without a larva.\n\nPlanarias can also reproduce asexually by splitting across the body, and they regenerate extremely well: a small piece can grow into a whole worm.\n\nNot all flatworms are free-living. Flukes (such as the liver fluke) and tapeworms are parasites, adapted to life inside other animals."
+      }
+    ],
+    "keyPoints": [
+      "Flatworms are bilaterally symmetrical, flattened animals with three germ layers and no body cavity (parenchyma fills the space).",
+      "The body wall is a skin-muscle sac of epithelium and three layers of muscle.",
+      "The planaria has a mouth on its underside, a pushable pharynx and a branched gut with no anus.",
+      "Excretion is by protonephridia with flame cells; breathing is through the whole surface.",
+      "The nervous system is a head ganglion with two nerve cords linked like a ladder.",
+      "Planarias are hermaphrodites with cross-fertilisation and strong regeneration."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t04.f01",
+      "front": "Main features of flatworms",
+      "back": "Bilateral symmetry, flattened body, three germ layers, organ systems, no body cavity."
+    },
+    {
+      "id": "bio.zoology.t04.f02",
+      "front": "Parenchyma",
+      "back": "Loose tissue that fills the space between a flatworm's organs, since it has no body cavity."
+    },
+    {
+      "id": "bio.zoology.t04.f03",
+      "front": "Skin-muscle sac",
+      "back": "The body wall: skin (epithelium) joined to circular, longitudinal and diagonal muscles."
+    },
+    {
+      "id": "bio.zoology.t04.f04",
+      "front": "Planaria",
+      "back": "A free-living freshwater flatworm of the class Turbellaria that glides on cilia."
+    },
+    {
+      "id": "bio.zoology.t04.f05",
+      "front": "Digestive system of the planaria",
+      "back": "Mouth on the underside, pushable pharynx, branched blind gut; remains leave through the mouth."
+    },
+    {
+      "id": "bio.zoology.t04.f06",
+      "front": "Protonephridia",
+      "back": "The flatworm's excretory tubes, starting with ciliated flame cells."
+    },
+    {
+      "id": "bio.zoology.t04.f07",
+      "front": "Flame cell",
+      "back": "A cell with a beating bundle of cilia that drives waste fluid into the protonephridia."
+    },
+    {
+      "id": "bio.zoology.t04.f08",
+      "front": "Nervous system of the planaria",
+      "back": "A paired head ganglion and two nerve cords joined by cross-links (ladder-like)."
+    },
+    {
+      "id": "bio.zoology.t04.f09",
+      "front": "Breathing in flatworms",
+      "back": "Through the whole body surface; there are no breathing or circulatory organs."
+    },
+    {
+      "id": "bio.zoology.t04.f10",
+      "front": "Reproduction of the planaria",
+      "back": "Hermaphrodite with cross-fertilisation; eggs in cocoons, direct development; can also split across."
+    },
+    {
+      "id": "bio.zoology.t04.f11",
+      "front": "New features of flatworms compared with coelenterates",
+      "back": "Bilateral symmetry, mesoderm (third germ layer), organ systems, a central nervous system."
+    },
+    {
+      "id": "bio.zoology.t04.f12",
+      "front": "Parasitic flatworms",
+      "back": "Flukes (e.g. liver fluke) and tapeworms."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t04.q01",
+      "type": "multiple",
+      "prompt": "Which features do flatworms have? Select all that apply.",
+      "options": [
+        {
+          "text": "Bilateral symmetry",
+          "explanation": "Yes: they have a head end, tail end, back and belly."
+        },
+        {
+          "text": "Three germ layers",
+          "explanation": "Yes: the mesoderm appears in flatworms."
+        },
+        {
+          "text": "No body cavity; the space is filled with parenchyma",
+          "explanation": "Yes: this is typical of flatworms."
+        },
+        {
+          "text": "An anus",
+          "explanation": "No: the gut opens only through the mouth."
+        },
+        {
+          "text": "A circulatory system",
+          "explanation": "No: flatworms have no blood vessels."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Flatworms are three-layered, bilaterally symmetrical, without a body cavity, anus or circulatory system.",
+      "difficulty": 1,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.zoology.t04.q02",
+      "type": "single",
+      "prompt": "What fills the space between the organs of a flatworm?",
+      "options": [
+        {
+          "text": "Parenchyma",
+          "explanation": "Right: loose tissue fills the space, since there is no body cavity."
+        },
+        {
+          "text": "Mesoglea",
+          "explanation": "Mesoglea is the non-cellular layer of coelenterates."
+        },
+        {
+          "text": "A fluid-filled body cavity",
+          "explanation": "Flatworms have no body cavity."
+        },
+        {
+          "text": "Blood",
+          "explanation": "Flatworms have no circulatory system."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flatworms are acoelomate: parenchyma fills the space between organs.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t04.q03",
+      "type": "fill_blank",
+      "prompt": "The body wall of a flatworm, made of skin and muscle layers joined together, is called the skin-___ sac.",
+      "answer": ["muscle", "muscular"],
+      "explanation": "The skin-muscle sac lets the worm stretch, shorten and bend.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t04.q04",
+      "type": "single",
+      "prompt": "Where is the planaria's mouth?",
+      "options": [
+        {
+          "text": "On the underside, near the middle of the body",
+          "explanation": "Right: the pharynx is pushed out through it."
+        },
+        {
+          "text": "At the tip of the head",
+          "explanation": "The head carries eyes and sense lobes, not the mouth."
+        },
+        {
+          "text": "At the tail end",
+          "explanation": "The mouth is on the belly, near the middle."
+        },
+        {
+          "text": "On the back",
+          "explanation": "It is on the underside, facing the surface the worm glides over."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The planaria glides over its prey and pushes its pharynx out of the mouth on its belly.",
+      "difficulty": 1,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "bio.zoology.t04.q05",
+      "type": "true_false",
+      "prompt": "The planaria's gut ends in an anus.",
+      "answer": false,
+      "explanation": "False. The branched gut is blind; undigested remains leave through the mouth.",
+      "difficulty": 1,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "bio.zoology.t04.q06",
+      "type": "matching",
+      "prompt": "Match each organ system of the planaria to its structure.",
+      "pairs": [
+        {
+          "left": "Digestive",
+          "right": "Branched blind gut"
+        },
+        {
+          "left": "Excretory",
+          "right": "Protonephridia with flame cells"
+        },
+        {
+          "left": "Nervous",
+          "right": "Head ganglion and two nerve cords"
+        },
+        {
+          "left": "Body wall",
+          "right": "Skin-muscle sac"
+        }
+      ],
+      "explanation": "Flatworms are the first animals in the course with real organ systems built from three germ layers.",
+      "difficulty": 2,
+      "tags": ["systems"]
+    },
+    {
+      "id": "bio.zoology.t04.q07",
+      "type": "single",
+      "prompt": "What are the planaria's excretory organs?",
+      "options": [
+        {
+          "text": "Protonephridia",
+          "explanation": "Right: branching tubes that start with flame cells."
+        },
+        {
+          "text": "Contractile vacuoles",
+          "explanation": "Those are found in single-celled protozoa."
+        },
+        {
+          "text": "Kidneys",
+          "explanation": "Kidneys are found in vertebrates."
+        },
+        {
+          "text": "Malpighian tubules",
+          "explanation": "Those are found in insects."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flame cells beat their cilia to drive fluid and waste into the protonephridia, which open to the outside through pores.",
+      "difficulty": 2,
+      "tags": ["systems"]
+    },
+    {
+      "id": "bio.zoology.t04.q08",
+      "type": "single",
+      "prompt": "What kind of nervous system does the planaria have?",
+      "options": [
+        {
+          "text": "A head ganglion with two nerve cords joined like a ladder",
+          "explanation": "Right: a more centralised system than the hydra's."
+        },
+        {
+          "text": "A diffuse nerve net",
+          "explanation": "That is the hydra's nervous system."
+        },
+        {
+          "text": "A brain and spinal cord",
+          "explanation": "That is found in vertebrates."
+        },
+        {
+          "text": "A ring around the throat and a ventral nerve chain",
+          "explanation": "That is the ringed worms' nervous system."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Nerve cells gather in a paired head ganglion; two nerve cords run down the body, joined by cross-links.",
+      "difficulty": 2,
+      "tags": ["systems"]
+    },
+    {
+      "id": "bio.zoology.t04.q09",
+      "type": "single",
+      "prompt": "How does the planaria take in oxygen?",
+      "options": [
+        {
+          "text": "Through its whole body surface",
+          "explanation": "Right: its flat body makes the distance short."
+        },
+        {
+          "text": "Through gills",
+          "explanation": "Planarias have no gills."
+        },
+        {
+          "text": "Through lungs",
+          "explanation": "Planarias have no lungs."
+        },
+        {
+          "text": "Through air tubes (tracheae)",
+          "explanation": "Tracheae are found in insects."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flatworms have no breathing organs; gases diffuse through the surface, helped by the thin, flat body.",
+      "difficulty": 1,
+      "tags": ["systems"]
+    },
+    {
+      "id": "bio.zoology.t04.q10",
+      "type": "true_false",
+      "prompt": "Planarias are hermaphrodites, but two worms still fertilise each other.",
+      "answer": true,
+      "explanation": "True. Each worm has male and female organs, yet cross-fertilisation mixes hereditary material.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t04.q11",
+      "type": "ordering",
+      "prompt": "Put these animals in order from the simplest body organisation to the most complex.",
+      "items": [
+        "Paramecium: one cell",
+        "Hydra: two cell layers, radial symmetry",
+        "Planaria: three germ layers, bilateral symmetry"
+      ],
+      "explanation": "Each step adds complexity: a single cell, then two layers, then three layers with organ systems.",
+      "difficulty": 1,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.t04.q12",
+      "type": "single",
+      "prompt": "Which new features appear in flatworms compared with coelenterates?",
+      "options": [
+        {
+          "text": "Bilateral symmetry and a third germ layer",
+          "explanation": "Right: the mesoderm and a head end appear."
+        },
+        {
+          "text": "A body cavity and a circulatory system",
+          "explanation": "These appear later, in ringed worms."
+        },
+        {
+          "text": "Stinging cells",
+          "explanation": "Stinging cells belong to coelenterates."
+        },
+        {
+          "text": "An anus and lungs",
+          "explanation": "Flatworms have neither."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Bilateral symmetry, the mesoderm, organ systems and a centralised nervous system first appear in flatworms.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.t04.q13",
+      "type": "single",
+      "prompt": "Which of these flatworms is a parasite?",
+      "options": [
+        {
+          "text": "Liver fluke",
+          "explanation": "Right: it lives in the liver and bile ducts of its host."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "Planarias are free-living."
+        },
+        {
+          "text": "Hydra",
+          "explanation": "The hydra is a coelenterate, not a flatworm."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "The earthworm is a ringed worm and isn't a parasite."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flukes and tapeworms are parasitic flatworms; ciliated worms such as the planaria are free-living.",
+      "difficulty": 1,
+      "tags": ["diversity"]
+    }
+  ],
+  "sources": ["Phylum Platyhelminthes. Class Turbellaria: Planaria."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
