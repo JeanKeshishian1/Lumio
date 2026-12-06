@@ -35,3 +35,85 @@ export async function getTopicFacts(): Promise<Map<string, TopicFacts>> {
   }
   return facts;
 }
+
+/** The steps the learner has ticked in one topic. */
+export async function getStepsDone(topicId: string): Promise<Set<string>> {
+  await connection();
+  const supabase = await createClient();
+  if (!supabase) return new Set();
+  const { data, error } = await supabase
+    .from("step_progress")
+    .select("step_key")
+    .eq("topic_id", topicId);
+  if (error) {
+    console.error("Loading step progress failed:", error.message);
+    return new Set();
+  }
+  return new Set(data.map((row) => row.step_key));
+}
+
+/** Ticks steps in a topic for the signed-in learner. Already-ticked stay. */
+export async function tickSteps(
+  topicId: string,
+  stepKeys: string[],
+): Promise<void> {
+  const { supabase, userId } = await signedIn();
+  const { error } = await supabase.from("step_progress").upsert(
+    stepKeys.map((step_key) => ({
+      user_id: userId,
+      topic_id: topicId,
+      step_key,
+    })),
+    { onConflict: "user_id,topic_id,step_key", ignoreDuplicates: true },
+  );
+  if (error) throw new Error(`Saving step progress failed: ${error.message}`);
+}
+
+/**
+ * Records the moment a topic step was first done ('explanation_read_at'
+ * and so on). Doing it again later keeps the first time.
+ */
+export async function markTopicStep(
+  topicId: string,
+  column: TopicStep,
+): Promise<void> {
+  const { supabase, userId } = await signedIn();
+  const row = { user_id: userId, topic_id: topicId };
+  const created = await supabase
+    .from("topic_progress")
+    .upsert(row, { onConflict: "user_id,topic_id", ignoreDuplicates: true });
+  if (created.error) {
+    throw new Error(`Saving topic progress failed: ${created.error.message}`);
+  }
+  const updated = await supabase
+    .from("topic_progress")
+    .update(stamp(column, new Date().toISOString()))
+    .eq("user_id", userId)
+    .eq("topic_id", topicId)
+    .is(column, null);
+  if (updated.error) {
+    throw new Error(`Saving topic progress failed: ${updated.error.message}`);
+  }
+}
+
+type TopicStep = "explanation_read_at" | "exercises_done_at" | "quiz_passed_at";
+
+function stamp(column: TopicStep, at: string) {
+  switch (column) {
+    case "explanation_read_at":
+      return { explanation_read_at: at };
+    case "exercises_done_at":
+      return { exercises_done_at: at };
+    case "quiz_passed_at":
+      return { quiz_passed_at: at };
+  }
+}
+
+async function signedIn() {
+  const supabase = await createClient();
+  if (!supabase) throw new Error("Sign-in isn't set up.");
+  const { data } = await supabase.auth.getClaims();
+  const userId = data?.claims?.sub;
+  if (!userId) throw new Error("Not signed in.");
+  return { supabase, userId };
+}
