@@ -1,0 +1,428 @@
+{
+  "id": "bio.botany.t02",
+  "subjectId": "bio",
+  "sectionId": "bio.botany",
+  "chapterId": "bio.botany.c01",
+  "number": 2,
+  "title": "Angiosperms: monocots and dicots",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Flowering plants",
+        "body": "**Angiosperms**, or flowering plants, are the largest and most advanced group of plants, with about 300,000 species: grasses, herbs, shrubs and most trees. They live almost everywhere on land and some live in water.\n\nTwo features set them apart from all other plants:\n\n- They have **flowers**, the organs of sexual reproduction.\n- Their seeds develop inside the **ovary** of the flower, which becomes the **fruit**. The name means \"enclosed seed\", in contrast to gymnosperms such as pines, whose seeds lie open on cone scales.\n\nTheir xylem also has **vessels**, wide tubes that carry water quickly, which helps them grow fast."
+      },
+      {
+        "heading": "Double fertilisation",
+        "body": "Angiosperms have a unique **double fertilisation**, discovered by Sergei Navashin in 1898 (and independently by Léon Guignard). The pollen tube brings two sperm cells into the ovule:\n\n- One sperm fuses with the **egg cell**, forming the diploid (2n) **zygote**, which grows into the embryo.\n- The other sperm fuses with the diploid **central cell**, forming the triploid (3n) **endosperm**, a food store for the embryo.\n\nAfter fertilisation, the ovule becomes the seed and the ovary becomes the fruit."
+      },
+      {
+        "heading": "Two classes",
+        "body": "Flowering plants are divided into two classes, named after the number of **cotyledons** (seed leaves) in the embryo: **monocots** have one and **dicots** have two. (Modern classification splits the dicots further, but the two-class system is the one used in school biology.)\n\n| Feature | Monocots | Dicots |\n|---|---|---|\n| Cotyledons | One | Two |\n| Root system | Fibrous: the main root dies early | Taproot: a main root with side roots |\n| Leaf veins | Parallel or arc-shaped | Net-like |\n| Vascular bundles in the stem | Scattered | In a ring |\n| Cambium | Usually absent, so no annual rings | Present, so stems can thicken |\n| Flower parts | In threes | In fours or fives |\n\nThere are exceptions: plantain is a dicot with arc-shaped veins, and herb Paris is a monocot with net veins. Look at several features together."
+      },
+      {
+        "heading": "Typical families",
+        "body": "**Monocot** families:\n\n- **Grasses** (Poaceae): wheat, rye, rice, maize, bamboo. Hollow stems with nodes, small wind-pollinated flowers, and a grain as the fruit.\n- **Lily family** (Liliaceae): lily, tulip. Large showy flowers with parts in threes, often with bulbs.\n- **Onion family**: onion and garlic, which store food in bulbs.\n\n**Dicot** families:\n\n- **Rose family** (Rosaceae): rose, apple, cherry, strawberry.\n- **Cabbage family** (Brassicaceae, crucifers): cabbage, radish, mustard, with four petals in a cross.\n- **Legumes** (Fabaceae): pea, bean, soybean. Pods as fruits, and root nodules with nitrogen-fixing bacteria.\n- **Nightshade family** (Solanaceae): potato, tomato, pepper.\n- **Daisy family** (Asteraceae, composites): sunflower, dandelion. What looks like one flower is a head of many small ones."
+      }
+    ],
+    "keyPoints": [
+      "Angiosperms are the largest plant group; only they have flowers and seeds enclosed in a fruit.",
+      "Double fertilisation: sperm + egg → zygote (2n); sperm + central cell → endosperm (3n).",
+      "Monocots: one cotyledon, fibrous roots, parallel veins, scattered bundles, no cambium, flower parts in threes.",
+      "Dicots: two cotyledons, taproot, net veins, bundles in a ring, cambium, flower parts in fours or fives.",
+      "Monocot families include grasses, lilies and onions; dicot families include roses, crucifers, legumes, nightshades and composites."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.botany.t02.f01",
+      "front": "Angiosperms",
+      "back": "Flowering plants: the largest plant group, with flowers and seeds enclosed in a fruit."
+    },
+    {
+      "id": "bio.botany.t02.f02",
+      "front": "What does the ovary become after fertilisation?",
+      "back": "The fruit; the ovules inside it become the seeds."
+    },
+    {
+      "id": "bio.botany.t02.f03",
+      "front": "Double fertilisation",
+      "back": "One sperm fuses with the egg (→ zygote, 2n); the other with the central cell (→ endosperm, 3n). Discovered by Navashin, 1898."
+    },
+    {
+      "id": "bio.botany.t02.f04",
+      "front": "Endosperm",
+      "back": "The triploid (3n) food-storage tissue of the seed, formed from the central cell after fertilisation."
+    },
+    {
+      "id": "bio.botany.t02.f05",
+      "front": "Cotyledon",
+      "back": "A seed leaf of the embryo: one in monocots, two in dicots."
+    },
+    {
+      "id": "bio.botany.t02.f06",
+      "front": "Root system: monocots vs dicots",
+      "back": "Monocots: fibrous. Dicots: taproot."
+    },
+    {
+      "id": "bio.botany.t02.f07",
+      "front": "Leaf venation: monocots vs dicots",
+      "back": "Monocots: parallel or arc-shaped. Dicots: net-like."
+    },
+    {
+      "id": "bio.botany.t02.f08",
+      "front": "Vascular bundles in the stem",
+      "back": "Monocots: scattered, no cambium. Dicots: in a ring, with cambium."
+    },
+    {
+      "id": "bio.botany.t02.f09",
+      "front": "Flower parts: monocots vs dicots",
+      "back": "Monocots: in threes. Dicots: in fours or fives."
+    },
+    {
+      "id": "bio.botany.t02.f10",
+      "front": "Grass family (Poaceae)",
+      "back": "Monocots: wheat, rye, rice, maize. Hollow jointed stems; the fruit is a grain."
+    },
+    {
+      "id": "bio.botany.t02.f11",
+      "front": "Legume family (Fabaceae)",
+      "back": "Dicots: pea, bean, soybean. Pods; root nodules with nitrogen-fixing bacteria."
+    },
+    {
+      "id": "bio.botany.t02.f12",
+      "front": "Cabbage family (Brassicaceae)",
+      "back": "Dicots: cabbage, radish, mustard. Four petals arranged in a cross."
+    },
+    {
+      "id": "bio.botany.t02.f13",
+      "front": "Daisy family (Asteraceae)",
+      "back": "Dicots: sunflower, dandelion. The 'flower' is a head of many small flowers."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.botany.t02.q01",
+      "type": "single",
+      "prompt": "Which feature is found only in angiosperms?",
+      "options": [
+        {
+          "text": "Flowers and fruits",
+          "explanation": "Right: no other plant group has them."
+        },
+        {
+          "text": "Seeds",
+          "explanation": "Gymnosperms such as pines also have seeds, though not enclosed in a fruit."
+        },
+        {
+          "text": "Vascular tissue",
+          "explanation": "Ferns, horsetails and gymnosperms have vascular tissue too."
+        },
+        {
+          "text": "Reproduction by spores",
+          "explanation": "Mosses and ferns reproduce by spores."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flowers, and seeds enclosed in a fruit, are what define angiosperms. Seeds alone are shared with gymnosperms.",
+      "difficulty": 1,
+      "tags": ["angiosperms"]
+    },
+    {
+      "id": "bio.botany.t02.q02",
+      "type": "fill_blank",
+      "prompt": "In flowering plants the seeds develop inside the ___, which becomes the fruit.",
+      "answer": ["ovary", "the ovary"],
+      "explanation": "The ovary at the base of the pistil holds the ovules. After fertilisation the ovules become seeds and the ovary becomes the fruit.",
+      "difficulty": 1,
+      "tags": ["angiosperms"]
+    },
+    {
+      "id": "bio.botany.t02.q03",
+      "type": "single",
+      "prompt": "In double fertilisation, what forms when the second sperm fuses with the central cell?",
+      "options": [
+        {
+          "text": "The endosperm",
+          "explanation": "Right: it is triploid (3n) and feeds the embryo."
+        },
+        {
+          "text": "The zygote",
+          "explanation": "The zygote forms when the first sperm fuses with the egg."
+        },
+        {
+          "text": "The seed coat",
+          "explanation": "The seed coat develops from the outer layers of the ovule, not from fertilisation."
+        },
+        {
+          "text": "The fruit wall",
+          "explanation": "The fruit wall develops from the ovary wall."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One sperm + egg → zygote (2n). The other sperm + central cell (2n) → endosperm (3n).",
+      "difficulty": 2,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.botany.t02.q04",
+      "type": "true_false",
+      "prompt": "The endosperm of a flowering plant's seed is triploid (3n).",
+      "answer": true,
+      "explanation": "True. A haploid sperm (n) fuses with the diploid central cell (2n), giving 3n.",
+      "difficulty": 1,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.botany.t02.q05",
+      "type": "multiple",
+      "prompt": "Which are typical features of monocots? Select all that apply.",
+      "options": [
+        {
+          "text": "One cotyledon in the embryo",
+          "explanation": "Typical of monocots; the name means 'one seed leaf'."
+        },
+        {
+          "text": "A fibrous root system",
+          "explanation": "Typical of monocots: the main root dies early."
+        },
+        {
+          "text": "Parallel leaf veins",
+          "explanation": "Typical of monocots, as in wheat or maize leaves."
+        },
+        {
+          "text": "A cambium that makes the stem thicker",
+          "explanation": "Dicots have a cambium; monocots usually don't."
+        },
+        {
+          "text": "Flower parts in fives",
+          "explanation": "Parts in fours or fives are typical of dicots; monocots have threes."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Monocots have one cotyledon, fibrous roots, parallel veins, scattered vascular bundles without cambium, and flower parts in threes.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q06",
+      "type": "single",
+      "prompt": "Which of these plants is a monocot?",
+      "options": [
+        {
+          "text": "Wheat",
+          "explanation": "Right: wheat is a grass, a monocot family."
+        },
+        {
+          "text": "Pea",
+          "explanation": "Pea is a legume, a dicot."
+        },
+        {
+          "text": "Sunflower",
+          "explanation": "Sunflower is in the daisy family, a dicot."
+        },
+        {
+          "text": "Oak",
+          "explanation": "Oak is a dicot tree with a cambium and annual rings."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Grasses such as wheat have one cotyledon, fibrous roots and parallel veins.",
+      "difficulty": 1,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q07",
+      "type": "single",
+      "prompt": "Which is the odd one out?",
+      "options": [
+        {
+          "text": "Potato",
+          "explanation": "Right: potato is a dicot (nightshade family); the others are grasses."
+        },
+        {
+          "text": "Maize",
+          "explanation": "Maize is a grass, a monocot."
+        },
+        {
+          "text": "Rice",
+          "explanation": "Rice is a grass, a monocot."
+        },
+        {
+          "text": "Rye",
+          "explanation": "Rye is a grass, a monocot."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Maize, rice and rye are cereals of the grass family (monocots). Potato belongs to the nightshade family (dicots).",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q08",
+      "type": "true_false",
+      "prompt": "Monocots usually have a cambium, so their stems grow thicker every year and form annual rings.",
+      "answer": false,
+      "explanation": "False. Monocots usually lack a cambium, so they don't form annual rings. Dicot trees such as oak do.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q09",
+      "type": "single",
+      "prompt": "What kind of root system do most dicots have?",
+      "options": [
+        {
+          "text": "A taproot system",
+          "explanation": "Right: one main root grows down, with side roots branching from it."
+        },
+        {
+          "text": "A fibrous root system",
+          "explanation": "That is typical of monocots."
+        },
+        {
+          "text": "Only aerial roots",
+          "explanation": "Aerial roots occur in some plants, such as tropical orchids, but they aren't the dicot pattern."
+        },
+        {
+          "text": "No roots at all",
+          "explanation": "All flowering plants that grow in soil have roots."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Dicots keep their main root from the embryo, giving a taproot. In monocots it dies early and many roots grow from the stem base.",
+      "difficulty": 1,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q10",
+      "type": "single",
+      "prompt": "A tulip is a monocot. In what number are its flower parts arranged?",
+      "options": [
+        {
+          "text": "In threes",
+          "explanation": "Right: a tulip has 6 tepals and 6 stamens, multiples of three."
+        },
+        {
+          "text": "In fours",
+          "explanation": "Parts in fours are typical of dicots, such as the cabbage family."
+        },
+        {
+          "text": "In fives",
+          "explanation": "Parts in fives are typical of dicots, such as the rose family."
+        },
+        {
+          "text": "There is no pattern",
+          "explanation": "Flower parts follow a clear number pattern in both classes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Monocot flower parts come in threes or multiples of three; dicot parts in fours or fives.",
+      "difficulty": 1,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q11",
+      "type": "true_false",
+      "prompt": "Plantain is a dicot, even though its leaves have arc-shaped veins.",
+      "answer": true,
+      "explanation": "True. Plantain has two cotyledons, a cambium and flower parts in fours, so it is a dicot. It shows why you should check several features, not only the veins.",
+      "difficulty": 3,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.botany.t02.q12",
+      "type": "matching",
+      "prompt": "Match each plant to its family.",
+      "pairs": [
+        {
+          "left": "Wheat",
+          "right": "Grass family"
+        },
+        {
+          "left": "Tulip",
+          "right": "Lily family"
+        },
+        {
+          "left": "Pea",
+          "right": "Legume family"
+        },
+        {
+          "left": "Cabbage",
+          "right": "Cabbage family (crucifers)"
+        },
+        {
+          "left": "Sunflower",
+          "right": "Daisy family (composites)"
+        }
+      ],
+      "explanation": "Wheat and tulip are monocots; pea, cabbage and sunflower are dicots.",
+      "difficulty": 2,
+      "tags": ["families"]
+    },
+    {
+      "id": "bio.botany.t02.q13",
+      "type": "single",
+      "prompt": "Which family is a dicot family?",
+      "options": [
+        {
+          "text": "Rose family",
+          "explanation": "Right: roses, apples and cherries have two cotyledons and flower parts in fives."
+        },
+        {
+          "text": "Grass family",
+          "explanation": "Grasses are monocots."
+        },
+        {
+          "text": "Lily family",
+          "explanation": "Lilies are monocots."
+        },
+        {
+          "text": "Orchid family",
+          "explanation": "Orchids are monocots."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Grasses, lilies and orchids are monocot families. The rose family is a dicot family.",
+      "difficulty": 2,
+      "tags": ["families"]
+    },
+    {
+      "id": "bio.botany.t02.q14",
+      "type": "single",
+      "prompt": "Which family has root nodules with nitrogen-fixing bacteria?",
+      "options": [
+        {
+          "text": "Legumes",
+          "explanation": "Right: peas, beans and soybeans host nitrogen-fixing bacteria in root nodules."
+        },
+        {
+          "text": "Grasses",
+          "explanation": "Grasses don't form root nodules."
+        },
+        {
+          "text": "Nightshades",
+          "explanation": "Potato and tomato don't form root nodules."
+        },
+        {
+          "text": "Lily family",
+          "explanation": "Lilies don't form root nodules."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Legumes enrich the soil with nitrogen thanks to bacteria in their root nodules, which is why they are used in crop rotation.",
+      "difficulty": 2,
+      "tags": ["families"]
+    }
+  ],
+  "sources": ["Angiosperms. Monocots and Dicots Plants."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
