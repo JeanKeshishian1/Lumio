@@ -23,6 +23,7 @@ jobs:
       - run: npm run format:check
       - run: npm run typecheck
       - run: npm test
+      - run: npm run content:check
       # Builds the Next.js app and bundles it as a Cloudflare Worker,
       # so anything that won't run on Workers fails here, not in deploy.
       - run: npx opennextjs-cloudflare build
