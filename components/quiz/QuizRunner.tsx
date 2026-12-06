@@ -30,6 +30,7 @@ export function QuizRunner({
   onSubmit,
   backHref,
   topicId,
+  backLabel = "Back to the topic",
 }: {
   items: QuizItem[];
   onSubmit: (
@@ -39,6 +40,7 @@ export function QuizRunner({
   backHref: string;
   /** The topic, when this is a topic quiz: celebrates completing it. */
   topicId?: string;
+  backLabel?: string;
 }) {
   const router = useRouter();
   const startedAt = useRef(new Date().toISOString());
@@ -105,7 +107,7 @@ export function QuizRunner({
             href={backHref}
             className="bg-accent text-accent-contrast flex min-h-11 items-center justify-center rounded-full px-6 font-bold"
           >
-            Back to the topic
+            {backLabel}
           </Link>
         </div>
       </section>
