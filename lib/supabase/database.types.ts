@@ -76,6 +76,82 @@ export type Database = {
         };
         Relationships: [];
       };
+      quiz_answers: {
+        Row: {
+          answered_at: string;
+          attempt_id: string;
+          correct: boolean;
+          given: NonNullable<Json>;
+          question_id: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          answered_at?: string;
+          attempt_id: string;
+          correct: boolean;
+          given: NonNullable<Json>;
+          question_id: string;
+          user_id: string;
+        };
+        Update: {
+          answered_at?: string;
+          attempt_id?: string;
+          correct?: boolean;
+          given?: NonNullable<Json>;
+          question_id?: string;
+          user_id?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "quiz_answers_attempt_id_fkey";
+            columns: ["attempt_id"];
+            isOneToOne: false;
+            referencedRelation: "quiz_attempts";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
+      quiz_attempts: {
+        Row: {
+          correct_count: number;
+          finished_at: string;
+          id: string;
+          kind: string;
+          passed: boolean;
+          question_count: number;
+          scope_id: string;
+          score: number;
+          started_at: string | null;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          correct_count: number;
+          finished_at?: string;
+          id?: string;
+          kind: string;
+          passed: boolean;
+          question_count: number;
+          scope_id: string;
+          score: number;
+          started_at?: string | null;
+          user_id: string;
+        };
+        Update: {
+          correct_count?: number;
+          finished_at?: string;
+          id?: string;
+          kind?: string;
+          passed?: boolean;
+          question_count?: number;
+          scope_id?: string;
+          score?: number;
+          started_at?: string | null;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       step_progress: {
         Row: {
           done_at: string;
