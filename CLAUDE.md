@@ -71,7 +71,12 @@ docs/PLAN.md            product and build plan
 - **Mobile first.** Design at 375px wide first, then scale up.
 - **Database:** every change is a new file in `supabase/migrations/`. RLS on
   every table. Generate TypeScript types from the schema; don't hand-write them.
-- **Secrets** (Supabase service key, VAPID private key) only in env vars, never
+- **Auth:** sign-in runs on the server (server actions, `app/auth/confirm`);
+  Supabase settings are runtime env vars, not `NEXT_PUBLIC_`. Use
+  `createClient()` from `lib/supabase/server.ts` so queries run as the learner
+  under RLS. `middleware.ts` (not `proxy.ts`: OpenNext's Node.js middleware is
+  still experimental) refreshes the session and guards every page.
+- **Secrets** (Supabase secret key, VAPID private key) only in env vars, never
   committed. Document new env vars in `.env.example`.
 - Keep components small; server components by default, client components only
   where interaction needs it.
@@ -98,6 +103,8 @@ npm test               # Vitest unit tests
 npm run preview        # build as a Cloudflare Worker and run locally
 npm run e2e            # Playwright smoke tests (added later)
 npm run content:check  # validate content/ (-- --require-all: every topic needs a file)
+npm run db:start       # local Supabase (Docker); db:reset applies migrations
+npm run db:types       # regenerate lib/supabase/database.types.ts
 ```
 
 Before opening a PR: lint, format check, typecheck, tests (and `content:check`

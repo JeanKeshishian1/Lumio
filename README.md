@@ -14,12 +14,17 @@ Cloudflare Workers via [OpenNext](https://opennext.js.org/cloudflare) · Vitest.
 
 ## Getting started
 
-Requires Node.js 22.
+Requires Node.js 22. For a local database you also need Docker.
 
 ```bash
 npm install
-npm run dev          # http://localhost:3000
+cp .env.example .env.local   # then fill in the values (see below)
+npm run db:start             # local Supabase in Docker; prints the URL and keys
+npm run dev                  # http://localhost:3000
 ```
+
+Without the Supabase values the app still runs, with sign-in turned off.
+With the local stack, sign-in emails land in Mailpit at http://127.0.0.1:54324.
 
 ## Scripts
 
@@ -34,6 +39,9 @@ npm run dev          # http://localhost:3000
 | `npm run preview` | Build as a Cloudflare Worker and run it locally |
 | `npm run deploy` | Build and deploy to Cloudflare |
 | `npm run cf-typegen` | Generate types for Cloudflare bindings |
+| `npm run db:start` / `db:stop` | Start / stop the local Supabase stack (Docker) |
+| `npm run db:reset` | Recreate the local database from `supabase/migrations/` |
+| `npm run db:types` | Regenerate `lib/supabase/database.types.ts` from the local database |
 
 CI runs lint, format check, typecheck, tests, `content:check` and the Cloudflare build on every PR.
 
@@ -45,18 +53,57 @@ Import a repository) with build command `npx opennextjs-cloudflare build` and
 deploy command `npx opennextjs-cloudflare deploy`, so every push to `main`
 deploys automatically.
 
+## Database and sign-in
+
+Lumio uses [Supabase](https://supabase.com) for Postgres and sign-in. There is
+exactly one learner: the first account to sign in becomes the learner, and a
+database trigger refuses every later sign-up. Sign-in is by email, with no
+password: the email holds a link and a code. The code is for the installed app
+on a phone, where tapping a link would open the browser instead of the app.
+
+- Schema changes are new files in `supabase/migrations/`, then `npm run db:reset`
+  and `npm run db:types`. Every table has row level security.
+- `middleware.ts` keeps the session fresh and sends signed-out visitors to `/sign-in`.
+
+### Setting up the hosted project (once)
+
+1. Create a free project at [supabase.com](https://supabase.com/dashboard).
+2. Apply the migrations: `npx supabase login`, `npx supabase link
+   --project-ref <ref>`, `npx supabase db push`. (Or paste each file from
+   `supabase/migrations/` into the SQL editor, oldest first.)
+3. **Authentication → URL Configuration**: Site URL
+   `https://lumio.jeangarodk.workers.dev`; redirect URLs
+   `https://lumio.jeangarodk.workers.dev/**` and `http://localhost:3000/**`.
+4. **Authentication → Emails → SMTP Settings**: set up custom SMTP (Supabase's
+   built-in sender only reaches team members and locks the templates). A Gmail
+   account with an app password works: host `smtp.gmail.com`, port 465.
+   Then, in both the *Magic link* and *Confirm signup*
+   templates, set the subject to "Your Lumio sign-in link" and paste the body
+   of `supabase/templates/sign-in.html`.
+5. **Cloudflare → Workers → lumio → Settings → Variables and Secrets**: add
+   `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SECRET_KEY` (type
+   *Secret*, so deploys keep them). Redeploy.
+6. Sign in once on the live site. Then, in **Authentication → Sign In /
+   Providers**, turn off *Allow new users to sign up* (the database lock
+   already blocks them; this stops the emails too).
+
 ## Repository layout
 
 ```
 app/            routes and layouts; globals.css holds the theme tokens
-components/      UI components (theme/ has the accent and mode picker)
+                (sign-in at app/sign-in, email link at app/auth/confirm)
+components/     UI components (theme/ has the accent and mode picker)
 lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), later topic files and quiz banks
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
 scripts/        dev scripts (content:check)
+lib/supabase/   Supabase clients, config and generated database types
+lib/auth/       small pure helpers for the sign-in flow
+supabase/       migrations, local config and the sign-in email template
+middleware.ts   session refresh and the sign-in redirect
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
 
-More folders (`lib/domain/`, `supabase/`, `jobs/`)
+More folders (`lib/domain/`, `jobs/`)
 arrive with the PRs that need them; see the layout in `CLAUDE.md`.

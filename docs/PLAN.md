@@ -164,7 +164,7 @@ Note: on iPhone, web push only works once the app is added to the Home Screen
 (iOS 16.4+). Onboarding walks the learner through installing first.
 
 ### 3.6 Streak and freezes
-- **Day** = calendar day in the learner's time zone (stored IANA zone, e.g. `Asia/Beirut`).
+- **Day** = calendar day in the learner's time zone (stored IANA zone, e.g. `Europe/Oslo`).
 - A day **counts** when at least one of these happens: read a topic explanation
   section, finish a quiz, finish a review session (5+ items or all due), solve a
   reminder question, or finish an exercise set.
@@ -388,6 +388,16 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 Progress percentages are computed, not stored: topic = steps done / steps;
 chapter/section/subject = average of child topics, with ladder quizzes counted as
 extra steps at their level.
+
+### 5.3 Sign-in
+- Email only, no password. The email carries a link and a 6+ digit code; the code
+  is for the installed app on iPhone, where a link opens Safari instead of the app.
+- **One learner:** the first account to sign in is the learner. A trigger on
+  `auth.users` refuses any later sign-up and creates the learner's `profile` row
+  with the defaults from 3.5, 3.9 and 3.10. Sign-ups are also turned off in the
+  Supabase dashboard after the first sign-in.
+- Every page except `/sign-in` and `/auth/*` needs a session; `middleware.ts`
+  refreshes it and redirects signed-out visitors.
 
 ---
 
