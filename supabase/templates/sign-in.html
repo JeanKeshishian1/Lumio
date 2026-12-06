@@ -1,0 +1,18 @@
+<h2>Sign in to Lumio</h2>
+
+<p>Tap the link to sign in on this device:</p>
+<p>
+  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&type=email"
+    >Sign in to Lumio</a
+  >
+</p>
+
+<p>Using the installed app? Type this code there instead:</p>
+<p style="font-size: 24px; letter-spacing: 4px">
+  <strong>{{ .Token }}</strong>
+</p>
+
+<p>
+  The link and code work once and expire in an hour. If you didn't ask for this,
+  you can ignore this email.
+</p>
