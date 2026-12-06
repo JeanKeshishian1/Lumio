@@ -1,0 +1,190 @@
+{
+  "id": "bio.botany.c01.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.botany.t01", "bio.botany.t02"],
+  "questions": [
+    {
+      "id": "bio.botany.c01.chapter.q01",
+      "type": "multiple",
+      "prompt": "Which features do fungi and flowering plants share? Select all that apply.",
+      "options": [
+        {
+          "text": "Cells with a cell wall",
+          "explanation": "Shared: both have cell walls, though of different substances."
+        },
+        {
+          "text": "Growth throughout life",
+          "explanation": "Shared: both keep growing as long as they live."
+        },
+        {
+          "text": "A fixed, non-moving lifestyle",
+          "explanation": "Shared: neither moves from place to place."
+        },
+        {
+          "text": "Chitin in the cell wall",
+          "explanation": "Only fungi: plant cell walls are made of cellulose."
+        },
+        {
+          "text": "Making their own food by photosynthesis",
+          "explanation": "Only plants: fungi have no chlorophyll."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Fungi look plant-like in their cell walls, lifelong growth and fixed lifestyle, but they are heterotrophs with chitin, unlike plants.",
+      "difficulty": 2,
+      "tags": ["fungi", "angiosperms"]
+    },
+    {
+      "id": "bio.botany.c01.chapter.q02",
+      "type": "single",
+      "prompt": "A cell has a cellulose cell wall and stores starch. Which organism could it come from?",
+      "options": [
+        {
+          "text": "Sunflower",
+          "explanation": "Right: cellulose walls and starch are plant features."
+        },
+        {
+          "text": "Mucor",
+          "explanation": "Fungi have chitin in their walls and store glycogen."
+        },
+        {
+          "text": "Yeast",
+          "explanation": "Yeast is a fungus: chitin and glycogen."
+        },
+        {
+          "text": "Birch bolete",
+          "explanation": "A mushroom is a fungus: chitin and glycogen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Plants build cell walls from cellulose and store starch; fungi use chitin and glycogen.",
+      "difficulty": 2,
+      "tags": ["fungi", "angiosperms"]
+    },
+    {
+      "id": "bio.botany.c01.chapter.q03",
+      "type": "matching",
+      "prompt": "Match each organism to its group.",
+      "pairs": [
+        {
+          "left": "Maize",
+          "right": "Monocot"
+        },
+        {
+          "left": "Bean",
+          "right": "Dicot"
+        },
+        {
+          "left": "Fly agaric",
+          "right": "Lamellar cap mushroom"
+        },
+        {
+          "left": "Penicillium",
+          "right": "Mold"
+        },
+        {
+          "left": "Rust",
+          "right": "Parasitic fungus"
+        }
+      ],
+      "explanation": "Maize is a grass (monocot) and bean a legume (dicot). Fly agaric has gills, Penicillium is a mold, and rust is a parasite of cereals.",
+      "difficulty": 2,
+      "tags": ["fungi", "angiosperms"]
+    },
+    {
+      "id": "bio.botany.c01.chapter.q04",
+      "type": "single",
+      "prompt": "Ergot infects rye. Which class does rye belong to, and what root system does it have?",
+      "options": [
+        {
+          "text": "Monocots, with a fibrous root system",
+          "explanation": "Right: rye is a grass."
+        },
+        {
+          "text": "Dicots, with a taproot system",
+          "explanation": "Rye is a grass, and grasses are monocots."
+        },
+        {
+          "text": "Monocots, with a taproot system",
+          "explanation": "Monocots typically have fibrous roots."
+        },
+        {
+          "text": "Dicots, with a fibrous root system",
+          "explanation": "Rye is not a dicot, and dicots usually have taproots."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ergot is a parasite of cereals, which are grasses: monocots with fibrous roots, parallel veins and one cotyledon.",
+      "difficulty": 3,
+      "tags": ["fungi", "angiosperms"]
+    },
+    {
+      "id": "bio.botany.c01.chapter.q05",
+      "type": "true_false",
+      "prompt": "Many trees, such as birch and oak, form mycorrhiza with fungi.",
+      "answer": true,
+      "explanation": "True. The birch bolete and porcini, for example, form mycorrhiza with tree roots: the fungus supplies water and minerals, the tree supplies sugars.",
+      "difficulty": 1,
+      "tags": ["fungi", "angiosperms"]
+    },
+    {
+      "id": "bio.botany.c01.chapter.q06",
+      "type": "single",
+      "prompt": "How do cap mushrooms and flowering plants spread to new places?",
+      "options": [
+        {
+          "text": "Mushrooms by spores; flowering plants by seeds inside fruits",
+          "explanation": "Right: spores are single cells, seeds contain a whole embryo."
+        },
+        {
+          "text": "Both by seeds",
+          "explanation": "Fungi don't form seeds."
+        },
+        {
+          "text": "Both by spores only",
+          "explanation": "Flowering plants spread by seeds and fruits."
+        },
+        {
+          "text": "Mushrooms by seeds; flowering plants by spores",
+          "explanation": "This is the wrong way round."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fungi spread by tiny spores formed in the fruiting body. Flowering plants spread by seeds, protected and often carried by fruits.",
+      "difficulty": 2,
+      "tags": ["fungi", "angiosperms"]
+    },
+    {
+      "id": "bio.botany.c01.chapter.q07",
+      "type": "single",
+      "prompt": "Ergot replaces some grains in a rye ear with dark, poisonous bodies. In a healthy rye grain, which tissue stores the food, and what is its chromosome set?",
+      "options": [
+        {
+          "text": "Endosperm, triploid (3n)",
+          "explanation": "Right: in cereals the endosperm, formed by double fertilisation, is the food store."
+        },
+        {
+          "text": "Two cotyledons, diploid (2n)",
+          "explanation": "Rye is a monocot, so its embryo has only one cotyledon."
+        },
+        {
+          "text": "Mycelium, haploid (n)",
+          "explanation": "Mycelium is the body of a fungus, not a part of a grain."
+        },
+        {
+          "text": "Zygote, diploid (2n)",
+          "explanation": "The zygote grows into the embryo; it doesn't store food for the grain."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A cereal grain's food store is the endosperm: a sperm (n) fused with the central cell (2n), giving 3n. Flour is mostly ground endosperm.",
+      "difficulty": 3,
+      "tags": ["fungi", "angiosperms"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
