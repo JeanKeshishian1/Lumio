@@ -3,12 +3,17 @@ import { describe, expect, it } from "vitest";
 import { isPublicPath, safeNextPath } from "./paths";
 
 describe("isPublicPath", () => {
-  it.each(["/sign-in", "/sign-in/", "/auth/confirm", "/auth/anything"])(
-    "lets %s through without a session",
-    (path) => expect(isPublicPath(path)).toBe(true),
+  it.each([
+    "/sign-in",
+    "/sign-in/",
+    "/auth/confirm",
+    "/auth/anything",
+    "/offline",
+  ])("lets %s through without a session", (path) =>
+    expect(isPublicPath(path)).toBe(true),
   );
 
-  it.each(["/", "/learn", "/sign-inx", "/auth", "/me/sign-in"])(
+  it.each(["/", "/learn", "/sign-inx", "/auth", "/me/sign-in", "/offlinex"])(
     "protects %s",
     (path) => expect(isPublicPath(path)).toBe(false),
   );
