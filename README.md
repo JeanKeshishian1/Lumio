@@ -96,7 +96,8 @@ on a phone, where tapping a link would open the browser instead of the app.
 app/            routes and layouts; globals.css holds the theme tokens
   (app)/        the signed-in screens inside the app shell: Today (/), learn
                 (learn/[subject] is the syllabus tree, learn/[subject]/[topic]
-                a topic page, with flashcards/, exercises/ and quiz/ under it), review, progress, me (settings such as
+                a topic page, with flashcards/, exercises/ and quiz/ under it;
+                learn/[subject]/ladder/[bank] a pair or chapter quiz), review, progress, me (settings such as
                 me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
@@ -108,13 +109,13 @@ components/     UI components (ui/ has primitives such as ProgressBar; learn/
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
                 the PNGs are exported from it)
 lib/theme/      color math, theme prefs and their tests
-content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, later quiz banks
+content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, quizzes/ (pair, chapter and exam banks)
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
 scripts/        dev scripts (content:check)
 lib/supabase/   Supabase clients, config and generated database types
 lib/auth/       small pure helpers for the sign-in flow
-lib/domain/     pure rule logic with tests (progress math so far)
-lib/learn/      builds the Learn tree from the syllabus and the learner's progress
+lib/domain/     pure rule logic with tests (progress math, quiz ladder)
+lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes
 lib/quiz/       grading, drawing and scoring quizzes, and checking submitted answers
 lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template
