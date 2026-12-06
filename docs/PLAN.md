@@ -44,8 +44,8 @@ Subject (material)   Biology | Chemistry
 | Biology | General Biology | 59 |
 | Chemistry | General chemistry | 12 |
 | Chemistry | Inorganic chemistry | 13 |
-| Chemistry | Organic chemistry | 15 |
-| **Total** | | **128 topics** |
+| Chemistry | Organic chemistry | 16 (t26 to t41) |
+| **Total** | | **129 topics** (88 Biology, 41 Chemistry) |
 
 **Chapters.** The PDFs have no chapter level, so Lumio splits every section into
 chapters of 3 consecutive topics. If a section leaves a remainder of 1, that topic
@@ -89,8 +89,8 @@ Within each chapter of topics T1, T2, T3:
 On top of the ladder:
 - **Section exam** once every chapter in a section is complete (~25 questions,
   drawn from all chapters, weighted to past mistakes).
-- **Subject mock exam** on demand from the Progress screen (~40 questions, timed,
-  mirrors the real exam as far as known).
+- **Subject mock exam** on demand from the Progress screen and scheduled in the
+  final review weeks (~40 questions, timed, mixing every section's formats).
 
 Ladder quizzes become available when their topic quizzes are passed. A chapter is
 complete when all its topics are complete and its chapter quiz is passed (70%).
@@ -99,7 +99,28 @@ dedicated cross-topic questions plus a sample from each topic bank, so they
 don't just repeat the topic quizzes.
 
 **Question types:** single choice, multiple select, true/false, matching, ordering
-(e.g. stages of mitosis), fill in the blank, numeric (with tolerance and unit).
+(e.g. stages of mitosis), fill in the blank, numeric (with tolerance and unit),
+diagram labeling (tap the part of a line diagram), and short multi-step problems.
+
+**No single exam format.** Each topic gets the mix of types that best tests it,
+chosen during content generation and stored in the topic file (`quizFormat`).
+Pair, chapter and section quizzes combine the formats of the topics they cover.
+Guidelines:
+
+| Kind of topic | Main formats |
+|---|---|
+| Anatomy and physiology (eye, ear, heart, skeleton, digestion) | diagram labeling, matching structure to function, ordering (e.g. path of blood, path of food) |
+| Zoology and botany (phyla, classes) | matching organism to features, single choice, "odd one out" |
+| Cell biology and molecular biology | ordering (stages of mitosis/meiosis, transcription → translation), single/multiple choice, fill in the blank |
+| Genetics (General Biology t32 to t45) | multi-step cross problems (Punnett-style), numeric ratios and probabilities, single choice on terms |
+| Evolution and ecology | scenario-based single choice, matching examples to concepts, true/false with reason |
+| General chemistry calculations | numeric problems with units, multi-step problems, single choice on concepts |
+| Inorganic chemistry | complete the reaction, matching element/compound to property, preparation methods ordering |
+| Organic chemistry | naming (fill in the blank), complete the reaction, identify the isomer, classify compound |
+
+Quizzes are built to teach as well as test: wrong answers show the explanation
+right away, go into the mistakes notebook, and come back in spaced review.
+
 Every question has an explanation of why the right answer is right and, for
 choice questions, why each wrong option is wrong. Explanations show instantly
 after answering.
@@ -179,15 +200,68 @@ Inspired by the warm "summary card" reference:
 ### 3.9 Practical tools
 - **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
   counts toward XP; optional gentle sound.
-- **Exam countdown**: exam date per subject. Daily goal =
-  remaining topics ÷ (days left − review buffer), where the buffer is the last
-  10% of days (min 3) reserved for mock exams and review. Shown on Today and Progress.
+- **Exam countdown and study plan**: see section 3.10. Shown on Today and Progress.
 - **Progress screen**: bars for each subject, section, chapter and topic; a checklist
   view of the whole syllabus; weekly activity chart; mistakes by section.
 - **Settings**: accent color, light/dark/system, time zone, reminder window and count,
-  exam dates, pomodoro lengths, sound on/off.
+  exam deadlines, weekly study hours, pomodoro lengths, sound on/off.
 
-### 3.10 Navigation
+### 3.10 Study schedule and exam deadlines
+
+The learner works part time, so the default plan assumes a modest weekly load and
+follows the PDFs' order from start to end within each subject.
+
+**Weekly time budget (default, editable in Settings):** Monday to Friday 1.5 h,
+Saturday 3 h, Sunday 1 h (light day: review and flashcards only, still counts for
+the streak). About 11.5 h a week. A lighter holiday week (31 Dec to 7 Jan) runs at half load.
+
+**Effort per topic.** Each topic file carries an `effort` tag that sets its time
+estimate (explanation, flashcards, exercises and its quizzes), plus 20% for
+spaced review and ladder quizzes:
+
+| Effort | Hours | Typical topics |
+|---|---|---|
+| light | 1.5 | most of Botany and Zoology, evolution and ecology (Gen. Bio t50 to t59), simple descriptive topics |
+| medium | 2 | most Human body topics, cell biology, inorganic chemistry, most organic chemistry |
+| heavy | 3 | calculation topics (Gen. chem t01, t03, t06, t07, t09 to t11), genetics problems (Gen. Bio t34 to t45), transcription, translation, mitosis, meiosis, gametogenesis, nervous system, blood, heart, digestion, key organic topics (t26, t27, t29, t32, t38, t41) |
+
+That gives about 187 h for Biology and 95 h for Chemistry before review, roughly
+340 h in total.
+
+**Two subjects in parallel.** Every study day works on whichever subject is
+further behind its own schedule, so both subjects advance together and finish
+together, instead of Chemistry being forgotten while Biology is studied (or the
+reverse). Each subject keeps the PDF order: Biology runs Botany → Zoology →
+Human body → General Biology; Chemistry runs General → Inorganic → Organic.
+
+**Default timeline (start Monday 7 December 2026):**
+
+| Milestone | Target date |
+|---|---|
+| Biology: Botany done | 11 Dec 2026 |
+| Biology: Zoology done | 4 Jan 2027 |
+| Biology: Human body done | 10 Feb 2027 |
+| Chemistry: General chemistry done | 13 Feb 2027 |
+| Chemistry: Inorganic chemistry done | 10 Apr 2027 |
+| Chemistry: Organic chemistry done | 4 Jul 2027 |
+| Biology: General Biology done | 5 Jul 2027 |
+| Final review weeks: section exams retaken, mock exams, mistakes notebook cleared | 6 Jul to 24 Jul 2027 |
+| **Chemistry exam deadline** | **Sat 24 Jul 2027** |
+| **Biology exam deadline** | **Sun 25 Jul 2027** |
+
+**Deadlines are editable.** Each subject's exam date is a deadline the learner
+can move earlier or later in Settings at any time. When it moves, the plan is
+recomputed from what is left:
+- daily targets on Today ("today: finish t14 and 10 review cards") are re-spread
+  over the remaining study days, keeping the final review buffer
+  (10% of remaining days, at least 7 days);
+- if the new date needs more than 1.5× the weekly budget, Lumio shows the hours
+  per day it would take and suggests either raising the weekly hours or a later
+  date, but still lets the learner keep the earlier date;
+- falling behind (or getting ahead) recomputes the same way, with no penalty
+  beyond a friendly note.
+
+### 3.11 Navigation
 Bottom tab bar (mobile) / side rail (desktop): **Today · Learn · Review · Progress · Me**.
 - Learn: subject → section → chapter → topic, each with its bar and checkboxes.
 - Review: due items, flashcards, mistakes notebook.
@@ -234,6 +308,8 @@ Each topic file (validated with Zod in `lib/content/schema.ts`):
 Topic {
   id, subjectId, sectionId, chapterId, number, title, subtopics: string[],
   hasCalculations: boolean,
+  effort: 'light' | 'medium' | 'heavy',  // drives the study schedule
+  quizFormat: QuestionType[],            // the formats this topic's quizzes use
   explanation: { sections: { heading, body /* markdown */, figure? }[], keyPoints: string[] },
   flashcards: { id, front, back }[],
   exercises: { id, prompt, answer: number, unit, tolerance, hints: string[], solution }[],
@@ -250,7 +326,7 @@ Question {
 ### 5.2 Learner data (Supabase Postgres, all rows owned by the one user, RLS on)
 | Table | Purpose |
 |---|---|
-| `profile` | time zone, accent, theme mode, reminder window/count, exam dates, pomodoro settings, xp, level |
+| `profile` | time zone, accent, theme mode, reminder window/count, exam deadlines per subject, weekly hours per weekday, pomodoro settings, xp, level |
 | `topic_progress` | topic_id, explanation_read_at, exercises_done_at, best_quiz_score, completed_at |
 | `step_progress` | topic_id, step key (explanation section, exercise id), done_at, for fine checkboxes |
 | `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope ids, started_at, finished_at, score |
@@ -304,7 +380,7 @@ which includes calculations) to settle tone and format, then section by section.
 | `send-reminders` | every 5 min | Send due, unsent, unskipped reminders via Web Push (VAPID); pick the task at send time. |
 | `streak-saver` | every 15 min | At ~21:00 local, if nothing counted today and none sent yet, send one nudge. |
 
-All rule logic (streak close, freeze use, reminder time picking, review scheduling,
+All rule logic (streak close, freeze use, reminder time picking, review scheduling, study schedule,
 ladder unlocks, XP/levels) lives in pure TypeScript functions in `lib/domain/`,
 shared by the app and the Edge Functions, and covered by unit tests with fixed
 clocks and time zones (including DST changes).
@@ -328,7 +404,7 @@ Each phase ends in a working, deployed app and its own PR(s).
 4. **Motivation**: Today screen, streak + automatic freezes, XP/levels/badges, mascot moods.
 5. **Reminders**: push subscription and install onboarding, reminder planning and
    sending, quick-question screen, streak saver, reminder settings.
-6. **Tools and polish**: pomodoro, exam countdown and daily goal, Progress screen
+6. **Tools and polish**: pomodoro, study schedule with editable exam deadlines and daily targets, Progress screen
    charts, accessibility pass, empty states, offline handling.
 7. **Content rollout**: generate and review the remaining topics in batches
    (one section per batch), in the order the learner wants to study.
@@ -337,8 +413,7 @@ Phases 2 to 6 can start with the pilot chapter while phase 7 continues in parall
 
 ---
 
-## 9. Open questions (to confirm later, not blocking)
-- Exam dates for each subject (needed for the countdown/daily goal).
-- Study language: English only (as in the PDFs), or extra languages for key terms?
-- Real exam question format, so the mock exam can mirror it.
-- Which subject/section to study first (sets the content generation order).
+## 9. Answered questions
+- **Exam dates:** defaults set in 3.10 (24 and 25 July 2027), editable either way.
+- **Order:** PDF order within each subject, both subjects in parallel.
+- **Exam format:** no fixed format; each topic uses the formats that suit it (3.2).

@@ -5,7 +5,7 @@ Guidance for Claude (and humans) working in this repository.
 ## What Lumio is
 
 A mobile-first, installable web app that helps **one learner** study two fixed
-curricula, YSMU Biology and YSMU Chemistry (128 topics in total), with topic
+curricula, YSMU Biology and YSMU Chemistry (129 topics in total), with topic
 explanations, flashcards, calculation practice, a quiz ladder, spaced review,
 daily push reminders, a streak with automatic freezes, and a light gamification layer.
 
@@ -38,7 +38,7 @@ decision changes.
 app/                    Next.js routes (today, learn, review, progress, me, quick/[id])
 components/             UI components (ui/ for primitives, feature folders otherwise)
 lib/domain/             PURE rule logic: streak, freezes, ladder, review schedule,
-                        reminder time picking, XP/levels, progress math
+                        reminder time picking, XP/levels, progress math, study schedule
 lib/content/            content schema (Zod) and loaders
 lib/supabase/           clients, typed queries
 content/                syllabus.json, topic JSON files, ladder quiz banks, PROMPT.md
