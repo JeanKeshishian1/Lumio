@@ -30,11 +30,12 @@ npm run dev          # http://localhost:3000
 | `npm run format` / `format:check` | Prettier write / check |
 | `npm run typecheck` | Generate route types and run `tsc` |
 | `npm test` | Vitest unit tests |
+| `npm run content:check` | Validate everything under `content/` (add `-- --require-all` to also require every topic file) |
 | `npm run preview` | Build as a Cloudflare Worker and run it locally |
 | `npm run deploy` | Build and deploy to Cloudflare |
 | `npm run cf-typegen` | Generate types for Cloudflare bindings |
 
-CI runs lint, format check, typecheck, tests and the Cloudflare build on every PR.
+CI runs lint, format check, typecheck, tests, `content:check` and the Cloudflare build on every PR.
 
 ## Deploying
 
@@ -51,7 +52,8 @@ app/            routes and layouts; globals.css holds the theme tokens
 components/      UI components (theme/ has the accent and mode picker)
 lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), later topic files and quiz banks
-lib/content/    content schema (Zod), ID formats and loaders
+lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
+scripts/        dev scripts (content:check)
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
