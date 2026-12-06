@@ -10,6 +10,8 @@
 type Loader = () => Promise<{ default: unknown }>;
 
 export const topicFiles: Record<string, Loader> = {
+  "bio.botany.t01": () =>
+    import("@/content/biology/botany/bio.botany.t01.json"),
   "chem.general.t01": () =>
     import("@/content/chemistry/general/chem.general.t01.json"),
   "chem.general.t02": () =>

@@ -1,0 +1,459 @@
+{
+  "id": "bio.botany.t01",
+  "subjectId": "bio",
+  "sectionId": "bio.botany",
+  "chapterId": "bio.botany.c01",
+  "number": 1,
+  "title": "Fungi",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "A kingdom of their own",
+        "body": "**Fungi** are a separate kingdom of eukaryotes. They share some features with plants and some with animals.\n\n- Like **plants**, fungi don't move, grow throughout their lives and take in food by absorbing it through the cell wall.\n- Like **animals**, fungi have no chlorophyll and can't photosynthesise, so they are **heterotrophs**. Their cell walls contain **chitin** (the same substance as an insect's outer skeleton), and they store carbohydrate as **glycogen**, not starch.\n\nAbout 155,000 species have been named so far, from single-celled yeasts to huge underground networks, and scientists think millions more exist."
+      },
+      {
+        "heading": "Body and reproduction",
+        "body": "The body of most fungi is a **mycelium**, a network of thin, branching threads called **hyphae**. The mycelium spreads through soil, wood or food and absorbs nutrients over its whole surface.\n\nFungi reproduce mainly by **spores**, tiny cells that are carried by wind, water or animals and grow into a new mycelium. They also reproduce vegetatively, from pieces of mycelium, and yeasts reproduce by **budding**. Many fungi also have a sexual process."
+      },
+      {
+        "heading": "How fungi feed",
+        "body": "Fungi feed in three ways:\n\n- **Saprotrophs** feed on dead organic matter: fallen leaves, dead wood, food. With bacteria they are the main **decomposers**, returning minerals to the soil.\n- **Parasites** feed on living plants, animals or people and harm them.\n- **Symbionts** live in partnership with other organisms. In **mycorrhiza**, a fungus wraps around a tree's roots: it gives the tree water and minerals and receives sugars. A **lichen** is a partnership of a fungus with an alga or cyanobacterium."
+      },
+      {
+        "heading": "Cap mushrooms",
+        "body": "A **cap mushroom** has a mycelium in the soil and a **fruiting body** above ground, made of a **stalk** and a **cap**. The mycelium is the main body of the fungus; the fruiting body only makes spores.\n\nSpores form on the underside of the cap. In **tubular** mushrooms (porcini, birch bolete) it is a sponge of fine tubes. In **lamellar** (gilled) mushrooms (field mushroom, russula, fly agaric, death cap) it is a set of thin plates, the gills.\n\nMany cap mushrooms form mycorrhiza with trees, which is why the birch bolete grows under birches. Some are deadly: the **death cap** is the most dangerous poisonous mushroom, and the **fly agaric** is poisonous too."
+      },
+      {
+        "heading": "Molds and yeasts",
+        "body": "**Molds** are fungi that grow on food and damp surfaces.\n\n- **Mucor** (white mold) grows on bread and vegetables. Its mycelium has no cross walls, so it is one large cell with many nuclei. Its spores form in black, round **sporangia** on upright hyphae.\n- **Penicillium** (green or blue mold) has a mycelium divided by cross walls into cells. Its spores form in chains on brush-like branches. Some species make **penicillin**, the first antibiotic, discovered by Alexander Fleming in 1928.\n\n**Yeasts** are single-celled fungi that reproduce by budding. Without oxygen they carry out **alcoholic fermentation**, turning sugar into ethanol and carbon dioxide; this is used in baking and brewing."
+      },
+      {
+        "heading": "Parasitic fungi",
+        "body": "Parasitic fungi cause many plant diseases and damage crops:\n\n- **Smut** fungi turn cereal ears into black masses of spores.\n- **Rust** fungi make rusty spots on the leaves and stems of cereals.\n- **Ergot** infects rye ears and forms dark horn-shaped bodies that are poisonous to people and animals.\n- **Tinder fungi** (bracket fungi) live on tree trunks and rot the wood.\n\nSome fungi infect people: **ringworm** fungi affect the skin, hair and nails, and **Candida** causes thrush. Clean seed, crop rotation and hygiene help prevent these diseases."
+      }
+    ],
+    "keyPoints": [
+      "Fungi are a separate kingdom: heterotrophs with chitin in their cell walls and glycogen as their store.",
+      "The body of a fungus is a mycelium made of hyphae; fungi reproduce mainly by spores.",
+      "Fungi are saprotrophs (decomposers), parasites or symbionts (mycorrhiza, lichens).",
+      "A cap mushroom is a mycelium plus a fruiting body; spores form in tubes or on gills under the cap.",
+      "Mucor's mycelium is one multinucleate cell; Penicillium's is divided into cells and gives penicillin; yeasts bud and ferment sugar.",
+      "Smut, rust, ergot and tinder fungi are parasites of plants; ringworm fungi and Candida infect people."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.botany.t01.f01",
+      "front": "Mycelium",
+      "back": "The body of a fungus: a network of thin branching threads (hyphae)."
+    },
+    {
+      "id": "bio.botany.t01.f02",
+      "front": "Fungal cell wall",
+      "back": "Contains chitin, not cellulose."
+    },
+    {
+      "id": "bio.botany.t01.f03",
+      "front": "Storage carbohydrate of fungi",
+      "back": "Glycogen, as in animals (plants store starch)."
+    },
+    {
+      "id": "bio.botany.t01.f04",
+      "front": "Saprotroph",
+      "back": "An organism that feeds on dead organic matter; saprotrophic fungi are major decomposers."
+    },
+    {
+      "id": "bio.botany.t01.f05",
+      "front": "Mycorrhiza",
+      "back": "A partnership of a fungus and plant roots: the fungus gives water and minerals, the plant gives sugars."
+    },
+    {
+      "id": "bio.botany.t01.f06",
+      "front": "Lichen",
+      "back": "A partnership of a fungus with an alga or a cyanobacterium."
+    },
+    {
+      "id": "bio.botany.t01.f07",
+      "front": "Fruiting body",
+      "back": "The above-ground part of a cap mushroom (stalk and cap) that makes spores."
+    },
+    {
+      "id": "bio.botany.t01.f08",
+      "front": "Tubular vs lamellar mushrooms",
+      "back": "Tubular (porcini, birch bolete) have tubes under the cap; lamellar (field mushroom, fly agaric, death cap) have gills."
+    },
+    {
+      "id": "bio.botany.t01.f09",
+      "front": "Most dangerous poisonous mushroom",
+      "back": "The death cap, a lamellar mushroom."
+    },
+    {
+      "id": "bio.botany.t01.f10",
+      "front": "Mucor",
+      "back": "White mold; its mycelium has no cross walls (one multinucleate cell); black round sporangia."
+    },
+    {
+      "id": "bio.botany.t01.f11",
+      "front": "Penicillium",
+      "back": "Green mold with a mycelium divided into cells and brush-like spore branches; source of penicillin (Fleming, 1928)."
+    },
+    {
+      "id": "bio.botany.t01.f12",
+      "front": "Yeast",
+      "back": "A single-celled fungus that buds and ferments sugar into ethanol and carbon dioxide."
+    },
+    {
+      "id": "bio.botany.t01.f13",
+      "front": "Ergot",
+      "back": "A parasitic fungus of rye ears that forms poisonous dark horn-shaped bodies."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.botany.t01.q01",
+      "type": "single",
+      "prompt": "What substance is found in the cell walls of fungi?",
+      "options": [
+        {
+          "text": "Chitin",
+          "explanation": "Right: fungal cell walls contain chitin."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "Cellulose is the main substance of plant cell walls."
+        },
+        {
+          "text": "Peptidoglycan (murein)",
+          "explanation": "That is found in bacterial cell walls."
+        },
+        {
+          "text": "Fungi have no cell wall",
+          "explanation": "Fungi do have a cell wall; animal cells are the ones without one."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chitin in the cell wall is one of the features fungi share with animals (it forms insects' outer skeletons).",
+      "difficulty": 1,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.botany.t01.q02",
+      "type": "multiple",
+      "prompt": "Which features do fungi share with animals? Select all that apply.",
+      "options": [
+        {
+          "text": "Heterotrophic nutrition",
+          "explanation": "Shared with animals: fungi can't photosynthesise."
+        },
+        {
+          "text": "Glycogen as the storage carbohydrate",
+          "explanation": "Shared with animals: plants store starch instead."
+        },
+        {
+          "text": "Chitin in their bodies",
+          "explanation": "Shared with animals: chitin forms the outer skeleton of insects and other arthropods."
+        },
+        {
+          "text": "Growth throughout life",
+          "explanation": "This is a plant-like feature of fungi."
+        },
+        {
+          "text": "Absorbing food through the cell wall",
+          "explanation": "This is plant-like: animals take food in and digest it inside the body."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Fungi are animal-like in heterotrophy, glycogen and chitin, and plant-like in their fixed lifestyle, lifelong growth and feeding by absorption.",
+      "difficulty": 2,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.botany.t01.q03",
+      "type": "fill_blank",
+      "prompt": "The body of a fungus, the ___, is made of thin threads called hyphae.",
+      "answer": ["mycelium", "the mycelium"],
+      "explanation": "The mycelium is a network of hyphae that spreads through the substrate and absorbs nutrients.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.botany.t01.q04",
+      "type": "true_false",
+      "prompt": "The fruiting body is the main body of a cap mushroom.",
+      "answer": false,
+      "explanation": "False. The main body is the mycelium in the soil. The fruiting body (stalk and cap) is only the part that makes spores.",
+      "difficulty": 1,
+      "tags": ["cap mushrooms"]
+    },
+    {
+      "id": "bio.botany.t01.q05",
+      "type": "single",
+      "prompt": "Where do the spores of a cap mushroom form?",
+      "options": [
+        {
+          "text": "On the gills or in the tubes under the cap",
+          "explanation": "Right: the underside of the cap is where spores develop."
+        },
+        {
+          "text": "Inside the stalk",
+          "explanation": "The stalk only holds the cap up."
+        },
+        {
+          "text": "In the mycelium in the soil",
+          "explanation": "The mycelium feeds the fungus; in cap mushrooms the spores form in the fruiting body."
+        },
+        {
+          "text": "On the top surface of the cap",
+          "explanation": "The top of the cap is a protective skin."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Lamellar mushrooms form spores on their gills and tubular mushrooms inside their tubes, both under the cap.",
+      "difficulty": 1,
+      "tags": ["cap mushrooms"]
+    },
+    {
+      "id": "bio.botany.t01.q06",
+      "type": "multiple",
+      "prompt": "Which of these are lamellar (gilled) mushrooms? Select all that apply.",
+      "options": [
+        {
+          "text": "Field mushroom (champignon)",
+          "explanation": "Lamellar: it has pink to brown gills under the cap."
+        },
+        {
+          "text": "Fly agaric",
+          "explanation": "Lamellar: it has white gills."
+        },
+        {
+          "text": "Death cap",
+          "explanation": "Lamellar: it has white gills, which helps tell it apart from edible look-alikes."
+        },
+        {
+          "text": "Porcini (cep)",
+          "explanation": "Tubular: the underside of its cap is a sponge of tubes."
+        },
+        {
+          "text": "Birch bolete",
+          "explanation": "Tubular, like other boletes."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Boletes such as porcini and birch bolete are tubular; field mushrooms, fly agaric and death cap have gills.",
+      "difficulty": 2,
+      "tags": ["cap mushrooms"]
+    },
+    {
+      "id": "bio.botany.t01.q07",
+      "type": "single",
+      "prompt": "Which mushroom is the most dangerous poisonous one?",
+      "options": [
+        {
+          "text": "Death cap",
+          "explanation": "Right: it causes most of the world's deaths from mushroom poisoning."
+        },
+        {
+          "text": "Porcini",
+          "explanation": "Porcini is a valued edible mushroom."
+        },
+        {
+          "text": "Chanterelle",
+          "explanation": "Chanterelles are edible."
+        },
+        {
+          "text": "Field mushroom",
+          "explanation": "Field mushrooms are edible, though young death caps can be mistaken for them."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The death cap's toxins damage the liver and kidneys, and even a small piece can kill. Never pick mushrooms you can't identify for certain.",
+      "difficulty": 1,
+      "tags": ["cap mushrooms"]
+    },
+    {
+      "id": "bio.botany.t01.q08",
+      "type": "single",
+      "prompt": "What is mycorrhiza?",
+      "options": [
+        {
+          "text": "A partnership of a fungus and the roots of a plant",
+          "explanation": "Right: both partners gain from it."
+        },
+        {
+          "text": "A fungus that parasitises plant roots",
+          "explanation": "In mycorrhiza both partners benefit, so it isn't parasitism."
+        },
+        {
+          "text": "A partnership of a fungus and an alga",
+          "explanation": "That is a lichen."
+        },
+        {
+          "text": "Swellings on legume roots with nitrogen-fixing bacteria",
+          "explanation": "Those are root nodules, made by bacteria, not fungi."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In mycorrhiza the fungus supplies water and minerals to the plant and receives sugars made by photosynthesis.",
+      "difficulty": 2,
+      "tags": ["nutrition"]
+    },
+    {
+      "id": "bio.botany.t01.q09",
+      "type": "matching",
+      "prompt": "Match each fungus to its description.",
+      "pairs": [
+        {
+          "left": "Mucor",
+          "right": "White mold whose mycelium is one multinucleate cell"
+        },
+        {
+          "left": "Penicillium",
+          "right": "Green mold with brush-like spore branches; gives penicillin"
+        },
+        {
+          "left": "Yeast",
+          "right": "Single cells that bud and ferment sugar"
+        },
+        {
+          "left": "Ergot",
+          "right": "Parasite of rye ears that is poisonous to people"
+        },
+        {
+          "left": "Tinder fungus",
+          "right": "Bracket fungus that rots tree trunks"
+        }
+      ],
+      "explanation": "Mucor and Penicillium are molds, yeasts are single-celled, and ergot and tinder fungi are plant parasites.",
+      "difficulty": 2,
+      "tags": ["molds", "parasites"]
+    },
+    {
+      "id": "bio.botany.t01.q10",
+      "type": "true_false",
+      "prompt": "The mycelium of Mucor has no cross walls, so it is one large cell with many nuclei.",
+      "answer": true,
+      "explanation": "True. This is how Mucor differs from Penicillium, whose mycelium is divided into cells by cross walls.",
+      "difficulty": 2,
+      "tags": ["molds"]
+    },
+    {
+      "id": "bio.botany.t01.q11",
+      "type": "single",
+      "prompt": "What does yeast produce from sugar during alcoholic fermentation?",
+      "options": [
+        {
+          "text": "Ethanol and carbon dioxide",
+          "explanation": "Right: the CO₂ makes dough rise and the ethanol is the basis of brewing."
+        },
+        {
+          "text": "Lactic acid",
+          "explanation": "Lactic acid comes from lactic acid bacteria (and from muscles short of oxygen)."
+        },
+        {
+          "text": "Oxygen and glucose",
+          "explanation": "That is photosynthesis, which fungi can't carry out."
+        },
+        {
+          "text": "Penicillin",
+          "explanation": "Penicillin is made by the mold Penicillium."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without oxygen, yeast breaks sugar down into ethanol and carbon dioxide, releasing a little energy.",
+      "difficulty": 1,
+      "tags": ["molds"]
+    },
+    {
+      "id": "bio.botany.t01.q12",
+      "type": "single",
+      "prompt": "Which plant does ergot most often infect?",
+      "options": [
+        {
+          "text": "Rye",
+          "explanation": "Right: ergot forms dark horn-shaped bodies in rye ears."
+        },
+        {
+          "text": "Potato",
+          "explanation": "Ergot infects the ears of cereals and grasses, not potato."
+        },
+        {
+          "text": "Birch",
+          "explanation": "Birches are attacked by tinder fungi, not ergot."
+        },
+        {
+          "text": "Sunflower",
+          "explanation": "Ergot is a parasite of cereals and grasses."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flour from rye contaminated with ergot bodies is poisonous, so seed is cleaned before sowing and grain before milling.",
+      "difficulty": 1,
+      "tags": ["parasites"]
+    },
+    {
+      "id": "bio.botany.t01.q13",
+      "type": "single",
+      "prompt": "Which is the odd one out?",
+      "options": [
+        {
+          "text": "Penicillium",
+          "explanation": "Right: it is a mold, mostly a saprotroph, while the others are plant parasites."
+        },
+        {
+          "text": "Smut",
+          "explanation": "Smut is a parasite of cereals."
+        },
+        {
+          "text": "Rust",
+          "explanation": "Rust is a parasite of cereals."
+        },
+        {
+          "text": "Ergot",
+          "explanation": "Ergot is a parasite of rye."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Smut, rust and ergot are parasitic fungi of crops. Penicillium usually grows on dead organic matter and food.",
+      "difficulty": 2,
+      "tags": ["parasites"]
+    },
+    {
+      "id": "bio.botany.t01.q14",
+      "type": "single",
+      "prompt": "Which fungus causes thrush in people?",
+      "options": [
+        {
+          "text": "Candida",
+          "explanation": "Right: Candida, a yeast-like fungus, causes thrush."
+        },
+        {
+          "text": "Mucor",
+          "explanation": "Mucor is a mold on food."
+        },
+        {
+          "text": "Fly agaric",
+          "explanation": "Fly agaric is a poisonous cap mushroom."
+        },
+        {
+          "text": "Ergot",
+          "explanation": "Ergot poisons people who eat contaminated grain, but it doesn't cause thrush."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Candida normally lives on the skin and mucous membranes; it causes thrush when it overgrows.",
+      "difficulty": 2,
+      "tags": ["parasites"]
+    }
+  ],
+  "sources": ["Fungi. Cap mushrooms. Mold mushrooms. Parasitic fungi."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
