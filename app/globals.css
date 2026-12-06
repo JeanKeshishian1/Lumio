@@ -1,26 +1,132 @@
 @import "tailwindcss";
 
+/*
+ * Lumio design tokens (docs/PLAN.md section 4).
+ *
+ * Every color in the app comes from these variables. Each one is written as
+ * light-dark(<light value>, <dark value>), so one list covers both modes.
+ * Accent tokens are derived from a single hue, --accent-h, which the accent
+ * picker sets on <html>. lib/theme/tokens.test.ts parses this file and checks
+ * WCAG AA contrast for every hue in both modes, so keep the format:
+ *   --name: light-dark(oklch(L C H), oklch(L C H));
+ */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+  --accent-h: 290;
+
+  /* Neutrals: warm cream in light mode, deep plum-navy in dark mode. */
+  --bg: light-dark(oklch(0.975 0.012 85), oklch(0.2 0.03 290));
+  --surface: light-dark(oklch(1 0 0), oklch(0.255 0.032 290));
+  --surface-sunken: light-dark(oklch(0.95 0.014 85), oklch(0.17 0.028 290));
+  --border: light-dark(oklch(0.9 0.014 85), oklch(0.33 0.03 290));
+  --text: light-dark(oklch(0.27 0.025 290), oklch(0.95 0.01 290));
+  --muted: light-dark(oklch(0.5 0.02 290), oklch(0.76 0.02 290));
+
+  /* Status colors: the plain token is safe for text and icons on bg and
+     surface; the -soft token is a calm fill to put that text on. */
+  --success: light-dark(oklch(0.48 0.09 155), oklch(0.83 0.09 155));
+  --success-soft: light-dark(oklch(0.94 0.04 155), oklch(0.31 0.045 155));
+  --warn: light-dark(oklch(0.5 0.09 65), oklch(0.85 0.09 75));
+  --warn-soft: light-dark(oklch(0.95 0.045 80), oklch(0.32 0.045 70));
+  --danger: light-dark(oklch(0.5 0.13 20), oklch(0.8 0.09 20));
+  --danger-soft: light-dark(oklch(0.94 0.03 20), oklch(0.31 0.05 20));
+}
+
+/* Accent tokens are declared on any element that sets its own --accent-h
+   (such as the picker's swatches), so they recompute for that hue. */
+:root,
+[data-accent-scope] {
+  /* Pastel fill for buttons and highlights, with dark text on it. */
+  --accent: light-dark(
+    oklch(0.8 0.09 var(--accent-h)),
+    oklch(0.8 0.08 var(--accent-h))
+  );
+  --accent-contrast: light-dark(
+    oklch(0.27 0.04 var(--accent-h)),
+    oklch(0.22 0.03 var(--accent-h))
+  );
+  /* Very light tint for selected states, chips and card washes. */
+  --accent-soft: light-dark(
+    oklch(0.94 0.025 var(--accent-h)),
+    oklch(0.32 0.05 var(--accent-h))
+  );
+  /* Accent-colored text, icons and focus rings on bg and surface. */
+  --accent-strong: light-dark(
+    oklch(0.5 0.08 var(--accent-h)),
+    oklch(0.84 0.07 var(--accent-h))
+  );
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* Lock Tailwind's own palette away so components can only use the tokens. */
+@theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-strong: var(--accent-strong);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  --font-sans: var(--font-nunito), ui-rounded, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  /* Soft, rounded shapes: cards use rounded-card, buttons rounded-full. */
+  --radius-card: 1.375rem;
+
+  --shadow-card:
+    0 1px 2px oklch(0.3 0.03 290 / 0.06), 0 8px 24px oklch(0.3 0.03 290 / 0.06);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-strong);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--text);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
