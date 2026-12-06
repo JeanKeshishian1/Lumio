@@ -283,15 +283,28 @@ Direction from the reference images: lavender/purple line-illustration screens
 with lots of white space, rounded cards and soft fills; plus a warm cream
 "summary card" layout with a large number, a short sentence and a clear button.
 
-- **Tokens as CSS variables** (`--bg`, `--surface`, `--text`, `--muted`,
-  `--accent`, `--accent-soft`, `--accent-contrast`, `--success`, `--warn`, `--danger`).
-  Tailwind reads them, so no component hardcodes a color.
+- **Tokens as CSS variables** in `app/globals.css`: neutrals (`--bg`, `--surface`,
+  `--surface-sunken`, `--border`, `--text`, `--muted`), accent (`--accent` fill,
+  `--accent-contrast` text on it, `--accent-soft` tint, `--accent-strong` accent
+  text and focus rings) and status (`--success`, `--warn`, `--danger`, each with a
+  `-soft` fill). Each is one `light-dark()` value, so both modes live in one list.
+  Tailwind reads them (`bg-surface`, `text-accent-strong`...) and its default
+  palette is turned off, so no component can hardcode a color.
+- **Contrast is tested**: a unit test parses the tokens and checks WCAG AA (4.5:1)
+  for every text/background pair, in both modes, for all 360 accent hues, and
+  that every color stays inside the sRGB gamut.
 - **Accent picker**: presets Lavender (default), Mint, Peach, Sky, Rose, Butter, plus
-  a custom hue slider. Tints and the soft variant are derived in OKLCH so every
-  accent keeps the same lightness and passes WCAG AA for text on buttons.
+  a custom hue slider (Lavender 290, Mint 165, Peach 50, Sky 235, Rose 355,
+  Butter 95, as OKLCH hues). An accent is only a hue (`--accent-h`); every accent
+  token is derived from it in OKLCH at fixed lightness and chroma, so every
+  accent passes WCAG AA. Buttons are pastel with dark text.
+- **Saving the choice**: mode and accent are kept in `localStorage` and applied by a
+  tiny inline script in `<head>` before first paint (no flash). They move to the
+  `profile` row once the database exists (PR 6).
 - **Light mode**: warm off-white/cream background, white cards.
   **Dark mode**: deep plum-navy background, slightly lifted cards, accents
-  softened. Follows system by default.
+  softened. Follows the device setting by default ("Auto"); the learner can
+  force Light or Dark.
 - **Shape and type**: 20 to 24px card radius, pill buttons, generous spacing;
   a friendly rounded sans for UI (e.g. Nunito or Plus Jakarta Sans) and a soft
   serif for big headings (e.g. Fraunces), like the summary-card reference.
