@@ -1,0 +1,381 @@
+{
+  "id": "chem.general.t04",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c02",
+  "number": 4,
+  "title": "Covalent bonding",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What a covalent bond is",
+        "body": "A **chemical bond** holds atoms together. In a **covalent bond**, two atoms share one or more pairs of electrons; each shared pair belongs to both atoms at once. Covalent bonds usually form between non-metal atoms.\n\nA shared pair can form in two ways:\n\n- **Exchange mechanism:** each atom gives one unpaired electron, as in H· + ·H → H:H.\n- **Donor–acceptor mechanism:** one atom (the donor) gives a whole lone pair and the other (the acceptor) gives an empty orbital. Ammonia and a hydrogen ion form the ammonium ion this way: NH₃ + H⁺ → NH₄⁺.\n\nWe draw shared pairs as dashes: H–H, H–Cl, O=O."
+      },
+      {
+        "heading": "Polar and non-polar bonds",
+        "body": "If the two atoms are the same (H₂, Cl₂, N₂), they pull on the shared pair equally: the bond is **non-polar covalent**.\n\nIf the atoms differ in **electronegativity**, the pair shifts towards the more electronegative atom, which gains a small negative charge (δ−) while the other gains δ+. This is a **polar covalent** bond, as in H–Cl (δ+ on H, δ− on Cl) or the O–H bonds in water. The bigger the difference in electronegativity, the more polar the bond: H–F is more polar than H–Cl, which is more polar than H–I. A very large difference gives an ionic bond (topic 5)."
+      },
+      {
+        "heading": "Sigma and pi bonds",
+        "body": "Bonds also differ in how the orbitals overlap.\n\n- A **σ (sigma) bond** forms when orbitals overlap head-on, along the line joining the two nuclei. The overlap is large, so σ bonds are strong. Every single bond is a σ bond.\n- A **π (pi) bond** forms when two p orbitals overlap sideways, above and below that line. The overlap is smaller, so a π bond is weaker than a σ bond, and it only forms on top of a σ bond.\n\nSo:\n\n- **Single bond** = 1 σ (C–C in ethane, H–Cl)\n- **Double bond** = 1 σ + 1 π (C=C in ethene, O=O)\n- **Triple bond** = 1 σ + 2 π (N≡N, C≡C in ethyne)\n\n*Example:* ethene, C₂H₄, has 4 C–H σ bonds and one C=C, so 5 σ bonds and 1 π bond."
+      },
+      {
+        "heading": "Properties of the covalent bond",
+        "body": "- **Length:** the distance between the bonded nuclei. More shared pairs pull the atoms closer: C–C 154 pm, C=C 134 pm, C≡C 120 pm.\n- **Energy:** the energy needed to break the bond. Multiple bonds are stronger: about 350, 610 and 840 kJ/mol for C–C, C=C and C≡C. N≡N (about 940 kJ/mol) is so strong that nitrogen gas is very unreactive.\n- **Saturation:** an atom can form only a limited number of covalent bonds, set by its unpaired electrons and free orbitals. That is why hydrogen and chlorine form H₂ and HCl, never H₃.\n- **Directionality:** bonds point in definite directions, which gives molecules their shape. In methane, CH₄, the bonds point to the corners of a tetrahedron, 109.5° apart; water is bent, with an angle of 104.5°.\n- **Polarity:** how far the shared pair is shifted, as described above."
+      },
+      {
+        "heading": "Hybridisation and shape",
+        "body": "To explain bond directions, chemists use **hybridisation**: an atom's s and p orbitals mix into equal hybrid orbitals.\n\n- **sp³** (one s + three p): 4 orbitals at 109.5°, a tetrahedron. Example: CH₄.\n- **sp²** (one s + two p): 3 orbitals at 120° in a plane. Example: BF₃, and each carbon in ethene.\n- **sp** (one s + one p): 2 orbitals at 180°, a straight line. Example: BeCl₂, and each carbon in ethyne.\n\nThe p orbitals left unhybridised in sp² and sp atoms are the ones that form π bonds."
+      }
+    ],
+    "keyPoints": [
+      "A covalent bond is a shared electron pair, formed by the exchange or the donor–acceptor mechanism.",
+      "Identical atoms give a non-polar bond; different electronegativities give a polar bond, shifted to the more electronegative atom.",
+      "σ bonds come from head-on overlap and are stronger; π bonds come from sideways p overlap and only add to a σ bond.",
+      "Single = 1σ, double = 1σ + 1π, triple = 1σ + 2π; more bonds between two atoms means shorter and stronger.",
+      "Covalent bonds have length, energy, saturation, directionality and polarity.",
+      "sp³ = 109.5° (CH₄), sp² = 120° (BF₃, ethene), sp = 180° (BeCl₂, ethyne)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t04.f01",
+      "front": "Covalent bond",
+      "back": "A chemical bond formed by one or more electron pairs shared between two atoms."
+    },
+    {
+      "id": "chem.general.t04.f02",
+      "front": "Exchange vs donor–acceptor mechanism",
+      "back": "Exchange: each atom gives one electron. Donor–acceptor: one atom gives a lone pair, the other an empty orbital (NH₃ + H⁺ → NH₄⁺)."
+    },
+    {
+      "id": "chem.general.t04.f03",
+      "front": "Non-polar covalent bond",
+      "back": "A bond between identical atoms, where the shared pair is held equally (H₂, Cl₂, N₂)."
+    },
+    {
+      "id": "chem.general.t04.f04",
+      "front": "Polar covalent bond",
+      "back": "A bond between atoms of different electronegativity; the shared pair shifts towards the more electronegative atom (H–Cl)."
+    },
+    {
+      "id": "chem.general.t04.f05",
+      "front": "σ (sigma) bond",
+      "back": "Head-on overlap of orbitals along the line joining the nuclei; strong; every single bond is σ."
+    },
+    {
+      "id": "chem.general.t04.f06",
+      "front": "π (pi) bond",
+      "back": "Sideways overlap of p orbitals above and below the bond axis; weaker than σ; forms only on top of a σ bond."
+    },
+    {
+      "id": "chem.general.t04.f07",
+      "front": "Double bond",
+      "back": "1 σ + 1 π, e.g. C=C in ethene, O=O."
+    },
+    {
+      "id": "chem.general.t04.f08",
+      "front": "Triple bond",
+      "back": "1 σ + 2 π, e.g. N≡N, C≡C in ethyne."
+    },
+    {
+      "id": "chem.general.t04.f09",
+      "front": "Bond length and energy trend",
+      "back": "Single → double → triple: shorter and stronger."
+    },
+    {
+      "id": "chem.general.t04.f10",
+      "front": "Saturation of covalent bonds",
+      "back": "An atom can form only a limited number of covalent bonds."
+    },
+    {
+      "id": "chem.general.t04.f11",
+      "front": "Directionality of covalent bonds",
+      "back": "Bonds point at definite angles, which gives molecules their shape (CH₄ 109.5°, H₂O 104.5°)."
+    },
+    {
+      "id": "chem.general.t04.f12",
+      "front": "sp³, sp², sp angles",
+      "back": "sp³ 109.5° (tetrahedral), sp² 120° (planar), sp 180° (linear)."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "chem.general.t04.q01",
+      "type": "single",
+      "prompt": "How is a covalent bond formed?",
+      "options": [
+        {
+          "text": "By a pair of electrons shared between two atoms",
+          "explanation": "Right: the shared pair belongs to both atoms."
+        },
+        {
+          "text": "By one atom giving electrons to another",
+          "explanation": "Electron transfer forms ions, and their attraction is an ionic bond."
+        },
+        {
+          "text": "By metal cations held in a cloud of free electrons",
+          "explanation": "That describes the metallic bond."
+        },
+        {
+          "text": "By a hydrogen atom attracted to a lone pair on a nearby molecule",
+          "explanation": "That is a hydrogen bond, which is much weaker."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A covalent bond is a shared electron pair, usually between non-metal atoms.",
+      "difficulty": 1,
+      "tags": ["covalent"]
+    },
+    {
+      "id": "chem.general.t04.q02",
+      "type": "multiple",
+      "prompt": "Which molecules have non-polar covalent bonds? Select all that apply.",
+      "options": [
+        {
+          "text": "H₂",
+          "explanation": "Non-polar: two identical atoms."
+        },
+        {
+          "text": "Cl₂",
+          "explanation": "Non-polar: two identical atoms."
+        },
+        {
+          "text": "N₂",
+          "explanation": "Non-polar: two identical atoms, joined by a triple bond."
+        },
+        {
+          "text": "HCl",
+          "explanation": "Polar: chlorine is more electronegative than hydrogen."
+        },
+        {
+          "text": "H₂O",
+          "explanation": "Polar: the O–H bonds are shifted towards oxygen."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Bonds between identical atoms are non-polar; bonds between different non-metals are polar.",
+      "difficulty": 1,
+      "tags": ["polarity"]
+    },
+    {
+      "id": "chem.general.t04.q03",
+      "type": "fill_blank",
+      "prompt": "In a polar covalent bond, the shared electron pair shifts towards the more ___ atom.",
+      "answer": ["electronegative"],
+      "explanation": "The more electronegative atom pulls the pair closer and gains a partial negative charge, δ−.",
+      "difficulty": 1,
+      "tags": ["polarity"]
+    },
+    {
+      "id": "chem.general.t04.q04",
+      "type": "single",
+      "prompt": "Which bond is the most polar?",
+      "options": [
+        {
+          "text": "H–F",
+          "explanation": "Right: fluorine is the most electronegative element, so the difference from H is the largest."
+        },
+        {
+          "text": "H–Cl",
+          "explanation": "Chlorine is less electronegative than fluorine."
+        },
+        {
+          "text": "H–Br",
+          "explanation": "Bromine is even less electronegative than chlorine."
+        },
+        {
+          "text": "H–I",
+          "explanation": "Iodine is the least electronegative halogen here, so H–I is the least polar."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Polarity grows with the electronegativity difference. Down group 17 (F, Cl, Br, I) electronegativity falls, so H–F is the most polar.",
+      "difficulty": 2,
+      "tags": ["polarity"]
+    },
+    {
+      "id": "chem.general.t04.q05",
+      "type": "single",
+      "prompt": "What does a triple bond consist of?",
+      "options": [
+        {
+          "text": "1 σ bond and 2 π bonds",
+          "explanation": "Right: one head-on overlap plus two sideways ones."
+        },
+        {
+          "text": "3 σ bonds",
+          "explanation": "Only one σ bond can form between two atoms."
+        },
+        {
+          "text": "2 σ bonds and 1 π bond",
+          "explanation": "There is only ever one σ bond between two atoms."
+        },
+        {
+          "text": "3 π bonds",
+          "explanation": "A π bond can't exist without a σ bond."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Between two atoms there is at most one σ bond; extra shared pairs are π bonds. Triple = 1σ + 2π.",
+      "difficulty": 1,
+      "tags": ["sigma pi"]
+    },
+    {
+      "id": "chem.general.t04.q06",
+      "type": "true_false",
+      "prompt": "A π bond can form between two atoms without a σ bond.",
+      "answer": false,
+      "explanation": "False. A π bond always adds to an existing σ bond, so it appears only in double and triple bonds.",
+      "difficulty": 1,
+      "tags": ["sigma pi"]
+    },
+    {
+      "id": "chem.general.t04.q07",
+      "type": "numeric",
+      "prompt": "How many σ bonds are in one molecule of ethene, H₂C=CH₂?",
+      "answer": 5,
+      "unit": "σ bonds",
+      "tolerance": 0,
+      "check": "4 + 1",
+      "explanation": "4 C–H single bonds are 4 σ, and the C=C double bond has 1 σ (plus 1 π): 5 σ bonds in all.",
+      "difficulty": 2,
+      "tags": ["sigma pi"]
+    },
+    {
+      "id": "chem.general.t04.q08",
+      "type": "numeric",
+      "prompt": "How many π bonds are in one molecule of carbon dioxide, O=C=O?",
+      "answer": 2,
+      "unit": "π bonds",
+      "tolerance": 0,
+      "check": "2 * 1",
+      "explanation": "Each C=O double bond has 1 σ and 1 π, and there are two of them: 2 π bonds (and 2 σ).",
+      "difficulty": 2,
+      "tags": ["sigma pi"]
+    },
+    {
+      "id": "chem.general.t04.q09",
+      "type": "ordering",
+      "prompt": "Put these carbon–carbon bonds in order from shortest to longest.",
+      "items": ["C≡C (triple)", "C=C (double)", "C–C (single)"],
+      "explanation": "More shared pairs pull the nuclei closer: C≡C 120 pm, C=C 134 pm, C–C 154 pm.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.general.t04.q10",
+      "type": "matching",
+      "prompt": "Match each property of the covalent bond to its meaning.",
+      "pairs": [
+        {
+          "left": "Length",
+          "right": "Distance between the bonded nuclei"
+        },
+        {
+          "left": "Energy",
+          "right": "Energy needed to break the bond"
+        },
+        {
+          "left": "Saturation",
+          "right": "An atom forms only a limited number of bonds"
+        },
+        {
+          "left": "Directionality",
+          "right": "Bonds point at definite angles, giving molecules a shape"
+        },
+        {
+          "left": "Polarity",
+          "right": "Shift of the shared pair towards one atom"
+        }
+      ],
+      "explanation": "These five properties describe every covalent bond.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.general.t04.q11",
+      "type": "single",
+      "prompt": "In which case does a bond form by the donor–acceptor mechanism?",
+      "options": [
+        {
+          "text": "NH₃ + H⁺ → NH₄⁺",
+          "explanation": "Right: nitrogen's lone pair goes into the empty orbital of H⁺."
+        },
+        {
+          "text": "H + H → H₂",
+          "explanation": "Each H gives one electron: exchange mechanism."
+        },
+        {
+          "text": "Cl + Cl → Cl₂",
+          "explanation": "Each Cl gives one unpaired electron: exchange mechanism."
+        },
+        {
+          "text": "C + 4H → CH₄",
+          "explanation": "Each bond pairs one C electron with one H electron: exchange mechanism."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In NH₄⁺ the fourth N–H bond forms from nitrogen's lone pair (donor) and the empty orbital of H⁺ (acceptor). Once formed, all four N–H bonds are identical.",
+      "difficulty": 2,
+      "tags": ["mechanism"]
+    },
+    {
+      "id": "chem.general.t04.q12",
+      "type": "single",
+      "prompt": "What is the bond angle in methane, CH₄?",
+      "options": [
+        {
+          "text": "109.5°",
+          "explanation": "Right: sp³ carbon, tetrahedral shape."
+        },
+        {
+          "text": "90°",
+          "explanation": "The bonds spread out further than a right angle to get as far apart as possible."
+        },
+        {
+          "text": "120°",
+          "explanation": "120° is for sp², as in BF₃ or ethene."
+        },
+        {
+          "text": "180°",
+          "explanation": "180° is for sp, as in BeCl₂ or ethyne."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carbon in methane is sp³ hybridised; its four bonds point to the corners of a tetrahedron, 109.5° apart.",
+      "difficulty": 2,
+      "tags": ["shape"]
+    },
+    {
+      "id": "chem.general.t04.q13",
+      "type": "true_false",
+      "prompt": "The triple bond in N₂ is very strong, which is why nitrogen gas is unreactive at room temperature.",
+      "answer": true,
+      "explanation": "True. Breaking N≡N takes about 940 kJ/mol, one of the highest bond energies, so N₂ reacts only under harsh conditions.",
+      "difficulty": 1,
+      "tags": ["properties"]
+    }
+  ],
+  "sources": [
+    "Chemical bonding. Covalent bond, σ- and π- bonds. Single, double and triple bonds. Properties of covalent bond."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and Chemistry LibreTexts bond tables)",
+    "reviewedAt": "2026-12-06"
+  }
+}
