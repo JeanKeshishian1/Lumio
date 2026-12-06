@@ -1,0 +1,84 @@
+{
+  "id": "chem.general.c03.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.general.t07", "chem.general.t08"],
+  "questions": [
+    {
+      "id": "chem.general.c03.pair1.q01",
+      "type": "numeric",
+      "prompt": "What is the concentration of Na⁺ ions in a 0.1 mol/L sodium sulfate, Na₂SO₄, solution?",
+      "answer": 0.2,
+      "unit": "mol/L",
+      "tolerance": 0.001,
+      "check": "0.1 * 2",
+      "explanation": "Na₂SO₄ → 2Na⁺ + SO₄²⁻, so each mole gives 2 mol of Na⁺: 0.1 × 2 = 0.2 mol/L.",
+      "difficulty": 2,
+      "tags": ["concentration", "dissociation"]
+    },
+    {
+      "id": "chem.general.c03.pair1.q02",
+      "type": "numeric",
+      "prompt": "How many moles of ions in total are in 500 mL of a 0.2 mol/L calcium chloride, CaCl₂, solution?",
+      "answer": 0.3,
+      "unit": "mol",
+      "tolerance": 0.001,
+      "check": "0.2 * 0.5 * 3",
+      "explanation": "n(CaCl₂) = 0.2 × 0.5 = 0.1 mol. CaCl₂ → Ca²⁺ + 2Cl⁻ gives 3 ions per unit: 0.1 × 3 = 0.3 mol of ions.",
+      "difficulty": 2,
+      "tags": ["concentration", "dissociation"]
+    },
+    {
+      "id": "chem.general.c03.pair1.q03",
+      "type": "single",
+      "prompt": "Four solutions have the same molar concentration. Which conducts electricity best?",
+      "options": [
+        {
+          "text": "Hydrochloric acid, HCl",
+          "explanation": "Right: a strong electrolyte, almost fully dissociated."
+        },
+        {
+          "text": "Acetic acid, CH₃COOH",
+          "explanation": "A weak electrolyte: few ions, so it conducts poorly."
+        },
+        {
+          "text": "Sugar solution",
+          "explanation": "A non-electrolyte: no ions."
+        },
+        {
+          "text": "Ethanol solution",
+          "explanation": "A non-electrolyte: no ions."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Conductivity depends on the number of ions, and a strong electrolyte gives the most.",
+      "difficulty": 1,
+      "tags": ["dissociation"]
+    },
+    {
+      "id": "chem.general.c03.pair1.q04",
+      "type": "numeric",
+      "prompt": "Excess barium chloride solution is added to 200 g of a 7.1% sodium sulfate solution. What mass of barium sulfate precipitates? (M: Na₂SO₄ 142, BaSO₄ 233 g/mol)",
+      "answer": 23.3,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "200 * 0.071 / 142 * 233",
+      "explanation": "m(Na₂SO₄) = 0.071 × 200 = 14.2 g = 0.1 mol. Ba²⁺ + SO₄²⁻ → BaSO₄↓, so 0.1 mol BaSO₄ = 0.1 × 233 = 23.3 g.",
+      "difficulty": 3,
+      "tags": ["concentration", "ionic equations"]
+    },
+    {
+      "id": "chem.general.c03.pair1.q05",
+      "type": "true_false",
+      "prompt": "Diluting an acetic acid solution increases its degree of dissociation.",
+      "answer": true,
+      "explanation": "True. For a weak electrolyte, α grows as the solution becomes more dilute.",
+      "difficulty": 2,
+      "tags": ["dissociation", "concentration"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
