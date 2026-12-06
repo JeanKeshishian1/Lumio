@@ -398,10 +398,21 @@ extra steps at their level.
 2. **Generate**: in dev sessions, Claude writes one topic file at a time from the
    syllabus line, following a fixed prompt kept in `content/PROMPT.md` (level:
    pre-medical entrance exam; English; neutral tone; no copyrighted text copied).
-3. **Validate**: `npm run content:check` validates every file against the Zod
-   schema, checks ID uniqueness, that every syllabus topic has a file, answer
-   indexes are in range, numeric answers recompute from the stated solution, and
-   ladder banks have enough questions.
+3. **Validate**: `npm run content:check` (rules in `lib/content/check.ts`, run in CI)
+   checks:
+   - the syllabus: schema, unique IDs, PDF numbering, the chapter rule;
+   - every topic file and quiz bank against its Zod schema (answer indexes in
+     range, bank sizes, ID prefixes), at the path its ID gives, agreeing with the
+     syllabus (chapter, number, title, subtopics);
+   - IDs unique across all files; explanations of 300 to 900 words; figures
+     present in `content/figures/`;
+   - numeric answers recompute from their `check` expression within tolerance;
+   - ladder banks: a pair bank covers 2 consecutive topics of its chapter, a
+     chapter bank the whole chapter, an exam bank the whole section, with at
+     least 4 / 6 / 10 dedicated questions;
+   - `lib/content/registry.ts` lists exactly the files on disk.
+   Topics without a file are fine during the rollout; `-- --require-all` makes
+   them errors for the finished curriculum.
 4. **Review**: each file starts `review.status = 'draft'`. Facts and answers are
    checked (spot-check against standard textbooks; numeric answers re-solved),
    then set to `reviewed`. The app shows a small "draft" chip on unreviewed topics.

@@ -97,7 +97,7 @@ npm run typecheck      # next typegen + tsc --noEmit
 npm test               # Vitest unit tests
 npm run preview        # build as a Cloudflare Worker and run locally
 npm run e2e            # Playwright smoke tests (added later)
-npm run content:check  # validate content/ (added in phase 1)
+npm run content:check  # validate content/ (-- --require-all: every topic needs a file)
 ```
 
 Before opening a PR: lint, format check, typecheck, tests (and `content:check`
