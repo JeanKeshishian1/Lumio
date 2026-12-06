@@ -13,6 +13,7 @@ import {
   nextTopic,
 } from "@/lib/content";
 import { topicFraction } from "@/lib/domain/progress";
+import { PASS_MARK } from "@/lib/quiz/draw";
 import { FLASHCARDS_STEP, explanationStepKey } from "@/lib/learn/steps";
 import { getStepsDone, getTopicFacts } from "@/lib/supabase/progress";
 
@@ -132,7 +133,12 @@ export default async function TopicPage({ params }: Props) {
               href={`/learn/${subject.id}/${topic.id}/exercises`}
             />
           ) : null}
-          <Step title="Topic quiz" detail="Coming soon" />
+          <Step
+            done={topicFacts?.quizPassed ?? false}
+            title="Topic quiz"
+            detail={`Pass with ${Math.round(PASS_MARK * 100)}% or more`}
+            href={`/learn/${subject.id}/${topic.id}/quiz`}
+          />
         </ol>
       </section>
 

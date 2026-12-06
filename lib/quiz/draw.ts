@@ -65,3 +65,26 @@ export function score(results: readonly boolean[]): number {
 export function isPass(fraction: number): boolean {
   return fraction >= PASS_MARK;
 }
+
+/** A question with its shuffled display order (matching and ordering). */
+export type DrawnQuestion = { question: PlayableQuestion; order?: number[] };
+
+/**
+ * Draws a fresh quiz from a bank with a random seed, ready to show:
+ * matching right sides and ordering items come pre-scrambled.
+ */
+export function drawFreshQuiz(
+  bank: readonly Question[],
+  size: number,
+): DrawnQuestion[] {
+  const random = seededRandom(crypto.getRandomValues(new Uint32Array(1))[0]);
+  return drawQuiz(bank, size, random).map((question) => ({
+    question,
+    order:
+      question.type === "matching"
+        ? scrambled(question.pairs.length, random)
+        : question.type === "ordering"
+          ? scrambled(question.items.length, random)
+          : undefined,
+  }));
+}
