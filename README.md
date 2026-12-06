@@ -97,14 +97,20 @@ app/            routes and layouts; globals.css holds the theme tokens
   (app)/        the signed-in screens inside the app shell: Today (/), learn,
                 review, progress, me (settings such as me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
+  offline/      the page the service worker shows without a connection
+  manifest.ts   web app manifest, so Lumio can be added to the home screen
 components/     UI components (shell/ has the tab bar, side rail and page
-                header; theme/ has the accent and mode picker)
+                header; theme/ has the accent and mode picker; pwa/ has the
+                service worker registration and the install card)
+public/         sw.js (service worker) and icons/ (icon.svg is the source;
+                the PNGs are exported from it)
 lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, later quiz banks
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
 scripts/        dev scripts (content:check)
 lib/supabase/   Supabase clients, config and generated database types
 lib/auth/       small pure helpers for the sign-in flow
+lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
 docs/PLAN.md    product and build plan
