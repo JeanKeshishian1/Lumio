@@ -1,20 +1,23 @@
 import type { Metadata } from "next";
 
-import { ComingSoon } from "@/components/shell/ComingSoon";
+import { SubjectCard } from "@/components/learn/SubjectCard";
 import { PageHeader } from "@/components/shell/PageHeader";
+import { getSubjectTrees } from "@/lib/learn/state";
 
 export const metadata: Metadata = { title: "Learn · Lumio" };
 
-export default function LearnPage() {
+export default async function LearnPage() {
+  const subjects = await getSubjectTrees();
   return (
     <>
       <PageHeader title="Learn">
         Biology and Chemistry, one topic at a time.
       </PageHeader>
-      <ComingSoon>
-        Every subject, section, chapter and topic will be listed here, each with
-        its progress bar and a checkbox when it&apos;s done.
-      </ComingSoon>
+      <div className="flex flex-col gap-4">
+        {subjects.map((subject) => (
+          <SubjectCard key={subject.id} subject={subject} />
+        ))}
+      </div>
     </>
   );
 }
