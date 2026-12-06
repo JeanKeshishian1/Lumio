@@ -1,0 +1,394 @@
+{
+  "id": "chem.general.t05",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c02",
+  "number": 5,
+  "title": "Ionic, metallic and hydrogen bonds",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Ionic bond",
+        "body": "When a typical metal meets a typical non-metal, the difference in electronegativity is so large that electrons move from one atom to the other instead of being shared. Sodium gives its outer electron to chlorine: Na → Na⁺ + e⁻, and Cl + e⁻ → Cl⁻. The oppositely charged **ions** attract each other; this electrostatic attraction is the **ionic bond**.\n\nAn ion attracts opposite ions equally in all directions, so the ionic bond is **non-directional** and **unsaturated**. Ions therefore pack into a **crystal lattice**: in NaCl, each Na⁺ is surrounded by six Cl⁻ and each Cl⁻ by six Na⁺. Ionic substances are solids with high melting points (NaCl melts at 801 °C). They are brittle, and they conduct electricity when molten or dissolved in water, because the ions can then move."
+      },
+      {
+        "heading": "Metallic bond",
+        "body": "In a metal, atoms easily lose their few outer electrons. The crystal is made of metal **cations** held together by a shared \"sea\" or \"gas\" of **free electrons** that move through the whole piece of metal. This is the **metallic bond**.\n\nThe free electrons explain typical metal properties: metals conduct electricity and heat, shine, and can be hammered or drawn into wire without breaking, because the layers of ions can slide while the electron sea keeps holding them. Topic 22 looks at metals in detail."
+      },
+      {
+        "heading": "Hydrogen bond",
+        "body": "A **hydrogen bond** is an attraction between a hydrogen atom bonded to a very electronegative atom (F, O or N) and a lone pair on another F, O or N atom. It is drawn as dots: O–H···O.\n\nIt is much weaker than a covalent bond (roughly 5 to 40 kJ/mol, compared with hundreds), but it has big effects:\n\n- Water boils at 100 °C, while H₂S, a similar but heavier molecule, boils at about −60 °C.\n- Ice is less dense than liquid water, because hydrogen bonds hold its molecules in an open lattice, so ice floats.\n- Hydrogen bonds hold the two strands of DNA together and shape proteins.\n\nThey can form between molecules (water, HF, NH₃) or inside one large molecule."
+      },
+      {
+        "heading": "Valence",
+        "body": "**Valence** is the number of chemical bonds an atom forms with other atoms. It has no sign and is written in Roman numerals. Hydrogen always has valence I and oxygen usually II; in organic compounds carbon has valence IV.\n\nMany elements have more than one valence. Sulfur has II in H₂S, IV in SO₂ and VI in SO₃. Nitrogen has III in NH₃, and in NH₄⁺ it forms four bonds, valence IV (one of them by the donor–acceptor mechanism)."
+      },
+      {
+        "heading": "Oxidation number",
+        "body": "The **oxidation number** (oxidation state) is the charge an atom would have if all its bonds were ionic. It has a sign. Rules:\n\n1. Atoms in a simple substance have 0 (Na, O₂, Cl₂).\n2. Fluorine is always −1. Oxygen is usually −2 (but −1 in peroxides such as H₂O₂, and +2 in OF₂).\n3. Hydrogen is usually +1 (but −1 in metal hydrides such as NaH).\n4. Group 1 metals are +1, group 2 metals +2, aluminium +3.\n5. The oxidation numbers add up to 0 in a compound and to the ion's charge in an ion.\n\n*Example:* in H₂SO₄, 2(+1) + x + 4(−2) = 0, so sulfur is **+6**. In KMnO₄, (+1) + x + 4(−2) = 0, so manganese is **+7**.\n\nValence and oxidation number can differ: in N₂ nitrogen has valence III but oxidation number 0."
+      }
+    ],
+    "keyPoints": [
+      "Ionic bond: electrostatic attraction between ions formed by electron transfer; non-directional, giving high-melting, brittle crystals.",
+      "Metallic bond: metal cations held by a shared gas of free electrons, which explains conductivity and malleability.",
+      "Hydrogen bond: H on F, O or N attracted to a lone pair of another F, O or N; weak but explains water's high boiling point.",
+      "Valence is the number of bonds an atom forms and has no sign.",
+      "Oxidation number is the charge if all bonds were ionic; the sum is 0 in a compound and equals the charge of an ion."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t05.f01",
+      "front": "Ionic bond",
+      "back": "Electrostatic attraction between oppositely charged ions formed when electrons pass from a metal to a non-metal."
+    },
+    {
+      "id": "chem.general.t05.f02",
+      "front": "Properties of ionic compounds",
+      "back": "Crystalline solids with high melting points, brittle, conduct electricity when molten or dissolved."
+    },
+    {
+      "id": "chem.general.t05.f03",
+      "front": "Metallic bond",
+      "back": "Bonding between metal cations and a shared 'gas' of free electrons."
+    },
+    {
+      "id": "chem.general.t05.f04",
+      "front": "Why metals conduct electricity",
+      "back": "Their free electrons can move through the whole metal."
+    },
+    {
+      "id": "chem.general.t05.f05",
+      "front": "Hydrogen bond",
+      "back": "Attraction between H bonded to F, O or N and a lone pair on another F, O or N atom."
+    },
+    {
+      "id": "chem.general.t05.f06",
+      "front": "Why water boils at 100 °C",
+      "back": "Hydrogen bonds between water molecules must be broken; H₂S has no such bonds and boils at about −60 °C."
+    },
+    {
+      "id": "chem.general.t05.f07",
+      "front": "Why ice floats",
+      "back": "Hydrogen bonds hold ice in an open lattice, so it is less dense than liquid water."
+    },
+    {
+      "id": "chem.general.t05.f08",
+      "front": "Valence",
+      "back": "The number of chemical bonds an atom forms; no sign, written as I, II, III..."
+    },
+    {
+      "id": "chem.general.t05.f09",
+      "front": "Oxidation number",
+      "back": "The charge an atom would have if all its bonds were ionic; it has a sign."
+    },
+    {
+      "id": "chem.general.t05.f10",
+      "front": "Oxidation number in simple substances",
+      "back": "Always 0 (Na, O₂, Cl₂)."
+    },
+    {
+      "id": "chem.general.t05.f11",
+      "front": "Usual oxidation numbers of H and O",
+      "back": "H +1 (−1 in metal hydrides); O −2 (−1 in peroxides, +2 in OF₂)."
+    },
+    {
+      "id": "chem.general.t05.f12",
+      "front": "Sum of oxidation numbers",
+      "back": "0 in a neutral compound; equal to the charge in an ion."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "chem.general.t05.q01",
+      "type": "single",
+      "prompt": "Which substance has ionic bonds?",
+      "options": [
+        {
+          "text": "Sodium chloride, NaCl",
+          "explanation": "Right: a metal and a non-metal, made of Na⁺ and Cl⁻ ions."
+        },
+        {
+          "text": "Hydrogen chloride, HCl",
+          "explanation": "HCl has a polar covalent bond between two non-metals."
+        },
+        {
+          "text": "Carbon dioxide, CO₂",
+          "explanation": "CO₂ has polar covalent bonds."
+        },
+        {
+          "text": "Water, H₂O",
+          "explanation": "Water has polar covalent bonds (and hydrogen bonds between molecules)."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ionic bonds form between typical metals and typical non-metals, where electrons are transferred.",
+      "difficulty": 1,
+      "tags": ["ionic"]
+    },
+    {
+      "id": "chem.general.t05.q02",
+      "type": "matching",
+      "prompt": "Match each substance to the kind of bonding that holds it together.",
+      "pairs": [
+        {
+          "left": "NaCl",
+          "right": "Ionic bond"
+        },
+        {
+          "left": "Copper",
+          "right": "Metallic bond"
+        },
+        {
+          "left": "Cl₂",
+          "right": "Non-polar covalent bond"
+        },
+        {
+          "left": "HCl",
+          "right": "Polar covalent bond"
+        },
+        {
+          "left": "Between molecules in ice",
+          "right": "Hydrogen bonds"
+        }
+      ],
+      "explanation": "Metal + non-metal → ionic; metal alone → metallic; identical non-metals → non-polar covalent; different non-metals → polar covalent; H₂O molecules attract each other by hydrogen bonds.",
+      "difficulty": 2,
+      "tags": ["bond types"]
+    },
+    {
+      "id": "chem.general.t05.q03",
+      "type": "single",
+      "prompt": "Which set of properties is typical of an ionic compound?",
+      "options": [
+        {
+          "text": "High melting point, brittle, conducts when molten",
+          "explanation": "Right: strong attraction between ions, which can move only when melted or dissolved."
+        },
+        {
+          "text": "Low melting point, soft, never conducts",
+          "explanation": "That fits many molecular substances, such as wax or sugar."
+        },
+        {
+          "text": "Shiny, malleable, conducts as a solid",
+          "explanation": "Those are metal properties, due to free electrons."
+        },
+        {
+          "text": "Gas at room temperature",
+          "explanation": "Ionic compounds are crystalline solids at room temperature."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ionic crystals are held by strong attraction in every direction, so they melt high and shatter rather than bend. Solid ions can't move, so only molten or dissolved ionic compounds conduct.",
+      "difficulty": 1,
+      "tags": ["ionic"]
+    },
+    {
+      "id": "chem.general.t05.q04",
+      "type": "single",
+      "prompt": "Why do metals conduct electricity?",
+      "options": [
+        {
+          "text": "They contain free electrons that can move through the metal",
+          "explanation": "Right: the electron 'gas' carries the current."
+        },
+        {
+          "text": "Their atoms share electron pairs in fixed bonds",
+          "explanation": "Fixed shared pairs can't move, so covalent substances rarely conduct."
+        },
+        {
+          "text": "Their ions move freely through the solid",
+          "explanation": "In a solid metal the cations stay in the lattice; it is the electrons that move."
+        },
+        {
+          "text": "They contain hydrogen bonds",
+          "explanation": "Metals don't have hydrogen bonds."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In the metallic bond, valence electrons are shared by the whole crystal and move freely, so they carry electric current and heat.",
+      "difficulty": 1,
+      "tags": ["metallic"]
+    },
+    {
+      "id": "chem.general.t05.q05",
+      "type": "multiple",
+      "prompt": "Which substances form hydrogen bonds between their molecules? Select all that apply.",
+      "options": [
+        {
+          "text": "Water, H₂O",
+          "explanation": "Yes: H on O, and lone pairs on O."
+        },
+        {
+          "text": "Hydrogen fluoride, HF",
+          "explanation": "Yes: H on F, the most electronegative element."
+        },
+        {
+          "text": "Ammonia, NH₃",
+          "explanation": "Yes: H on N, and a lone pair on N."
+        },
+        {
+          "text": "Methane, CH₄",
+          "explanation": "No: carbon isn't electronegative enough, and it has no lone pair."
+        },
+        {
+          "text": "Hydrogen sulfide, H₂S",
+          "explanation": "No significant hydrogen bonds: sulfur is far less electronegative than oxygen, which is why H₂S is a gas."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Hydrogen bonds need H bonded to F, O or N, and a lone pair on F, O or N.",
+      "difficulty": 2,
+      "tags": ["hydrogen bond"]
+    },
+    {
+      "id": "chem.general.t05.q06",
+      "type": "true_false",
+      "prompt": "Hydrogen bonds explain why water boils at 100 °C, much higher than hydrogen sulfide.",
+      "answer": true,
+      "explanation": "True. Extra energy is needed to break the hydrogen bonds between water molecules. H₂S has none and boils at about −60 °C.",
+      "difficulty": 1,
+      "tags": ["hydrogen bond"]
+    },
+    {
+      "id": "chem.general.t05.q07",
+      "type": "true_false",
+      "prompt": "The oxidation number of an element in a simple substance is always zero.",
+      "answer": true,
+      "explanation": "True. In Na, O₂, Cl₂ or N₂, the bonded atoms are identical, so no atom gains or loses charge.",
+      "difficulty": 1,
+      "tags": ["oxidation number"]
+    },
+    {
+      "id": "chem.general.t05.q08",
+      "type": "numeric",
+      "prompt": "What is the oxidation number of sulfur in sulfuric acid, H₂SO₄?",
+      "answer": 6,
+      "unit": "",
+      "tolerance": 0,
+      "check": "-(2 * 1 + 4 * (-2))",
+      "explanation": "2(+1) + x + 4(−2) = 0, so x = +6.",
+      "difficulty": 1,
+      "tags": ["oxidation number"]
+    },
+    {
+      "id": "chem.general.t05.q09",
+      "type": "numeric",
+      "prompt": "What is the oxidation number of manganese in potassium permanganate, KMnO₄?",
+      "answer": 7,
+      "unit": "",
+      "tolerance": 0,
+      "check": "-(1 + 4 * (-2))",
+      "explanation": "(+1) + x + 4(−2) = 0, so x = +7.",
+      "difficulty": 2,
+      "tags": ["oxidation number"]
+    },
+    {
+      "id": "chem.general.t05.q10",
+      "type": "numeric",
+      "prompt": "What is the oxidation number of nitrogen in the ammonium ion, NH₄⁺? (Enter a negative number with a minus sign.)",
+      "answer": -3,
+      "unit": "",
+      "tolerance": 0,
+      "check": "1 - 4 * 1",
+      "explanation": "In an ion the sum equals the charge: x + 4(+1) = +1, so x = −3.",
+      "difficulty": 2,
+      "tags": ["oxidation number"]
+    },
+    {
+      "id": "chem.general.t05.q11",
+      "type": "numeric",
+      "prompt": "What is the oxidation number of chromium in potassium dichromate, K₂Cr₂O₇?",
+      "answer": 6,
+      "unit": "",
+      "tolerance": 0,
+      "check": "-(2 * 1 + 7 * (-2)) / 2",
+      "explanation": "2(+1) + 2x + 7(−2) = 0, so 2x = 12 and x = +6. Remember there are two Cr atoms.",
+      "difficulty": 3,
+      "tags": ["oxidation number"]
+    },
+    {
+      "id": "chem.general.t05.q12",
+      "type": "single",
+      "prompt": "What is the oxidation number of oxygen in hydrogen peroxide, H₂O₂?",
+      "options": [
+        {
+          "text": "−1",
+          "explanation": "Right: 2(+1) + 2x = 0, so x = −1. Peroxides are the main exception to O = −2."
+        },
+        {
+          "text": "−2",
+          "explanation": "−2 is oxygen's usual value, but in peroxides it is −1."
+        },
+        {
+          "text": "0",
+          "explanation": "Oxygen is 0 only in the simple substances O₂ and O₃."
+        },
+        {
+          "text": "+2",
+          "explanation": "Oxygen is +2 only in OF₂, bonded to fluorine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "With H at +1, the two O atoms must share −2, so each is −1.",
+      "difficulty": 2,
+      "tags": ["oxidation number"]
+    },
+    {
+      "id": "chem.general.t05.q13",
+      "type": "single",
+      "prompt": "What are nitrogen's valence and oxidation number in the N₂ molecule?",
+      "options": [
+        {
+          "text": "Valence III, oxidation number 0",
+          "explanation": "Right: three shared pairs (N≡N), but identical atoms, so no charge shift."
+        },
+        {
+          "text": "Valence 0, oxidation number 0",
+          "explanation": "Each N forms three bonds, so its valence is III."
+        },
+        {
+          "text": "Valence III, oxidation number −3",
+          "explanation": "−3 is nitrogen's oxidation number in NH₃, not in N₂."
+        },
+        {
+          "text": "Valence V, oxidation number +5",
+          "explanation": "+5 is nitrogen's oxidation number in HNO₃, and N₂ has only a triple bond (valence III)."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Valence counts bonds (three in N≡N). Oxidation number counts charge as if bonds were ionic, and between identical atoms that is 0.",
+      "difficulty": 3,
+      "tags": ["valence"]
+    },
+    {
+      "id": "chem.general.t05.q14",
+      "type": "fill_blank",
+      "prompt": "In metal hydrides such as NaH, hydrogen has the oxidation number ___.",
+      "answer": ["-1", "−1"],
+      "explanation": "Sodium is less electronegative than hydrogen, so hydrogen takes the electron: Na⁺H⁻, oxidation number −1.",
+      "difficulty": 2,
+      "tags": ["oxidation number"]
+    }
+  ],
+  "sources": [
+    "Ionic, metallic and hydrogen bonds. Valence and oxidation number."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and IUPAC oxidation-state rules)",
+    "reviewedAt": "2026-12-06"
+  }
+}
