@@ -95,13 +95,14 @@ on a phone, where tapping a link would open the browser instead of the app.
 ```
 app/            routes and layouts; globals.css holds the theme tokens
   (app)/        the signed-in screens inside the app shell: Today (/), learn
-                (learn/[subject] is the syllabus tree), review, progress, me
-                (settings such as me/appearance)
+                (learn/[subject] is the syllabus tree, learn/[subject]/[topic]
+                a topic page), review, progress, me (settings such as
+                me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Lumio can be added to the home screen
 components/     UI components (ui/ has primitives such as ProgressBar; learn/
-                the syllabus tree; shell/ has the tab bar, side rail and page
+                the syllabus tree; content/ renders content Markdown; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration and the install card)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
