@@ -12,6 +12,8 @@ type Loader = () => Promise<{ default: unknown }>;
 export const topicFiles: Record<string, Loader> = {
   "chem.general.t01": () =>
     import("@/content/chemistry/general/chem.general.t01.json"),
+  "chem.general.t02": () =>
+    import("@/content/chemistry/general/chem.general.t02.json"),
 };
 
 export const quizBankFiles: Record<string, Loader> = {};
