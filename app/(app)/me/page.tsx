@@ -1,0 +1,69 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { connection } from "next/server";
+
+import { ComingSoon } from "@/components/shell/ComingSoon";
+import { PageHeader } from "@/components/shell/PageHeader";
+import { signOut } from "@/app/sign-in/actions";
+import { createClient } from "@/lib/supabase/server";
+
+export const metadata: Metadata = { title: "Me · Lumio" };
+
+export default async function MePage() {
+  // Render per request: who is signed in is only known at request time, and
+  // Supabase settings are runtime env vars, absent when the app is built.
+  await connection();
+  const supabase = await createClient();
+  const { data } = supabase ? await supabase.auth.getClaims() : { data: null };
+  const email = data?.claims?.email;
+
+  return (
+    <>
+      <PageHeader title="Me">Your badges, level and settings.</PageHeader>
+
+      <ComingSoon>
+        Your level, XP and badges will collect here as you learn.
+      </ComingSoon>
+
+      <section aria-labelledby="settings" className="flex flex-col gap-3">
+        <h2 id="settings" className="text-lg font-bold">
+          Settings
+        </h2>
+        <ul className="rounded-card bg-surface shadow-card flex flex-col p-2">
+          <li>
+            <Link
+              href="/me/appearance"
+              className="hover:bg-surface-sunken flex min-h-14 items-center justify-between rounded-2xl px-4"
+            >
+              <span className="flex flex-col">
+                <span className="font-semibold">Appearance</span>
+                <span className="text-muted text-sm">
+                  Light or dark, and your accent color
+                </span>
+              </span>
+              <span aria-hidden="true" className="text-muted">
+                ›
+              </span>
+            </Link>
+          </li>
+        </ul>
+      </section>
+
+      {email ? (
+        <section className="rounded-card bg-surface shadow-card flex flex-col gap-3 p-6">
+          <p>
+            Signed in as <strong className="break-all">{email}</strong>
+          </p>
+          <form action={signOut}>
+            <button
+              type="submit"
+              className="border-border text-accent-strong min-h-11 w-full rounded-full border px-5 font-semibold"
+            >
+              Sign out
+            </button>
+          </form>
+        </section>
+      ) : null}
+    </>
+  );
+}

@@ -1,24 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageHeader } from "@/components/shell/PageHeader";
 import { ThemePicker } from "@/components/theme/ThemePicker";
 
 export const metadata: Metadata = { title: "Appearance · Lumio" };
 
 export default function AppearancePage() {
   return (
-    <main className="mx-auto flex w-full max-w-md flex-col gap-6 p-6">
+    <>
       <Link
-        href="/"
+        href="/me"
         className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
       >
-        ← Back
+        ← Me
       </Link>
-      <header className="flex flex-col gap-1">
-        <h1 className="font-serif text-4xl font-semibold">Appearance</h1>
-        <p className="text-muted">
-          Make Lumio feel like yours. Changes save right away.
-        </p>
-      </header>
+      <PageHeader title="Appearance">
+        Make Lumio feel like yours. Changes save right away.
+      </PageHeader>
 
       <section className="rounded-card bg-surface shadow-card p-6">
         <ThemePicker />
@@ -45,6 +43,6 @@ export default function AppearancePage() {
           </span>
         </div>
       </section>
-    </main>
+    </>
   );
 }
