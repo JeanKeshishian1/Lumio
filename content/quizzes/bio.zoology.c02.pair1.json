@@ -1,0 +1,119 @@
+{
+  "id": "bio.zoology.c02.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.zoology.t04", "bio.zoology.t05"],
+  "questions": [
+    {
+      "id": "bio.zoology.c02.pair1.q01",
+      "type": "single",
+      "prompt": "Which features does the earthworm have that the planaria lacks?",
+      "options": [
+        {
+          "text": "A body cavity, an anus and a circulatory system",
+          "explanation": "Right: these appear in ringed worms."
+        },
+        {
+          "text": "Bilateral symmetry",
+          "explanation": "Both worms are bilaterally symmetrical."
+        },
+        {
+          "text": "Three germ layers",
+          "explanation": "Both have three germ layers."
+        },
+        {
+          "text": "A head ganglion",
+          "explanation": "Both have ganglia in the head."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flatworms have no body cavity, no anus and no circulatory system; ringed worms have all three.",
+      "difficulty": 1,
+      "tags": ["worms"]
+    },
+    {
+      "id": "bio.zoology.c02.pair1.q02",
+      "type": "multiple",
+      "prompt": "What do the planaria and the earthworm have in common? Select all that apply.",
+      "options": [
+        {
+          "text": "Bilateral symmetry",
+          "explanation": "Yes: both have a head end and a tail end."
+        },
+        {
+          "text": "Three germ layers",
+          "explanation": "Yes: both develop a mesoderm."
+        },
+        {
+          "text": "Hermaphroditism with cross-fertilisation",
+          "explanation": "Yes: both have male and female organs but fertilise each other."
+        },
+        {
+          "text": "A closed circulatory system",
+          "explanation": "No: only the earthworm has one."
+        },
+        {
+          "text": "Flame cells",
+          "explanation": "No: only flatworms have flame cells."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Both are bilateral, three-layered hermaphrodites; the earthworm adds a body cavity and circulation.",
+      "difficulty": 2,
+      "tags": ["worms"]
+    },
+    {
+      "id": "bio.zoology.c02.pair1.q03",
+      "type": "ordering",
+      "prompt": "Put these nervous systems in order from least to most centralised.",
+      "items": [
+        "Hydra: a diffuse nerve net",
+        "Planaria: a head ganglion and two ladder-like cords",
+        "Earthworm: brain ganglia, a nerve ring and a ventral chain of ganglia"
+      ],
+      "explanation": "Nerve cells gather more and more into ganglia and a head 'brain' as animals become more complex.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.zoology.c02.pair1.q04",
+      "type": "true_false",
+      "prompt": "Both the planaria and the earthworm take in oxygen through their body surface.",
+      "answer": true,
+      "explanation": "True. Neither has gills or lungs. The earthworm's moist skin passes oxygen into its blood capillaries.",
+      "difficulty": 1,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.c02.pair1.q05",
+      "type": "single",
+      "prompt": "How do the excretory organs of the planaria and the earthworm differ?",
+      "options": [
+        {
+          "text": "Planaria: protonephridia with flame cells; earthworm: a pair of nephridia in most segments",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both use contractile vacuoles",
+          "explanation": "Contractile vacuoles belong to protozoa."
+        },
+        {
+          "text": "Both have a pair of kidneys",
+          "explanation": "Kidneys belong to vertebrates (and one kidney to snails)."
+        },
+        {
+          "text": "Neither has excretory organs",
+          "explanation": "Both do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flame cells drive fluid into a branching network in flatworms; ringed worms repeat a pair of nephridia segment by segment.",
+      "difficulty": 2,
+      "tags": ["excretion"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
