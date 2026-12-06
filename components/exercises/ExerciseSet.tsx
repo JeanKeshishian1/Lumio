@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
+import { NumberField } from "@/components/ui/NumberField";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import type { Exercise } from "@/lib/content";
 import {
@@ -137,23 +138,14 @@ function ExerciseCard({
         <label htmlFor={inputId} className="text-sm font-semibold">
           Your answer
         </label>
-        <div className="flex items-center gap-3">
-          <input
-            id={inputId}
-            value={input}
-            onChange={(event) => setInput(event.target.value)}
-            inputMode="decimal"
-            autoComplete="off"
-            disabled={done}
-            aria-describedby={feedbackId}
-            className="border-border bg-bg min-h-12 w-full min-w-0 rounded-2xl border px-4 text-lg tabular-nums disabled:opacity-70"
-          />
-          {exercise.unit ? (
-            <span className="text-muted shrink-0 font-semibold">
-              {exercise.unit}
-            </span>
-          ) : null}
-        </div>
+        <NumberField
+          id={inputId}
+          value={input}
+          onChange={setInput}
+          unit={exercise.unit}
+          disabled={done}
+          describedBy={feedbackId}
+        />
         {!done ? (
           <button
             type="submit"

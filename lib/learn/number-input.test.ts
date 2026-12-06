@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { parseNumberInput } from "./number-input";
+import { parseNumberInput, toggleSign } from "./number-input";
 
 describe("parseNumberInput", () => {
   it.each([
@@ -32,4 +32,14 @@ describe("parseNumberInput", () => {
     "refuses %j",
     (raw) => expect(parseNumberInput(raw)).toBeUndefined(),
   );
+});
+
+describe("toggleSign", () => {
+  it("adds a minus sign the parser reads, and takes it away again", () => {
+    expect(toggleSign("3")).toBe("−3");
+    expect(parseNumberInput(toggleSign("3"))).toBe(-3);
+    expect(toggleSign("−3")).toBe("3");
+    expect(toggleSign("-2,5")).toBe("2,5");
+    expect(toggleSign("")).toBe("−");
+  });
 });
