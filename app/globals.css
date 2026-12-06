@@ -120,6 +120,16 @@
   }
 }
 
+/* A hue strip for the custom accent slider, drawn from the same lightness
+   and chroma as --accent so it previews what you will get. */
+.hue-track {
+  background: linear-gradient(
+    to right in oklch longer hue,
+    light-dark(oklch(0.8 0.09 0), oklch(0.8 0.08 0)),
+    light-dark(oklch(0.8 0.09 0), oklch(0.8 0.08 0))
+  );
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,
