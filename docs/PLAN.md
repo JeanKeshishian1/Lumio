@@ -89,8 +89,9 @@ Within each chapter of topics T1, T2, T3:
 On top of the ladder:
 - **Section exam** once every chapter in a section is complete (~25 questions,
   drawn from all chapters, weighted to past mistakes).
-- **Subject mock exam** on demand from the Progress screen and scheduled in the
-  final review weeks (~40 questions, timed, mixing every section's formats).
+- **Subject mock exam** covering the **entire subject** (every section), on demand
+  from the Progress screen and scheduled weekly in the final review weeks
+  (~40 questions, timed, mixing every section's formats).
 
 Ladder quizzes become available when their topic quizzes are passed. A chapter is
 complete when all its topics are complete and its chapter quiz is passed (70%).
@@ -249,6 +250,12 @@ Human body → General Biology; Chemistry runs General → Inorganic → Organic
 | **Chemistry exam deadline** | **Sat 24 Jul 2027** |
 | **Biology exam deadline** | **Sun 25 Jul 2027** |
 
+**What the deadline means.** Each date is the learner's real exam for that
+subject, and that exam covers **the whole subject**: every topic in its PDF. So
+the final review weeks focus on full-subject practice: a full mock exam per
+subject (~40 questions from every section, timed) at least once a week, plus
+retaking weak section exams and clearing the mistakes notebook.
+
 **Deadlines are editable.** Each subject's exam date is a deadline the learner
 can move earlier or later in Settings at any time. When it moves, the plan is
 recomputed from what is left:
@@ -406,10 +413,53 @@ Each phase ends in a working, deployed app and its own PR(s).
    sending, quick-question screen, streak saver, reminder settings.
 6. **Tools and polish**: pomodoro, study schedule with editable exam deadlines and daily targets, Progress screen
    charts, accessibility pass, empty states, offline handling.
-7. **Content rollout**: generate and review the remaining topics in batches
-   (one section per batch), in the order the learner wants to study.
+7. **Content rollout**: generate and review the remaining topics in batches,
+   in the order of the study schedule (3.10), always staying a few weeks ahead
+   of where the learner is.
 
-Phases 2 to 6 can start with the pilot chapter while phase 7 continues in parallel.
+Phases 2 to 6 can start with the pilot topics while phase 7 continues in parallel.
+
+### 8.1 PR roadmap
+
+Each PR does one thing, has a Conventional Commit title, links the plan section
+it implements, and leaves `main` working. Inside a PR, each commit is one
+logical step that passes lint, typecheck and tests on its own. PRs are merged
+with **rebase and merge**, so these commits land on `main` as they are and the
+history reads as a story.
+
+| # | PR | Phase |
+|---|---|---|
+| 1 | `docs: product plan and CLAUDE.md` (this PR) | – |
+| 2 | `chore: scaffold Next.js, TypeScript, Tailwind, ESLint, Vitest, CI, PR template` | 0 |
+| 3 | `feat(theme): design tokens, light/dark modes, accent presets and picker` | 0 |
+| 4 | `feat(shell): app shell, bottom nav, placeholder screens` | 0 |
+| 5 | `feat(pwa): manifest, icons, service worker, install prompt` | 0 |
+| 6 | `feat(db): Supabase project, profile table, magic-link auth, sign-up lock, RLS` | 0 |
+| 7 | `feat(content): syllabus.json, content schema and loaders` | 1 |
+| 8 | `chore(content): content:check validation script` | 1 |
+| 9 | `content: generation prompt and pilot topics (Botany t01–t02, General chemistry t01–t03)` | 1 |
+| 10 | `feat(learn): syllabus tree with progress bars and checkboxes` | 2 |
+| 11 | `feat(topic): topic page, explanation steps, progress tables` | 2 |
+| 12 | `feat(flashcards): topic flashcards` | 2 |
+| 13 | `feat(exercises): numeric practice with hints and worked solutions` | 2 |
+| 14 | `feat(quiz): quiz engine, question types, instant explanations` | 2 |
+| 15 | `feat(topic): completion rules and confetti` | 2 |
+| 16 | `feat(ladder): pair and chapter quizzes` | 3 |
+| 17 | `feat(exams): section exams and full-subject mock exams` | 3 |
+| 18 | `feat(review): spaced review queue and mistakes notebook` | 3 |
+| 19 | `feat(streak): streak, automatic freezes, close-day job` | 4 |
+| 20 | `feat(xp): XP, levels and badges` | 4 |
+| 21 | `feat(today): Today screen and Lumi mascot` | 4 |
+| 22 | `feat(push): push subscriptions and install onboarding` | 5 |
+| 23 | `feat(reminders): random daily reminders, quick question screen, streak saver` | 5 |
+| 24 | `feat(schedule): study schedule, editable exam deadlines, daily targets` | 6 |
+| 25 | `feat(pomodoro): focus timer` | 6 |
+| 26 | `feat(progress): Progress screen and charts` | 6 |
+| 27 | `chore: accessibility, offline and empty-state polish` | 6 |
+| 28+ | `content: <section>` one PR per section (General Biology split into ~4 PRs), in schedule order | 7 |
+
+Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
+needs them, as a pure module in `lib/domain/` with its tests in the same PR.
 
 ---
 

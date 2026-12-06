@@ -99,7 +99,15 @@ Before opening a PR: lint, typecheck, tests and `content:check` must pass.
 
 ## Working agreements
 
-- One phase or feature per PR, small and reviewable; link the plan section it implements.
+- Follow the PR roadmap in `docs/PLAN.md` (8.1). One feature per PR, small and
+  reviewable; link the plan section it implements in the PR body.
+- **Branches:** `feat/<short-name>`, `fix/...`, `content/<section>`, `chore/...`, `docs/...`.
+- **Commits:** Conventional Commits (`feat(scope): ...`, `fix:`, `content:`,
+  `chore:`, `docs:`, `test:`). Each commit is one logical step and passes lint,
+  typecheck and tests on its own. No "wip" or "fix typo" commits left in a PR;
+  tidy them before review.
+- **Merging:** rebase and merge, so `main` keeps the clean commit story.
+- Keep `README.md` current: what Lumio is, how to run it, where things live.
 - If a change alters a rule in `docs/PLAN.md` (streak, ladder, reminders, XP...),
   update the plan in the same PR.
 - Don't add dependencies casually; prefer the platform and small libraries.
