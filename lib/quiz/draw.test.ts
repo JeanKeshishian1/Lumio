@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { Question } from "@/lib/content";
 
 import {
+  drawLadderQuiz,
   drawQuiz,
   isPass,
   scrambled,
@@ -71,5 +72,42 @@ describe("score", () => {
     expect(isPass(score([true, true, false]))).toBe(false);
     expect(isPass(0.7)).toBe(true);
     expect(score([])).toBe(0);
+  });
+});
+
+describe("drawLadderQuiz", () => {
+  const topicA = Array.from({ length: 12 }, (_, i) => question(i + 1));
+  const topicB = Array.from({ length: 12 }, (_, i) =>
+    question(i + 1, {
+      id: `bio.botany.t02.q${String(i + 1).padStart(2, "0")}`,
+    }),
+  );
+  const dedicated = Array.from({ length: 4 }, (_, i) =>
+    question(i + 1, { id: `bio.botany.c01.chapter.q0${i + 1}` }),
+  );
+
+  it("mixes dedicated questions with an even sample of the topics", () => {
+    const quiz = drawLadderQuiz(
+      dedicated,
+      [topicA, topicB],
+      10,
+      seededRandom(5),
+    );
+    expect(quiz).toHaveLength(10);
+    const ids = quiz.map((q) => q.id);
+    expect(ids.filter((id) => id.includes(".c01.")).length).toBe(4);
+    expect(ids.filter((id) => id.includes(".t01.")).length).toBe(3);
+    expect(ids.filter((id) => id.includes(".t02.")).length).toBe(3);
+    expect(new Set(ids).size).toBe(10);
+  });
+
+  it("stops early when the banks run out", () => {
+    const quiz = drawLadderQuiz(
+      dedicated.slice(0, 1),
+      [topicA.slice(0, 2)],
+      15,
+      seededRandom(1),
+    );
+    expect(quiz).toHaveLength(3);
   });
 });
