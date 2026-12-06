@@ -78,7 +78,56 @@ export function drawFreshQuiz(
   size: number,
 ): DrawnQuestion[] {
   const random = seededRandom(crypto.getRandomValues(new Uint32Array(1))[0]);
-  return drawQuiz(bank, size, random).map((question) => ({
+  return withOrders(drawQuiz(bank, size, random), random);
+}
+
+/**
+ * Picks a ladder quiz (PLAN 3.2): up to half of it from the bank's
+ * dedicated cross-topic questions, the rest sampled evenly from the
+ * covered topics' banks, so it doesn't just repeat the topic quizzes.
+ * Topic questions come first, then the cross-topic ones.
+ */
+export function drawLadderQuiz(
+  dedicated: readonly Question[],
+  topicBanks: readonly (readonly Question[])[],
+  size: number,
+  random: () => number,
+): PlayableQuestion[] {
+  const own = drawQuiz(dedicated, Math.ceil(size / 2), random);
+  const pools = topicBanks.map((bank) =>
+    shuffle(bank.filter((q) => !q.retired).filter(isPlayable), random),
+  );
+  const sampled: PlayableQuestion[] = [];
+  for (let round = 0; sampled.length < size - own.length; round += 1) {
+    const before = sampled.length;
+    for (const pool of pools) {
+      if (sampled.length < size - own.length && pool[round]) {
+        sampled.push(pool[round]);
+      }
+    }
+    if (sampled.length === before) break; // Every topic bank is used up.
+  }
+  return [...sampled, ...own];
+}
+
+/** drawLadderQuiz with a random seed and scrambles, ready to show. */
+export function drawFreshLadderQuiz(
+  dedicated: readonly Question[],
+  topicBanks: readonly (readonly Question[])[],
+  size: number,
+): DrawnQuestion[] {
+  const random = seededRandom(crypto.getRandomValues(new Uint32Array(1))[0]);
+  return withOrders(
+    drawLadderQuiz(dedicated, topicBanks, size, random),
+    random,
+  );
+}
+
+function withOrders(
+  questions: PlayableQuestion[],
+  random: () => number,
+): DrawnQuestion[] {
+  return questions.map((question) => ({
     question,
     order:
       question.type === "matching"
