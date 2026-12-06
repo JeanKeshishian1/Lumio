@@ -102,7 +102,7 @@ app/            routes and layouts; globals.css holds the theme tokens
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Lumio can be added to the home screen
 components/     UI components (ui/ has primitives such as ProgressBar; learn/
-                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; shell/ has the tab bar, side rail and page
+                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration and the install card)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;

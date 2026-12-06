@@ -74,7 +74,9 @@ Each topic page has, in order, with a checkbox next to each step:
    Passed at 70% or more. The server grades the answers again before saving.
 
 A topic is **complete** when its explanation is read, its exercises (if any) are
-done, and its topic quiz is passed. Completion fills the checkbox with confetti.
+done, and its topic quiz is passed (flashcards are practice, not a completion step).
+Completion fills the checkbox with confetti, once per topic on each device, and
+none when the learner prefers reduced motion.
 
 Topics are never hard-locked; the learner can open any topic. The app suggests
 the next topic in order.
