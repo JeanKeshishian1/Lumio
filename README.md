@@ -47,10 +47,12 @@ deploys automatically.
 ## Repository layout
 
 ```
-app/            routes and layouts
+app/            routes and layouts; globals.css holds the theme tokens
+components/      UI components (theme/ has the accent and mode picker)
+lib/theme/      color math, theme prefs and their tests
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
 
-More folders (`components/`, `lib/domain/`, `content/`, `supabase/`, `jobs/`)
+More folders (`lib/domain/`, `content/`, `supabase/`, `jobs/`)
 arrive with the PRs that need them; see the layout in `CLAUDE.md`.
