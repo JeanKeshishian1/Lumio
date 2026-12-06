@@ -76,6 +76,43 @@ export type Database = {
         };
         Relationships: [];
       };
+      topic_progress: {
+        Row: {
+          best_quiz_score: number | null;
+          completed_at: string | null;
+          created_at: string;
+          exercises_done_at: string | null;
+          explanation_read_at: string | null;
+          quiz_passed_at: string | null;
+          topic_id: string;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          best_quiz_score?: number | null;
+          completed_at?: string | null;
+          created_at?: string;
+          exercises_done_at?: string | null;
+          explanation_read_at?: string | null;
+          quiz_passed_at?: string | null;
+          topic_id: string;
+          updated_at?: string;
+          user_id: string;
+        };
+        Update: {
+          best_quiz_score?: number | null;
+          completed_at?: string | null;
+          created_at?: string;
+          exercises_done_at?: string | null;
+          explanation_read_at?: string | null;
+          quiz_passed_at?: string | null;
+          topic_id?: string;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
     };
     Views: {
       [_ in never]: never;
