@@ -1,8 +1,11 @@
 /** Where signed-out visitors are sent. */
 export const signInPath = "/sign-in";
 
-/** Pages that work without signing in: the sign-in flow itself. */
-const publicPrefixes = [signInPath, "/auth/"];
+/**
+ * Pages that work without signing in: the sign-in flow itself, and the
+ * offline page the service worker caches.
+ */
+const publicPrefixes = [signInPath, "/auth/", "/offline"];
 
 export function isPublicPath(pathname: string): boolean {
   return publicPrefixes.some(

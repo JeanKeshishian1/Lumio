@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Nunito } from "next/font/google";
+import { RegisterServiceWorker } from "@/components/pwa/RegisterServiceWorker";
 import { APP_COLORS } from "@/lib/theme/app-colors";
 import { THEME_INIT_SCRIPT } from "@/lib/theme/prefs";
 import "./globals.css";
@@ -52,6 +53,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="bg-bg text-text flex min-h-full flex-col">
         {children}
+        <RegisterServiceWorker />
       </body>
     </html>
   );
