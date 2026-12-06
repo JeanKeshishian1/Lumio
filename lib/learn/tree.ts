@@ -2,13 +2,13 @@ import {
   chapterFraction,
   isChapterComplete,
   isTopicComplete,
-  ladderQuizzes,
   sectionFraction,
   subjectFraction,
   topicFraction,
   type TopicFacts,
 } from "@/lib/domain/progress";
 import type { Subject } from "@/lib/content";
+import { chapterLadder, type LadderStep } from "@/lib/domain/ladder";
 
 /** What the Learn screen shows for one topic. */
 export type TopicNode = {
@@ -21,12 +21,19 @@ export type TopicNode = {
   written: boolean;
 };
 
+/** A ladder quiz as the Learn tree shows it. */
+export type LadderNode = LadderStep & {
+  /** Its quiz bank file exists, so it can be taken once unlocked. */
+  written: boolean;
+};
+
 export type ChapterNode = {
   id: string;
   title: string;
   fraction: number;
   complete: boolean;
   topics: TopicNode[];
+  ladder: LadderNode[];
 };
 
 export type SectionNode = {
@@ -58,6 +65,8 @@ export type LearnerState = {
   calculations: ReadonlySet<string>;
   /** Ladder quizzes passed, as quiz bank IDs (e.g. bio.botany.c01.chapter). */
   ladderPassed: ReadonlySet<string>;
+  /** Ladder quiz banks that have a content file. */
+  banksWritten: ReadonlySet<string>;
   /** Section exams passed, as section IDs. */
   examsPassed: ReadonlySet<string>;
 };
@@ -81,9 +90,21 @@ export function buildSubjectTree(
           written: state.written.has(topic.id),
         };
       });
-      const ladder = ladderQuizzes(topics.length).map((quiz) =>
-        state.ladderPassed.has(`${chapter.id}.${quiz}`),
+      const quizPassed = new Set(
+        topics
+          .filter((t) => state.facts.get(t.id)?.quizPassed)
+          .map((t) => t.id),
       );
+      const ladderNodes = chapterLadder(
+        chapter.id,
+        topics.map((t) => t.id),
+        quizPassed,
+        state.ladderPassed,
+      ).map((step) => ({
+        ...step,
+        written: state.banksWritten.has(step.bankId),
+      }));
+      const ladder = ladderNodes.map((step) => step.passed);
       return {
         id: chapter.id,
         title: chapter.title,
@@ -96,6 +117,7 @@ export function buildSubjectTree(
           ladder,
         ),
         topics,
+        ladder: ladderNodes,
       };
     });
     const all = chapters.flatMap((c) => c.topics);
