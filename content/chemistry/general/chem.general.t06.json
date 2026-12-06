@@ -1,0 +1,461 @@
+{
+  "id": "chem.general.t06",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c02",
+  "number": 6,
+  "title": "Gases and molar volume",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric",
+    "multi_step"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The gas state",
+        "body": "In a gas, particles are far apart compared with their size and move fast and randomly, hitting each other and the walls of the container. That is why a gas has no shape or volume of its own, fills any container, mixes easily with other gases and is easy to compress. The pressure of a gas comes from the particles striking the walls.\n\nChemists often treat gases as **ideal**: particles of no size that don't attract each other. Real gases behave almost ideally at ordinary temperatures and pressures.\n\nA gas is described by its pressure **P** (kPa), volume **V** (L), temperature **T** and amount **n** (mol). In gas laws, T is always in **kelvin**: T = t(°C) + 273."
+      },
+      {
+        "heading": "The gas laws",
+        "body": "For a fixed amount of gas:\n\n- **Isothermal** (constant T): P × V stays constant (Boyle's law). Double the pressure and the volume halves.\n- **Isobaric** (constant P): V / T stays constant. Heat a gas and it expands.\n- **Isochoric** (constant V): P / T stays constant. Heat a sealed gas and its pressure rises.\n\n(Textbooks name the last two after Charles and Gay-Lussac, but not always the same way round, so learn them by what stays constant.)\n\nAll three combine into the **combined gas law**: P₁V₁ / T₁ = P₂V₂ / T₂.\n\nAdding Avogadro's law gives the **ideal gas equation** (Mendeleev–Clapeyron equation):\n\nPV = nRT, with R = 8.314 J/(mol·K)\n\nWith P in kPa and V in L, R = 8.314 kPa·L/(mol·K) as well."
+      },
+      {
+        "heading": "Molar volume",
+        "body": "From Avogadro's law (topic 1), one mole of any gas takes up the same volume at the same conditions. This is the **molar volume**, V_m. At standard conditions (0 °C, 101.3 kPa) it is **22.4 L/mol**:\n\nn = V / V_m and V = n × V_m\n\n*Example:* 5.6 L of CO₂ at STP is 5.6 / 22.4 = 0.25 mol, which has a mass of 0.25 × 44 = 11 g.\n\nThe same idea gives the **density** of a gas at STP: ρ = M / 22.4 (g/L). Methane, CH₄: 16 / 22.4 ≈ 0.71 g/L."
+      },
+      {
+        "heading": "Relative density of gases",
+        "body": "Equal volumes of gases hold equal numbers of molecules, so the ratio of their masses equals the ratio of their molar masses. This ratio is the **relative density** of one gas compared with another:\n\nD = M₁ / M₂\n\nTwo comparisons are common:\n\n- Relative to hydrogen: D(H₂) = M / 2, so M = 2 × D(H₂).\n- Relative to air: D(air) = M / 29, because the average molar mass of air is **29 g/mol**. A gas with M below 29 (H₂, He, CH₄, NH₃) is lighter than air and rises; a gas with M above 29 (CO₂, Cl₂, SO₂) is heavier and sinks.\n\n*Example:* a gas with D(H₂) = 22 has M = 44 g/mol; it could be CO₂."
+      }
+    ],
+    "keyPoints": [
+      "Gas particles are far apart and move freely, so gases fill containers and are easy to compress.",
+      "Always use kelvin in gas laws: T = t(°C) + 273.",
+      "Constant T: PV constant; constant P: V/T constant; constant V: P/T constant; combined: P₁V₁/T₁ = P₂V₂/T₂.",
+      "Ideal gas equation: PV = nRT, R = 8.314 J/(mol·K).",
+      "At STP one mole of any gas takes up 22.4 L: n = V / 22.4.",
+      "Relative density D = M₁ / M₂; M = 2 × D(H₂) = 29 × D(air)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t06.f01",
+      "front": "Molar volume of a gas at STP",
+      "back": "22.4 L/mol at 0 °C and 101.3 kPa, for any gas."
+    },
+    {
+      "id": "chem.general.t06.f02",
+      "front": "Moles from gas volume at STP",
+      "back": "n = V / 22.4"
+    },
+    {
+      "id": "chem.general.t06.f03",
+      "front": "Kelvin from Celsius",
+      "back": "T = t(°C) + 273"
+    },
+    {
+      "id": "chem.general.t06.f04",
+      "front": "Isothermal process (constant T)",
+      "back": "P × V is constant (Boyle's law): double P, halve V."
+    },
+    {
+      "id": "chem.general.t06.f05",
+      "front": "Isobaric process (constant P)",
+      "back": "V / T is constant: a gas expands when heated."
+    },
+    {
+      "id": "chem.general.t06.f06",
+      "front": "Isochoric process (constant V)",
+      "back": "P / T is constant: a sealed gas's pressure rises when heated."
+    },
+    {
+      "id": "chem.general.t06.f07",
+      "front": "Combined gas law",
+      "back": "P₁V₁ / T₁ = P₂V₂ / T₂"
+    },
+    {
+      "id": "chem.general.t06.f08",
+      "front": "Ideal gas (Mendeleev–Clapeyron) equation",
+      "back": "PV = nRT, R = 8.314 J/(mol·K)"
+    },
+    {
+      "id": "chem.general.t06.f09",
+      "front": "Density of a gas at STP",
+      "back": "ρ = M / 22.4 (g/L)"
+    },
+    {
+      "id": "chem.general.t06.f10",
+      "front": "Relative density of gases",
+      "back": "D = M₁ / M₂, the ratio of molar masses."
+    },
+    {
+      "id": "chem.general.t06.f11",
+      "front": "Average molar mass of air",
+      "back": "29 g/mol; M = 29 × D(air)."
+    },
+    {
+      "id": "chem.general.t06.f12",
+      "front": "Gases lighter than air",
+      "back": "Those with M below 29 g/mol: H₂, He, CH₄, NH₃."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t06.e01",
+      "prompt": "What volume does 2.5 mol of oxygen take up at STP?",
+      "answer": 56,
+      "unit": "L",
+      "tolerance": 0.1,
+      "check": "2.5 * 22.4",
+      "hints": ["V = n × V_m, with V_m = 22.4 L/mol."],
+      "solution": "**V = n × V_m** = 2.5 mol × 22.4 L/mol = **56 L**."
+    },
+    {
+      "id": "chem.general.t06.e02",
+      "prompt": "How many moles of carbon dioxide are in 5.6 L of the gas at STP?",
+      "answer": 0.25,
+      "unit": "mol",
+      "tolerance": 0.005,
+      "check": "5.6 / 22.4",
+      "hints": ["n = V / V_m."],
+      "solution": "**n = V / V_m** = 5.6 L ÷ 22.4 L/mol = **0.25 mol**."
+    },
+    {
+      "id": "chem.general.t06.e03",
+      "prompt": "What is the mass of 11.2 L of carbon dioxide at STP? (Ar: C 12, O 16)",
+      "answer": 22,
+      "unit": "g",
+      "tolerance": 0.1,
+      "check": "11.2 / 22.4 * 44",
+      "hints": [
+        "First find n from the volume.",
+        "Then m = n × M, with M(CO₂) = 44 g/mol."
+      ],
+      "solution": "1. n = 11.2 / 22.4 = 0.5 mol.\n2. M(CO₂) = 12 + 2 × 16 = 44 g/mol.\n3. m = 0.5 × 44 = **22 g**."
+    },
+    {
+      "id": "chem.general.t06.e04",
+      "prompt": "What is the density of methane, CH₄, at STP? (Ar: C 12, H 1)",
+      "answer": 0.714,
+      "unit": "g/L",
+      "tolerance": 0.005,
+      "check": "16 / 22.4",
+      "hints": ["One mole (16 g) takes up 22.4 L."],
+      "solution": "**ρ = M / V_m** = 16 g/mol ÷ 22.4 L/mol ≈ **0.714 g/L**."
+    },
+    {
+      "id": "chem.general.t06.e05",
+      "prompt": "A gas has a relative density of 2.448 compared with air. What is its molar mass?",
+      "answer": 71,
+      "unit": "g/mol",
+      "tolerance": 0.1,
+      "check": "29 * 2.448",
+      "hints": ["D(air) = M / 29."],
+      "solution": "**M = 29 × D(air)** = 29 × 2.448 ≈ **71 g/mol**.\n\nThis matches chlorine, Cl₂ (2 × 35.5 = 71)."
+    },
+    {
+      "id": "chem.general.t06.e06",
+      "prompt": "10 L of a gas at 0 °C is heated to 273 °C at constant pressure. What is its new volume?",
+      "answer": 20,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "10 * (273 + 273) / (0 + 273)",
+      "hints": [
+        "At constant pressure V / T is constant.",
+        "Convert both temperatures to kelvin first."
+      ],
+      "solution": "1. T₁ = 0 + 273 = 273 K; T₂ = 273 + 273 = 546 K.\n2. V₁ / T₁ = V₂ / T₂, so V₂ = V₁ × T₂ / T₁ = 10 × 546 / 273 = **20 L**.\n\nNote that doubling the temperature in °C would be wrong; it is the kelvin temperature that doubles."
+    },
+    {
+      "id": "chem.general.t06.e07",
+      "prompt": "What volume does 1 mol of a gas take up at 27 °C and 101.3 kPa? (R = 8.314 kPa·L/(mol·K))",
+      "answer": 24.6,
+      "unit": "L",
+      "tolerance": 0.1,
+      "check": "1 * 8.314 * (27 + 273) / 101.3",
+      "hints": ["Use PV = nRT, so V = nRT / P.", "T = 27 + 273 = 300 K."],
+      "solution": "**V = nRT / P** = 1 × 8.314 × 300 / 101.3 ≈ **24.6 L**.\n\nIt is more than 22.4 L because the gas is warmer than at STP."
+    },
+    {
+      "id": "chem.general.t06.e08",
+      "prompt": "A gas is compressed at constant temperature from 6 L at 100 kPa to 2 L. What is its new pressure?",
+      "answer": 300,
+      "unit": "kPa",
+      "tolerance": 0.5,
+      "check": "100 * 6 / 2",
+      "hints": ["At constant temperature P × V is constant."],
+      "solution": "**P₁V₁ = P₂V₂**, so P₂ = P₁V₁ / V₂ = 100 × 6 / 2 = **300 kPa**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t06.q01",
+      "type": "single",
+      "prompt": "What volume does one mole of any gas take up at standard conditions (0 °C, 101.3 kPa)?",
+      "options": [
+        {
+          "text": "22.4 L",
+          "explanation": "Right: this is the molar volume at STP."
+        },
+        {
+          "text": "1 L",
+          "explanation": "One mole of gas takes up far more than 1 L."
+        },
+        {
+          "text": "24.6 L",
+          "explanation": "That is the volume at 27 °C, not at 0 °C."
+        },
+        {
+          "text": "It depends on which gas it is",
+          "explanation": "By Avogadro's law it is the same for every gas at the same conditions."
+        }
+      ],
+      "answer": 0,
+      "explanation": "At STP, V_m = 22.4 L/mol for any (ideal) gas.",
+      "difficulty": 1,
+      "tags": ["molar volume"]
+    },
+    {
+      "id": "chem.general.t06.q02",
+      "type": "multiple",
+      "prompt": "Which are properties of gases? Select all that apply.",
+      "options": [
+        {
+          "text": "No fixed shape",
+          "explanation": "True: a gas takes the shape of its container."
+        },
+        {
+          "text": "Fill the whole container",
+          "explanation": "True: particles move freely in all directions."
+        },
+        {
+          "text": "Easy to compress",
+          "explanation": "True: there is lots of empty space between particles."
+        },
+        {
+          "text": "Particles packed closely together",
+          "explanation": "False: that describes solids and liquids."
+        },
+        {
+          "text": "A fixed volume",
+          "explanation": "False: liquids and solids have a fixed volume, gases don't."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Gas particles are far apart and move freely, so gases have no fixed shape or volume and compress easily.",
+      "difficulty": 1,
+      "tags": ["gas state"]
+    },
+    {
+      "id": "chem.general.t06.q03",
+      "type": "numeric",
+      "prompt": "What volume does 0.1 mol of hydrogen take up at STP?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "0.1 * 22.4",
+      "explanation": "V = n × 22.4 = 0.1 × 22.4 = 2.24 L.",
+      "difficulty": 1,
+      "tags": ["molar volume"]
+    },
+    {
+      "id": "chem.general.t06.q04",
+      "type": "numeric",
+      "prompt": "What is the mass of 4.48 L of ammonia, NH₃, at STP? (Ar: N 14, H 1)",
+      "answer": 3.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.48 / 22.4 * 17",
+      "explanation": "n = 4.48 / 22.4 = 0.2 mol; M(NH₃) = 17 g/mol; m = 0.2 × 17 = 3.4 g.",
+      "difficulty": 2,
+      "tags": ["molar volume"]
+    },
+    {
+      "id": "chem.general.t06.q05",
+      "type": "numeric",
+      "prompt": "A gas has a density of 1.25 g/L at STP. What is its molar mass?",
+      "answer": 28,
+      "unit": "g/mol",
+      "tolerance": 0.1,
+      "check": "1.25 * 22.4",
+      "explanation": "M = ρ × 22.4 = 1.25 × 22.4 = 28 g/mol (for example N₂ or CO).",
+      "difficulty": 2,
+      "tags": ["density"]
+    },
+    {
+      "id": "chem.general.t06.q06",
+      "type": "numeric",
+      "prompt": "What is the relative density of sulfur dioxide, SO₂, compared with hydrogen? (Ar: S 32, O 16, H 1)",
+      "answer": 32,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "(32 + 2 * 16) / 2",
+      "explanation": "D(H₂) = M(SO₂) / M(H₂) = 64 / 2 = 32.",
+      "difficulty": 1,
+      "tags": ["relative density"]
+    },
+    {
+      "id": "chem.general.t06.q07",
+      "type": "single",
+      "prompt": "Which gas is lighter than air?",
+      "options": [
+        {
+          "text": "Ammonia, NH₃",
+          "explanation": "Right: M = 17 g/mol, less than 29."
+        },
+        {
+          "text": "Carbon dioxide, CO₂",
+          "explanation": "M = 44 g/mol, heavier than air."
+        },
+        {
+          "text": "Chlorine, Cl₂",
+          "explanation": "M = 71 g/mol, much heavier than air."
+        },
+        {
+          "text": "Sulfur dioxide, SO₂",
+          "explanation": "M = 64 g/mol, heavier than air."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Compare each molar mass with air's average of 29 g/mol: only NH₃ (17) is lighter.",
+      "difficulty": 1,
+      "tags": ["relative density"]
+    },
+    {
+      "id": "chem.general.t06.q08",
+      "type": "fill_blank",
+      "prompt": "The average molar mass of air is ___ g/mol.",
+      "answer": ["29"],
+      "explanation": "Air is mostly N₂ (28) and O₂ (32); its average molar mass is about 29 g/mol.",
+      "difficulty": 1,
+      "tags": ["relative density"]
+    },
+    {
+      "id": "chem.general.t06.q09",
+      "type": "true_false",
+      "prompt": "At the same temperature and pressure, 1 L of oxygen and 1 L of carbon dioxide have the same mass.",
+      "answer": false,
+      "explanation": "False. They hold the same number of molecules, but CO₂ molecules are heavier (44 vs 32 g/mol), so 1 L of CO₂ has more mass.",
+      "difficulty": 2,
+      "tags": ["avogadro"]
+    },
+    {
+      "id": "chem.general.t06.q10",
+      "type": "matching",
+      "prompt": "Match each process to what stays constant for a fixed amount of gas.",
+      "pairs": [
+        {
+          "left": "Isothermal (constant T)",
+          "right": "P × V"
+        },
+        {
+          "left": "Isobaric (constant P)",
+          "right": "V / T"
+        },
+        {
+          "left": "Isochoric (constant V)",
+          "right": "P / T"
+        },
+        {
+          "left": "Any change of P, V and T",
+          "right": "PV / T"
+        }
+      ],
+      "explanation": "The three simple laws are special cases of the combined law, P₁V₁/T₁ = P₂V₂/T₂.",
+      "difficulty": 2,
+      "tags": ["gas laws"]
+    },
+    {
+      "id": "chem.general.t06.q11",
+      "type": "single",
+      "prompt": "At constant temperature, the pressure on a gas is doubled. What happens to its volume?",
+      "options": [
+        {
+          "text": "It halves",
+          "explanation": "Right: P × V is constant, so doubling P halves V."
+        },
+        {
+          "text": "It doubles",
+          "explanation": "Pressing harder can't make a gas bigger."
+        },
+        {
+          "text": "It stays the same",
+          "explanation": "A gas is easy to compress, so its volume changes."
+        },
+        {
+          "text": "It falls to a quarter",
+          "explanation": "V is inversely proportional to P, not to P²."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Boyle's law: P₁V₁ = P₂V₂. If P₂ = 2P₁, then V₂ = V₁ / 2.",
+      "difficulty": 1,
+      "tags": ["gas laws"]
+    },
+    {
+      "id": "chem.general.t06.q12",
+      "type": "single",
+      "prompt": "In which unit must temperature be used in the gas laws?",
+      "options": [
+        {
+          "text": "Kelvin",
+          "explanation": "Right: gas laws need the absolute temperature, T = t + 273."
+        },
+        {
+          "text": "Degrees Celsius",
+          "explanation": "Celsius can be zero or negative, which would break V / T and P / T."
+        },
+        {
+          "text": "Degrees Fahrenheit",
+          "explanation": "Fahrenheit isn't an absolute scale either."
+        },
+        {
+          "text": "Any unit works",
+          "explanation": "Only an absolute scale gives correct ratios."
+        }
+      ],
+      "answer": 0,
+      "explanation": "V and P are proportional to the absolute temperature, so always convert to kelvin first.",
+      "difficulty": 1,
+      "tags": ["gas laws"]
+    },
+    {
+      "id": "chem.general.t06.q13",
+      "type": "multi_step",
+      "prompt": "A gas has a relative density of 16 compared with hydrogen.",
+      "steps": [
+        {
+          "prompt": "What is its molar mass?",
+          "answer": 32,
+          "unit": "g/mol",
+          "tolerance": 0.1,
+          "check": "16 * 2"
+        },
+        {
+          "prompt": "What is the mass of 5.6 L of this gas at STP?",
+          "answer": 8,
+          "unit": "g",
+          "tolerance": 0.05,
+          "check": "5.6 / 22.4 * 32"
+        }
+      ],
+      "explanation": "1. M = 2 × D(H₂) = 2 × 16 = 32 g/mol (for example O₂).\n2. n = 5.6 / 22.4 = 0.25 mol, so m = 0.25 × 32 = 8 g.",
+      "difficulty": 3,
+      "tags": ["relative density", "molar volume"]
+    }
+  ],
+  "sources": ["Gas state. Molar volume."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and NIST CODATA R)",
+    "reviewedAt": "2026-12-06"
+  }
+}
