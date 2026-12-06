@@ -1,0 +1,154 @@
+{
+  "id": "chem.general.c03.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.general.t07", "chem.general.t08", "chem.general.t09"],
+  "questions": [
+    {
+      "id": "chem.general.c03.chapter.q01",
+      "type": "numeric",
+      "prompt": "6.5 g of zinc dissolves in excess hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂. What volume of hydrogen forms at STP? (Ar: Zn 65)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.5 / 65 * 22.4",
+      "explanation": "n(Zn) = 0.1 mol, so n(H₂) = 0.1 mol and V = 0.1 × 22.4 = 2.24 L.",
+      "difficulty": 1,
+      "tags": ["redox", "gases"]
+    },
+    {
+      "id": "chem.general.c03.chapter.q02",
+      "type": "numeric",
+      "prompt": "What mass of 7.3% hydrochloric acid is needed to dissolve 6.5 g of zinc? (Ar: Zn 65, H 1, Cl 35.5)",
+      "answer": 100,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "6.5 / 65 * 2 * 36.5 / 0.073",
+      "explanation": "n(Zn) = 0.1 mol needs 0.2 mol HCl = 0.2 × 36.5 = 7.3 g of HCl. The solution is 7.3%, so m(solution) = 7.3 / 0.073 = 100 g.",
+      "difficulty": 3,
+      "tags": ["redox", "concentration"]
+    },
+    {
+      "id": "chem.general.c03.chapter.q03",
+      "type": "single",
+      "prompt": "What is the net ionic equation for zinc dissolving in hydrochloric acid?",
+      "options": [
+        {
+          "text": "Zn + 2H⁺ → Zn²⁺ + H₂↑",
+          "explanation": "Right: Cl⁻ is a spectator. It is both a redox and an ionic reaction."
+        },
+        {
+          "text": "Zn²⁺ + 2Cl⁻ → ZnCl₂",
+          "explanation": "ZnCl₂ stays dissolved as ions."
+        },
+        {
+          "text": "H⁺ + OH⁻ → H₂O",
+          "explanation": "There is no OH⁻ here."
+        },
+        {
+          "text": "Zn + 2HCl → ZnCl₂ + H₂",
+          "explanation": "That is the molecular equation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Zinc (reducing agent) gives 2 electrons to two H⁺ ions (oxidising agent); chloride ions don't change.",
+      "difficulty": 2,
+      "tags": ["redox", "ionic equations"]
+    },
+    {
+      "id": "chem.general.c03.chapter.q04",
+      "type": "single",
+      "prompt": "An iron nail is put into copper(II) sulfate solution: Fe + CuSO₄ → FeSO₄ + Cu. Which ion is a spectator?",
+      "options": [
+        {
+          "text": "SO₄²⁻",
+          "explanation": "Right: it is unchanged on both sides."
+        },
+        {
+          "text": "Cu²⁺",
+          "explanation": "Cu²⁺ is reduced to copper metal."
+        },
+        {
+          "text": "Fe²⁺",
+          "explanation": "Fe²⁺ is formed from iron metal."
+        },
+        {
+          "text": "There are no spectator ions",
+          "explanation": "The sulfate ion doesn't take part."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Net equation: Fe + Cu²⁺ → Fe²⁺ + Cu. The sulfate ion is a spectator.",
+      "difficulty": 2,
+      "tags": ["redox", "ionic equations"]
+    },
+    {
+      "id": "chem.general.c03.chapter.q05",
+      "type": "multi_step",
+      "prompt": "6.4 g of copper reacts with dilute nitric acid: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O. (Ar: Cu 64)",
+      "steps": [
+        {
+          "prompt": "How many moles of copper react?",
+          "answer": 0.1,
+          "unit": "mol",
+          "tolerance": 0.001,
+          "check": "6.4 / 64"
+        },
+        {
+          "prompt": "What volume of NO forms at STP? (2 decimal places)",
+          "answer": 1.49,
+          "unit": "L",
+          "tolerance": 0.01,
+          "check": "6.4 / 64 * 2 / 3 * 22.4"
+        }
+      ],
+      "explanation": "1. n(Cu) = 6.4 / 64 = 0.1 mol.\n2. n(NO) = 0.1 × 2/3 ≈ 0.0667 mol; V = 0.0667 × 22.4 ≈ 1.49 L.",
+      "difficulty": 3,
+      "tags": ["redox", "gases"]
+    },
+    {
+      "id": "chem.general.c03.chapter.q06",
+      "type": "true_false",
+      "prompt": "The neutralisation of hydrochloric acid by sodium hydroxide is a redox reaction.",
+      "answer": false,
+      "explanation": "False. In H⁺ + OH⁻ → H₂O no oxidation number changes. It is an ion-exchange reaction that goes to completion because water, a weak electrolyte, forms.",
+      "difficulty": 1,
+      "tags": ["redox", "ionic equations"]
+    },
+    {
+      "id": "chem.general.c03.chapter.q07",
+      "type": "multiple",
+      "prompt": "Which reactions in solution are redox reactions that actually take place? Select all that apply.",
+      "options": [
+        {
+          "text": "Zn + CuSO₄ → ZnSO₄ + Cu",
+          "explanation": "Yes: zinc is more active than copper and is oxidised."
+        },
+        {
+          "text": "Fe + 2HCl → FeCl₂ + H₂",
+          "explanation": "Yes: iron is oxidised and H⁺ is reduced."
+        },
+        {
+          "text": "NaOH + HCl → NaCl + H₂O",
+          "explanation": "It takes place, but no oxidation numbers change."
+        },
+        {
+          "text": "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl",
+          "explanation": "It takes place, but it is an exchange reaction, not redox."
+        },
+        {
+          "text": "Cu + ZnSO₄ → CuSO₄ + Zn",
+          "explanation": "Not redox in practice: copper is less active than zinc and can't push it out of solution."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "A redox reaction needs a change in oxidation numbers, and a metal can only replace a less active metal (or hydrogen) from solution.",
+      "difficulty": 3,
+      "tags": ["redox", "ionic equations"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
