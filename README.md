@@ -50,9 +50,11 @@ deploys automatically.
 app/            routes and layouts; globals.css holds the theme tokens
 components/      UI components (theme/ has the accent and mode picker)
 lib/theme/      color math, theme prefs and their tests
+content/        study content: syllabus.json (both PDFs), later topic files and quiz banks
+lib/content/    content schema (Zod), ID formats and loaders
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
 
-More folders (`lib/domain/`, `content/`, `supabase/`, `jobs/`)
+More folders (`lib/domain/`, `supabase/`, `jobs/`)
 arrive with the PRs that need them; see the layout in `CLAUDE.md`.
