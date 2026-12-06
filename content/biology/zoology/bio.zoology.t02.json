@@ -1,0 +1,419 @@
+{
+  "id": "bio.zoology.t02",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c01",
+  "number": 2,
+  "title": "Protozoa: ciliates",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Protozoa and ciliates",
+        "body": "**Protozoa** are single-celled eukaryotes whose one cell does everything: it feeds, breathes, gets rid of waste, reacts to the world and reproduces. School zoology studies them first, as the simplest animal-like organisms (modern classification places them among the protists).\n\n**Ciliates** (infusoria) are the most complex protozoa. Their cell is covered with many short hair-like **cilia**, and they have two kinds of nucleus. The best-known ciliate is the **paramecium**, or slipper animalcule (*Paramecium caudatum*). It lives in fresh water rich in decaying matter, such as ponds and ditches, and is about 0.2 to 0.3 mm long, just visible to the eye."
+      },
+      {
+        "heading": "Body and movement",
+        "body": "The paramecium is shaped like the sole of a slipper and keeps that shape, because the outer layer of its cytoplasm forms a firm, elastic covering, the **pellicle**.\n\nThousands of **cilia** cover the cell. They beat in waves like oars, so the paramecium swims blunt end first, spinning around its long axis.\n\nUnder the pellicle lie **trichocysts**, small defence organelles. When the paramecium is attacked, they shoot out as long, sticky threads."
+      },
+      {
+        "heading": "Feeding and digestion",
+        "body": "The paramecium feeds mainly on bacteria. On one side of its body is a groove, the **oral groove**, lined with cilia that drive water and bacteria towards the **cell mouth** at its end, which leads into a short **cell pharynx**.\n\nAt the end of the pharynx, food is wrapped into a **food vacuole**. The vacuole moves around the cell with the flowing cytoplasm while digestive enzymes break the food down, and the nutrients pass into the cytoplasm. Undigested remains leave through a fixed spot on the pellicle, the **anal pore** (cytoproct)."
+      },
+      {
+        "heading": "Water balance, breathing and reactions",
+        "body": "Fresh water keeps entering the cell by osmosis. Two **contractile vacuoles**, one at each end, collect the extra water (with some dissolved waste) through radiating canals and squeeze it out, so the cell doesn't burst.\n\nThe paramecium takes in oxygen and gives off carbon dioxide over its whole surface.\n\nIt reacts to its surroundings (**irritability**): it swims towards clusters of bacteria and away from harmful things, such as a grain of salt dropped into its water."
+      },
+      {
+        "heading": "Two nuclei and reproduction",
+        "body": "The paramecium has two nuclei:\n\n- the large **macronucleus** controls the cell's everyday life: feeding, movement and growth;\n- the small **micronucleus** takes part in the sexual process.\n\n**Asexual reproduction** is by **transverse binary fission**: the cell divides across its body into two daughter cells, which happens about once or twice a day when conditions are good.\n\nFrom time to time two paramecia carry out **conjugation**, a sexual process. They lie side by side, and each passes part of its micronuclear material to the other. They then separate. Conjugation doesn't make more individuals, but it mixes hereditary material and renews the cells.\n\nNot all ciliates are harmless: *Balantidium* lives in the human large intestine and can cause disease."
+      }
+    ],
+    "keyPoints": [
+      "Ciliates are single-celled protozoa covered with cilia and having two kinds of nucleus; the paramecium is the typical example.",
+      "A firm pellicle gives the paramecium its slipper shape; cilia move it; trichocysts defend it.",
+      "Food path: oral groove → cell mouth → cell pharynx → food vacuole → anal pore.",
+      "Two contractile vacuoles pump out the water that enters by osmosis.",
+      "The macronucleus runs everyday life; the micronucleus takes part in conjugation.",
+      "Asexual reproduction is transverse binary fission; conjugation exchanges hereditary material without adding individuals."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t02.f01",
+      "front": "Protozoa",
+      "back": "Single-celled eukaryotes whose one cell carries out all functions of life."
+    },
+    {
+      "id": "bio.zoology.t02.f02",
+      "front": "Ciliates",
+      "back": "Protozoa covered with cilia and having a macronucleus and a micronucleus, e.g. the paramecium."
+    },
+    {
+      "id": "bio.zoology.t02.f03",
+      "front": "Pellicle",
+      "back": "The firm, elastic outer layer that keeps the paramecium's slipper shape."
+    },
+    {
+      "id": "bio.zoology.t02.f04",
+      "front": "Cilia",
+      "back": "Short hair-like organelles that beat in waves to move the cell and drive food into the oral groove."
+    },
+    {
+      "id": "bio.zoology.t02.f05",
+      "front": "Trichocysts",
+      "back": "Defence organelles under the pellicle that shoot out as sticky threads."
+    },
+    {
+      "id": "bio.zoology.t02.f06",
+      "front": "Food path in a paramecium",
+      "back": "Oral groove → cell mouth → cell pharynx → food vacuole → anal pore."
+    },
+    {
+      "id": "bio.zoology.t02.f07",
+      "front": "Food vacuole",
+      "back": "A vacuole around swallowed food, where enzymes digest it as it moves round the cell."
+    },
+    {
+      "id": "bio.zoology.t02.f08",
+      "front": "Anal pore (cytoproct)",
+      "back": "A fixed spot on the pellicle through which undigested remains leave."
+    },
+    {
+      "id": "bio.zoology.t02.f09",
+      "front": "Contractile vacuoles",
+      "back": "Two vacuoles that collect and pump out the extra water entering by osmosis."
+    },
+    {
+      "id": "bio.zoology.t02.f10",
+      "front": "Macronucleus",
+      "back": "The large nucleus that controls everyday life: feeding, movement, growth."
+    },
+    {
+      "id": "bio.zoology.t02.f11",
+      "front": "Micronucleus",
+      "back": "The small nucleus that takes part in the sexual process (conjugation)."
+    },
+    {
+      "id": "bio.zoology.t02.f12",
+      "front": "Conjugation",
+      "back": "A sexual process in which two paramecia exchange micronuclear material; the number of cells doesn't increase."
+    },
+    {
+      "id": "bio.zoology.t02.f13",
+      "front": "Asexual reproduction of the paramecium",
+      "back": "Transverse binary fission: the cell divides across its body into two."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t02.q01",
+      "type": "single",
+      "prompt": "What does a paramecium use to move?",
+      "options": [
+        {
+          "text": "Cilia",
+          "explanation": "Right: thousands of cilia beat in waves like oars."
+        },
+        {
+          "text": "A flagellum",
+          "explanation": "A single long flagellum is how euglena moves."
+        },
+        {
+          "text": "Pseudopods",
+          "explanation": "False feet are how an amoeba moves."
+        },
+        {
+          "text": "Bristles (setae)",
+          "explanation": "Setae help earthworms crawl."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The paramecium is a ciliate: its whole surface is covered with cilia.",
+      "difficulty": 1,
+      "tags": ["movement"]
+    },
+    {
+      "id": "bio.zoology.t02.q02",
+      "type": "single",
+      "prompt": "Why does a paramecium keep a constant shape, unlike an amoeba?",
+      "options": [
+        {
+          "text": "It has a firm, elastic pellicle",
+          "explanation": "Right: the pellicle acts like a flexible outer covering."
+        },
+        {
+          "text": "It has a cellulose cell wall",
+          "explanation": "Paramecia, like other animal-like cells, have no cellulose wall."
+        },
+        {
+          "text": "It has an inner skeleton",
+          "explanation": "Single cells have no skeleton."
+        },
+        {
+          "text": "Its contractile vacuoles keep it stiff",
+          "explanation": "Contractile vacuoles remove water; they don't set the shape."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The dense outer layer of cytoplasm, the pellicle, gives the paramecium its permanent slipper shape.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t02.q03",
+      "type": "matching",
+      "prompt": "Match each part of the paramecium to its job.",
+      "pairs": [
+        {
+          "left": "Macronucleus",
+          "right": "Controls feeding, movement and growth"
+        },
+        {
+          "left": "Micronucleus",
+          "right": "Takes part in conjugation"
+        },
+        {
+          "left": "Contractile vacuole",
+          "right": "Pumps out excess water"
+        },
+        {
+          "left": "Food vacuole",
+          "right": "Digests food"
+        },
+        {
+          "left": "Trichocysts",
+          "right": "Defence"
+        }
+      ],
+      "explanation": "Each organelle does one job inside the single cell, much as organs do in a multicellular animal.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t02.q04",
+      "type": "ordering",
+      "prompt": "Put the stages of feeding in a paramecium in order.",
+      "items": [
+        "Cilia drive bacteria along the oral groove",
+        "Food enters the cell mouth",
+        "Food passes down the cell pharynx",
+        "A food vacuole forms and digests the food",
+        "Remains leave through the anal pore"
+      ],
+      "explanation": "Oral groove → cell mouth → cell pharynx → food vacuole → anal pore.",
+      "difficulty": 2,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t02.q05",
+      "type": "multiple",
+      "prompt": "Which statements about the paramecium are true? Select all that apply.",
+      "options": [
+        {
+          "text": "It has two contractile vacuoles",
+          "explanation": "True: one at each end of the cell."
+        },
+        {
+          "text": "It has two kinds of nucleus",
+          "explanation": "True: a macronucleus and a micronucleus."
+        },
+        {
+          "text": "It is a heterotroph",
+          "explanation": "True: it eats bacteria."
+        },
+        {
+          "text": "It has chloroplasts",
+          "explanation": "False: the paramecium can't photosynthesise."
+        },
+        {
+          "text": "It moves with pseudopods",
+          "explanation": "False: it moves with cilia."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The paramecium is a heterotroph with cilia, two contractile vacuoles and two nuclei.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.zoology.t02.q06",
+      "type": "single",
+      "prompt": "How do undigested food remains leave a paramecium?",
+      "options": [
+        {
+          "text": "Through the anal pore",
+          "explanation": "Right: a fixed spot on the pellicle."
+        },
+        {
+          "text": "Through the cell mouth",
+          "explanation": "The cell mouth only takes food in."
+        },
+        {
+          "text": "Through the contractile vacuoles",
+          "explanation": "Contractile vacuoles remove water, not food remains."
+        },
+        {
+          "text": "Through any point on the surface",
+          "explanation": "That is how an amoeba gets rid of remains; the paramecium's pellicle has a fixed anal pore."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Because of its firm pellicle, the paramecium has a permanent anal pore (cytoproct).",
+      "difficulty": 1,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t02.q07",
+      "type": "single",
+      "prompt": "Why does a freshwater paramecium need contractile vacuoles?",
+      "options": [
+        {
+          "text": "Water keeps entering the cell by osmosis and must be removed",
+          "explanation": "Right: without them the cell would swell and burst."
+        },
+        {
+          "text": "To digest food",
+          "explanation": "Food vacuoles digest food."
+        },
+        {
+          "text": "To store oxygen",
+          "explanation": "Oxygen diffuses in over the whole surface and isn't stored."
+        },
+        {
+          "text": "To move the cell forward",
+          "explanation": "Cilia move the cell."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The cytoplasm is more concentrated than fresh water, so water flows in by osmosis. Contractile vacuoles pump the extra water out.",
+      "difficulty": 2,
+      "tags": ["water balance"]
+    },
+    {
+      "id": "bio.zoology.t02.q08",
+      "type": "fill_blank",
+      "prompt": "A paramecium has two nuclei: the large ___ and the small micronucleus.",
+      "answer": ["macronucleus"],
+      "explanation": "The macronucleus controls everyday life; the micronucleus takes part in conjugation.",
+      "difficulty": 1,
+      "tags": ["nuclei"]
+    },
+    {
+      "id": "bio.zoology.t02.q09",
+      "type": "single",
+      "prompt": "How does a paramecium reproduce asexually?",
+      "options": [
+        {
+          "text": "By transverse binary fission",
+          "explanation": "Right: the cell divides across its body into two."
+        },
+        {
+          "text": "By budding",
+          "explanation": "Budding is how the hydra and yeast reproduce."
+        },
+        {
+          "text": "By conjugation",
+          "explanation": "Conjugation is a sexual process and doesn't increase the number of cells."
+        },
+        {
+          "text": "By spores",
+          "explanation": "Spores are how fungi and mosses spread."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In transverse binary fission both nuclei divide and the cell splits across into two daughter paramecia.",
+      "difficulty": 1,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t02.q10",
+      "type": "true_false",
+      "prompt": "Conjugation increases the number of paramecia.",
+      "answer": false,
+      "explanation": "False. The two cells exchange micronuclear material and separate again; there are still two. Conjugation mixes hereditary material.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t02.q11",
+      "type": "true_false",
+      "prompt": "A paramecium swims away from a grain of salt dropped into its water.",
+      "answer": true,
+      "explanation": "True. This is irritability: the paramecium moves away from harmful stimuli and towards food such as clusters of bacteria.",
+      "difficulty": 1,
+      "tags": ["irritability"]
+    },
+    {
+      "id": "bio.zoology.t02.q12",
+      "type": "single",
+      "prompt": "Which ciliate lives as a parasite in the human large intestine?",
+      "options": [
+        {
+          "text": "Balantidium",
+          "explanation": "Right: it can cause a disease of the large intestine."
+        },
+        {
+          "text": "Paramecium",
+          "explanation": "Paramecia live freely in ponds."
+        },
+        {
+          "text": "Euglena",
+          "explanation": "Euglena isn't a ciliate; it is a free-living flagellate."
+        },
+        {
+          "text": "Amoeba proteus",
+          "explanation": "This amoeba isn't a ciliate and lives freely in ponds."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Balantidium is the only ciliate that commonly parasitises humans.",
+      "difficulty": 2,
+      "tags": ["diversity"]
+    },
+    {
+      "id": "bio.zoology.t02.q13",
+      "type": "single",
+      "prompt": "Where would you most likely find paramecia?",
+      "options": [
+        {
+          "text": "In a pond with rotting leaves",
+          "explanation": "Right: decaying matter feeds the bacteria that paramecia eat."
+        },
+        {
+          "text": "In sea water",
+          "explanation": "Paramecium caudatum lives in fresh water."
+        },
+        {
+          "text": "In dry soil",
+          "explanation": "Paramecia need water to swim and feed."
+        },
+        {
+          "text": "Inside human blood",
+          "explanation": "Paramecia are free-living, not blood parasites."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Paramecia live in still fresh water rich in decaying organic matter and bacteria.",
+      "difficulty": 1,
+      "tags": ["habitat"]
+    }
+  ],
+  "sources": ["Phylum Protozoa. Class Ciliata: Infusoria."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
+    "reviewedAt": "2026-12-06"
+  }
+}
