@@ -56,8 +56,9 @@ deploys automatically.
 ## Database and sign-in
 
 Lumio uses [Supabase](https://supabase.com) for Postgres and sign-in. There is
-exactly one learner: the first account to sign in becomes the learner, and a
-database trigger refuses every later sign-up. Sign-in is by email, with no
+one learner, plus the owner's own account for trying things out. A database
+trigger only lets the emails in `private.allowed_emails` sign up (if that list
+is empty, only the first account). Each account has its own separate progress. Sign-in is by email, with no
 password: the email holds a link and a code. The code is for the installed app
 on a phone, where tapping a link would open the browser instead of the app.
 
@@ -83,9 +84,11 @@ on a phone, where tapping a link would open the browser instead of the app.
 5. **Cloudflare → Workers → lumio → Settings → Variables and Secrets**: add
    `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SECRET_KEY` (type
    *Secret*, so deploys keep them). Redeploy.
-6. Sign in once on the live site. Then, in **Authentication → Sign In /
+6. List who may sign up, in the SQL editor (lower-case emails):
+   `insert into private.allowed_emails (email) values ('owner@…'), ('learner@…');`
+7. Once both accounts have signed in, in **Authentication → Sign In /
    Providers**, turn off *Allow new users to sign up* (the database lock
-   already blocks them; this stops the emails too).
+   already blocks everyone else; this stops the emails too).
 
 ## Repository layout
 

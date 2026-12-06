@@ -12,7 +12,7 @@ Status: plan only. No app code yet. See `CLAUDE.md` for conventions.
 
 | Topic | Decision |
 |---|---|
-| Users | Exactly one learner. No multi-tenant features, no social features. |
+| Users | One learner, plus the owner's own account to try the app (separate progress, no access to the learner's data). No multi-tenant features, no social features. |
 | Content | Generated from the two YSMU PDFs **ahead of time**, reviewed, committed to the repo and kept fixed. No live AI calls at runtime. |
 | Stack | Next.js (App Router, TypeScript) + Tailwind CSS + Supabase (Postgres, Auth). Deployed on Cloudflare Workers with the OpenNext adapter (`@opennextjs/cloudflare`); scheduled jobs use Cloudflare Cron Triggers. Installable PWA with Web Push. |
 | Look | Pastel, soothing, simple, line-illustration style. Light and dark modes. Learner-selectable accent color. |
@@ -392,10 +392,12 @@ extra steps at their level.
 ### 5.3 Sign-in
 - Email only, no password. The email carries a link and a 6+ digit code; the code
   is for the installed app on iPhone, where a link opens Safari instead of the app.
-- **One learner:** the first account to sign in is the learner. A trigger on
-  `auth.users` refuses any later sign-up and creates the learner's `profile` row
-  with the defaults from 3.5, 3.9 and 3.10. Sign-ups are also turned off in the
-  Supabase dashboard after the first sign-in.
+- **One learner (plus the owner):** a trigger on `auth.users` only accepts
+  emails listed in `private.allowed_emails` (the learner's and the owner's; if
+  the list is empty, only the first account) and creates each account's
+  `profile` row with the defaults from 3.5, 3.9 and 3.10. Every account has its
+  own data under RLS; the owner's account can't see the learner's progress.
+  Sign-ups are also turned off in the Supabase dashboard once both have signed in.
 - Every page except `/sign-in` and `/auth/*` needs a session; `middleware.ts`
   refreshes it and redirects signed-out visitors.
 

@@ -16,7 +16,9 @@ decision changes.
 ## Fixed decisions (don't revisit without the owner)
 
 - **Single learner.** No multi-user, teams, sharing or social features. Still use
-  Supabase Auth + RLS so data is private; sign-ups are disabled after the first account.
+  Supabase Auth + RLS so data is private. The owner may keep a second account to
+  try the app; only emails in `private.allowed_emails` can sign up. Scheduled
+  jobs act per profile, never assume exactly one row.
 - **Content is pre-generated and fixed.** Explanations, flashcards, exercises and
   questions are written ahead of time from the YSMU PDFs and committed under
   `content/`. **No AI/LLM calls at runtime**, and no AI SDK dependency in the app.
