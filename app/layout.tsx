@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Nunito } from "next/font/google";
+import { THEME_INIT_SCRIPT } from "@/lib/theme/prefs";
 import "./globals.css";
 
 /** Friendly rounded sans for the UI. */
@@ -22,10 +23,16 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
+    // The theme script below may set data-theme and --accent-h before React
+    // hydrates, so <html> is allowed to differ from the server render.
     <html
       lang="en"
       className={`${nunito.variable} ${fraunces.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+      </head>
       <body className="bg-bg text-text flex min-h-full flex-col">
         {children}
       </body>
