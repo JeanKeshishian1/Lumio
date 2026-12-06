@@ -27,3 +27,12 @@ export function parseNumberInput(raw: string): number | undefined {
   const value = Number(text) * 10 ** exponent;
   return Number.isFinite(value) ? value : undefined;
 }
+
+/**
+ * Flips the sign of what the learner typed. Phone decimal keypads (iOS)
+ * have no minus key, so the number field has a ± button that calls this.
+ */
+export function toggleSign(raw: string): string {
+  const text = raw.trimStart();
+  return /^[-−]/.test(text) ? text.slice(1) : `−${text}`;
+}
