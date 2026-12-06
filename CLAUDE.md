@@ -21,7 +21,10 @@ decision changes.
   questions are written ahead of time from the YSMU PDFs and committed under
   `content/`. **No AI/LLM calls at runtime**, and no AI SDK dependency in the app.
 - **Stack:** Next.js (App Router) + TypeScript (strict) + Tailwind CSS + Supabase
-  (Postgres, Auth, Edge Functions, pg_cron) + Web Push (VAPID). Deployed on Vercel.
+  (Postgres, Auth) + Web Push (VAPID). Deployed on **Cloudflare Workers** via the
+  OpenNext adapter (`@opennextjs/cloudflare`); scheduled jobs run as Cloudflare
+  Cron Triggers in the same Worker. Keep code compatible with the Workers runtime
+  (no Node-only APIs without `nodejs_compat`, no filesystem access at runtime).
 - **Look:** pastel, soothing, simple, line-art illustrations, light and dark modes,
   learner-selectable accent color.
 
@@ -43,7 +46,7 @@ lib/content/            content schema (Zod) and loaders
 lib/supabase/           clients, typed queries
 content/                syllabus.json, topic JSON files, ladder quiz banks, PROMPT.md
 supabase/migrations/    SQL migrations (the only way to change the schema)
-supabase/functions/     Edge Functions for scheduled jobs (import from lib/domain)
+jobs/                   scheduled job handlers for Cron Triggers (import from lib/domain)
 scripts/                content:check and other dev scripts
 docs/PLAN.md            product and build plan
 ```

@@ -14,12 +14,13 @@ Status: plan only. No app code yet. See `CLAUDE.md` for conventions.
 |---|---|
 | Users | Exactly one learner. No multi-tenant features, no social features. |
 | Content | Generated from the two YSMU PDFs **ahead of time**, reviewed, committed to the repo and kept fixed. No live AI calls at runtime. |
-| Stack | Next.js (App Router, TypeScript) + Tailwind CSS + Supabase (Postgres, Auth, Edge Functions, pg_cron). Deployed on Vercel. Installable PWA with Web Push. |
+| Stack | Next.js (App Router, TypeScript) + Tailwind CSS + Supabase (Postgres, Auth). Deployed on Cloudflare Workers with the OpenNext adapter (`@opennextjs/cloudflare`); scheduled jobs use Cloudflare Cron Triggers. Installable PWA with Web Push. |
 | Look | Pastel, soothing, simple, line-illustration style. Light and dark modes. Learner-selectable accent color. |
 
 Why this stack: Next.js gives a fast PWA with static topic pages; Supabase gives
-Postgres, auth and scheduled jobs (needed for reminders and the midnight streak
-check) without running our own server. Content lives in the repo, so it is
+Postgres and auth without running our own server; Cloudflare Workers (the
+owner's usual host) serves the app and runs the scheduled jobs (reminders and
+the midnight streak check) with Cron Triggers. Content lives in the repo, so it is
 versioned and reviewable, and the database only stores the learner's progress.
 
 ---
@@ -378,7 +379,7 @@ which includes calculations) to settle tone and format, then section by section.
 
 ---
 
-## 7. Scheduled jobs (Supabase pg_cron → Edge Functions)
+## 7. Scheduled jobs (Cloudflare Cron Triggers)
 
 | Job | Schedule | Does |
 |---|---|---|
@@ -389,7 +390,7 @@ which includes calculations) to settle tone and format, then section by section.
 
 All rule logic (streak close, freeze use, reminder time picking, review scheduling, study schedule,
 ladder unlocks, XP/levels) lives in pure TypeScript functions in `lib/domain/`,
-shared by the app and the Edge Functions, and covered by unit tests with fixed
+shared by the app pages and the scheduled handler (same Worker, same codebase), and covered by unit tests with fixed
 clocks and time zones (including DST changes).
 
 ---
@@ -430,7 +431,7 @@ history reads as a story.
 | # | PR | Phase |
 |---|---|---|
 | 1 | `docs: product plan and CLAUDE.md` (this PR, squash-merged into one commit) | – |
-| 2 | `chore: scaffold Next.js, TypeScript, Tailwind, ESLint, Vitest, CI, PR template` | 0 |
+| 2 | `chore: scaffold Next.js, TypeScript, Tailwind, ESLint, Vitest, CI, PR template, Cloudflare Workers deploy` | 0 |
 | 3 | `feat(theme): design tokens, light/dark modes, accent presets and picker` | 0 |
 | 4 | `feat(shell): app shell, bottom nav, placeholder screens` | 0 |
 | 5 | `feat(pwa): manifest, icons, service worker, install prompt` | 0 |
