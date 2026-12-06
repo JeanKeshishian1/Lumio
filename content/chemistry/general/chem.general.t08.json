@@ -1,0 +1,429 @@
+{
+  "id": "chem.general.t08",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c03",
+  "number": 8,
+  "title": "Electrolytic dissociation",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Electrolytes and non-electrolytes",
+        "body": "Pure water hardly conducts electricity, but a solution of salt does. Substances whose solutions or melts conduct electricity are **electrolytes**: acids, bases and salts. Substances that don't, such as sugar, ethanol and oxygen, are **non-electrolytes**. Electrolytes have ionic or strongly polar covalent bonds.\n\nSvante Arrhenius explained this in 1887 with the **theory of electrolytic dissociation**:\n\n1. In water, electrolytes break up (**dissociate**) into ions: positive **cations** and negative **anions**.\n2. In an electric field, cations move to the negative electrode (cathode) and anions to the positive electrode (anode); this carries the current.\n3. Dissociation is reversible: ions can join back together. In solution the ions are surrounded by water molecules (**hydrated**)."
+      },
+      {
+        "heading": "How dissociation happens",
+        "body": "Water molecules are polar. In an **ionic crystal** such as NaCl, they surround the ions at the surface and pull them out into solution, each ion wrapped in water: NaCl → Na⁺ + Cl⁻.\n\nIn a **polar molecule** such as HCl, water pulls the shared pair fully onto chlorine, so the molecule splits into ions: HCl → H⁺ + Cl⁻. (The H⁺ actually joins a water molecule as H₃O⁺, but we usually write H⁺.)\n\nArrhenius defined the main classes by their ions:\n\n- an **acid** gives H⁺ as its only cation: HNO₃ → H⁺ + NO₃⁻;\n- a **base** gives OH⁻ as its only anion: NaOH → Na⁺ + OH⁻;\n- a **salt** gives metal cations (or NH₄⁺) and acid-residue anions: K₂SO₄ → 2K⁺ + SO₄²⁻.\n\nAcids with several hydrogens dissociate **step by step**, and the first step goes furthest: H₃PO₄ ⇌ H⁺ + H₂PO₄⁻, then H₂PO₄⁻ ⇌ H⁺ + HPO₄²⁻, then HPO₄²⁻ ⇌ H⁺ + PO₄³⁻."
+      },
+      {
+        "heading": "Strong and weak electrolytes",
+        "body": "The **degree of dissociation** α is the share of dissolved molecules that have split into ions:\n\nα = number dissociated / total number dissolved (often as %)\n\n- **Strong electrolytes** are almost fully dissociated in dilute solution (α close to 1): strong acids (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄), alkalis (NaOH, KOH, Ba(OH)₂) and nearly all soluble salts. We write their dissociation with a single arrow.\n- **Weak electrolytes** dissociate only a little: water, H₂S, H₂CO₃, HF, HNO₂, acetic acid CH₃COOH and ammonia solution NH₃·H₂O. We write their dissociation with ⇌.\n\nα grows when the solution is diluted and when it is heated."
+      },
+      {
+        "heading": "Ionic equations",
+        "body": "Reactions between electrolytes in solution are really reactions between ions. To show this:\n\n1. Write the balanced molecular equation.\n2. Write strong, soluble electrolytes as ions (the **full ionic equation**). Keep precipitates, gases, weak electrolytes (such as water) and oxides as formulas.\n3. Cross out the **spectator ions** that appear unchanged on both sides.\n4. What is left is the **net (short) ionic equation**.\n\n*Example:* BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl\n\nFull: Ba²⁺ + 2Cl⁻ + 2Na⁺ + SO₄²⁻ → BaSO₄↓ + 2Na⁺ + 2Cl⁻\n\nNet: **Ba²⁺ + SO₄²⁻ → BaSO₄↓**\n\nAn ion-exchange reaction goes to completion only if a **precipitate**, a **gas** or a **weak electrolyte** forms. Every strong acid–strong base neutralisation has the same net equation: H⁺ + OH⁻ → H₂O."
+      }
+    ],
+    "keyPoints": [
+      "Electrolytes (acids, bases, salts) conduct in solution or melt because they dissociate into ions; non-electrolytes don't.",
+      "Arrhenius: cations move to the cathode, anions to the anode; dissociation is reversible and ions are hydrated.",
+      "Acids give H⁺ as the only cation, bases OH⁻ as the only anion, salts metal cations and acid-residue anions.",
+      "Degree of dissociation α: strong electrolytes have α ≈ 1, weak ones α ≪ 1; α grows on dilution and heating.",
+      "Net ionic equations keep only the ions that react; exchange reactions finish when a precipitate, gas or weak electrolyte forms."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t08.f01",
+      "front": "Electrolyte",
+      "back": "A substance whose solution or melt conducts electricity because it contains ions: acids, bases, salts."
+    },
+    {
+      "id": "chem.general.t08.f02",
+      "front": "Non-electrolyte",
+      "back": "A substance whose solution doesn't conduct electricity, e.g. sugar, ethanol."
+    },
+    {
+      "id": "chem.general.t08.f03",
+      "front": "Electrolytic dissociation",
+      "back": "The breaking up of an electrolyte into ions in water or a melt (Arrhenius, 1887)."
+    },
+    {
+      "id": "chem.general.t08.f04",
+      "front": "Cation vs anion",
+      "back": "Cation: positive ion, moves to the cathode. Anion: negative ion, moves to the anode."
+    },
+    {
+      "id": "chem.general.t08.f05",
+      "front": "Acid (Arrhenius)",
+      "back": "An electrolyte whose only cations are H⁺."
+    },
+    {
+      "id": "chem.general.t08.f06",
+      "front": "Base (Arrhenius)",
+      "back": "An electrolyte whose only anions are OH⁻."
+    },
+    {
+      "id": "chem.general.t08.f07",
+      "front": "Salt (dissociation)",
+      "back": "Gives metal cations (or NH₄⁺) and acid-residue anions."
+    },
+    {
+      "id": "chem.general.t08.f08",
+      "front": "Stepwise dissociation",
+      "back": "Acids with several H dissociate one H⁺ at a time; the first step goes furthest."
+    },
+    {
+      "id": "chem.general.t08.f09",
+      "front": "Degree of dissociation (α)",
+      "back": "Share of dissolved molecules that have split into ions; rises on dilution and heating."
+    },
+    {
+      "id": "chem.general.t08.f10",
+      "front": "Strong electrolytes",
+      "back": "Strong acids (HCl, HNO₃, H₂SO₄...), alkalis (NaOH, KOH...) and nearly all soluble salts."
+    },
+    {
+      "id": "chem.general.t08.f11",
+      "front": "Weak electrolytes",
+      "back": "Water, H₂S, H₂CO₃, HF, HNO₂, CH₃COOH, NH₃·H₂O."
+    },
+    {
+      "id": "chem.general.t08.f12",
+      "front": "When does an ion-exchange reaction go to completion?",
+      "back": "When a precipitate, a gas or a weak electrolyte (e.g. water) forms."
+    },
+    {
+      "id": "chem.general.t08.f13",
+      "front": "Net ionic equation of neutralisation",
+      "back": "H⁺ + OH⁻ → H₂O"
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "chem.general.t08.q01",
+      "type": "multiple",
+      "prompt": "Which of these are electrolytes? Select all that apply.",
+      "options": [
+        {
+          "text": "Sodium chloride",
+          "explanation": "Yes: a salt, it dissociates into Na⁺ and Cl⁻."
+        },
+        {
+          "text": "Hydrogen chloride",
+          "explanation": "Yes: in water it dissociates into H⁺ and Cl⁻."
+        },
+        {
+          "text": "Sodium hydroxide",
+          "explanation": "Yes: a base, it gives Na⁺ and OH⁻."
+        },
+        {
+          "text": "Sugar (sucrose)",
+          "explanation": "No: its molecules dissolve without forming ions."
+        },
+        {
+          "text": "Ethanol",
+          "explanation": "No: a non-electrolyte."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Acids, bases and salts are electrolytes; most organic molecular substances such as sugar and alcohol are not.",
+      "difficulty": 1,
+      "tags": ["electrolytes"]
+    },
+    {
+      "id": "chem.general.t08.q02",
+      "type": "single",
+      "prompt": "Who proposed the theory of electrolytic dissociation?",
+      "options": [
+        {
+          "text": "Svante Arrhenius",
+          "explanation": "Right, in 1887."
+        },
+        {
+          "text": "Dmitri Mendeleev",
+          "explanation": "Mendeleev developed the hydrate theory of solutions and the periodic table."
+        },
+        {
+          "text": "Amedeo Avogadro",
+          "explanation": "Avogadro is known for his law about gas volumes."
+        },
+        {
+          "text": "Michael Faraday",
+          "explanation": "Faraday studied electrolysis, but the dissociation theory is Arrhenius's."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Arrhenius explained why solutions of electrolytes conduct: the electrolyte breaks up into ions.",
+      "difficulty": 1,
+      "tags": ["theory"]
+    },
+    {
+      "id": "chem.general.t08.q03",
+      "type": "single",
+      "prompt": "When a current passes through a solution, where do the cations move?",
+      "options": [
+        {
+          "text": "To the cathode, the negative electrode",
+          "explanation": "Right: opposite charges attract."
+        },
+        {
+          "text": "To the anode, the positive electrode",
+          "explanation": "Anions move to the anode."
+        },
+        {
+          "text": "They don't move",
+          "explanation": "Moving ions are what carry the current."
+        },
+        {
+          "text": "Randomly, in every direction",
+          "explanation": "Without a field they move randomly; in a field they move towards the cathode."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Positive cations are drawn to the negative cathode, negative anions to the positive anode.",
+      "difficulty": 1,
+      "tags": ["theory"]
+    },
+    {
+      "id": "chem.general.t08.q04",
+      "type": "fill_blank",
+      "prompt": "Positively charged ions are called ___.",
+      "answer": ["cations", "cation"],
+      "explanation": "Cations are positive (they move to the cathode); anions are negative.",
+      "difficulty": 1,
+      "tags": ["theory"]
+    },
+    {
+      "id": "chem.general.t08.q05",
+      "type": "matching",
+      "prompt": "Match each class of substance to how it behaves in water.",
+      "pairs": [
+        {
+          "left": "Acid",
+          "right": "Gives H⁺ as its only cation"
+        },
+        {
+          "left": "Base (alkali)",
+          "right": "Gives OH⁻ as its only anion"
+        },
+        {
+          "left": "Salt",
+          "right": "Gives metal cations and acid-residue anions"
+        },
+        {
+          "left": "Non-electrolyte",
+          "right": "Gives no ions"
+        }
+      ],
+      "explanation": "These are Arrhenius's definitions, based on the ions each class forms.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "chem.general.t08.q06",
+      "type": "single",
+      "prompt": "What is the first step in the dissociation of phosphoric acid, H₃PO₄?",
+      "options": [
+        {
+          "text": "H₃PO₄ ⇌ H⁺ + H₂PO₄⁻",
+          "explanation": "Right: polyprotic acids lose one H⁺ at a time."
+        },
+        {
+          "text": "H₃PO₄ → 3H⁺ + PO₄³⁻",
+          "explanation": "That is the overall result of all three steps; it doesn't happen in one go."
+        },
+        {
+          "text": "H₃PO₄ ⇌ H₂PO₄ + H",
+          "explanation": "The products must be ions with charges."
+        },
+        {
+          "text": "H₃PO₄ ⇌ PO₄³⁻ + 3H⁺ in the first step",
+          "explanation": "The first step removes only one H⁺."
+        }
+      ],
+      "answer": 0,
+      "explanation": "H₃PO₄ dissociates in three steps, each removing one H⁺, and each step goes less far than the one before.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "chem.general.t08.q07",
+      "type": "multiple",
+      "prompt": "Which are strong electrolytes? Select all that apply.",
+      "options": [
+        {
+          "text": "HCl",
+          "explanation": "Strong: a strong acid."
+        },
+        {
+          "text": "NaOH",
+          "explanation": "Strong: an alkali."
+        },
+        {
+          "text": "KNO₃",
+          "explanation": "Strong: a soluble salt."
+        },
+        {
+          "text": "CH₃COOH (acetic acid)",
+          "explanation": "Weak: only a small share of its molecules dissociate."
+        },
+        {
+          "text": "H₂S",
+          "explanation": "Weak: a weak acid."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Strong acids, alkalis and nearly all soluble salts are strong electrolytes; acetic acid and H₂S are weak.",
+      "difficulty": 2,
+      "tags": ["strength"]
+    },
+    {
+      "id": "chem.general.t08.q08",
+      "type": "numeric",
+      "prompt": "Out of every 200 dissolved molecules of an acid, 20 have dissociated into ions. What is the degree of dissociation, in %?",
+      "answer": 10,
+      "unit": "%",
+      "tolerance": 0.01,
+      "check": "20 / 200 * 100",
+      "explanation": "α = dissociated / total = 20 / 200 = 0.1, or 10%.",
+      "difficulty": 1,
+      "tags": ["strength"]
+    },
+    {
+      "id": "chem.general.t08.q09",
+      "type": "true_false",
+      "prompt": "The dissociation of a weak electrolyte is reversible and is written with ⇌.",
+      "answer": true,
+      "explanation": "True. In a weak electrolyte, molecules and ions exist side by side, constantly forming and splitting.",
+      "difficulty": 1,
+      "tags": ["strength"]
+    },
+    {
+      "id": "chem.general.t08.q10",
+      "type": "numeric",
+      "prompt": "How many ions form when one formula unit of aluminium sulfate, Al₂(SO₄)₃, fully dissociates?",
+      "answer": 5,
+      "unit": "ions",
+      "tolerance": 0,
+      "check": "2 + 3",
+      "explanation": "Al₂(SO₄)₃ → 2Al³⁺ + 3SO₄²⁻: 2 + 3 = 5 ions.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "chem.general.t08.q11",
+      "type": "ordering",
+      "prompt": "Put the steps for writing a net ionic equation in order.",
+      "items": [
+        "Write the balanced molecular equation",
+        "Write strong, soluble electrolytes as ions (full ionic equation)",
+        "Cross out spectator ions that appear on both sides",
+        "Write what is left as the net ionic equation"
+      ],
+      "explanation": "Molecular → full ionic → remove spectators → net ionic.",
+      "difficulty": 2,
+      "tags": ["ionic equations"]
+    },
+    {
+      "id": "chem.general.t08.q12",
+      "type": "single",
+      "prompt": "What is the net ionic equation for HCl + NaOH → NaCl + H₂O?",
+      "options": [
+        {
+          "text": "H⁺ + OH⁻ → H₂O",
+          "explanation": "Right: Na⁺ and Cl⁻ are spectators."
+        },
+        {
+          "text": "Na⁺ + Cl⁻ → NaCl",
+          "explanation": "NaCl stays dissolved as ions, so this doesn't happen."
+        },
+        {
+          "text": "HCl + NaOH → NaCl + H₂O",
+          "explanation": "That is the molecular equation."
+        },
+        {
+          "text": "H⁺ + Cl⁻ → HCl",
+          "explanation": "HCl is a strong acid; it doesn't re-form in water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Every neutralisation of a strong acid by a strong base has the net equation H⁺ + OH⁻ → H₂O.",
+      "difficulty": 1,
+      "tags": ["ionic equations"]
+    },
+    {
+      "id": "chem.general.t08.q13",
+      "type": "single",
+      "prompt": "Which pair of solutions reacts to completion when mixed?",
+      "options": [
+        {
+          "text": "BaCl₂ and Na₂SO₄",
+          "explanation": "Right: a white precipitate of BaSO₄ forms."
+        },
+        {
+          "text": "NaCl and KNO₃",
+          "explanation": "All four possible products are soluble strong electrolytes, so the ions just stay mixed."
+        },
+        {
+          "text": "KCl and NaNO₃",
+          "explanation": "No precipitate, gas or weak electrolyte forms."
+        },
+        {
+          "text": "Na₂SO₄ and KCl",
+          "explanation": "All the ions stay in solution."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An exchange reaction finishes only if a precipitate, gas or weak electrolyte forms: Ba²⁺ + SO₄²⁻ → BaSO₄↓.",
+      "difficulty": 2,
+      "tags": ["ionic equations"]
+    },
+    {
+      "id": "chem.general.t08.q14",
+      "type": "single",
+      "prompt": "What is the net ionic equation for Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑?",
+      "options": [
+        {
+          "text": "CO₃²⁻ + 2H⁺ → H₂O + CO₂↑",
+          "explanation": "Right: Na⁺ and Cl⁻ are spectators."
+        },
+        {
+          "text": "Na⁺ + Cl⁻ → NaCl",
+          "explanation": "Na⁺ and Cl⁻ stay in solution as spectators."
+        },
+        {
+          "text": "H⁺ + OH⁻ → H₂O",
+          "explanation": "There is no OH⁻ in this reaction."
+        },
+        {
+          "text": "Na₂CO₃ → 2Na⁺ + CO₃²⁻",
+          "explanation": "That is the dissociation of the salt, not the reaction."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carbonate ions react with hydrogen ions to give water and carbon dioxide gas, so the reaction goes to completion.",
+      "difficulty": 2,
+      "tags": ["ionic equations"]
+    }
+  ],
+  "sources": ["Electrolytes and electrolytic dissociation. Ionic equations."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
