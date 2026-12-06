@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { Markdown } from "@/components/content/Markdown";
+import { TopicCelebration } from "@/components/fun/TopicCelebration";
 import { TopicCheck } from "@/components/learn/TopicCheck";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { ProgressBar } from "@/components/ui/ProgressBar";
@@ -100,6 +101,19 @@ export default async function TopicPage({ params }: Props) {
           </p>
         ) : null}
       </div>
+
+      {fraction === 1 ? (
+        <section className="rounded-card bg-success-soft flex items-center gap-4 p-6">
+          <TopicCelebration topicId={topic.id} />
+          <span className="shrink-0 scale-150">
+            <TopicCheck fraction={1} complete />
+          </span>
+          <div>
+            <h2 className="text-success text-lg font-bold">Topic complete!</h2>
+            <p>Its checkbox is filled. On to the next one whenever you like.</p>
+          </div>
+        </section>
+      ) : null}
 
       <section
         aria-labelledby="steps-title"
