@@ -66,3 +66,8 @@ export const loadQuizBank = loaders.loadQuizBank;
 export function hasTopicFile(id: string): boolean {
   return Object.hasOwn(topicFiles, id);
 }
+
+/** Whether a ladder quiz bank's file exists yet. */
+export function hasQuizBankFile(id: string): boolean {
+  return Object.hasOwn(quizBankFiles, id);
+}

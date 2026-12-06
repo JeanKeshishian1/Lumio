@@ -13,6 +13,7 @@ function state(overrides: Partial<LearnerState> = {}): LearnerState {
     written: new Set(["bio.botany.t01", "bio.botany.t02"]),
     calculations: new Set(),
     ladderPassed: new Set(),
+    banksWritten: new Set(["bio.botany.c01.chapter"]),
     examsPassed: new Set(),
     ...overrides,
   };
@@ -52,6 +53,14 @@ describe("buildSubjectTree", () => {
     expect(botany().chapters[0].complete).toBe(true);
     // Chapter done, section exam not yet: 2 of 3 section steps.
     expect(botany().fraction).toBeCloseTo(2 / 3);
+    expect(botany().chapters[0].ladder).toMatchObject([
+      {
+        bankId: "bio.botany.c01.chapter",
+        unlocked: true,
+        passed: true,
+        written: true,
+      },
+    ]);
     // Nothing else written yet, so there's no next topic.
     expect(tree.upNext).toBeUndefined();
   });

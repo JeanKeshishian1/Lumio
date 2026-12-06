@@ -1,5 +1,8 @@
+import { connection } from "next/server";
+
 import type { Json } from "./database.types";
 import { signedIn } from "./progress";
+import { createClient } from "./server";
 
 export type GradedAnswer = {
   questionId: string;
@@ -45,4 +48,21 @@ export async function saveQuizAttempt(attempt: {
   if (answers.error) {
     throw new Error(`Saving the answers failed: ${answers.error.message}`);
   }
+}
+
+/** Ladder quiz banks (pair and chapter) the learner has passed. */
+export async function getLadderPassed(): Promise<Set<string>> {
+  await connection();
+  const supabase = await createClient();
+  if (!supabase) return new Set();
+  const { data, error } = await supabase
+    .from("quiz_attempts")
+    .select("scope_id")
+    .in("kind", ["pair", "chapter"])
+    .eq("passed", true);
+  if (error) {
+    console.error("Loading ladder quizzes failed:", error.message);
+    return new Set();
+  }
+  return new Set(data.map((row) => row.scope_id));
 }
