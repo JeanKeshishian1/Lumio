@@ -87,18 +87,27 @@ docs/PLAN.md            product and build plan
    only then set `"reviewed"`. Never mark content reviewed without checking it.
 5. Each question needs an explanation; choice questions explain each wrong option.
 
-## Commands (once scaffolded in phase 0)
+## Commands
 
 ```
 npm run dev            # local app
 npm run lint           # ESLint
-npm run typecheck      # tsc --noEmit
+npm run format         # Prettier (format:check in CI)
+npm run typecheck      # next typegen + tsc --noEmit
 npm test               # Vitest unit tests
-npm run e2e            # Playwright smoke tests
-npm run content:check  # validate content/
+npm run preview        # build as a Cloudflare Worker and run locally
+npm run e2e            # Playwright smoke tests (added later)
+npm run content:check  # validate content/ (added in phase 1)
 ```
 
-Before opening a PR: lint, typecheck, tests and `content:check` must pass.
+Before opening a PR: lint, format check, typecheck, tests (and `content:check`
+once it exists) must pass. CI also builds the Cloudflare Worker.
+
+## Next.js version notes
+
+This is Next.js 16. Read `AGENTS.md` and the guides in `node_modules/next/dist/docs/`
+before using an API you're unsure of; some APIs differ from older versions.
+`cacheComponents` is off because it hangs on the Workers runtime.
 
 ## Working agreements
 
