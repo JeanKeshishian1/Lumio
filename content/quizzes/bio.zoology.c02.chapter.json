@@ -1,0 +1,173 @@
+{
+  "id": "bio.zoology.c02.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.zoology.t04", "bio.zoology.t05", "bio.zoology.t06"],
+  "questions": [
+    {
+      "id": "bio.zoology.c02.chapter.q01",
+      "type": "single",
+      "prompt": "Which of these animals has an open circulatory system?",
+      "options": [
+        {
+          "text": "Grape snail",
+          "explanation": "Right: blood flows into spaces between the organs."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "The earthworm's system is closed."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "The planaria has no circulatory system at all."
+        },
+        {
+          "text": "None of them",
+          "explanation": "Molluscs have an open system."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Planaria: none; earthworm: closed; snail: open, with a two-chambered heart.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.c02.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each animal to how it breathes.",
+      "pairs": [
+        {
+          "left": "Planaria",
+          "right": "Through the whole surface of its flat body"
+        },
+        {
+          "left": "Earthworm",
+          "right": "Through moist skin into capillaries"
+        },
+        {
+          "left": "Grape snail",
+          "right": "With a lung formed by the mantle cavity"
+        }
+      ],
+      "explanation": "Only the snail has a special breathing organ; the two worms breathe through their surface.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.c02.chapter.q03",
+      "type": "matching",
+      "prompt": "Match each animal to a feature of its digestive system.",
+      "pairs": [
+        {
+          "left": "Planaria",
+          "right": "Branched gut without an anus"
+        },
+        {
+          "left": "Earthworm",
+          "right": "A gizzard that grinds soil and leaves"
+        },
+        {
+          "left": "Grape snail",
+          "right": "A radula that grates leaves"
+        }
+      ],
+      "explanation": "Each animal's gut suits its food: hunted prey, soil with plant remains, or living leaves.",
+      "difficulty": 2,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.c02.chapter.q04",
+      "type": "true_false",
+      "prompt": "The planaria, the earthworm and the grape snail are all hermaphrodites that practise cross-fertilisation.",
+      "answer": true,
+      "explanation": "True. All three have male and female organs, yet two individuals fertilise each other.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.c02.chapter.q05",
+      "type": "single",
+      "prompt": "Which of these animals has a segmented body?",
+      "options": [
+        {
+          "text": "Earthworm",
+          "explanation": "Right: it is made of many similar rings."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "Flatworms aren't segmented."
+        },
+        {
+          "text": "Grape snail",
+          "explanation": "Molluscs aren't segmented."
+        },
+        {
+          "text": "All three",
+          "explanation": "Only ringed worms are segmented."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Segmentation is the hallmark of ringed worms.",
+      "difficulty": 1,
+      "tags": ["body plan"]
+    },
+    {
+      "id": "bio.zoology.c02.chapter.q06",
+      "type": "single",
+      "prompt": "Which animal has a heart made of one atrium and one ventricle?",
+      "options": [
+        {
+          "text": "Grape snail",
+          "explanation": "Right."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "The earthworm pumps blood with ring vessels, not a chambered heart."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "The planaria has no heart."
+        },
+        {
+          "text": "Hydra",
+          "explanation": "The hydra has no heart."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Molluscs have a true heart; the earthworm's 'hearts' are thick ring vessels.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.c02.chapter.q07",
+      "type": "single",
+      "prompt": "Which of these animals has no body cavity, with the space between its organs filled with parenchyma?",
+      "options": [
+        {
+          "text": "Planaria",
+          "explanation": "Right: flatworms are the animals without a body cavity."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "The earthworm has a fluid-filled body cavity."
+        },
+        {
+          "text": "Grape snail",
+          "explanation": "The snail has a reduced body cavity around the heart."
+        },
+        {
+          "text": "None of them",
+          "explanation": "The planaria has none."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A body cavity first appears in ringed worms; in molluscs it is reduced to a space around the heart.",
+      "difficulty": 1,
+      "tags": ["body plan"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-06"
+  }
+}
