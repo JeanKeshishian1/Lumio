@@ -13,7 +13,7 @@ import {
   nextTopic,
 } from "@/lib/content";
 import { topicFraction } from "@/lib/domain/progress";
-import { explanationStepKey } from "@/lib/learn/steps";
+import { FLASHCARDS_STEP, explanationStepKey } from "@/lib/learn/steps";
 import { getStepsDone, getTopicFacts } from "@/lib/supabase/progress";
 
 import { finishExplanation, tickSection } from "./actions";
@@ -119,8 +119,10 @@ export default async function TopicPage({ params }: Props) {
             href="#explanation"
           />
           <Step
+            done={steps.has(FLASHCARDS_STEP)}
             title="Flashcards"
-            detail={`${topic.flashcards.length} cards · coming soon`}
+            detail={`${topic.flashcards.length} cards to flip through`}
+            href={`/learn/${subject.id}/${topic.id}/flashcards`}
           />
           {topic.hasCalculations ? (
             <Step
@@ -243,12 +245,12 @@ function Step({
   return (
     <li>
       {href ? (
-        <a
+        <Link
           href={href}
           className="hover:bg-surface-sunken -mx-2 flex min-h-12 items-center gap-3 rounded-2xl px-2"
         >
           {body}
-        </a>
+        </Link>
       ) : (
         <div className="flex min-h-12 items-center gap-3">{body}</div>
       )}
