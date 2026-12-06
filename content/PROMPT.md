@@ -31,7 +31,7 @@ curriculum reads the same. The rules it refers to are in
 - **Constants:** Avogadro constant N_A = 6.022 × 10²³ mol⁻¹ (exactly
   6.02214076 × 10²³ since 2019). Standard
   conditions (STP, "normal conditions") = 0 °C (273 K) and 101.3 kPa, where
-  one mole of any gas takes up 22.4 L. Atomic mass unit u = 1.66 × 10⁻²⁴ g.
+  one mole of any gas takes up 22.4 L. Atomic mass unit u = 1.66 × 10⁻²⁴ g. Faraday constant F = 96,500 C/mol.
 - **Relative atomic masses:** whole numbers except Cl = 35.5 (H 1, C 12, N 14,
   O 16, Na 23, Mg 24, Al 27, S 32, Cl 35.5, K 39, Ca 40, Fe 56, Cu 64).
   Exercises give the values they need until topic t02 has taught them.
