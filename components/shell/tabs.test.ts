@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { TABS, activeTab } from "./tabs";
+import { TABS, activeTab, isTabScreen } from "./tabs";
 
 describe("TABS", () => {
   it("lists the five screens in tab bar order", () => {
@@ -32,4 +32,18 @@ describe("activeTab", () => {
     "leaves %s outside the tabs",
     (path) => expect(activeTab(path)).toBeNull(),
   );
+});
+
+describe("isTabScreen", () => {
+  it.each([
+    ["/", true],
+    ["/learn", true],
+    ["/learn/", true],
+    ["/me", true],
+    ["/learn/bio", false],
+    ["/me/focus", false],
+    ["/quick/abc", false],
+  ])("%s is a tab screen: %s", (path, expected) => {
+    expect(isTabScreen(path)).toBe(expected);
+  });
 });
