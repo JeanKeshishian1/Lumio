@@ -434,7 +434,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 13, 14 and 15, and OpenStax Concepts of Biology, chapter 9)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against MedlinePlus Genetics on cri-du-chat and sickle cell disease, Wikipedia's Ploidy article and Britannica on Hugo de Vries)",
     "reviewedAt": "2026-12-07"
   }
 }

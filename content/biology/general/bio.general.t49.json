@@ -444,7 +444,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12 and 13, and Thompson & Thompson Genetics in Medicine, chapters 5 and 7)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Barr body article, MedlinePlus Genetics on PKU, a Cambridge twin-research abstract on Holzinger's formula, the ASU Embryo Project on Galton's twin study and MacTutor on Galton)",
     "reviewedAt": "2026-12-07"
   }
 }

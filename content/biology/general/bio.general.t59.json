@@ -17,7 +17,7 @@
       },
       {
         "heading": "Symbiosis",
-        "body": "**Symbiosis** means a close living together of two species. In school biology the word usually means **mutualism**, where **both partners benefit**, often so much that they can't live apart:\n\n- **lichens**: a fungus gives water and shelter, an alga or cyanobacterium gives organic matter;\n- **nodule bacteria** on the roots of legumes fix nitrogen for the plant and get sugars in return;\n- **mycorrhiza**: fungi on tree roots help them absorb water and minerals;\n- **flagellates** in the gut of termites digest cellulose for them;\n- **gut bacteria** in humans help digest food and make vitamin K.\n\nIn **commensalism** one partner benefits and the other is unaffected: the remora gets scraps and a free ride from a shark, and jackals eat the remains of a lion's prey."
+        "body": "**Symbiosis** means a close living together of two species. In school biology the word usually means **mutualism**, where **both partners benefit**, often so much that they can't live apart:\n\n- **lichens**: a fungus gives water and shelter, an alga or cyanobacterium gives organic matter;\n- **nodule bacteria** on the roots of legumes fix nitrogen for the plant and get sugars in return;\n- **mycorrhiza**: fungi on tree roots help them absorb water and minerals;\n- **flagellates** in the gut of termites, with bacteria living inside them, digest cellulose for the termite;\n- **gut bacteria** in humans help digest food and make vitamin K.\n\nIn **commensalism** one partner benefits and the other is unaffected: the remora gets scraps and a free ride from a shark, and jackals eat the remains of a lion's prey."
       },
       {
         "heading": "Predation",
@@ -384,7 +384,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 45, and Campbell Biology, chapter 54)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 45.6, and Wikipedia's Competitive exclusion principle article)",
     "reviewedAt": "2026-12-07"
   }
 }

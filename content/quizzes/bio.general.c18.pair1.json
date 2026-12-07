@@ -131,7 +131,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18, 19 and 20, and Campbell Biology, chapters 22 and 24)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t52-t54; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

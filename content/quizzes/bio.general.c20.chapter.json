@@ -181,7 +181,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 44, 45 and 46, and Vernadsky, The Biosphere)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t58-t59; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -25,7 +25,7 @@
       },
       {
         "heading": "The relative nature of adaptations",
-        "body": "No adaptation is perfect. Each one is useful only in the **conditions** in which it evolved. When conditions change, it may become **useless** or even **harmful**. This is the **relative nature** of adaptations:\n\n- a white hare stands out on dark ground if snow is late or melts early;\n- swifts have such long wings and short legs that they struggle to take off from flat ground;\n- night moths fly towards light, which once meant open sky but now leads them into lamps and fires;\n- small birds instinctively feed any gaping beak in their nest, so they raise a cuckoo chick that has pushed their own eggs out;\n- camouflage doesn't help against predators that hunt by **smell**;\n- mimicry works only while mimics are **rarer** than the protected model.\n\nRelative fitness is strong evidence that adaptations come from natural selection, not design: selection only makes organisms good enough for the conditions they have met so far."
+        "body": "No adaptation is perfect. Each one is useful only in the **conditions** in which it evolved. When conditions change, it may become **useless** or even **harmful**. This is the **relative nature** of adaptations:\n\n- a white hare stands out on dark ground if snow is late or melts early;\n- night moths fly towards light, which once meant open sky but now leads them into lamps and fires;\n- small birds instinctively feed any gaping beak in their nest, so they raise a cuckoo chick that has pushed their own eggs out;\n- camouflage doesn't help against predators that hunt by **smell**;\n- mimicry works only while mimics are **rarer** than the protected model.\n\nRelative fitness is strong evidence that adaptations come from natural selection, not design: selection only makes organisms good enough for the conditions they have met so far."
       }
     ],
     "keyPoints": [
@@ -294,7 +294,7 @@
           "explanation": "Yes."
         },
         {
-          "text": "Swifts struggle to take off from flat ground",
+          "text": "Camouflage fails against a predator that hunts by smell",
           "explanation": "Yes."
         },
         {
@@ -376,7 +376,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 19 and 45, and Campbell Biology, chapters 22 and 53)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 19.3 and 45.6, Wikipedia's Batesian mimicry article and FishBase on cod fecundity)",
     "reviewedAt": "2026-12-07"
   }
 }

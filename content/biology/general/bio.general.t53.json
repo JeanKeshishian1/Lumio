@@ -24,7 +24,7 @@
       },
       {
         "heading": "Geographical speciation",
-        "body": "In **geographical** (allopatric) speciation a population is split by a physical **barrier**: a mountain range, a river, a sea, a desert or a glacier. Or a few individuals reach a new place, such as an island.\n\nThe separated populations meet different conditions and collect different mutations. Natural selection adapts each one to its own area. After a long time they differ so much that they can't interbreed even if they meet again.\n\nExamples:\n\n- the **Galápagos finches**: more than a dozen species descended from one mainland ancestor, each adapted to a different food on its island, with beaks to match;\n- the antelope squirrels on the two sides of the Grand Canyon, which became separate species after the canyon divided their range."
+        "body": "In **geographical** (allopatric) speciation a population is split by a physical **barrier**: a mountain range, a river, a sea, a desert or a glacier. Or a few individuals reach a new place, such as an island.\n\nThe separated populations meet different conditions and collect different mutations. Natural selection adapts each one to its own area. After a long time they differ so much that they can't interbreed even if they meet again.\n\nExamples:\n\n- the **Galápagos finches**: more than a dozen species descended from one mainland ancestor, each adapted to a different food on its island, with beaks to match."
       },
       {
         "heading": "Ecological speciation",
@@ -149,7 +149,7 @@
           "right": "Ecological"
         },
         {
-          "left": "Squirrels on two sides of a canyon",
+          "left": "Populations cut apart by a new mountain range",
           "right": "Geographical"
         },
         {
@@ -367,7 +367,7 @@
   "sources": ["Speciation as a result of evolution."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18 and 19, and Campbell Biology, chapter 24)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 18.2, and Wikipedia's Sevan trout article)",
     "reviewedAt": "2026-12-07"
   }
 }
