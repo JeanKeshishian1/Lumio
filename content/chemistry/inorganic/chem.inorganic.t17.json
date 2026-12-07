@@ -1,0 +1,478 @@
+{
+  "id": "chem.inorganic.t17",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c02",
+  "number": 17,
+  "title": "Nitrogen group: nitrogen",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The nitrogen group and nitrogen",
+        "body": "Group VA (15) holds nitrogen, phosphorus, arsenic, antimony and bismuth. Their atoms have **five outer electrons** (ns²np³) and show states from **−3** to **+5**. Non-metallic character falls down the group; bismuth is a metal.\n\n**Nitrogen**, N₂, makes up **78% of air** by volume. It is a colourless, odourless gas. Its molecule has a very strong **triple bond** (N≡N), so nitrogen is unreactive at room temperature. It is obtained by fractional distillation of liquid air, or in the lab by heating ammonium nitrite: NH₄NO₂ → N₂ + 2H₂O.\n\nNitrogen reacts only under harsh conditions (except with lithium):\n\n- with metals, giving nitrides: 6Li + N₂ → 2Li₃N (room temperature); 3Mg + N₂ → Mg₃N₂ (heating);\n- with hydrogen: N₂ + 3H₂ ⇌ 2NH₃ (iron catalyst, high pressure, about 450 °C);\n- with oxygen, only in lightning or very hot engines: N₂ + O₂ ⇌ 2NO."
+      },
+      {
+        "heading": "Ammonia and ammonium salts",
+        "body": "**Ammonia**, NH₃, is a colourless gas with a sharp smell, lighter than air, and extremely soluble in water (about 700 volumes in 1 volume of water). Its solution is a **weak base**: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, so it turns phenolphthalein crimson.\n\n- Lab preparation: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃↑ + 2H₂O (heating). Industry: the Haber process.\n- With acids it forms **ammonium salts**: NH₃ + HCl → NH₄Cl (white smoke).\n- Nitrogen in NH₃ is −3, so ammonia is a **reducing agent**: it burns in oxygen, 4NH₃ + 3O₂ → 2N₂ + 6H₂O; over a platinum catalyst it gives NO, 4NH₃ + 5O₂ → 4NO + 6H₂O; it reduces copper oxide, 2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O.\n\n**Ammonium salts** decompose on heating (NH₄Cl → NH₃ + HCl). The test for NH₄⁺: warm with an alkali; ammonia is released and turns moist red litmus **blue**."
+      },
+      {
+        "heading": "Nitrogen oxides",
+        "body": "| Oxide | N state | Properties |\n|---|---|---|\n| N₂O | +1 | \"laughing gas\", used in anaesthesia; non-salt-forming |\n| NO | +2 | colourless, non-salt-forming; quickly turns brown in air: 2NO + O₂ → 2NO₂ |\n| N₂O₃ | +3 | acidic oxide of nitrous acid, HNO₂ |\n| NO₂ | +4 | brown, poisonous gas; with water and oxygen gives nitric acid: 4NO₂ + O₂ + 2H₂O → 4HNO₃ |\n| N₂O₅ | +5 | acidic oxide of nitric acid |"
+      },
+      {
+        "heading": "Nitric acid and nitrates",
+        "body": "**Nitric acid**, HNO₃, is made industrially from ammonia: NH₃ → NO → NO₂ → HNO₃. In the lab: NaNO₃ + H₂SO₄(conc.) → NaHSO₄ + HNO₃ (heating). Light turns it yellow as it decomposes: 4HNO₃ → 4NO₂ + O₂ + 2H₂O.\n\nIt is a strong acid and, because nitrogen is +5, a strong **oxidising agent**. With metals it gives **no hydrogen**; nitrogen is reduced instead:\n\n- concentrated: Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O (brown gas);\n- dilute: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O.\n\nConcentrated nitric acid **passivates** iron, aluminium and chromium. A 1 : 3 mix with hydrochloric acid (**aqua regia**) dissolves gold.\n\n**Nitrates** (saltpetres) are important fertilisers. On heating they decompose according to the metal:\n\n- active metals (K, Na): 2KNO₃ → 2KNO₂ + O₂;\n- metals from Mg to Cu: 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂;\n- metals after Cu (Ag, Hg): 2AgNO₃ → 2Ag + 2NO₂ + O₂."
+      }
+    ],
+    "keyPoints": [
+      "Group VA atoms have 5 outer electrons; nitrogen ranges from −3 to +5.",
+      "N₂ (78% of air) is unreactive because of its strong triple bond.",
+      "Ammonia is very soluble, a weak base and a reducer; NH₄⁺ is detected by NH₃ released with alkali.",
+      "NO is colourless and turns into brown NO₂ in air; N₂O and NO are non-salt-forming.",
+      "HNO₃ is a strong oxidiser: metals give NO₂ (conc.) or NO (dilute), never H₂; it passivates Fe and Al.",
+      "Nitrates decompose to nitrite + O₂, oxide + NO₂ + O₂, or metal + NO₂ + O₂ depending on the metal."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t17.f01",
+      "front": "Outer electrons of group VA",
+      "back": "Five (ns²np³)."
+    },
+    {
+      "id": "chem.inorganic.t17.f02",
+      "front": "Nitrogen in air",
+      "back": "78% by volume."
+    },
+    {
+      "id": "chem.inorganic.t17.f03",
+      "front": "Why nitrogen is unreactive",
+      "back": "The very strong N≡N triple bond."
+    },
+    {
+      "id": "chem.inorganic.t17.f04",
+      "front": "Metal that reacts with N₂ at room temperature",
+      "back": "Lithium: 6Li + N₂ → 2Li₃N"
+    },
+    {
+      "id": "chem.inorganic.t17.f05",
+      "front": "Lab preparation of ammonia",
+      "back": "2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃ + 2H₂O"
+    },
+    {
+      "id": "chem.inorganic.t17.f06",
+      "front": "Ammonia in water",
+      "back": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ (weak base)"
+    },
+    {
+      "id": "chem.inorganic.t17.f07",
+      "front": "Ammonia with HCl",
+      "back": "NH₃ + HCl → NH₄Cl (white smoke)"
+    },
+    {
+      "id": "chem.inorganic.t17.f08",
+      "front": "Catalytic oxidation of ammonia",
+      "back": "4NH₃ + 5O₂ → 4NO + 6H₂O (Pt)"
+    },
+    {
+      "id": "chem.inorganic.t17.f09",
+      "front": "Test for ammonium ions",
+      "back": "Warm with alkali; NH₃ turns moist red litmus blue."
+    },
+    {
+      "id": "chem.inorganic.t17.f10",
+      "front": "Non-salt-forming nitrogen oxides",
+      "back": "N₂O and NO."
+    },
+    {
+      "id": "chem.inorganic.t17.f11",
+      "front": "NO in air",
+      "back": "2NO + O₂ → 2NO₂ (colourless to brown)"
+    },
+    {
+      "id": "chem.inorganic.t17.f12",
+      "front": "Copper with concentrated HNO₃",
+      "back": "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O"
+    },
+    {
+      "id": "chem.inorganic.t17.f13",
+      "front": "Copper with dilute HNO₃",
+      "back": "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O"
+    },
+    {
+      "id": "chem.inorganic.t17.f14",
+      "front": "Aqua regia",
+      "back": "1 : 3 nitric and hydrochloric acids; dissolves gold."
+    },
+    {
+      "id": "chem.inorganic.t17.f15",
+      "front": "Heating potassium nitrate",
+      "back": "2KNO₃ → 2KNO₂ + O₂"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t17.e01",
+      "prompt": "10.7 g of ammonium chloride is heated with excess calcium hydroxide. What volume of ammonia (STP) is released? (M(NH₄Cl) = 53.5 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "10.7 / 53.5 * 22.4",
+      "hints": ["2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃ + 2H₂O: n(NH₃) = n(NH₄Cl)."],
+      "solution": "n(NH₄Cl) = 0.2 mol = n(NH₃); V = 0.2 × 22.4 = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t17.e02",
+      "prompt": "What volume of ammonia could form from 6 L of hydrogen, if it all reacted with nitrogen (same conditions)?",
+      "answer": 4,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6 * 2 / 3",
+      "hints": ["N₂ + 3H₂ → 2NH₃: 3 volumes of H₂ give 2 volumes of NH₃."],
+      "solution": "V(NH₃) = 6 × 2 / 3 = **4 L**."
+    },
+    {
+      "id": "chem.inorganic.t17.e03",
+      "prompt": "6.4 g of copper dissolves in concentrated nitric acid. What volume of nitrogen dioxide (STP) forms? (Ar(Cu) = 64)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.4 / 64 * 2 * 22.4",
+      "hints": ["Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O."],
+      "solution": "n(Cu) = 0.1 mol; n(NO₂) = 0.2 mol; V = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t17.e04",
+      "prompt": "19.2 g of copper dissolves in dilute nitric acid. What volume of nitrogen monoxide (STP) forms? (Ar(Cu) = 64)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "19.2 / 64 * 2 / 3 * 22.4",
+      "hints": [
+        "3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O: 3 mol Cu give 2 mol NO."
+      ],
+      "solution": "n(Cu) = 0.3 mol; n(NO) = 0.3 × 2 / 3 = 0.2 mol; V = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t17.e05",
+      "prompt": "What is the mass fraction of nitrogen in ammonium nitrate, NH₄NO₃? (M = 80 g/mol)",
+      "answer": 35,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "28 / 80 * 100",
+      "hints": ["There are two N atoms in the formula."],
+      "solution": "ω(N) = 2 × 14 / 80 × 100% = **35%**."
+    },
+    {
+      "id": "chem.inorganic.t17.e06",
+      "prompt": "What mass of nitric acid can be made from 4.48 L of ammonia (STP) if all the nitrogen ends up in the acid? (M(HNO₃) = 63 g/mol)",
+      "answer": 12.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.48 / 22.4 * 63",
+      "hints": ["NH₃ → NO → NO₂ → HNO₃: one N in, one N out."],
+      "solution": "n(NH₃) = 0.2 mol = n(HNO₃); m = 0.2 × 63 = **12.6 g**."
+    },
+    {
+      "id": "chem.inorganic.t17.e07",
+      "prompt": "18.8 g of copper(II) nitrate is heated until it fully decomposes. What total volume of gases (STP) forms? (M(Cu(NO₃)₂) = 188 g/mol)",
+      "answer": 5.6,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "18.8 / 188 * (2 + 0.5) * 22.4",
+      "hints": [
+        "2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂.",
+        "Per mole of salt: 2 mol NO₂ and 0.5 mol O₂."
+      ],
+      "solution": "1. n(salt) = 0.1 mol.\n2. n(NO₂) = 0.2 mol, n(O₂) = 0.05 mol, total 0.25 mol.\n3. V = 0.25 × 22.4 = **5.6 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t17.q01",
+      "type": "single",
+      "prompt": "Why is nitrogen so unreactive at room temperature?",
+      "options": [
+        {
+          "text": "Its molecule has a very strong triple bond",
+          "explanation": "Right: N≡N."
+        },
+        {
+          "text": "It has no outer electrons",
+          "explanation": "It has five."
+        },
+        {
+          "text": "It is a noble gas",
+          "explanation": "Nitrogen is in group VA."
+        },
+        {
+          "text": "It is a metal",
+          "explanation": "Nitrogen is a non-metal."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Breaking N≡N takes a lot of energy, so most reactions need harsh conditions.",
+      "difficulty": 1,
+      "tags": ["nitrogen"]
+    },
+    {
+      "id": "chem.inorganic.t17.q02",
+      "type": "matching",
+      "prompt": "Match each substance to the oxidation state of nitrogen in it.",
+      "pairs": [
+        {
+          "left": "NH₃",
+          "right": "−3"
+        },
+        {
+          "left": "N₂",
+          "right": "0"
+        },
+        {
+          "left": "NO",
+          "right": "+2"
+        },
+        {
+          "left": "NO₂",
+          "right": "+4"
+        },
+        {
+          "left": "HNO₃",
+          "right": "+5"
+        }
+      ],
+      "explanation": "Nitrogen spans −3 to +5.",
+      "difficulty": 2,
+      "tags": ["oxidation states"]
+    },
+    {
+      "id": "chem.inorganic.t17.q03",
+      "type": "single",
+      "prompt": "How is ammonia made in the lab?",
+      "options": [
+        {
+          "text": "By heating ammonium chloride with calcium hydroxide",
+          "explanation": "Right."
+        },
+        {
+          "text": "From nitrogen and hydrogen at room temperature",
+          "explanation": "They don't react without a catalyst, heat and pressure."
+        },
+        {
+          "text": "By heating ammonium nitrite",
+          "explanation": "That gives nitrogen."
+        },
+        {
+          "text": "By dissolving nitrogen in water",
+          "explanation": "Nitrogen doesn't react with water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃ + 2H₂O.",
+      "difficulty": 1,
+      "tags": ["ammonia"]
+    },
+    {
+      "id": "chem.inorganic.t17.q04",
+      "type": "multiple",
+      "prompt": "Which statements about ammonia are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "It is lighter than air",
+          "explanation": "Yes: M = 17."
+        },
+        {
+          "text": "Its water solution turns phenolphthalein crimson",
+          "explanation": "Yes: it is a weak base."
+        },
+        {
+          "text": "It forms white smoke with hydrogen chloride",
+          "explanation": "Yes: NH₄Cl."
+        },
+        {
+          "text": "It is almost insoluble in water",
+          "explanation": "No: it is extremely soluble."
+        },
+        {
+          "text": "Its nitrogen can be reduced further",
+          "explanation": "No: −3 is nitrogen's lowest state."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Ammonia is light, very soluble, basic and a reducing agent.",
+      "difficulty": 2,
+      "tags": ["ammonia"]
+    },
+    {
+      "id": "chem.inorganic.t17.q05",
+      "type": "single",
+      "prompt": "How are ammonium ions detected?",
+      "options": [
+        {
+          "text": "Warm with alkali; the gas released turns moist red litmus blue",
+          "explanation": "Right: it is ammonia."
+        },
+        {
+          "text": "Add silver nitrate; a white precipitate forms",
+          "explanation": "That detects chloride."
+        },
+        {
+          "text": "Add barium chloride; a white precipitate forms",
+          "explanation": "That detects sulfate."
+        },
+        {
+          "text": "Add starch; it turns blue",
+          "explanation": "That detects iodine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "NH₄⁺ + OH⁻ → NH₃↑ + H₂O.",
+      "difficulty": 2,
+      "tags": ["ammonium"]
+    },
+    {
+      "id": "chem.inorganic.t17.q06",
+      "type": "true_false",
+      "prompt": "Colourless nitrogen monoxide turns brown in air.",
+      "answer": true,
+      "explanation": "True. 2NO + O₂ → 2NO₂, a brown gas.",
+      "difficulty": 1,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.t17.q07",
+      "type": "single",
+      "prompt": "Which gas forms when copper reacts with concentrated nitric acid?",
+      "options": [
+        {
+          "text": "NO₂",
+          "explanation": "Right: a brown gas."
+        },
+        {
+          "text": "H₂",
+          "explanation": "Nitric acid never gives hydrogen with metals."
+        },
+        {
+          "text": "NO",
+          "explanation": "That forms with dilute acid."
+        },
+        {
+          "text": "N₂O₅",
+          "explanation": "That is an oxide, not a product here."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cu + 4HNO₃(conc.) → Cu(NO₃)₂ + 2NO₂ + 2H₂O.",
+      "difficulty": 2,
+      "tags": ["nitric acid"]
+    },
+    {
+      "id": "chem.inorganic.t17.q08",
+      "type": "true_false",
+      "prompt": "Zinc and dilute nitric acid give hydrogen gas.",
+      "answer": false,
+      "explanation": "False. Nitric acid oxidises through nitrogen (+5), so nitrogen compounds such as NO, N₂O, N₂ or NH₄NO₃ form, not H₂.",
+      "difficulty": 2,
+      "tags": ["nitric acid"]
+    },
+    {
+      "id": "chem.inorganic.t17.q09",
+      "type": "fill_blank",
+      "prompt": "A 1 : 3 mixture of nitric and hydrochloric acids that dissolves gold is called ___.",
+      "answer": ["aqua regia"],
+      "explanation": "Latin for \"royal water\".",
+      "difficulty": 1,
+      "tags": ["nitric acid"]
+    },
+    {
+      "id": "chem.inorganic.t17.q10",
+      "type": "matching",
+      "prompt": "Match each nitrate to its solid product on heating.",
+      "pairs": [
+        {
+          "left": "KNO₃",
+          "right": "KNO₂"
+        },
+        {
+          "left": "Cu(NO₃)₂",
+          "right": "CuO"
+        },
+        {
+          "left": "AgNO₃",
+          "right": "Ag"
+        }
+      ],
+      "explanation": "Active metals give nitrites, middle metals give oxides, and low-activity metals give the metal.",
+      "difficulty": 3,
+      "tags": ["nitrates"]
+    },
+    {
+      "id": "chem.inorganic.t17.q11",
+      "type": "ordering",
+      "prompt": "Put the industrial path from ammonia to nitric acid in order.",
+      "items": ["NH₃", "NO", "NO₂", "HNO₃"],
+      "explanation": "Ammonia is oxidised over platinum to NO, which oxidises in air to NO₂, which is absorbed in water with oxygen.",
+      "difficulty": 2,
+      "tags": ["nitric acid", "industry"]
+    },
+    {
+      "id": "chem.inorganic.t17.q12",
+      "type": "single",
+      "prompt": "Why can concentrated nitric acid be carried in aluminium tanks?",
+      "options": [
+        {
+          "text": "It passivates aluminium",
+          "explanation": "Right: a protective film forms."
+        },
+        {
+          "text": "It is a weak acid",
+          "explanation": "It is a strong acid."
+        },
+        {
+          "text": "Aluminium is after hydrogen",
+          "explanation": "Aluminium is a very active metal."
+        },
+        {
+          "text": "It doesn't contain water",
+          "explanation": "Passivation is the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Concentrated HNO₃ passivates Fe, Al and Cr.",
+      "difficulty": 2,
+      "tags": ["nitric acid"]
+    },
+    {
+      "id": "chem.inorganic.t17.q13",
+      "type": "numeric",
+      "prompt": "What volume of oxygen (STP) is needed to oxidise 4.48 L of nitrogen monoxide to nitrogen dioxide?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.48 / 2",
+      "explanation": "2NO + O₂ → 2NO₂: V(O₂) = V(NO) / 2 = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Subgroup of nitrogen, general description. Nitrogen and its hydrogen and oxygen compounds."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.8; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
