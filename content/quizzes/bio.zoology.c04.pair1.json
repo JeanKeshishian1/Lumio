@@ -1,0 +1,140 @@
+{
+  "id": "bio.zoology.c04.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.zoology.t10", "bio.zoology.t11"],
+  "questions": [
+    {
+      "id": "bio.zoology.c04.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each feature to the frog or the lizard.",
+      "pairs": [
+        {
+          "left": "Moist skin with mucous glands",
+          "right": "Frog"
+        },
+        {
+          "left": "Dry skin with horny scales",
+          "right": "Lizard"
+        },
+        {
+          "left": "Breathes through skin too",
+          "right": "Frog"
+        },
+        {
+          "left": "Rib cage moves air",
+          "right": "Lizard"
+        },
+        {
+          "left": "Lays spawn in water",
+          "right": "Frog"
+        },
+        {
+          "left": "Lays shelled eggs on land",
+          "right": "Lizard"
+        }
+      ],
+      "explanation": "The lizard's skin, breathing and eggs free it from water; the frog still depends on it.",
+      "difficulty": 1,
+      "tags": ["amphibians", "reptiles"]
+    },
+    {
+      "id": "bio.zoology.c04.pair1.q02",
+      "type": "single",
+      "prompt": "Which feature do frogs and lizards share?",
+      "options": [
+        {
+          "text": "They are cold-blooded",
+          "explanation": "Right: both depend on the surroundings for warmth."
+        },
+        {
+          "text": "External fertilisation",
+          "explanation": "Lizards have internal fertilisation."
+        },
+        {
+          "text": "A larval stage",
+          "explanation": "Only frogs have a larva (the tadpole)."
+        },
+        {
+          "text": "A four-chambered heart",
+          "explanation": "Both have three chambers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both are cold-blooded and both have a three-chambered heart.",
+      "difficulty": 2,
+      "tags": ["amphibians", "reptiles"]
+    },
+    {
+      "id": "bio.zoology.c04.pair1.q03",
+      "type": "true_false",
+      "prompt": "A lizard's ventricle has a partial septum, so its blood is less mixed than a frog's.",
+      "answer": true,
+      "explanation": "True. The frog's single ventricle has no septum at all.",
+      "difficulty": 2,
+      "tags": ["amphibians", "reptiles"]
+    },
+    {
+      "id": "bio.zoology.c04.pair1.q04",
+      "type": "single",
+      "prompt": "Why can reptiles live in deserts while amphibians can't?",
+      "options": [
+        {
+          "text": "Scaly skin, shelled eggs and uric acid excretion save water",
+          "explanation": "Right."
+        },
+        {
+          "text": "Reptiles drink more water",
+          "explanation": "The key is saving water, not drinking it."
+        },
+        {
+          "text": "Reptiles breathe through their skin",
+          "explanation": "They don't; their skin is waterproof."
+        },
+        {
+          "text": "Reptiles are warm-blooded",
+          "explanation": "Reptiles are cold-blooded."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Amphibians lose water through their skin and need water to breed.",
+      "difficulty": 2,
+      "tags": ["amphibians", "reptiles"]
+    },
+    {
+      "id": "bio.zoology.c04.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which statements are true of both amphibians and reptiles? Select all that apply.",
+      "options": [
+        {
+          "text": "They have two circulations",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They hibernate in cold climates",
+          "explanation": "Yes: both are cold-blooded."
+        },
+        {
+          "text": "They have a cloaca",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They have a diaphragm",
+          "explanation": "No: only mammals do."
+        },
+        {
+          "text": "Their young develop through metamorphosis",
+          "explanation": "No: only amphibians."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Two circulations, cold-bloodedness and a cloaca are shared.",
+      "difficulty": 2,
+      "tags": ["amphibians", "reptiles"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 29)",
+    "reviewedAt": "2026-12-07"
+  }
+}

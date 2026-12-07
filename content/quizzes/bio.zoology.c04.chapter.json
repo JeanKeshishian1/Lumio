@@ -1,0 +1,181 @@
+{
+  "id": "bio.zoology.c04.chapter",
+  "kind": "chapter",
+  "topicIds": [
+    "bio.zoology.t10",
+    "bio.zoology.t11",
+    "bio.zoology.t12",
+    "bio.zoology.t13"
+  ],
+  "questions": [
+    {
+      "id": "bio.zoology.c04.chapter.q01",
+      "type": "ordering",
+      "prompt": "Order these animals by their heart, from fewest to most chambers.",
+      "items": [
+        "Perch (2 chambers)",
+        "Frog (3 chambers)",
+        "Pigeon (4 chambers)"
+      ],
+      "explanation": "The heart becomes more divided from fishes to amphibians to birds and mammals.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each animal to how it breathes.",
+      "pairs": [
+        {
+          "left": "Frog",
+          "right": "Simple lungs and skin"
+        },
+        {
+          "left": "Lizard",
+          "right": "Folded lungs, rib cage"
+        },
+        {
+          "left": "Pigeon",
+          "right": "Lungs with air sacs"
+        },
+        {
+          "left": "Rabbit",
+          "right": "Alveolar lungs and diaphragm"
+        }
+      ],
+      "explanation": "Breathing becomes more efficient across the land vertebrates.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which of these animals are warm-blooded? Select all that apply.",
+      "options": [
+        {
+          "text": "Pigeon",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rabbit",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Frog",
+          "explanation": "No: cold-blooded."
+        },
+        {
+          "text": "Lizard",
+          "explanation": "No: cold-blooded."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Only birds and mammals keep a constant body temperature.",
+      "difficulty": 1,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q04",
+      "type": "single",
+      "prompt": "Which animal of this chapter has external fertilisation?",
+      "options": [
+        {
+          "text": "Frog",
+          "explanation": "Right: spawn is fertilised in water."
+        },
+        {
+          "text": "Lizard",
+          "explanation": "Internal."
+        },
+        {
+          "text": "Pigeon",
+          "explanation": "Internal."
+        },
+        {
+          "text": "Rabbit",
+          "explanation": "Internal."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reptiles, birds and mammals all have internal fertilisation.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q05",
+      "type": "matching",
+      "prompt": "Match each animal to its body cover.",
+      "pairs": [
+        {
+          "left": "Frog",
+          "right": "Bare moist skin"
+        },
+        {
+          "left": "Lizard",
+          "right": "Horny scales"
+        },
+        {
+          "left": "Pigeon",
+          "right": "Feathers"
+        },
+        {
+          "left": "Rabbit",
+          "right": "Hair"
+        }
+      ],
+      "explanation": "The body cover reflects each class's way of life.",
+      "difficulty": 2,
+      "tags": ["cover"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q06",
+      "type": "true_false",
+      "prompt": "Birds and mammals both evolved from reptile-like ancestors.",
+      "answer": true,
+      "explanation": "True. Birds descend from reptiles (dinosaurs), and mammals from early reptile-like animals.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q07",
+      "type": "single",
+      "prompt": "Which animal of this chapter goes through metamorphosis?",
+      "options": [
+        {
+          "text": "Frog",
+          "explanation": "Right: tadpole to frog."
+        },
+        {
+          "text": "Lizard",
+          "explanation": "Direct development."
+        },
+        {
+          "text": "Pigeon",
+          "explanation": "Chicks hatch as small birds."
+        },
+        {
+          "text": "Rabbit",
+          "explanation": "Born as a small rabbit."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only amphibians among land vertebrates have a larval stage.",
+      "difficulty": 2,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.zoology.c04.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "The first vertebrates to become fully independent of water for breathing and breeding were the ___.",
+      "answer": ["reptiles", "reptile"],
+      "explanation": "Waterproof skin, lungs and shelled eggs made this possible.",
+      "difficulty": 1,
+      "tags": ["comparison"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 29)",
+    "reviewedAt": "2026-12-07"
+  }
+}
