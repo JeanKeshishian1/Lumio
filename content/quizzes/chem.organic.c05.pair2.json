@@ -1,0 +1,136 @@
+{
+  "id": "chem.organic.c05.pair2",
+  "kind": "pair",
+  "topicIds": ["chem.organic.t40", "chem.organic.t41"],
+  "questions": [
+    {
+      "id": "chem.organic.c05.pair2.q01",
+      "type": "single",
+      "prompt": "What do aniline and glycine have in common?",
+      "options": [
+        {
+          "text": "Both contain an amino group, –NH₂",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both contain a carboxyl group",
+          "explanation": "Only glycine."
+        },
+        {
+          "text": "Both contain a benzene ring",
+          "explanation": "Only aniline."
+        },
+        {
+          "text": "Both are strong acids",
+          "explanation": "Neither."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The –NH₂ group gives both their basic properties.",
+      "difficulty": 2,
+      "tags": ["functional groups"]
+    },
+    {
+      "id": "chem.organic.c05.pair2.q02",
+      "type": "matching",
+      "prompt": "Match each compound to its acid-base character.",
+      "pairs": [
+        {
+          "left": "Methylamine",
+          "right": "Base"
+        },
+        {
+          "left": "Acetic acid",
+          "right": "Acid"
+        },
+        {
+          "left": "Glycine",
+          "right": "Amphoteric"
+        }
+      ],
+      "explanation": "Glycine has both –NH₂ and –COOH.",
+      "difficulty": 2,
+      "tags": ["acid-base"]
+    },
+    {
+      "id": "chem.organic.c05.pair2.q03",
+      "type": "true_false",
+      "prompt": "Both aniline and phenol give a white precipitate with bromine water.",
+      "answer": true,
+      "explanation": "True. –NH₂ and –OH both activate the ring.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c05.pair2.q04",
+      "type": "multiple",
+      "prompt": "Which react with hydrochloric acid? Select all that apply.",
+      "options": [
+        {
+          "text": "Aniline",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Glycine",
+          "explanation": "Yes: via –NH₂."
+        },
+        {
+          "text": "Methylamine",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Benzene",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Amino groups accept protons.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.c05.pair2.q05",
+      "type": "single",
+      "prompt": "What kind of reaction joins amino acids into peptides, and what is the by-product?",
+      "options": [
+        {
+          "text": "Condensation, releasing water",
+          "explanation": "Right."
+        },
+        {
+          "text": "Addition, with no by-product",
+          "explanation": "A small molecule is lost."
+        },
+        {
+          "text": "Hydrolysis, using water",
+          "explanation": "That breaks peptides."
+        },
+        {
+          "text": "Substitution, releasing HCl",
+          "explanation": "Not with free amino acids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "–COOH + H₂N– → –CO–NH– + H₂O.",
+      "difficulty": 3,
+      "tags": ["peptides"]
+    },
+    {
+      "id": "chem.organic.c05.pair2.q06",
+      "type": "numeric",
+      "prompt": "What volume of HCl (STP) reacts with 0.25 mol of aniline?",
+      "answer": 5.6,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "0.25 * 22.4",
+      "explanation": "1 : 1, so 0.25 × 22.4 = 5.6 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 24 to 26, and OpenStax Biology 2e, chapter 3)",
+    "reviewedAt": "2026-12-07"
+  }
+}

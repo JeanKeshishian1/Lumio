@@ -252,4 +252,10 @@ export const quizBankFiles: Record<string, Loader> = {
     import("@/content/quizzes/chem.organic.c04.pair1.json"),
   "chem.organic.c04.chapter": () =>
     import("@/content/quizzes/chem.organic.c04.chapter.json"),
+  "chem.organic.c05.pair1": () =>
+    import("@/content/quizzes/chem.organic.c05.pair1.json"),
+  "chem.organic.c05.pair2": () =>
+    import("@/content/quizzes/chem.organic.c05.pair2.json"),
+  "chem.organic.c05.chapter": () =>
+    import("@/content/quizzes/chem.organic.c05.chapter.json"),
 };
