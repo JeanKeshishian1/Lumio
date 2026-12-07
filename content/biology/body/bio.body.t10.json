@@ -1,0 +1,405 @@
+{
+  "id": "bio.body.t10",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c04",
+  "number": 10,
+  "title": "Respiratory system",
+  "subtopics": ["Airways.", "Lungs."],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Why we breathe",
+        "body": "Cells need **oxygen** to release energy from food, and they produce **carbon dioxide**, which must be removed. The respiratory system brings air close to the blood so that these gases can be exchanged. It also warms and cleans the air, lets us **speak**, and holds the receptors of **smell**.\n\nIt has two parts: the **airways**, which carry air, and the **lungs**, where gas exchange happens."
+      },
+      {
+        "heading": "The airways",
+        "body": "Air passes through:\n\n1. **Nasal cavity**: divided by a septum, lined with mucous membrane rich in blood vessels and **ciliated epithelium**. Here air is **warmed, moistened and cleaned**: mucus traps dust and microbes, and cilia sweep them to the throat. Smell receptors lie in its upper part. Breathing through the nose is healthier than through the mouth.\n2. **Pharynx**, shared with the digestive tract.\n3. **Larynx**, built of cartilages, the largest being the **thyroid cartilage** (the Adam's apple). The **epiglottis** closes the larynx when we swallow, so food doesn't enter the airways. The **vocal cords** stretched across the larynx vibrate to make voice.\n4. **Trachea** (windpipe), about 10–12 cm long, held open by **C-shaped rings of cartilage**. The open part of each ring faces the oesophagus behind, so swallowed food can pass.\n5. Two main **bronchi**, which branch again and again inside the lungs (the **bronchial tree**) into fine **bronchioles**, which have no cartilage but have smooth muscle.\n\nAll the airways are lined with ciliated epithelium and mucus. Irritation triggers protective reflexes: **coughing** (airways) and **sneezing** (nose)."
+      },
+      {
+        "heading": "The lungs and gas exchange",
+        "body": "The two **lungs** fill most of the chest. The right lung has **three lobes**, the left **two** (leaving room for the heart). Each lung is covered by the **pleura**, a two-layered membrane; a thin film of fluid between the layers lets the lungs slide smoothly as they move.\n\nBronchioles end in clusters of tiny air sacs, the **alveoli**. There are hundreds of millions of them, giving a surface of about **70 m²**. Each alveolus has a wall **one cell thick** and is wrapped in a net of **capillaries**, so air and blood are less than a micrometre apart.\n\nGases move by **diffusion**, from where their concentration is higher to where it is lower: **oxygen** passes from alveolar air into the blood, and **carbon dioxide** from the blood into the alveoli.\n\n| Gas | Inhaled air | Exhaled air |\n|---|---|---|\n| Oxygen | about 21% | about 16% |\n| Carbon dioxide | about 0.04% | about 4% |\n| Nitrogen | about 78% | about 78% |"
+      },
+      {
+        "heading": "Breathing movements and their control",
+        "body": "The lungs have no muscles; they follow the chest.\n\n- **Inhalation** is **active**: the **diaphragm** contracts and flattens, and the **external intercostal muscles** lift the ribs. The chest gets larger, pressure in the lungs falls below air pressure, and air flows in.\n- **Quiet exhalation** is **passive**: the muscles relax, the chest gets smaller, and air flows out. In forced exhalation the internal intercostal and abdominal muscles help.\n\nAt rest an adult breathes about **12–18 times a minute**, moving about **0.5 L** of air with each breath (tidal volume). The largest amount that can be breathed out after the deepest breath in is the **vital capacity**, about 3.5–5 L; it grows with training.\n\nBreathing is controlled by the **respiratory centre** in the **medulla oblongata**. Its main stimulus is the level of **carbon dioxide** in the blood: when CO₂ rises, as in exercise, breathing becomes faster and deeper. We can also change breathing at will for a while.\n\n**Smoking** damages the cilia and alveoli and causes lung disease and cancer; dust and polluted air harm the airways too."
+      }
+    ],
+    "keyPoints": [
+      "The airways (nasal cavity, pharynx, larynx, trachea, bronchi) warm, moisten and clean air; the epiglottis protects the larynx during swallowing.",
+      "The trachea is held open by C-shaped cartilage rings; bronchioles have no cartilage.",
+      "The right lung has three lobes, the left two; the pleura lets them slide.",
+      "Alveoli (about 70 m², walls one cell thick, wrapped in capillaries) exchange O₂ and CO₂ by diffusion.",
+      "Inhalation is active (diaphragm and external intercostals contract); quiet exhalation is passive.",
+      "The respiratory centre in the medulla oblongata responds mainly to the CO₂ level in blood."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t10.f01",
+      "front": "Functions of the nasal cavity",
+      "back": "Warms, moistens and cleans air; holds smell receptors."
+    },
+    {
+      "id": "bio.body.t10.f02",
+      "front": "Epiglottis",
+      "back": "Closes the larynx during swallowing."
+    },
+    {
+      "id": "bio.body.t10.f03",
+      "front": "Where voice is produced",
+      "back": "Vocal cords in the larynx."
+    },
+    {
+      "id": "bio.body.t10.f04",
+      "front": "Why the trachea stays open",
+      "back": "C-shaped cartilage rings."
+    },
+    {
+      "id": "bio.body.t10.f05",
+      "front": "Bronchial tree",
+      "back": "Branching bronchi and bronchioles inside the lungs."
+    },
+    {
+      "id": "bio.body.t10.f06",
+      "front": "Lobes of the lungs",
+      "back": "Right lung 3, left lung 2."
+    },
+    {
+      "id": "bio.body.t10.f07",
+      "front": "Pleura",
+      "back": "Two-layered membrane around each lung, with fluid between the layers."
+    },
+    {
+      "id": "bio.body.t10.f08",
+      "front": "Alveoli",
+      "back": "Tiny air sacs with walls one cell thick, wrapped in capillaries."
+    },
+    {
+      "id": "bio.body.t10.f09",
+      "front": "Surface of the alveoli",
+      "back": "About 70 m²."
+    },
+    {
+      "id": "bio.body.t10.f10",
+      "front": "How gases cross the alveolar wall",
+      "back": "By diffusion, from higher to lower concentration."
+    },
+    {
+      "id": "bio.body.t10.f11",
+      "front": "CO₂ in inhaled vs exhaled air",
+      "back": "About 0.04% vs about 4%."
+    },
+    {
+      "id": "bio.body.t10.f12",
+      "front": "Muscles of inhalation",
+      "back": "Diaphragm and external intercostal muscles."
+    },
+    {
+      "id": "bio.body.t10.f13",
+      "front": "Vital capacity",
+      "back": "Largest volume breathed out after the deepest breath in: about 3.5–5 L."
+    },
+    {
+      "id": "bio.body.t10.f14",
+      "front": "Respiratory centre",
+      "back": "In the medulla oblongata."
+    },
+    {
+      "id": "bio.body.t10.f15",
+      "front": "Main chemical stimulus of breathing",
+      "back": "Rising CO₂ in the blood."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t10.q01",
+      "type": "ordering",
+      "prompt": "Put the path of inhaled air in order.",
+      "items": [
+        "Nasal cavity",
+        "Pharynx",
+        "Larynx",
+        "Trachea",
+        "Bronchi",
+        "Bronchioles",
+        "Alveoli"
+      ],
+      "explanation": "Air passes from the nose through ever finer tubes to the alveoli.",
+      "difficulty": 1,
+      "tags": ["airways"]
+    },
+    {
+      "id": "bio.body.t10.q02",
+      "type": "multiple",
+      "prompt": "What happens to air in the nasal cavity? Select all that apply.",
+      "options": [
+        {
+          "text": "It is warmed",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It is moistened",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Dust and microbes are trapped",
+          "explanation": "Yes: by mucus and cilia."
+        },
+        {
+          "text": "Oxygen passes into the blood",
+          "explanation": "No: that happens in the alveoli."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "That's why nose breathing is healthier than mouth breathing.",
+      "difficulty": 1,
+      "tags": ["airways"]
+    },
+    {
+      "id": "bio.body.t10.q03",
+      "type": "single",
+      "prompt": "What stops food from entering the larynx when we swallow?",
+      "options": [
+        {
+          "text": "The epiglottis closes it",
+          "explanation": "Right."
+        },
+        {
+          "text": "The vocal cords close it",
+          "explanation": "They make sound."
+        },
+        {
+          "text": "The trachea collapses",
+          "explanation": "Its cartilage rings keep it open."
+        },
+        {
+          "text": "The diaphragm stops moving",
+          "explanation": "That doesn't protect the larynx."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Talking while swallowing can let food slip in, causing a cough.",
+      "difficulty": 2,
+      "tags": ["airways"]
+    },
+    {
+      "id": "bio.body.t10.q04",
+      "type": "true_false",
+      "prompt": "The cartilage rings of the trachea are open at the back, where the oesophagus lies.",
+      "answer": true,
+      "explanation": "True. This lets the oesophagus widen when food passes.",
+      "difficulty": 2,
+      "tags": ["airways"]
+    },
+    {
+      "id": "bio.body.t10.q05",
+      "type": "fill_blank",
+      "prompt": "The right lung has ___ lobes.",
+      "answer": ["3", "three"],
+      "explanation": "The left lung has two, leaving room for the heart.",
+      "difficulty": 1,
+      "tags": ["lungs"]
+    },
+    {
+      "id": "bio.body.t10.q06",
+      "type": "multiple",
+      "prompt": "Which features make alveoli good at gas exchange? Select all that apply.",
+      "options": [
+        {
+          "text": "A huge total surface",
+          "explanation": "Yes: about 70 m²."
+        },
+        {
+          "text": "Walls only one cell thick",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A dense net of capillaries",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Thick cartilage walls",
+          "explanation": "No: that would slow diffusion."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Large, thin and well supplied with blood: ideal for diffusion.",
+      "difficulty": 2,
+      "tags": ["gas exchange"]
+    },
+    {
+      "id": "bio.body.t10.q07",
+      "type": "single",
+      "prompt": "How do oxygen and carbon dioxide cross the alveolar wall?",
+      "options": [
+        {
+          "text": "By diffusion, each moving to where its concentration is lower",
+          "explanation": "Right."
+        },
+        {
+          "text": "By active transport using ATP",
+          "explanation": "Gas exchange is passive."
+        },
+        {
+          "text": "Through pores pumped by the heart",
+          "explanation": "No."
+        },
+        {
+          "text": "Only oxygen moves; CO₂ stays in the blood",
+          "explanation": "Both move, in opposite directions."
+        }
+      ],
+      "answer": 0,
+      "explanation": "O₂ moves into the blood and CO₂ out, each down its own gradient.",
+      "difficulty": 2,
+      "tags": ["gas exchange"]
+    },
+    {
+      "id": "bio.body.t10.q08",
+      "type": "matching",
+      "prompt": "Match each gas to its approximate share in exhaled air.",
+      "pairs": [
+        {
+          "left": "Oxygen",
+          "right": "About 16%"
+        },
+        {
+          "left": "Carbon dioxide",
+          "right": "About 4%"
+        },
+        {
+          "left": "Nitrogen",
+          "right": "About 78%"
+        }
+      ],
+      "explanation": "Nitrogen isn't used by the body, so its share barely changes.",
+      "difficulty": 2,
+      "tags": ["gas exchange"]
+    },
+    {
+      "id": "bio.body.t10.q09",
+      "type": "ordering",
+      "prompt": "Put the steps of inhalation in order.",
+      "items": [
+        "The diaphragm and external intercostals contract",
+        "The chest gets larger",
+        "Pressure in the lungs falls",
+        "Air flows into the lungs"
+      ],
+      "explanation": "Lungs follow the chest; air moves from higher to lower pressure.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.body.t10.q10",
+      "type": "true_false",
+      "prompt": "Quiet exhalation needs muscles to contract.",
+      "answer": false,
+      "explanation": "False. At rest it is passive: muscles relax and the chest shrinks.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.body.t10.q11",
+      "type": "single",
+      "prompt": "What is the main chemical signal that makes us breathe faster during exercise?",
+      "options": [
+        {
+          "text": "A rise of carbon dioxide in the blood",
+          "explanation": "Right."
+        },
+        {
+          "text": "A rise of oxygen in the blood",
+          "explanation": "Oxygen doesn't rise during exercise."
+        },
+        {
+          "text": "A rise of glucose in the blood",
+          "explanation": "That doesn't drive breathing."
+        },
+        {
+          "text": "A fall of nitrogen in the blood",
+          "explanation": "Nitrogen plays no part."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The respiratory centre in the medulla oblongata responds mainly to CO₂.",
+      "difficulty": 2,
+      "tags": ["control"]
+    },
+    {
+      "id": "bio.body.t10.q12",
+      "type": "matching",
+      "prompt": "Match each structure to its feature.",
+      "pairs": [
+        {
+          "left": "Pleura",
+          "right": "Lets the lungs slide smoothly"
+        },
+        {
+          "left": "Bronchioles",
+          "right": "Smooth muscle, no cartilage"
+        },
+        {
+          "left": "Vocal cords",
+          "right": "Vibrate to make sound"
+        },
+        {
+          "left": "Cilia",
+          "right": "Sweep mucus and dust to the throat"
+        }
+      ],
+      "explanation": "Each part of the system has a special job.",
+      "difficulty": 2,
+      "tags": ["airways", "lungs"]
+    },
+    {
+      "id": "bio.body.t10.q13",
+      "type": "single",
+      "prompt": "What is vital capacity?",
+      "options": [
+        {
+          "text": "The largest volume of air breathed out after the deepest breath in",
+          "explanation": "Right."
+        },
+        {
+          "text": "The air moved in one quiet breath",
+          "explanation": "That is tidal volume, about 0.5 L."
+        },
+        {
+          "text": "The air left in the lungs after the deepest exhalation",
+          "explanation": "That is residual volume."
+        },
+        {
+          "text": "The number of breaths per minute",
+          "explanation": "That is breathing rate."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Vital capacity is about 3.5–5 L and grows with training.",
+      "difficulty": 2,
+      "tags": ["volumes"]
+    }
+  ],
+  "sources": [
+    "Respiratory system structure and functions:",
+    "Airways.",
+    "Lungs."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 22)",
+    "reviewedAt": "2026-12-07"
+  }
+}
