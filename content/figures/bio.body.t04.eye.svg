@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+  <!-- Horizontal section of the eyeball, seen from above; light comes from the left. -->
+  <circle class="sky no-line" cx="200" cy="140" r="86"/>
+  <path class="surface" d="M126.5 78.3A96 96 0 1 1 126.5 201.7L130.3 198.5A91 91 0 1 0 130.3 81.5Z"/>
+  <path class="rose thin" d="M123.7 90.4A91 91 0 1 1 123.7 189.6L127.0 187.4A87 87 0 1 0 127.0 92.6Z"/>
+  <path class="butter thin" d="M124.7 96.5A87 87 0 1 1 124.7 183.5L127.3 182.0A84 84 0 1 0 127.3 98.0Z"/>
+  <path class="surface" d="M126.5 78.3Q60 140 126.5 201.7"/>
+  <path class="sky no-line" d="M129.5 82.3Q66 140 129.5 197.7Z"/>
+  <path d="M126.5 78.3Q60 140 126.5 201.7"/>
+  <path class="rose" d="M127.0 92.6L148 100L137.0 94.6Z"/>
+  <path class="rose" d="M127.0 187.4L148 180L137.0 185.4Z"/>
+  <path class="lilac" d="M129 84.3H135V124H129Z"/>
+  <path class="lilac" d="M129 195.7H135V156H129Z"/>
+  <path class="thin" d="M148 100L152 110M148 180L152 170"/>
+  <ellipse class="surface" cx="152" cy="140" rx="11" ry="31"/>
+  <path class="peach" d="M283.5 148.8L352 146.0V174.0L279.9 166.0Z"/>
+  <circle class="butter" cx="282.0" cy="140.0" r="4"/>
+  <path class="lead dash" d="M8 140H276.0"/>
+  <path class="ink no-line" d="M30 135L38 140L30 145Z"/>
+  <text class="small muted" x="8" y="132">light</text>
+  <path class="lead" d="M112.5 108.3L60 96"/>
+  <text class="small" x="60" y="92" text-anchor="end">Cornea</text>
+  <path class="lead" d="M130 146L60 172"/>
+  <text class="small" x="60" y="186" text-anchor="end">Pupil</text>
+  <path class="lead" d="M118.5 171.7L112 236"/>
+  <text class="small" x="112" y="250" text-anchor="end">Aqueous humour</text>
+  <path class="lead" d="M129 96.3L96 44"/>
+  <text class="small" x="96" y="40" text-anchor="end">Iris</text>
+  <path class="lead" d="M139.0 98.6L128 18"/>
+  <text class="small" x="128" y="14" text-anchor="middle">Ciliary body</text>
+  <path class="lead" d="M154 114L172 34"/>
+  <text class="small" x="172" y="30" text-anchor="middle">Lens</text>
+  <path class="lead" d="M175.7 49.2L232 18"/>
+  <text class="small" x="232" y="14" text-anchor="middle">Sclera</text>
+  <path class="lead" d="M223.0 54.0L282 34"/>
+  <text class="small" x="282" y="30" text-anchor="middle">Choroid</text>
+  <path class="lead" d="M263.9 82.5L356 62"/>
+  <text class="small" x="356" y="58" text-anchor="end">Retina</text>
+  <path class="lead" d="M285.0 136.0L358 104"/>
+  <text class="small" x="358" y="100" text-anchor="end">Yellow</text>
+  <path class="lead" d="M322 172L356 188"/>
+  <text class="small" x="356" y="202" text-anchor="end">Optic nerve</text>
+  <path class="lead" d="M284.0 160.0L300 248"/>
+  <text class="small" x="300" y="262" text-anchor="middle">Blind spot</text>
+  <text class="small" x="358" y="114" text-anchor="end">spot</text>
+  <text x="216" y="188" text-anchor="middle">Vitreous body</text>
+</svg>
