@@ -14,7 +14,13 @@
 :root {
   color-scheme: light dark;
   --accent-h: 290;
+}
 
+/* Also declared on .figure-art, which is always light (see below): tokens
+   written with light-dark() resolve where they are declared, so redeclaring
+   them there gives the picture panel the light values in dark mode too. */
+:root,
+.figure-art {
   /* Neutrals: warm cream in light mode, deep plum-navy in dark mode. */
   --bg: light-dark(oklch(0.975 0.012 85), oklch(0.2 0.03 290));
   --surface: light-dark(oklch(1 0 0), oklch(0.255 0.032 290));
@@ -31,6 +37,22 @@
   --warn-soft: light-dark(oklch(0.95 0.045 80), oklch(0.32 0.045 70));
   --danger: light-dark(oklch(0.5 0.13 20), oklch(0.8 0.09 20));
   --danger-soft: light-dark(oklch(0.94 0.03 20), oklch(0.31 0.05 20));
+
+  /* Figure colors for the line-art pictures in lessons (content/figures/,
+     lib/content/svg.ts). Pictures always sit on a light panel, also in dark
+     mode, so they keep looking like the real thing: these have one value.
+     Fills are calm pastels that labels can sit on; -ink colors are for
+     colored lines and arrows. */
+  --fig-rose: oklch(0.92 0.04 15);
+  --fig-peach: oklch(0.93 0.04 55);
+  --fig-butter: oklch(0.95 0.06 95);
+  --fig-mint: oklch(0.93 0.045 160);
+  --fig-sky: oklch(0.92 0.04 235);
+  --fig-lilac: oklch(0.92 0.04 300);
+  --fig-rose-ink: oklch(0.58 0.15 20);
+  --fig-sky-ink: oklch(0.55 0.12 245);
+  --fig-mint-ink: oklch(0.55 0.1 160);
+  --fig-lilac-ink: oklch(0.55 0.12 300);
 }
 
 /* Accent tokens are declared on any element that sets its own --accent-h
@@ -128,6 +150,148 @@
     light-dark(oklch(0.8 0.09 0), oklch(0.8 0.08 0)),
     light-dark(oklch(0.8 0.09 0), oklch(0.8 0.08 0))
   );
+}
+
+/* Lesson pictures (components/content/Figure.tsx). Figures are inlined SVG
+   that use only the classes in lib/content/svg.ts, styled here. */
+/* Always light, so a picture looks the same in both modes (the tokens are
+   redeclared on .figure-art above and resolve to their light values). */
+.figure-art {
+  color-scheme: light;
+  background-color: var(--bg);
+  color: var(--text);
+}
+.figure-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--font-sans);
+}
+.figure-art :is(path, circle, ellipse, rect, line, polyline, polygon) {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.figure-art text {
+  fill: var(--text);
+  stroke: none;
+  font-size: 15px;
+  font-weight: 700;
+}
+.figure-art text.small {
+  font-size: 13px;
+}
+.figure-art text.plain {
+  font-weight: 500;
+}
+.figure-art text.muted {
+  fill: var(--muted);
+}
+.figure-art .thin {
+  stroke-width: 1.25;
+}
+.figure-art .bold {
+  stroke-width: 3;
+}
+.figure-art .lead {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+.figure-art .dash {
+  stroke-dasharray: 4 4;
+}
+.figure-art .no-line {
+  stroke: none;
+}
+.figure-art .ink {
+  fill: var(--text);
+}
+.figure-art .surface {
+  fill: var(--surface);
+}
+.figure-art .rose {
+  fill: var(--fig-rose);
+}
+.figure-art .peach {
+  fill: var(--fig-peach);
+}
+.figure-art .butter {
+  fill: var(--fig-butter);
+}
+.figure-art .mint {
+  fill: var(--fig-mint);
+}
+.figure-art .sky {
+  fill: var(--fig-sky);
+}
+.figure-art .lilac {
+  fill: var(--fig-lilac);
+}
+.figure-art .tube {
+  stroke-width: 18;
+}
+.figure-art
+  :is(
+    .tube-rose,
+    .tube-peach,
+    .tube-butter,
+    .tube-mint,
+    .tube-sky,
+    .tube-lilac
+  ) {
+  stroke-width: 14;
+}
+.figure-art .tube-rose {
+  stroke: var(--fig-rose);
+}
+.figure-art .tube-peach {
+  stroke: var(--fig-peach);
+}
+.figure-art .tube-butter {
+  stroke: var(--fig-butter);
+}
+.figure-art .tube-mint {
+  stroke: var(--fig-mint);
+}
+.figure-art .tube-sky {
+  stroke: var(--fig-sky);
+}
+.figure-art .tube-lilac {
+  stroke: var(--fig-lilac);
+}
+.figure-art .rose-ink {
+  stroke: var(--fig-rose-ink);
+}
+.figure-art .sky-ink {
+  stroke: var(--fig-sky-ink);
+}
+.figure-art .mint-ink {
+  stroke: var(--fig-mint-ink);
+}
+.figure-art .lilac-ink {
+  stroke: var(--fig-lilac-ink);
+}
+.figure-art .rose-ink.ink,
+.figure-art text.rose-ink {
+  fill: var(--fig-rose-ink);
+  stroke: none;
+}
+.figure-art .sky-ink.ink,
+.figure-art text.sky-ink {
+  fill: var(--fig-sky-ink);
+  stroke: none;
+}
+.figure-art .mint-ink.ink,
+.figure-art text.mint-ink {
+  fill: var(--fig-mint-ink);
+  stroke: none;
+}
+.figure-art .lilac-ink.ink,
+.figure-art text.lilac-ink {
+  fill: var(--fig-lilac-ink);
+  stroke: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

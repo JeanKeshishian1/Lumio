@@ -239,12 +239,30 @@ export const ExerciseSchema = z.object({
   solution: text,
 });
 
+/**
+ * A picture shown under an explanation section (docs/PLAN.md 3.1): a line-art
+ * SVG under content/figures/, drawn with the figure tokens so it follows the
+ * theme. Only where seeing the thing helps; at most MAX_FIGURES_PER_TOPIC.
+ */
+export const FigureSchema = z.object({
+  /** File name under content/figures/, e.g. "bio.body.t09.heart.svg". */
+  file: z
+    .string()
+    .regex(
+      /^[a-z0-9][a-z0-9.-]*\.svg$/,
+      "figure file must be a lowercase .svg name",
+    ),
+  /** What the picture shows, for screen readers. One or two sentences. */
+  alt: text,
+  /** Short caption shown under the picture. */
+  caption: text.optional(),
+});
+
 export const ExplanationSectionSchema = z.object({
   heading: text,
   /** Markdown. */
   body: text,
-  /** Name of a line-art SVG under content/figures/. */
-  figure: text.optional(),
+  figure: FigureSchema.optional(),
 });
 
 /** Questions that still count: retired ones stay in the file but are skipped. */
@@ -371,3 +389,4 @@ export type Exercise = z.infer<typeof ExerciseSchema>;
 export type Topic = z.infer<typeof TopicSchema>;
 export type QuizBank = z.infer<typeof QuizBankSchema>;
 export type Review = z.infer<typeof ReviewSchema>;
+export type Figure = z.infer<typeof FigureSchema>;

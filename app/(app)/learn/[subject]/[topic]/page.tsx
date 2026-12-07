@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { Figure } from "@/components/content/Figure";
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
 import { TopicCheck } from "@/components/learn/TopicCheck";
@@ -166,6 +167,7 @@ export default async function TopicPage({ params }: Props) {
                 {part.heading}
               </h2>
               <Markdown source={part.body} />
+              {part.figure ? <Figure figure={part.figure} /> : null}
               {done ? (
                 <p className="text-success flex min-h-11 items-center gap-2 font-semibold">
                   <TopicCheck fraction={1} complete />

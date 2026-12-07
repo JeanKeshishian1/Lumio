@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
+      // Lesson figures, read as text so they can be inlined
+      // (lib/content/figures.ts).
+      "*.svg": { condition: { query: "?raw" }, type: "text" },
     },
   },
 };

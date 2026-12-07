@@ -51,6 +51,18 @@ it to `lib/content/registry.ts`. Copy `id`, `chapterId`, `number`, `title` and
    each with a short heading and a Markdown body. Bold each key term where it
    is first defined. Use a worked example in calculation topics. Then 4 to 6
    `keyPoints`, one sentence each, that summarise the topic.
+   **Pictures** (optional, at most 3 per topic, one per section): add a
+   `figure` to a section only when seeing it helps the learner (an organ, a
+   cell, a life cycle, a molecule's shape, an apparatus), not for ideas that
+   text says just as well. Draw it as line art in
+   `content/figures/<topic-id>.<name>.svg`: a `viewBox` about 350 wide, no
+   width/height, colors only through the classes in `lib/content/svg.ts`
+   (pastel fills `rose`, `sky`, `mint`...; `tube` + `tube-rose` for vessels;
+   `*-ink` for colored lines; `small` for minor labels), labels at least 13
+   units tall so they stay readable on a phone. Use blue (`sky`) for
+   oxygen-poor and pink (`rose`) for oxygen-rich blood. Give it an `alt` that
+   says what the picture shows and a short `caption`. Check it against the
+   same sources as the text, and look at it on a phone-width screen.
 2. **Flashcards** (6 to 15). Front: a term, a question or a formula to recall.
    Back: one or two sentences. One fact per card; no card repeats another.
 3. **Exercises** (only when `hasCalculations` is true, 5 to 8). Go from one-step
