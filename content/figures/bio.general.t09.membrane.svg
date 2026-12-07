@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 250">
+  <!-- A small patch of cell membrane, cut through: outside the cell at the top. -->
+  <path class="thin" d="M59 102V130M65 102V130M59 170V142M65 170V142M73 102V130M79 102V130M73 170V142M79 170V142M87 102V130M93 102V130M87 170V142M93 170V142M101 102V130M107 102V130M101 170V142M107 170V142M115 102V130M121 102V130M115 170V142M121 170V142M213 102V130M219 102V130M213 170V142M219 170V142M227 102V130M233 102V130M227 170V142M233 170V142M241 102V130M247 102V130M241 170V142M247 170V142M255 102V130M261 102V130M255 170V142M261 170V142M269 102V130M275 102V130M269 170V142M275 170V142M283 102V130M289 102V130M283 170V142M289 170V142M297 102V130M303 102V130M297 170V142M303 170V142M311 102V130M317 102V130M311 170V142M317 170V142M325 102V130M331 102V130M325 170V142M331 170V142"/>
+  <rect class="mint thin" x="101" y="106" width="6" height="20" rx="3"/>
+  <rect class="mint thin" x="241" y="106" width="6" height="20" rx="3"/>
+  <rect class="mint thin" x="297" y="106" width="6" height="20" rx="3"/>
+  <circle class="butter thin" cx="62" cy="96" r="6"/>
+  <circle class="butter thin" cx="62" cy="176" r="6"/>
+  <circle class="butter thin" cx="76" cy="96" r="6"/>
+  <circle class="butter thin" cx="76" cy="176" r="6"/>
+  <circle class="butter thin" cx="90" cy="96" r="6"/>
+  <circle class="butter thin" cx="90" cy="176" r="6"/>
+  <circle class="butter thin" cx="104" cy="96" r="6"/>
+  <circle class="butter thin" cx="104" cy="176" r="6"/>
+  <circle class="butter thin" cx="118" cy="96" r="6"/>
+  <circle class="butter thin" cx="118" cy="176" r="6"/>
+  <circle class="butter thin" cx="216" cy="96" r="6"/>
+  <circle class="butter thin" cx="216" cy="176" r="6"/>
+  <circle class="butter thin" cx="230" cy="96" r="6"/>
+  <circle class="butter thin" cx="230" cy="176" r="6"/>
+  <circle class="butter thin" cx="244" cy="96" r="6"/>
+  <circle class="butter thin" cx="244" cy="176" r="6"/>
+  <circle class="butter thin" cx="258" cy="96" r="6"/>
+  <circle class="butter thin" cx="258" cy="176" r="6"/>
+  <circle class="butter thin" cx="272" cy="96" r="6"/>
+  <circle class="butter thin" cx="272" cy="176" r="6"/>
+  <circle class="butter thin" cx="286" cy="96" r="6"/>
+  <circle class="butter thin" cx="286" cy="176" r="6"/>
+  <circle class="butter thin" cx="300" cy="96" r="6"/>
+  <circle class="butter thin" cx="300" cy="176" r="6"/>
+  <circle class="butter thin" cx="314" cy="96" r="6"/>
+  <circle class="butter thin" cx="314" cy="176" r="6"/>
+  <circle class="butter thin" cx="328" cy="96" r="6"/>
+  <circle class="butter thin" cx="328" cy="176" r="6"/>
+  <path class="lilac" d="M146 82Q150 64 172 66Q198 64 202 84Q208 110 200 136Q206 168 198 190Q176 202 152 190Q142 164 148 136Q140 110 146 82Z"/>
+  <path class="thin" d="M174 66V48M174 56L164 46M174 52L184 42"/>
+  <circle class="sky thin" cx="164" cy="44" r="4"/><circle class="sky thin" cx="184" cy="40" r="4"/><circle class="sky thin" cx="174" cy="46" r="4"/>
+  <ellipse class="peach" cx="270" cy="194" rx="26" ry="14"/>
+  <path class="thin" d="M118 90V66M118 72L108 60"/>
+  <circle class="sky thin" cx="118" cy="62" r="4"/><circle class="sky thin" cx="108" cy="56" r="4"/>
+  <text class="small muted" x="8" y="20">Outside the cell</text>
+  <text class="small muted" x="8" y="242">Cytoplasm</text>
+  <path class="lead" d="M184 42L226 30"/>
+  <text class="small" x="346" y="24" text-anchor="end">Carbohydrate chains</text>
+  <text class="small muted" x="346" y="38" text-anchor="end">(glycocalyx)</text>
+  <path class="lead" d="M204 120L232 64"/>
+  <text class="small" x="236" y="60">Integral protein</text>
+  <path class="lead" d="M290 202L300 224"/>
+  <text class="small" x="342" y="238" text-anchor="end">Peripheral protein</text>
+  <path class="lead" d="M54 96H38"/>
+  <text class="small" x="4" y="100">Head</text>
+  <path class="lead" d="M56 122H40"/>
+  <text class="small" x="4" y="126">Tails</text>
+  <path class="lead" d="M244 118L162 224"/>
+  <text class="small" x="150" y="238" text-anchor="middle">Cholesterol</text>
+</svg>
