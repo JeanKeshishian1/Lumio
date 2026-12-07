@@ -1,0 +1,437 @@
+{
+  "id": "bio.general.t42",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c14",
+  "number": 42,
+  "title": "Sex-linked inheritance",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Sex-linked genes",
+        "body": "**Sex-linked inheritance** is the inheritance of traits whose genes lie on the **sex chromosomes**. Because X and Y are different, such traits are inherited **differently in males and females**.\n\n- **X-linked** genes lie on the X chromosome. The X carries many genes that have nothing to do with sex, such as genes for blood clotting and colour vision.\n- **Y-linked** (holandric) genes lie on the Y chromosome and pass only from **father to son**.\n- A few genes lie in small regions shared by X and Y and are inherited almost like autosomal genes.\n\nA man has only **one X**, so for X-linked genes he has only **one allele**: he is **hemizygous**. Any allele on his X, dominant or recessive, shows in his phenotype. Women have two X chromosomes and can be homozygous or heterozygous (**carriers**).\n\nNotation: the allele is written as a superscript on the X, for example **Xᴴ** (normal clotting) and **Xʰ** (haemophilia)."
+      },
+      {
+        "heading": "Morgan's white-eyed flies",
+        "body": "In 1910 **T. H. Morgan** found a male fruit fly with **white eyes** instead of red. He showed that the gene lies on the X chromosome (red Xᵂ dominant over white Xʷ).\n\n**Red-eyed female × white-eyed male** (XᵂXᵂ × XʷY): F1 all red-eyed. In F2, 3 red : 1 white, but **all white-eyed flies were males**.\n\n**Reciprocal cross: white-eyed female × red-eyed male** (XʷXʷ × XᵂY): F1 females are red-eyed (XᵂXʷ), F1 males are **white-eyed** (XʷY). Sons resemble their mothers and daughters their fathers: **criss-cross inheritance**.\n\nUnlike autosomal genes, X-linked genes give **different results in reciprocal crosses**. This was the first proof that a particular gene lies on a particular chromosome."
+      },
+      {
+        "heading": "X-linked recessive disorders in humans",
+        "body": "- **Haemophilia A**: blood doesn't clot properly because clotting factor VIII is missing. Queen Victoria was a carrier and passed the allele to several European royal families.\n- **Red-green colour blindness**: affects about **8%** of men of European origin but only about **0.5%** of women.\n- **Duchenne muscular dystrophy**: progressive muscle wasting in boys.\n\nTypical features of X-linked recessive inheritance:\n\n- **many more men** are affected than women;\n- affected men usually have **healthy parents**; the allele comes from a **carrier mother**;\n- an affected man **never** passes the trait to his **sons** (they get his Y) but passes the allele to **all his daughters**, who become carriers;\n- a woman is affected only if her **father is affected** and her mother is at least a carrier.\n\n**X-linked dominant** traits are rarer. An example is hypophosphataemic (vitamin D-resistant) rickets: an affected father passes it to **all daughters** and **no sons**."
+      },
+      {
+        "heading": "Typical crosses",
+        "body": "**Carrier woman × healthy man** (XᴴXʰ × XᴴY):\n\n| | Xᴴ | Y |\n| --- | --- | --- |\n| **Xᴴ** | XᴴXᴴ healthy girl | XᴴY healthy boy |\n| **Xʰ** | XᴴXʰ carrier girl | XʰY affected boy |\n\nAmong sons, **50%** are affected; among daughters, **50%** are carriers and none affected.\n\n**Affected man × healthy woman** (XʰY × XᴴXᴴ): all daughters are carriers (XᴴXʰ), all sons healthy (XᴴY).\n\n**Colour-blind woman × normal man** (XᵈXᵈ × XᴰY): all sons are colour-blind, all daughters are carriers.\n\nDon't confuse sex-linked traits with **sex-influenced** ones: pattern baldness is caused mainly by autosomal genes, but male hormones make it show much more often in men."
+      }
+    ],
+    "keyPoints": [
+      "Sex-linked genes lie on sex chromosomes; X-linked genes are inherited differently in males and females.",
+      "Men are hemizygous for X genes: one recessive allele shows. Women can be carriers (XᴴXʰ).",
+      "Morgan's white-eyed flies (1910): X-linked genes give different results in reciprocal crosses (criss-cross inheritance).",
+      "X-linked recessive disorders: haemophilia A, red-green colour blindness (8% of men), Duchenne muscular dystrophy.",
+      "An affected father passes the allele to all daughters and to no sons.",
+      "Carrier mother × healthy father: 50% of sons affected, 50% of daughters carriers."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t42.f01",
+      "front": "Sex-linked inheritance",
+      "back": "Inheritance of genes on sex chromosomes."
+    },
+    {
+      "id": "bio.general.t42.f02",
+      "front": "Hemizygous",
+      "back": "Having only one allele of a gene (X genes in men)."
+    },
+    {
+      "id": "bio.general.t42.f03",
+      "front": "Carrier (X-linked)",
+      "back": "Heterozygous woman, XᴴXʰ."
+    },
+    {
+      "id": "bio.general.t42.f04",
+      "front": "Holandric genes",
+      "back": "Y-linked genes, passed father to son."
+    },
+    {
+      "id": "bio.general.t42.f05",
+      "front": "Morgan's X-linked trait",
+      "back": "White eyes in Drosophila (1910)."
+    },
+    {
+      "id": "bio.general.t42.f06",
+      "front": "Criss-cross inheritance",
+      "back": "Sons resemble mothers, daughters fathers, for an X-linked trait."
+    },
+    {
+      "id": "bio.general.t42.f07",
+      "front": "Haemophilia A",
+      "back": "X-linked recessive; lack of clotting factor VIII."
+    },
+    {
+      "id": "bio.general.t42.f08",
+      "front": "Colour blindness frequency",
+      "back": "About 8% of men, 0.5% of women."
+    },
+    {
+      "id": "bio.general.t42.f09",
+      "front": "Duchenne muscular dystrophy",
+      "back": "X-linked recessive muscle wasting in boys."
+    },
+    {
+      "id": "bio.general.t42.f10",
+      "front": "Affected father's children (X-linked recessive)",
+      "back": "All daughters carriers, all sons healthy."
+    },
+    {
+      "id": "bio.general.t42.f11",
+      "front": "Carrier mother × healthy father",
+      "back": "50% of sons affected; 50% of daughters carriers."
+    },
+    {
+      "id": "bio.general.t42.f12",
+      "front": "X-linked dominant example",
+      "back": "Hypophosphataemic (vitamin D-resistant) rickets."
+    },
+    {
+      "id": "bio.general.t42.f13",
+      "front": "Famous haemophilia carrier",
+      "back": "Queen Victoria."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t42.e01",
+      "prompt": "A carrier woman (XᴴXʰ) and a healthy man (XᴴY) have a child. What is the probability, in %, that the child has haemophilia (sex not yet known)?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "hints": ["Draw the Punnett square.", "Only XʰY is affected."],
+      "solution": "1. Four equally likely children: XᴴXᴴ, XᴴXʰ, XᴴY, XʰY.\n2. Affected = 1 of 4 = **25%**."
+    },
+    {
+      "id": "bio.general.t42.e02",
+      "prompt": "The same couple has a son. What is the probability, in %, that he has haemophilia?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["Sons get Y from the father and one X from the mother."],
+      "solution": "1. Sons are XᴴY or XʰY, 1 : 1.\n2. **50%**."
+    },
+    {
+      "id": "bio.general.t42.e03",
+      "prompt": "A colour-blind woman (XᵈXᵈ) marries a man with normal vision (XᴰY). What percentage of their sons will be colour-blind?",
+      "answer": 100,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100",
+      "hints": ["Every son gets an X from his mother."],
+      "solution": "1. All sons are XᵈY.\n2. **100%** colour-blind."
+    },
+    {
+      "id": "bio.general.t42.e04",
+      "prompt": "A man with haemophilia (XʰY) and a carrier woman (XᴴXʰ) have daughters. What percentage of the daughters will have haemophilia?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": [
+        "Daughters get Xʰ from the father.",
+        "From the mother they get Xᴴ or Xʰ."
+      ],
+      "solution": "1. Daughters are XᴴXʰ or XʰXʰ, 1 : 1.\n2. XʰXʰ = **50%**."
+    },
+    {
+      "id": "bio.general.t42.e05",
+      "prompt": "Of 1,000 men of European origin, about how many are expected to be red-green colour-blind (8%)?",
+      "answer": 80,
+      "unit": "men",
+      "tolerance": 0,
+      "check": "1000 * 0.08",
+      "hints": ["Multiply by 0.08."],
+      "solution": "1,000 × 0.08 = **80** men."
+    },
+    {
+      "id": "bio.general.t42.e06",
+      "prompt": "A healthy man (XᴴY) and a non-carrier woman have 6 children. How many of them are expected to have haemophilia?",
+      "answer": 0,
+      "unit": "children",
+      "tolerance": 0,
+      "check": "6 * 0",
+      "hints": ["Neither parent carries Xʰ."],
+      "solution": "No Xʰ allele is present, so **0** children."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t42.q01",
+      "type": "single",
+      "prompt": "What is sex-linked inheritance?",
+      "options": [
+        {
+          "text": "Inheritance of genes located on the sex chromosomes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Inheritance of sex itself",
+          "explanation": "That is the previous topic."
+        },
+        {
+          "text": "Inheritance through mitochondria",
+          "explanation": "That is cytoplasmic."
+        },
+        {
+          "text": "Inheritance of autosomal genes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Such traits differ between the sexes.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t42.q02",
+      "type": "single",
+      "prompt": "Why does a single recessive X-linked allele show in a man?",
+      "options": [
+        {
+          "text": "He has only one X, so he is hemizygous",
+          "explanation": "Right."
+        },
+        {
+          "text": "The allele becomes dominant in men",
+          "explanation": "It is still recessive."
+        },
+        {
+          "text": "Y carries the same allele",
+          "explanation": "Y doesn't carry most X genes."
+        },
+        {
+          "text": "Men have two X chromosomes",
+          "explanation": "They have one."
+        }
+      ],
+      "answer": 0,
+      "explanation": "There is no second allele to mask it.",
+      "difficulty": 2,
+      "tags": ["hemizygous"]
+    },
+    {
+      "id": "bio.general.t42.q03",
+      "type": "true_false",
+      "prompt": "A man with haemophilia can pass the disease allele to his son.",
+      "answer": false,
+      "explanation": "False. His son receives his Y chromosome.",
+      "difficulty": 2,
+      "tags": ["father"]
+    },
+    {
+      "id": "bio.general.t42.q04",
+      "type": "matching",
+      "prompt": "Match each cross to its result.",
+      "pairs": [
+        {
+          "left": "XʰY × XᴴXᴴ",
+          "right": "All daughters carriers, all sons healthy"
+        },
+        {
+          "left": "XᴴXʰ × XᴴY",
+          "right": "Half of sons affected"
+        },
+        {
+          "left": "XᵈXᵈ × XᴰY",
+          "right": "All sons affected"
+        }
+      ],
+      "explanation": "Sons get their X from the mother.",
+      "difficulty": 2,
+      "tags": ["crosses"]
+    },
+    {
+      "id": "bio.general.t42.q05",
+      "type": "multiple",
+      "prompt": "Which are X-linked recessive disorders? Select all that apply.",
+      "options": [
+        {
+          "text": "Haemophilia A",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Red-green colour blindness",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Duchenne muscular dystrophy",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Albinism",
+          "explanation": "No: autosomal recessive."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "They mainly affect males.",
+      "difficulty": 2,
+      "tags": ["disorders"]
+    },
+    {
+      "id": "bio.general.t42.q06",
+      "type": "single",
+      "prompt": "White-eyed female flies (XʷXʷ) are crossed with red-eyed males (XᵂY). What is F1?",
+      "options": [
+        {
+          "text": "Red-eyed females and white-eyed males",
+          "explanation": "Right: criss-cross."
+        },
+        {
+          "text": "All red-eyed",
+          "explanation": "That is the reverse cross."
+        },
+        {
+          "text": "All white-eyed",
+          "explanation": "Daughters get Xᵂ from the father."
+        },
+        {
+          "text": "3 red : 1 white",
+          "explanation": "That is an F2 ratio."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reciprocal crosses differ for X-linked genes.",
+      "difficulty": 3,
+      "tags": ["Morgan"]
+    },
+    {
+      "id": "bio.general.t42.q07",
+      "type": "numeric",
+      "prompt": "A carrier woman and a healthy man have sons. What percentage of the sons are expected to have haemophilia?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "explanation": "Each son gets one of the mother's two X chromosomes.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t42.q08",
+      "type": "fill_blank",
+      "prompt": "Haemophilia A is caused by a lack of clotting factor ___.",
+      "answer": ["VIII", "8"],
+      "explanation": "The gene is on the X chromosome.",
+      "difficulty": 2,
+      "tags": ["haemophilia"]
+    },
+    {
+      "id": "bio.general.t42.q09",
+      "type": "single",
+      "prompt": "A colour-blind girl is born. What must be true of her father?",
+      "options": [
+        {
+          "text": "He is colour-blind",
+          "explanation": "Right: she got Xᵈ from him."
+        },
+        {
+          "text": "He has normal vision",
+          "explanation": "Then she'd get Xᴰ from him."
+        },
+        {
+          "text": "He is a carrier",
+          "explanation": "Men can't be carriers of X-linked genes."
+        },
+        {
+          "text": "Nothing can be said",
+          "explanation": "Her father's X must carry d."
+        }
+      ],
+      "answer": 0,
+      "explanation": "She is XᵈXᵈ and one X came from her father.",
+      "difficulty": 3,
+      "tags": ["pattern"]
+    },
+    {
+      "id": "bio.general.t42.q10",
+      "type": "true_false",
+      "prompt": "Red-green colour blindness is much more common in men than in women.",
+      "answer": true,
+      "explanation": "True: about 8% of men vs 0.5% of women.",
+      "difficulty": 2,
+      "tags": ["frequency"]
+    },
+    {
+      "id": "bio.general.t42.q11",
+      "type": "single",
+      "prompt": "How are Y-linked (holandric) traits inherited?",
+      "options": [
+        {
+          "text": "Only from father to son",
+          "explanation": "Right."
+        },
+        {
+          "text": "From mother to all children",
+          "explanation": "That is mitochondrial."
+        },
+        {
+          "text": "Equally in both sexes",
+          "explanation": "That is autosomal."
+        },
+        {
+          "text": "From father to daughter",
+          "explanation": "Daughters don't get a Y."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only males have a Y.",
+      "difficulty": 2,
+      "tags": ["Y-linked"]
+    },
+    {
+      "id": "bio.general.t42.q12",
+      "type": "single",
+      "prompt": "Pattern baldness is far more common in men, but its genes are mostly autosomal. What kind of trait is it?",
+      "options": [
+        {
+          "text": "Sex-influenced",
+          "explanation": "Right: hormones change how it shows."
+        },
+        {
+          "text": "X-linked recessive",
+          "explanation": "Its main genes are autosomal."
+        },
+        {
+          "text": "Y-linked",
+          "explanation": "Women can be affected too."
+        },
+        {
+          "text": "Cytoplasmic",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Don't confuse sex-influenced with sex-linked.",
+      "difficulty": 3,
+      "tags": ["sex-influenced"]
+    }
+  ],
+  "sources": ["Sex-linked inheritance."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and MedlinePlus Genetics: X-linked recessive inheritance, haemophilia, colour vision deficiency)",
+    "reviewedAt": "2026-12-07"
+  }
+}
