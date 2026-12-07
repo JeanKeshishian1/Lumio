@@ -1,0 +1,393 @@
+{
+  "id": "bio.general.t19",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c07",
+  "number": 19,
+  "title": "Translation",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What translation is",
+        "body": "**Translation** is the synthesis of a **protein** (polypeptide) on an **mRNA** template. The sequence of codons in the mRNA is \"translated\" into a sequence of amino acids, following the genetic code. It is the second step of gene expression: DNA → RNA → **protein**.\n\nTranslation happens on **ribosomes** in the **cytoplasm**: free ribosomes or ribosomes bound to the rough endoplasmic reticulum. Mitochondria and chloroplasts have their own small ribosomes too.\n\nIt needs:\n\n- **mRNA**, carrying the coded message;\n- **ribosomes**, the \"machines\" where the chain is built;\n- **tRNA** molecules, which bring the amino acids;\n- the **20 amino acids**;\n- enzymes (**aminoacyl-tRNA synthetases**) and protein factors;\n- energy from **ATP** and **GTP**."
+      },
+      {
+        "heading": "The players",
+        "body": "**Ribosomes** are made of **rRNA and proteins** and have two subunits. Eukaryotic ribosomes are **80S** (subunits 60S and 40S); bacterial ribosomes are **70S** (50S and 30S). The large subunit has three sites for tRNA: the **A site** (aminoacyl, where a new tRNA enters), the **P site** (peptidyl, holding the growing chain) and the **E site** (exit).\n\n**tRNA** is a small RNA folded into a **cloverleaf** shape. It has two key ends:\n\n- the **anticodon**, three bases that pair with a codon in the mRNA;\n- the **acceptor end** (3′ end, CCA), where the amino acid is attached.\n\n**Activation of amino acids.** Each amino acid is attached to its own tRNA by a specific enzyme, an **aminoacyl-tRNA synthetase**, using energy from **ATP**. There are 20 such enzymes, one per amino acid. Their accuracy is what makes the code work: the ribosome checks only the codon-anticodon pairing, not the amino acid itself."
+      },
+      {
+        "heading": "Three stages",
+        "body": "1. **Initiation.** The **small subunit** binds the mRNA (in eukaryotes at the 5′ cap, then scans to the first AUG). The **initiator tRNA** carrying **methionine** pairs with the **start codon AUG**. Then the **large subunit** joins, and the initiator tRNA sits in the **P site**.\n2. **Elongation.** A tRNA whose anticodon matches the next codon enters the **A site**. A **peptide bond** forms between the chain in the P site and the new amino acid. This reaction is catalysed by the **rRNA** of the large subunit, so the ribosome is a **ribozyme** (RNA enzyme). The ribosome then moves along the mRNA by **one codon** (translocation, using GTP): the empty tRNA moves to the E site and leaves, and the tRNA with the chain moves to the P site. The cycle repeats.\n3. **Termination.** When a **stop codon** (UAA, UAG or UGA) reaches the A site, no tRNA matches it. A **release factor** binds instead, the finished polypeptide is released and the ribosome falls apart into its subunits.\n\nThe mRNA is read from **5′ to 3′**, and the protein grows from its **N-terminus** (amino end) to its **C-terminus** (carboxyl end)."
+      },
+      {
+        "heading": "After translation",
+        "body": "One mRNA is usually read by many ribosomes at once, one behind another. Such a group is a **polysome** (polyribosome), and it makes many copies of the protein quickly.\n\nThe new chain then **folds** into its 3D shape, often helped by **chaperone** proteins. Many proteins are also modified: the first methionine may be removed, sugars or phosphate groups added, or the chain cut. Proteins made on the rough ER go on to the Golgi apparatus for processing and sorting.\n\nSome **antibiotics** work by blocking bacterial 70S ribosomes (for example tetracycline and streptomycin) without harming our 80S ribosomes much."
+      }
+    ],
+    "keyPoints": [
+      "Translation builds a protein on an mRNA template, on ribosomes in the cytoplasm.",
+      "Aminoacyl-tRNA synthetases attach each amino acid to its tRNA, using ATP.",
+      "tRNA's anticodon pairs with the mRNA codon; the amino acid sits at its 3′ (CCA) end.",
+      "Ribosomes: 80S in eukaryotes (60S + 40S), 70S in bacteria; tRNA sites A, P and E.",
+      "Initiation at AUG with Met-tRNA; elongation adds one amino acid per codon; a stop codon and release factor end it.",
+      "Peptide bonds are made by rRNA (a ribozyme); many ribosomes on one mRNA form a polysome."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t19.f01",
+      "front": "Translation",
+      "back": "Synthesis of a protein on an mRNA template."
+    },
+    {
+      "id": "bio.general.t19.f02",
+      "front": "Where translation happens",
+      "back": "On ribosomes in the cytoplasm (free or on rough ER)."
+    },
+    {
+      "id": "bio.general.t19.f03",
+      "front": "Anticodon",
+      "back": "Three tRNA bases that pair with an mRNA codon."
+    },
+    {
+      "id": "bio.general.t19.f04",
+      "front": "Where the amino acid attaches to tRNA",
+      "back": "The 3′ acceptor end (CCA)."
+    },
+    {
+      "id": "bio.general.t19.f05",
+      "front": "Aminoacyl-tRNA synthetase",
+      "back": "Enzyme that attaches an amino acid to its tRNA, using ATP."
+    },
+    {
+      "id": "bio.general.t19.f06",
+      "front": "Eukaryotic ribosome",
+      "back": "80S: subunits 60S and 40S."
+    },
+    {
+      "id": "bio.general.t19.f07",
+      "front": "Bacterial ribosome",
+      "back": "70S: subunits 50S and 30S."
+    },
+    {
+      "id": "bio.general.t19.f08",
+      "front": "A site",
+      "back": "Where the incoming aminoacyl-tRNA binds."
+    },
+    {
+      "id": "bio.general.t19.f09",
+      "front": "P site",
+      "back": "Holds the tRNA with the growing chain."
+    },
+    {
+      "id": "bio.general.t19.f10",
+      "front": "E site",
+      "back": "Exit site for empty tRNA."
+    },
+    {
+      "id": "bio.general.t19.f11",
+      "front": "First amino acid",
+      "back": "Methionine (start codon AUG)."
+    },
+    {
+      "id": "bio.general.t19.f12",
+      "front": "What ends translation",
+      "back": "A stop codon and a release factor."
+    },
+    {
+      "id": "bio.general.t19.f13",
+      "front": "Ribozyme in translation",
+      "back": "rRNA of the large subunit forms peptide bonds."
+    },
+    {
+      "id": "bio.general.t19.f14",
+      "front": "Polysome",
+      "back": "Several ribosomes reading one mRNA at once."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t19.q01",
+      "type": "single",
+      "prompt": "What is translation?",
+      "options": [
+        {
+          "text": "Synthesis of a protein on an mRNA template",
+          "explanation": "Right."
+        },
+        {
+          "text": "Synthesis of mRNA on DNA",
+          "explanation": "That is transcription."
+        },
+        {
+          "text": "Copying of DNA",
+          "explanation": "That is replication."
+        },
+        {
+          "text": "Breakdown of proteins",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The codon sequence is turned into an amino acid sequence.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t19.q02",
+      "type": "single",
+      "prompt": "Where does translation happen?",
+      "options": [
+        {
+          "text": "On ribosomes in the cytoplasm",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the nucleolus",
+          "explanation": "It makes ribosome subunits but doesn't translate."
+        },
+        {
+          "text": "In lysosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "On the DNA in the nucleus",
+          "explanation": "That is transcription."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Free ribosomes or those on the rough ER.",
+      "difficulty": 1,
+      "tags": ["location"]
+    },
+    {
+      "id": "bio.general.t19.q03",
+      "type": "matching",
+      "prompt": "Match each molecule to its role in translation.",
+      "pairs": [
+        {
+          "left": "mRNA",
+          "right": "Carries the coded message"
+        },
+        {
+          "left": "tRNA",
+          "right": "Brings amino acids to the ribosome"
+        },
+        {
+          "left": "rRNA",
+          "right": "Forms the ribosome and makes peptide bonds"
+        },
+        {
+          "left": "Aminoacyl-tRNA synthetase",
+          "right": "Attaches an amino acid to its tRNA"
+        }
+      ],
+      "explanation": "All three RNAs work together.",
+      "difficulty": 2,
+      "tags": ["players"]
+    },
+    {
+      "id": "bio.general.t19.q04",
+      "type": "fill_blank",
+      "prompt": "The mRNA codon 5′-AUG-3′ pairs with the tRNA anticodon 3′-___-5′.",
+      "answer": ["UAC"],
+      "explanation": "A pairs with U, U with A, G with C.",
+      "difficulty": 2,
+      "tags": ["anticodon"]
+    },
+    {
+      "id": "bio.general.t19.q05",
+      "type": "single",
+      "prompt": "What is the size of a human cytoplasmic ribosome?",
+      "options": [
+        {
+          "text": "80S (60S + 40S)",
+          "explanation": "Right."
+        },
+        {
+          "text": "70S (50S + 30S)",
+          "explanation": "That is a bacterial ribosome."
+        },
+        {
+          "text": "100S",
+          "explanation": "No."
+        },
+        {
+          "text": "40S only",
+          "explanation": "That is just the small subunit."
+        }
+      ],
+      "answer": 0,
+      "explanation": "S values don't add up simply because they reflect shape as well as mass.",
+      "difficulty": 2,
+      "tags": ["ribosome"]
+    },
+    {
+      "id": "bio.general.t19.q06",
+      "type": "ordering",
+      "prompt": "Put the events of translation in order.",
+      "items": [
+        "Small subunit binds mRNA and finds AUG",
+        "Large subunit joins",
+        "Peptide bonds are formed codon by codon",
+        "A stop codon reaches the A site",
+        "The polypeptide is released"
+      ],
+      "explanation": "Initiation, elongation, termination.",
+      "difficulty": 2,
+      "tags": ["stages"]
+    },
+    {
+      "id": "bio.general.t19.q07",
+      "type": "matching",
+      "prompt": "Match each ribosome site to its role.",
+      "pairs": [
+        {
+          "left": "A site",
+          "right": "Receives the incoming aminoacyl-tRNA"
+        },
+        {
+          "left": "P site",
+          "right": "Holds the tRNA with the growing chain"
+        },
+        {
+          "left": "E site",
+          "right": "Releases the empty tRNA"
+        }
+      ],
+      "explanation": "tRNAs move A → P → E.",
+      "difficulty": 3,
+      "tags": ["sites"]
+    },
+    {
+      "id": "bio.general.t19.q08",
+      "type": "true_false",
+      "prompt": "A special tRNA carries a stop amino acid to the stop codon.",
+      "answer": false,
+      "explanation": "False. No tRNA matches a stop codon; a release factor binds instead.",
+      "difficulty": 2,
+      "tags": ["termination"]
+    },
+    {
+      "id": "bio.general.t19.q09",
+      "type": "single",
+      "prompt": "What catalyses peptide bond formation on the ribosome?",
+      "options": [
+        {
+          "text": "rRNA of the large subunit",
+          "explanation": "Right: the ribosome is a ribozyme."
+        },
+        {
+          "text": "The mRNA",
+          "explanation": "It only carries the code."
+        },
+        {
+          "text": "Aminoacyl-tRNA synthetase",
+          "explanation": "It charges tRNAs."
+        },
+        {
+          "text": "DNA polymerase",
+          "explanation": "Not involved."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This peptidyl transferase activity belongs to RNA, not protein.",
+      "difficulty": 3,
+      "tags": ["ribozyme"]
+    },
+    {
+      "id": "bio.general.t19.q10",
+      "type": "true_false",
+      "prompt": "One mRNA can be read by several ribosomes at the same time.",
+      "answer": true,
+      "explanation": "True. This group is called a polysome.",
+      "difficulty": 2,
+      "tags": ["polysome"]
+    },
+    {
+      "id": "bio.general.t19.q11",
+      "type": "multiple",
+      "prompt": "Which energy sources are used in translation? Select all that apply.",
+      "options": [
+        {
+          "text": "ATP for attaching amino acids to tRNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "GTP for moving the ribosome along mRNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sunlight",
+          "explanation": "No."
+        },
+        {
+          "text": "Glucose directly",
+          "explanation": "No: its energy is used via ATP."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Translation is one of the most energy-costly processes in the cell.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.t19.q12",
+      "type": "numeric",
+      "prompt": "A polypeptide has 150 amino acids. How many peptide bonds does it contain?",
+      "answer": 149,
+      "unit": "",
+      "tolerance": 0,
+      "check": "150 - 1",
+      "explanation": "n amino acids are joined by n − 1 peptide bonds.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t19.q13",
+      "type": "single",
+      "prompt": "Why can some antibiotics stop bacterial protein synthesis without stopping ours?",
+      "options": [
+        {
+          "text": "They target 70S ribosomes, which differ from our 80S ones",
+          "explanation": "Right."
+        },
+        {
+          "text": "Bacteria use a different genetic code",
+          "explanation": "The code is universal."
+        },
+        {
+          "text": "Bacteria have no tRNA",
+          "explanation": "They do."
+        },
+        {
+          "text": "Human cells don't make proteins",
+          "explanation": "They do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Examples: tetracycline and streptomycin.",
+      "difficulty": 3,
+      "tags": ["antibiotics"]
+    }
+  ],
+  "sources": ["Translation."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 15, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
