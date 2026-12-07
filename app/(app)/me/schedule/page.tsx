@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { PageHeader } from "@/components/shell/PageHeader";
@@ -8,6 +7,7 @@ import { formatMinutes, WEEKDAYS } from "@/lib/domain/schedule";
 import { getStudyPlan } from "@/lib/learn/schedule";
 
 import { saveSchedule } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Study plan · Lumio" };
 
@@ -40,12 +40,7 @@ export default async function SchedulePage({
 
   return (
     <>
-      <Link
-        href="/me"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Me
-      </Link>
+      <BackLink href="/me">Me</BackLink>
       <PageHeader title="Study plan">
         Lumio spreads what&apos;s left over your study days, keeps the last
         weeks before each exam for review, and sets today&apos;s goal from it.

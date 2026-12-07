@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { QuizRunner } from "@/components/quiz/QuizRunner";
@@ -15,6 +14,7 @@ import { getMockExam } from "@/lib/learn/exam";
 import { drawFreshExam } from "@/lib/quiz/draw";
 
 import { submitMockExam } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 type Props = PageProps<"/learn/[subject]/mock">;
 
@@ -30,14 +30,7 @@ export default async function MockExamPage({ params }: Props) {
   const subjectHref = `/learn/${subjectId}`;
   const title = `${exam.subject.title} mock exam`;
 
-  const back = (
-    <Link
-      href={subjectHref}
-      className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-    >
-      ← {exam.subject.title}
-    </Link>
-  );
+  const back = <BackLink href={subjectHref}>{exam.subject.title}</BackLink>;
 
   if (!exam.open) {
     return (

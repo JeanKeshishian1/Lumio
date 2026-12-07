@@ -19,6 +19,7 @@ import { FLASHCARDS_STEP, explanationStepKey } from "@/lib/learn/steps";
 import { getStepsDone, getTopicFacts } from "@/lib/supabase/progress";
 
 import { finishExplanation, tickSection } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 type Props = PageProps<"/learn/[subject]/[topic]">;
 
@@ -41,14 +42,7 @@ export default async function TopicPage({ params }: Props) {
   const chapterNumber = section.chapters.indexOf(chapter) + 1;
   const subjectHref = `/learn/${subject.id}`;
 
-  const back = (
-    <Link
-      href={subjectHref}
-      className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-    >
-      ← {subject.title}
-    </Link>
-  );
+  const back = <BackLink href={subjectHref}>{subject.title}</BackLink>;
   const eyebrow = (
     <p className="text-accent-strong text-sm font-semibold">
       {section.title} · Chapter {chapterNumber} · Topic {entry.topic.number}

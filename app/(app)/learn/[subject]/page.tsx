@@ -15,6 +15,7 @@ import {
 } from "@/lib/domain/exams";
 import { getLearnerState } from "@/lib/learn/state";
 import { buildSubjectTree } from "@/lib/learn/tree";
+import { BackLink } from "@/components/ui/BackLink";
 
 export async function generateMetadata({
   params,
@@ -41,12 +42,7 @@ export default async function SubjectPage({
 
   return (
     <>
-      <Link
-        href="/learn"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Learn
-      </Link>
+      <BackLink href="/learn">Learn</BackLink>
       <PageHeader title={tree.title}>
         {tree.topicsDone} of {tree.topicCount} topics done ·{" "}
         {toPercent(tree.fraction)}%

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { QuizRunner } from "@/components/quiz/QuizRunner";
@@ -10,6 +9,7 @@ import { getLadderQuiz } from "@/lib/learn/ladder";
 import { drawFreshLadderQuiz } from "@/lib/quiz/draw";
 
 import { submitLadderQuiz } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 type Props = PageProps<"/learn/[subject]/ladder/[bank]">;
 
@@ -36,14 +36,7 @@ export default async function LadderQuizPage({ params }: Props) {
     (id) => getTopicEntry(id)?.topic.title ?? id,
   );
 
-  const back = (
-    <Link
-      href={subjectHref}
-      className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-    >
-      ← {quiz.chapter.title}
-    </Link>
-  );
+  const back = <BackLink href={subjectHref}>{quiz.chapter.title}</BackLink>;
 
   if (!quiz.step.unlocked) {
     return (

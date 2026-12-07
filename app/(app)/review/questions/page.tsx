@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { QuizRunner } from "@/components/quiz/QuizRunner";
 import { PageHeader } from "@/components/shell/PageHeader";
@@ -8,6 +7,7 @@ import { readScope, scopeTitle } from "@/lib/learn/scope";
 import { drawFreshQuiz } from "@/lib/quiz/draw";
 
 import { submitReview } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Review questions · Lumio" };
 
@@ -28,12 +28,9 @@ export default async function ReviewQuestionsPage({
 
   return (
     <>
-      <Link
-        href={backHref}
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← {fromNotebook ? "Mistakes notebook" : "Review"}
-      </Link>
+      <BackLink href={backHref}>
+        {fromNotebook ? "Mistakes notebook" : "Review"}
+      </BackLink>
       <PageHeader title={scope ? `Review: ${scopeTitle(scope)}` : "Review"}>
         {fromNotebook
           ? "Questions from your notebook that aren't mastered yet."

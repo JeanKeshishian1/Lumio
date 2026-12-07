@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
 
@@ -9,6 +8,7 @@ import { getTopicEntry, loadTopic } from "@/lib/content";
 import { TOPIC_QUIZ_SIZE, drawFreshQuiz } from "@/lib/quiz/draw";
 
 import { submitTopicQuiz } from "../actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 type Props = PageProps<"/learn/[subject]/[topic]/quiz">;
 
@@ -35,12 +35,7 @@ export default async function TopicQuizPage({ params }: Props) {
 
   return (
     <>
-      <Link
-        href={topicHref}
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← {topic.title}
-      </Link>
+      <BackLink href={topicHref}>{topic.title}</BackLink>
       <PageHeader title="Topic quiz">
         {items.length} questions. Each answer is explained right away.
       </PageHeader>

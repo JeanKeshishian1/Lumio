@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { FlashcardDeck } from "@/components/flashcards/FlashcardDeck";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { getDueCards } from "@/lib/learn/review";
 
 import { finishCardReview } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Review flashcards · Lumio" };
 
@@ -14,12 +14,7 @@ export default async function ReviewFlashcardsPage() {
 
   return (
     <>
-      <Link
-        href="/review"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Review
-      </Link>
+      <BackLink href="/review">Review</BackLink>
       <PageHeader title="Flashcards">
         Cards due today, from every topic you&apos;ve done.
       </PageHeader>
