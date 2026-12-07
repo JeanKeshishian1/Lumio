@@ -84,6 +84,22 @@ export default async function MePage() {
           </li>
           <li>
             <Link
+              href="/me/focus"
+              className="hover:bg-surface-sunken flex min-h-14 items-center justify-between rounded-2xl px-4"
+            >
+              <span className="flex flex-col">
+                <span className="font-semibold">Focus timer</span>
+                <span className="text-muted text-sm">
+                  Pomodoro lengths and sound
+                </span>
+              </span>
+              <span aria-hidden="true" className="text-muted">
+                ›
+              </span>
+            </Link>
+          </li>
+          <li>
+            <Link
               href="/me/appearance"
               className="hover:bg-surface-sunken flex min-h-14 items-center justify-between rounded-2xl px-4"
             >
