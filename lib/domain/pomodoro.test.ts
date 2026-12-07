@@ -2,12 +2,14 @@ import { describe, expect, it } from "vitest";
 
 import {
   canSaveFocus,
+  clampFocusMinutes,
   formatClock,
   pausePomodoro,
   pomodoroStatus,
   resumePomodoro,
   startBreak,
   startPomodoro,
+  stepFocusMinutes,
 } from "./pomodoro";
 
 const MIN = 60_000;
@@ -65,5 +67,22 @@ describe("pomodoro timer", () => {
     expect(canSaveFocus(t0, 25, t0 + 20 * MIN)).toBe(false);
     expect(canSaveFocus(t0, 25, t0 + 13 * 60 * MIN)).toBe(false);
     expect(canSaveFocus(Number.NaN, 25, t0)).toBe(false);
+  });
+
+  it("keeps a picked focus length to whole minutes from 5 to 120", () => {
+    expect(clampFocusMinutes(25, 25)).toBe(25);
+    expect(clampFocusMinutes(17.6, 25)).toBe(18);
+    expect(clampFocusMinutes(1, 25)).toBe(5);
+    expect(clampFocusMinutes(500, 25)).toBe(120);
+    expect(clampFocusMinutes(Number.NaN, 30)).toBe(30);
+  });
+
+  it("steps the picker by 5 minutes, landing on multiples of 5", () => {
+    expect(stepFocusMinutes(25, 1)).toBe(30);
+    expect(stepFocusMinutes(25, -1)).toBe(20);
+    expect(stepFocusMinutes(18, 1)).toBe(20);
+    expect(stepFocusMinutes(18, -1)).toBe(15);
+    expect(stepFocusMinutes(5, -1)).toBe(5);
+    expect(stepFocusMinutes(120, 1)).toBe(120);
   });
 });

@@ -132,3 +132,27 @@ export function canSaveFocus(
     ran <= SAVE_WINDOW_MS
   );
 }
+
+/** Focus lengths the learner can pick, in whole minutes (matches the server). */
+export const FOCUS_MIN_MINUTES = 5;
+export const FOCUS_MAX_MINUTES = 120;
+/** How far the picker's minus and plus buttons move. */
+export const FOCUS_STEP_MINUTES = 5;
+
+/**
+ * A picked focus length made safe: whole minutes within the allowed range.
+ * Anything that isn't a number falls back to `fallback`.
+ */
+export function clampFocusMinutes(value: number, fallback: number): number {
+  const minutes = Number.isFinite(value) ? Math.round(value) : fallback;
+  return Math.min(Math.max(minutes, FOCUS_MIN_MINUTES), FOCUS_MAX_MINUTES);
+}
+
+/** One step down or up from `value`, landing on a multiple of the step. */
+export function stepFocusMinutes(value: number, direction: -1 | 1): number {
+  const base =
+    direction === 1
+      ? Math.floor(value / FOCUS_STEP_MINUTES) + 1
+      : Math.ceil(value / FOCUS_STEP_MINUTES) - 1;
+  return clampFocusMinutes(base * FOCUS_STEP_MINUTES, value);
+}
