@@ -1,0 +1,463 @@
+{
+  "id": "chem.organic.t37",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c04",
+  "number": 37,
+  "title": "Fats",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What fats are",
+        "body": "**Fats** are **esters of glycerol and higher fatty acids**, also called **triglycerides**: each of glycerol's three –OH groups is esterified by a fatty acid. The French chemist **Chevreul** showed (1813) that fats split into glycerol and acids, and **Berthelot** made a fat from them (1854).\n\nThe commonest acids in fats are **palmitic** C₁₅H₃₁COOH and **stearic** C₁₇H₃₅COOH (saturated) and **oleic** C₁₇H₃₃COOH (one double bond) and linoleic (two double bonds). For example, **tristearin** is glycerol + 3 stearic acid: (C₁₇H₃₅COO)₃C₃H₅.\n\n- **Solid fats** (beef and mutton fat, butter) contain mostly **saturated** acids; most are of animal origin.\n- **Liquid fats, or oils** (sunflower, olive, linseed) contain mostly **unsaturated** acids; most come from plants. Exceptions: fish oil is liquid, palm and coconut oil are solid.\n\nFats are **lighter than water** (density about 0.9 g/cm³), **don't dissolve in water** but dissolve in organic solvents (petrol, ether, chloroform). As mixtures, they melt over a range rather than at one temperature."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "**Hydrolysis.** As esters, fats are split by water:\n\n- in **acid** (or by the enzyme **lipase** during digestion) into glycerol and fatty acids; in acid this is reversible;\n- in **alkali**, completely, into glycerol and **salts of fatty acids, which are soap**. This is why alkaline hydrolysis is called **saponification**:\n\n(C₁₇H₃₅COO)₃C₃H₅ + 3NaOH → C₃H₅(OH)₃ + 3C₁₇H₃₅COONa\n\n**Hydrogenation.** Hydrogen adds to the double bonds of liquid oils over a **nickel** catalyst, turning them into **solid fats**. This is how **margarine** is made:\n\n(C₁₇H₃₃COO)₃C₃H₅ + 3H₂ → (C₁₇H₃₅COO)₃C₃H₅ (triolein → tristearin)\n\nBecause of their double bonds, **oils decolourise bromine water**; solid saturated fats don't.\n\n**Going rancid.** In air, light and warmth, fats slowly oxidise and hydrolyse, giving bad-smelling acids and aldehydes. Cool, dark storage slows this down."
+      },
+      {
+        "heading": "Soaps and detergents",
+        "body": "**Sodium** salts of fatty acids are **solid** soaps; **potassium** salts are **liquid** soaps. A soap particle has a long hydrophobic hydrocarbon **tail**, which dissolves in grease, and a hydrophilic –COO⁻ **head**, which faces the water. So soap surrounds drops of grease and carries them away in water.\n\nIn **hard water**, soap forms insoluble calcium and magnesium salts (scum) and lathers poorly: 2C₁₇H₃₅COONa + Ca²⁺ → (C₁₇H₃₅COO)₂Ca↓ + 2Na⁺. **Synthetic detergents** (for example, salts of alkyl sulfonic acids) don't form such precipitates, so they work in hard water too."
+      },
+      {
+        "heading": "Role and uses",
+        "body": "In living things fats are the richest **energy** store (about 39 kJ per gram), a **heat insulator**, and **protect** organs. Food fats are digested in the small intestine: bile **emulsifies** them and lipase hydrolyses them.\n\nFats are used as **food**, to make **soap**, **glycerol**, **margarine**, cosmetics and medicines. **Drying oils** such as linseed oil harden in air and are used in oil paints and varnishes."
+      }
+    ],
+    "keyPoints": [
+      "Fats are triglycerides: esters of glycerol and higher fatty acids (palmitic, stearic, oleic).",
+      "Solid fats are rich in saturated acids; oils in unsaturated acids. Fats are lighter than water and insoluble in it.",
+      "Acid hydrolysis (or lipase) gives glycerol + fatty acids; alkaline hydrolysis (saponification) gives glycerol + soap.",
+      "Hydrogenating oils over Ni gives solid fats (margarine); oils decolourise bromine water.",
+      "Sodium soaps are solid, potassium soaps liquid; soap forms scum in hard water, synthetic detergents don't."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t37.f01",
+      "front": "Fat (triglyceride)",
+      "back": "An ester of glycerol and three higher fatty acids."
+    },
+    {
+      "id": "chem.organic.t37.f02",
+      "front": "Tristearin",
+      "back": "(C₁₇H₃₅COO)₃C₃H₅, a solid fat."
+    },
+    {
+      "id": "chem.organic.t37.f03",
+      "front": "Triolein",
+      "back": "(C₁₇H₃₃COO)₃C₃H₅, a liquid oil."
+    },
+    {
+      "id": "chem.organic.t37.f04",
+      "front": "Solid fats vs oils",
+      "back": "Mostly saturated acids vs mostly unsaturated acids."
+    },
+    {
+      "id": "chem.organic.t37.f05",
+      "front": "Who first split and synthesised fats",
+      "back": "Chevreul (1813) and Berthelot (1854)."
+    },
+    {
+      "id": "chem.organic.t37.f06",
+      "front": "Saponification",
+      "back": "Alkaline hydrolysis of a fat: glycerol + soap."
+    },
+    {
+      "id": "chem.organic.t37.f07",
+      "front": "Products of acid hydrolysis of a fat",
+      "back": "Glycerol + fatty acids."
+    },
+    {
+      "id": "chem.organic.t37.f08",
+      "front": "Hydrogenation of oils",
+      "back": "Adds H₂ to C=C (Ni): liquid oil → solid fat (margarine)."
+    },
+    {
+      "id": "chem.organic.t37.f09",
+      "front": "Fat test with bromine water",
+      "back": "Oils decolourise it (C=C); solid fats don't."
+    },
+    {
+      "id": "chem.organic.t37.f10",
+      "front": "Solid vs liquid soap",
+      "back": "Sodium salts vs potassium salts of fatty acids."
+    },
+    {
+      "id": "chem.organic.t37.f11",
+      "front": "Soap in hard water",
+      "back": "Forms insoluble calcium salts (scum)."
+    },
+    {
+      "id": "chem.organic.t37.f12",
+      "front": "Enzyme that digests fats",
+      "back": "Lipase (after bile emulsifies them)."
+    },
+    {
+      "id": "chem.organic.t37.f13",
+      "front": "Density of fats",
+      "back": "About 0.9 g/cm³: they float on water."
+    },
+    {
+      "id": "chem.organic.t37.f14",
+      "front": "Drying oils",
+      "back": "Linseed oil: harden in air, used in paints."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t37.e01",
+      "prompt": "What mass of glycerol forms when 89 g of tristearin is saponified? (M: tristearin 890, glycerol 92 g/mol)",
+      "answer": 9.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "89 / 890 * 92",
+      "hints": ["1 mol of fat gives 1 mol of glycerol."],
+      "solution": "n = 0.1 mol; m = 0.1 × 92 = **9.2 g**."
+    },
+    {
+      "id": "chem.organic.t37.e02",
+      "prompt": "What mass of sodium stearate (soap) forms when 445 g of tristearin is saponified with NaOH? (M: tristearin 890, C₁₇H₃₅COONa 306 g/mol)",
+      "answer": 459,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "445 / 890 * 3 * 306",
+      "hints": ["1 mol of tristearin gives 3 mol of sodium stearate."],
+      "solution": "n(fat) = 0.5 mol; n(soap) = 1.5 mol; m = 1.5 × 306 = **459 g**."
+    },
+    {
+      "id": "chem.organic.t37.e03",
+      "prompt": "What mass of NaOH is needed to saponify 178 g of tristearin? (M: tristearin 890, NaOH 40 g/mol)",
+      "answer": 24,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "178 / 890 * 3 * 40",
+      "hints": ["Each mole of fat needs 3 mol NaOH."],
+      "solution": "n(fat) = 0.2 mol; n(NaOH) = 0.6 mol; m = **24 g**."
+    },
+    {
+      "id": "chem.organic.t37.e04",
+      "prompt": "What volume of hydrogen (STP) is needed to hydrogenate 88.4 g of triolein completely? (M(triolein) = 884 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "88.4 / 884 * 3 * 22.4",
+      "hints": ["Triolein has three C=C bonds: 3 mol H₂ per mol."],
+      "solution": "n = 0.1 mol; n(H₂) = 0.3 mol; V = **6.72 L**."
+    },
+    {
+      "id": "chem.organic.t37.e05",
+      "prompt": "A fat contains 89% tristearin by mass. What mass of sodium stearate can be made from 1 kg of it? Give the answer in grams. (M: tristearin 890, C₁₇H₃₅COONa 306 g/mol)",
+      "answer": 918,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "1000 * 0.89 / 890 * 3 * 306",
+      "hints": [
+        "m(tristearin) = 890 g = 1 mol.",
+        "1 mol fat gives 3 mol soap."
+      ],
+      "solution": "1. 1,000 × 0.89 = 890 g = 1 mol of tristearin.\n2. 3 mol × 306 = **918 g** of soap."
+    },
+    {
+      "id": "chem.organic.t37.e06",
+      "prompt": "What mass of bromine adds to 44.2 g of triolein? (M: triolein 884, Br₂ 160 g/mol)",
+      "answer": 24,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "44.2 / 884 * 3 * 160",
+      "hints": ["One Br₂ per C=C bond; triolein has three."],
+      "solution": "n = 0.05 mol; n(Br₂) = 0.15 mol; m = 0.15 × 160 = **24 g**."
+    },
+    {
+      "id": "chem.organic.t37.e07",
+      "prompt": "Saponifying 17.8 kg of tristearin gave 1.656 kg of glycerol. What was the yield? (M: tristearin 890, glycerol 92 g/mol)",
+      "answer": 90,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "1.656 / (17.8 / 890 * 92) * 100",
+      "hints": [
+        "Theoretical glycerol: 17.8 kg / 890 = 0.02 kmol, × 92.",
+        "Yield = actual / theoretical × 100%."
+      ],
+      "solution": "1. 17.8 / 890 = 0.02 kmol, so 0.02 × 92 = 1.84 kg in theory.\n2. 1.656 / 1.84 × 100% = **90%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t37.q01",
+      "type": "single",
+      "prompt": "What are fats, chemically?",
+      "options": [
+        {
+          "text": "Esters of glycerol and higher fatty acids",
+          "explanation": "Right: triglycerides."
+        },
+        {
+          "text": "Salts of fatty acids",
+          "explanation": "Those are soaps."
+        },
+        {
+          "text": "Polymers of glucose",
+          "explanation": "Those are polysaccharides."
+        },
+        {
+          "text": "Alcohols with long chains",
+          "explanation": "Fats are esters."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each –OH of glycerol is esterified by a fatty acid.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t37.q02",
+      "type": "single",
+      "prompt": "Why are most plant oils liquid at room temperature?",
+      "options": [
+        {
+          "text": "They contain mostly unsaturated fatty acids",
+          "explanation": "Right: double bonds kink the chains."
+        },
+        {
+          "text": "They contain more glycerol",
+          "explanation": "All fats have one glycerol per molecule."
+        },
+        {
+          "text": "They are dissolved in water",
+          "explanation": "Fats don't dissolve in water."
+        },
+        {
+          "text": "They are not esters",
+          "explanation": "They are esters too."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Saturated acids pack tightly into solids; unsaturated ones don't.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t37.q03",
+      "type": "fill_blank",
+      "prompt": "Alkaline hydrolysis of fats, which produces soap, is called ___.",
+      "answer": ["saponification"],
+      "explanation": "From the Latin word for soap, sapo.",
+      "difficulty": 1,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.organic.t37.q04",
+      "type": "matching",
+      "prompt": "Match each reaction of a fat to its products.",
+      "pairs": [
+        {
+          "left": "Hydrolysis with NaOH",
+          "right": "Glycerol and soap"
+        },
+        {
+          "left": "Hydrolysis in acid",
+          "right": "Glycerol and fatty acids"
+        },
+        {
+          "left": "Hydrogenation of an oil (Ni)",
+          "right": "A solid fat"
+        }
+      ],
+      "explanation": "Hydrolysis splits the ester bonds; hydrogenation saturates the double bonds.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t37.q05",
+      "type": "true_false",
+      "prompt": "Sunflower oil decolourises bromine water.",
+      "answer": true,
+      "explanation": "True. Its unsaturated acids have C=C bonds.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t37.q06",
+      "type": "single",
+      "prompt": "How is margarine made from vegetable oil?",
+      "options": [
+        {
+          "text": "By adding hydrogen over a nickel catalyst",
+          "explanation": "Right: hydrogenation."
+        },
+        {
+          "text": "By boiling it with NaOH",
+          "explanation": "That makes soap."
+        },
+        {
+          "text": "By mixing it with water",
+          "explanation": "Oil and water don't mix."
+        },
+        {
+          "text": "By oxidising it in air",
+          "explanation": "That turns it rancid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Saturating the double bonds raises the melting point.",
+      "difficulty": 2,
+      "tags": ["margarine"]
+    },
+    {
+      "id": "chem.organic.t37.q07",
+      "type": "multiple",
+      "prompt": "Which statements about fats are true? Select all that apply.",
+      "options": [
+        {
+          "text": "They are lighter than water",
+          "explanation": "Yes: about 0.9 g/cm³."
+        },
+        {
+          "text": "They dissolve in petrol and ether",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They melt over a range of temperatures",
+          "explanation": "Yes: they are mixtures."
+        },
+        {
+          "text": "They dissolve well in water",
+          "explanation": "No: they are hydrophobic."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Fats are non-polar esters.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.organic.t37.q08",
+      "type": "single",
+      "prompt": "Which is a liquid soap?",
+      "options": [
+        {
+          "text": "Potassium stearate",
+          "explanation": "Right: potassium soaps are liquid."
+        },
+        {
+          "text": "Sodium stearate",
+          "explanation": "That is a solid soap."
+        },
+        {
+          "text": "Calcium stearate",
+          "explanation": "That is the insoluble scum."
+        },
+        {
+          "text": "Tristearin",
+          "explanation": "That is a fat, not a soap."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Na salts are solid, K salts liquid.",
+      "difficulty": 2,
+      "tags": ["soap"]
+    },
+    {
+      "id": "chem.organic.t37.q09",
+      "type": "single",
+      "prompt": "Why does soap lather poorly in hard water?",
+      "options": [
+        {
+          "text": "Ca²⁺ and Mg²⁺ ions form insoluble salts of fatty acids",
+          "explanation": "Right: scum."
+        },
+        {
+          "text": "Hard water is too cold",
+          "explanation": "Temperature isn't the cause."
+        },
+        {
+          "text": "Soap hydrolyses to glycerol",
+          "explanation": "Soap has no glycerol."
+        },
+        {
+          "text": "Hard water contains no ions",
+          "explanation": "It contains a lot."
+        }
+      ],
+      "answer": 0,
+      "explanation": "2C₁₇H₃₅COO⁻ + Ca²⁺ → (C₁₇H₃₅COO)₂Ca↓.",
+      "difficulty": 3,
+      "tags": ["soap"]
+    },
+    {
+      "id": "chem.organic.t37.q10",
+      "type": "true_false",
+      "prompt": "Synthetic detergents work in hard water because their calcium salts are soluble.",
+      "answer": true,
+      "explanation": "True. They don't form scum.",
+      "difficulty": 2,
+      "tags": ["soap"]
+    },
+    {
+      "id": "chem.organic.t37.q11",
+      "type": "ordering",
+      "prompt": "Put the steps of fat digestion in order.",
+      "items": [
+        "Bile emulsifies fat into tiny droplets",
+        "Lipase hydrolyses the ester bonds",
+        "Glycerol and fatty acids are absorbed"
+      ],
+      "explanation": "Emulsifying gives lipase a large surface to work on.",
+      "difficulty": 2,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "chem.organic.t37.q12",
+      "type": "matching",
+      "prompt": "Match each fatty acid to its type.",
+      "pairs": [
+        {
+          "left": "Stearic acid",
+          "right": "Saturated"
+        },
+        {
+          "left": "Oleic acid",
+          "right": "One double bond"
+        },
+        {
+          "left": "Linoleic acid",
+          "right": "Two double bonds"
+        }
+      ],
+      "explanation": "More double bonds mean a lower melting point.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.organic.t37.q13",
+      "type": "numeric",
+      "prompt": "How many moles of NaOH are needed to saponify 0.5 mol of tristearin?",
+      "answer": 1.5,
+      "unit": "mol",
+      "tolerance": 0.01,
+      "check": "0.5 * 3",
+      "explanation": "Three ester bonds, so 3 mol NaOH per mol of fat.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Fats, properties, uses."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 27, and OpenStax Chemistry 2e, section 20.3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
