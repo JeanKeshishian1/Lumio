@@ -267,8 +267,8 @@ Inspired by the warm "summary card" reference:
 - Built so far (`app/(app)/page.tsx`): date and greeting on the learner's clock,
   Lumi in the mood of the day (`lib/domain/today.ts`), exam countdown chips from
   the profile's exam dates, streak card, an "up next" card per subject (both run in
-  parallel), review due card and the level card. The daily goal ring arrives with
-  the study schedule (row 24), the next reminder time with reminders (row 23, still to add to Today).
+  parallel), review due card and the level card. Today's goal card (ring and target topics per subject) comes from the study
+  schedule (row 24); the next reminder time is still to add.
 
 ### 3.9 Practical tools
 - **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
@@ -339,6 +339,21 @@ recomputed from what is left:
   date, but still lets the learner keep the earlier date;
 - falling behind (or getting ahead) recomputes the same way, with no penalty
   beyond a friendly note.
+
+How it runs (row 24, rules in `lib/domain/schedule.ts`): each topic is planned
+at its effort hours plus 20% (topics without a file yet count as medium). A
+topic's steps are equal shares of its time, and the explanation's share is split
+over its sections, so reading part of it already moves the ring. Each subject
+needs a share of every study day until its review weeks: what's left at the
+start of today ÷ the study minutes left before them. Today's target per subject
+is that share of today's budget, worked out from where the learner stood this
+morning, so finishing work fills the ring instead of moving the goal. The target
+lists the topics it reaches in PDF order ("Finish", "Work on", or "Done" once
+finished). Pace compares work done before today with an even spread of the
+budget from the start date (±2% of the subject is on track). Above 1.5× the
+weekly budget, Today and the Study plan page show the weekly hours the dates
+need; the learner edits exam dates and hours per weekday under Me, Study plan
+(`/me/schedule`).
 
 ### 3.11 Navigation
 Bottom tab bar (mobile) / side rail (desktop): **Today · Learn · Review · Progress · Me**.
