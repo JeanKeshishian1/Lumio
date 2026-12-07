@@ -1,0 +1,422 @@
+{
+  "id": "bio.general.t39",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c13",
+  "number": 39,
+  "title": "Dihybrid cross: independent assortment",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The dihybrid cross",
+        "body": "A **dihybrid cross** is a cross of parents that differ in **two pairs** of contrasting traits, controlled by two genes.\n\nMendel crossed pure-line peas with **yellow, round** seeds (AABB) and **green, wrinkled** seeds (aabb). Yellow (A) is dominant over green (a), and round (B) over wrinkled (b).\n\n- P: AABB × aabb\n- G: AB; ab\n- F1: **AaBb**, all **yellow and round**\n\nF1 is uniform, as the first law predicts. Each dihybrid F1 plant forms **four types of gametes** in equal numbers: **AB, Ab, aB, ab**. This is the key: the two genes are shared out among gametes independently of each other."
+      },
+      {
+        "heading": "The F2 generation: 9 : 3 : 3 : 1",
+        "body": "Crossing F1 × F1 (AaBb × AaBb), four types of gametes from each parent combine in **16** ways:\n\n| | AB | Ab | aB | ab |\n| --- | --- | --- | --- | --- |\n| **AB** | AABB | AABb | AaBB | AaBb |\n| **Ab** | AABb | AAbb | AaBb | Aabb |\n| **aB** | AaBB | AaBb | aaBB | aaBb |\n| **ab** | AaBb | Aabb | aaBb | aabb |\n\nThe F2 phenotypes come in the ratio **9 : 3 : 3 : 1**:\n\n- **9** A_B_ yellow round;\n- **3** A_bb yellow wrinkled;\n- **3** aaB_ green round;\n- **1** aabb green wrinkled.\n\nMendel counted **315 : 108 : 101 : 32**, very close to 9 : 3 : 3 : 1. Two of the four classes, yellow wrinkled and green round, are **new combinations** not seen in the parents. There are **9 different genotypes** in F2.\n\nLooking at each trait alone, the ratio is still **3 : 1** (12 yellow : 4 green; 12 round : 4 wrinkled). The dihybrid result is simply two monohybrid crosses happening at once: (3 : 1) × (3 : 1) = 9 : 3 : 3 : 1."
+      },
+      {
+        "heading": "Mendel's third law",
+        "body": "The **law of independent assortment** (Mendel's third law): *when parents differing in two or more pairs of traits are crossed, the genes and the traits they control are inherited independently of each other and combine in all possible ways.*\n\n**Cytological basis.** The law holds for genes on **different pairs of homologous chromosomes**. In **metaphase I** of meiosis, each bivalent lines up independently, so which homologue of pair 1 goes to a pole doesn't affect which homologue of pair 2 goes there. Hence AB, Ab, aB and ab gametes form equally often.\n\n**Limit.** Genes that lie on the **same chromosome** are not assorted independently: they tend to be inherited together (**linked**). This is the subject of Morgan's law."
+      },
+      {
+        "heading": "Useful formulas",
+        "body": "For a cross of two organisms heterozygous for **n** independent genes (with complete dominance):\n\n| Quantity | Formula | n = 1 | n = 2 | n = 3 |\n| --- | --- | --- | --- | --- |\n| Gamete types of one parent | 2ⁿ | 2 | 4 | 8 |\n| Gamete combinations | 4ⁿ | 4 | 16 | 64 |\n| F2 genotypes | 3ⁿ | 3 | 9 | 27 |\n| F2 phenotypes | 2ⁿ | 2 | 4 | 8 |\n\nProbabilities for independent genes **multiply**. For AaBb × AaBb, the chance of aabb is 1/4 × 1/4 = **1/16**; the chance of A_B_ is 3/4 × 3/4 = **9/16**."
+      }
+    ],
+    "keyPoints": [
+      "A dihybrid cross follows two pairs of traits; AABB × aabb gives a uniform AaBb F1.",
+      "An AaBb plant forms four gamete types equally: AB, Ab, aB, ab.",
+      "F2 phenotypes: 9 A_B_ : 3 A_bb : 3 aaB_ : 1 aabb; 9 genotypes; each trait alone is 3 : 1.",
+      "Third law: genes on different chromosome pairs are inherited independently.",
+      "Basis: bivalents orient independently in metaphase I; linked genes are an exception.",
+      "For n heterozygous genes: 2ⁿ gamete types, 3ⁿ genotypes, 2ⁿ phenotypes; probabilities multiply."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t39.f01",
+      "front": "Dihybrid cross",
+      "back": "Cross of parents differing in two pairs of traits."
+    },
+    {
+      "id": "bio.general.t39.f02",
+      "front": "F1 of AABB × aabb",
+      "back": "All AaBb, showing both dominant traits."
+    },
+    {
+      "id": "bio.general.t39.f03",
+      "front": "Gametes of AaBb",
+      "back": "AB, Ab, aB, ab in equal numbers."
+    },
+    {
+      "id": "bio.general.t39.f04",
+      "front": "F2 phenotype ratio (dihybrid)",
+      "back": "9 : 3 : 3 : 1."
+    },
+    {
+      "id": "bio.general.t39.f05",
+      "front": "Mendel's dihybrid counts",
+      "back": "315 : 108 : 101 : 32."
+    },
+    {
+      "id": "bio.general.t39.f06",
+      "front": "Number of F2 genotypes (dihybrid)",
+      "back": "9."
+    },
+    {
+      "id": "bio.general.t39.f07",
+      "front": "Number of gamete combinations (dihybrid)",
+      "back": "16."
+    },
+    {
+      "id": "bio.general.t39.f08",
+      "front": "Mendel's third law",
+      "back": "Independent assortment of genes for different traits."
+    },
+    {
+      "id": "bio.general.t39.f09",
+      "front": "Cytological basis of independent assortment",
+      "back": "Independent orientation of bivalents in metaphase I."
+    },
+    {
+      "id": "bio.general.t39.f10",
+      "front": "When the third law fails",
+      "back": "When genes are linked on one chromosome."
+    },
+    {
+      "id": "bio.general.t39.f11",
+      "front": "Gamete types from n heterozygous genes",
+      "back": "2ⁿ."
+    },
+    {
+      "id": "bio.general.t39.f12",
+      "front": "F2 genotypes from n genes",
+      "back": "3ⁿ."
+    },
+    {
+      "id": "bio.general.t39.f13",
+      "front": "Probability of aabb from AaBb × AaBb",
+      "back": "1/16."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t39.e01",
+      "prompt": "AaBb × AaBb gives 320 offspring. How many are expected to show both recessive traits (aabb)?",
+      "answer": 20,
+      "unit": "offspring",
+      "tolerance": 0,
+      "check": "320 / 16",
+      "hints": ["aabb is 1 of 16 combinations."],
+      "solution": "1. P(aabb) = 1/16.\n2. 320 / 16 = **20**."
+    },
+    {
+      "id": "bio.general.t39.e02",
+      "prompt": "In the same F2 of 320, how many are expected to show both dominant traits?",
+      "answer": 180,
+      "unit": "offspring",
+      "tolerance": 0,
+      "check": "320 * 9 / 16",
+      "hints": ["A_B_ is 9 of 16."],
+      "solution": "1. P(A_B_) = 9/16.\n2. 320 × 9/16 = **180**."
+    },
+    {
+      "id": "bio.general.t39.e03",
+      "prompt": "How many types of gametes does an AaBbCc organism form if the genes are on different chromosomes?",
+      "answer": 8,
+      "unit": "types",
+      "tolerance": 0,
+      "check": "2 * 2 * 2",
+      "hints": ["Use 2ⁿ, where n is the number of heterozygous genes."],
+      "solution": "1. n = 3.\n2. 2³ = **8** types."
+    },
+    {
+      "id": "bio.general.t39.e04",
+      "prompt": "What percentage of the offspring of AaBb × AaBb are expected to be AaBb?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0.5 * 0.5 * 100",
+      "hints": ["P(Aa) from Aa × Aa is 1/2.", "Multiply the two genes."],
+      "solution": "1. P(Aa) = 1/2 and P(Bb) = 1/2.\n2. 1/2 × 1/2 = 1/4 = **25%**."
+    },
+    {
+      "id": "bio.general.t39.e05",
+      "prompt": "A trihybrid cross AaBbCc × AaBbCc is made. How many different genotypes can appear in the offspring?",
+      "answer": 27,
+      "unit": "genotypes",
+      "tolerance": 0,
+      "check": "3 * 3 * 3",
+      "hints": ["Each gene gives 3 genotypes (AA, Aa, aa)."],
+      "solution": "1. 3 genotypes per gene.\n2. 3 × 3 × 3 = **27**."
+    },
+    {
+      "id": "bio.general.t39.e06",
+      "prompt": "AaBb × aabb (genes independent) gives 240 offspring. How many are expected to have the dominant A trait and the recessive b trait?",
+      "answer": 60,
+      "unit": "offspring",
+      "tolerance": 0,
+      "check": "240 / 4",
+      "hints": [
+        "This is a test cross: four classes, 1 : 1 : 1 : 1.",
+        "You want Aabb."
+      ],
+      "solution": "1. Aabb = 1/2 × 1/2 = 1/4.\n2. 240 / 4 = **60**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t39.q01",
+      "type": "single",
+      "prompt": "What is a dihybrid cross?",
+      "options": [
+        {
+          "text": "A cross of parents differing in two pairs of traits",
+          "explanation": "Right."
+        },
+        {
+          "text": "A cross of two hybrids for one trait",
+          "explanation": "That is a monohybrid F1 cross."
+        },
+        {
+          "text": "A cross with a recessive parent",
+          "explanation": "That is a test cross."
+        },
+        {
+          "text": "A cross of two different species",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Two genes are followed at once.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t39.q02",
+      "type": "single",
+      "prompt": "What is the F2 phenotype ratio in a dihybrid cross with complete dominance?",
+      "options": [
+        {
+          "text": "9 : 3 : 3 : 1",
+          "explanation": "Right."
+        },
+        {
+          "text": "3 : 1",
+          "explanation": "That is monohybrid."
+        },
+        {
+          "text": "1 : 1 : 1 : 1",
+          "explanation": "That is a dihybrid test cross."
+        },
+        {
+          "text": "1 : 2 : 1",
+          "explanation": "That is a monohybrid genotype ratio."
+        }
+      ],
+      "answer": 0,
+      "explanation": "(3 : 1) × (3 : 1).",
+      "difficulty": 2,
+      "tags": ["ratio"]
+    },
+    {
+      "id": "bio.general.t39.q03",
+      "type": "multiple",
+      "prompt": "Which gametes does an AaBb plant form? Select all that apply.",
+      "options": [
+        {
+          "text": "AB",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ab",
+          "explanation": "Yes."
+        },
+        {
+          "text": "aB",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Aa",
+          "explanation": "No: a gamete has one allele of each gene."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The fourth type is ab.",
+      "difficulty": 2,
+      "tags": ["gametes"]
+    },
+    {
+      "id": "bio.general.t39.q04",
+      "type": "matching",
+      "prompt": "Match each F2 phenotype of yellow-round × green-wrinkled peas to its share.",
+      "pairs": [
+        {
+          "left": "Yellow round",
+          "right": "9/16"
+        },
+        {
+          "left": "Yellow wrinkled",
+          "right": "3/16"
+        },
+        {
+          "left": "Green wrinkled",
+          "right": "1/16"
+        }
+      ],
+      "explanation": "Green round is also 3/16.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "bio.general.t39.q05",
+      "type": "numeric",
+      "prompt": "AaBb × AaBb gives 160 offspring. How many are expected to be aabb?",
+      "answer": 10,
+      "unit": "",
+      "tolerance": 0,
+      "check": "160 / 16",
+      "explanation": "1/16 of 160 = 10.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t39.q06",
+      "type": "fill_blank",
+      "prompt": "Mendel's third law is the law of independent ___.",
+      "answer": ["assortment"],
+      "explanation": "Genes for different traits are inherited independently.",
+      "difficulty": 2,
+      "tags": ["law"]
+    },
+    {
+      "id": "bio.general.t39.q07",
+      "type": "single",
+      "prompt": "What is the cytological basis of independent assortment?",
+      "options": [
+        {
+          "text": "Each bivalent lines up independently in metaphase I",
+          "explanation": "Right."
+        },
+        {
+          "text": "Crossing over in prophase I",
+          "explanation": "That breaks linkage but isn't the basis."
+        },
+        {
+          "text": "Separation of sister chromatids",
+          "explanation": "That is anaphase II."
+        },
+        {
+          "text": "DNA replication",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The genes must be on different chromosome pairs.",
+      "difficulty": 3,
+      "tags": ["cytology"]
+    },
+    {
+      "id": "bio.general.t39.q08",
+      "type": "true_false",
+      "prompt": "Independent assortment always applies, even to genes close together on the same chromosome.",
+      "answer": false,
+      "explanation": "False. Linked genes tend to be inherited together.",
+      "difficulty": 2,
+      "tags": ["limits"]
+    },
+    {
+      "id": "bio.general.t39.q09",
+      "type": "single",
+      "prompt": "Which F2 phenotypes are new combinations not seen in the P generation (yellow round × green wrinkled)?",
+      "options": [
+        {
+          "text": "Yellow wrinkled and green round",
+          "explanation": "Right."
+        },
+        {
+          "text": "Yellow round and green wrinkled",
+          "explanation": "These were the parents."
+        },
+        {
+          "text": "Only yellow round",
+          "explanation": "No."
+        },
+        {
+          "text": "There are no new combinations",
+          "explanation": "There are two."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Independent assortment recombines the traits.",
+      "difficulty": 2,
+      "tags": ["new combinations"]
+    },
+    {
+      "id": "bio.general.t39.q10",
+      "type": "numeric",
+      "prompt": "How many different genotypes appear in the F2 of a dihybrid cross?",
+      "answer": 9,
+      "unit": "genotypes",
+      "tolerance": 0,
+      "check": "3 * 3",
+      "explanation": "3 per gene: 3 × 3 = 9.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.t39.q11",
+      "type": "true_false",
+      "prompt": "In a dihybrid F2, each single trait still shows a 3 : 1 ratio.",
+      "answer": true,
+      "explanation": "True: 12 : 4 for each trait.",
+      "difficulty": 2,
+      "tags": ["ratio"]
+    },
+    {
+      "id": "bio.general.t39.q12",
+      "type": "single",
+      "prompt": "AaBb × AaBb: what is the probability of an offspring with genotype AABB?",
+      "options": [
+        {
+          "text": "1/16",
+          "explanation": "Right: 1/4 × 1/4."
+        },
+        {
+          "text": "9/16",
+          "explanation": "That is A_B_ phenotype."
+        },
+        {
+          "text": "1/4",
+          "explanation": "That is AA alone."
+        },
+        {
+          "text": "1/8",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Probabilities for independent genes multiply.",
+      "difficulty": 3,
+      "tags": ["probability"]
+    }
+  ],
+  "sources": ["Dihybrid cross. Mendel’s Law of Independent Assortment."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Mendel's 1866 paper in translation)",
+    "reviewedAt": "2026-12-07"
+  }
+}
