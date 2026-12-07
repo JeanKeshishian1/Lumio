@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 260">
+  <!-- A plant cell and an animal cell side by side (not to scale). -->
+  <!-- Plant cell: cellulose wall, membrane, large central vacuole, chloroplasts -->
+  <rect class="mint" x="10" y="30" width="150" height="176" rx="8"/>
+  <rect class="surface" x="18" y="38" width="134" height="160" rx="5"/>
+  <rect class="sky" x="48" y="66" width="90" height="118" rx="30"/>
+  <circle class="lilac" cx="134" cy="54" r="13"/>
+  <circle class="ink no-line" cx="136" cy="54" r="4"/>
+  <ellipse class="mint" cx="30" cy="150" rx="9" ry="14"/>
+  <path class="thin" d="M24 144H36M24 150H36M24 156H36"/>
+  <ellipse class="mint" cx="80" cy="50" rx="14" ry="7"/>
+  <path class="thin" d="M74 45V55M80 44V56M86 45V55"/>
+  <ellipse class="mint" cx="120" cy="190" rx="14" ry="6"/>
+  <path class="thin" d="M114 186V194M120 185V195M126 186V194"/>
+  <ellipse class="peach" cx="36" cy="106" rx="6" ry="10"/>
+  <!-- Animal cell: no wall, small vacuoles, centrioles -->
+  <path class="surface" d="M210 50Q262 20 310 52Q346 80 332 134Q326 186 280 200Q228 214 202 176Q176 140 186 100Q190 66 210 50Z"/>
+  <circle class="lilac" cx="262" cy="118" r="24"/>
+  <circle class="ink no-line" cx="268" cy="112" r="6"/>
+  <rect class="butter thin" x="296" y="92" width="6" height="16" rx="2"/>
+  <rect class="butter thin" x="300" y="112" width="16" height="6" rx="2"/>
+  <ellipse class="peach" cx="220" cy="80" rx="15" ry="8"/>
+  <path class="thin" d="M210 80Q214 74 218 82Q222 88 226 78Q230 74 232 80"/>
+  <ellipse class="peach" cx="292" cy="166" rx="15" ry="8"/>
+  <path class="thin" d="M282 166Q286 160 290 168Q294 174 298 164Q302 160 304 166"/>
+  <circle class="sky" cx="222" cy="160" r="8"/>
+  <circle class="sky" cx="310" cy="70" r="6"/>
+  <!-- Labels -->
+  <text class="small" x="85" y="226" text-anchor="middle">Plant cell</text>
+  <text class="small" x="262" y="226" text-anchor="middle">Animal cell</text>
+  <text class="small plain" x="93" y="122" text-anchor="middle">Central</text>
+  <text class="small plain" x="93" y="136" text-anchor="middle">vacuole</text>
+  <path class="lead" d="M14 36L30 18"/>
+  <text class="small" x="34" y="16">Cell wall</text>
+  <path class="lead" d="M28 164L24 236"/>
+  <text class="small" x="8" y="250">Chloroplast</text>
+  <path class="lead" d="M142 44L166 22M246 100L190 22"/>
+  <text class="small" x="176" y="16" text-anchor="middle">Nucleus</text>
+  <path class="lead" d="M232 80L250 18"/>
+  <text class="small" x="252" y="16">Mitochondrion</text>
+  <path class="lead" d="M306 94L326 46"/>
+  <text class="small" x="348" y="40" text-anchor="end">Centrioles</text>
+  <path class="lead" d="M318 184L330 236"/>
+  <text class="small" x="348" y="250" text-anchor="end">Membrane</text>
+</svg>
