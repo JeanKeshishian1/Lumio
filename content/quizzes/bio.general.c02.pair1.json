@@ -1,0 +1,138 @@
+{
+  "id": "bio.general.c02.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t04", "bio.general.t05"],
+  "questions": [
+    {
+      "id": "bio.general.c02.pair1.q01",
+      "type": "single",
+      "prompt": "Why are viruses an exception to the cell theory?",
+      "options": [
+        {
+          "text": "They are not made of cells, yet show features of life inside a host",
+          "explanation": "Right."
+        },
+        {
+          "text": "They are larger than cells",
+          "explanation": "They are far smaller."
+        },
+        {
+          "text": "They divide by mitosis",
+          "explanation": "They don't divide at all; they are assembled."
+        },
+        {
+          "text": "They have both DNA and RNA",
+          "explanation": "They have only one."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The cell theory says all life is cellular; viruses can only reproduce inside cells.",
+      "difficulty": 2,
+      "tags": ["cell theory", "viruses"]
+    },
+    {
+      "id": "bio.general.c02.pair1.q02",
+      "type": "true_false",
+      "prompt": "New viruses are made by division of existing viruses.",
+      "answer": false,
+      "explanation": "False. They are assembled from parts the host cell makes.",
+      "difficulty": 2,
+      "tags": ["viruses"]
+    },
+    {
+      "id": "bio.general.c02.pair1.q03",
+      "type": "matching",
+      "prompt": "Match each object to its typical size.",
+      "pairs": [
+        {
+          "left": "Influenza virus",
+          "right": "About 100 nm"
+        },
+        {
+          "left": "Human cell",
+          "right": "10–100 µm"
+        },
+        {
+          "left": "Bird's egg yolk",
+          "right": "Several centimetres"
+        }
+      ],
+      "explanation": "Viruses need an electron microscope; most cells a light microscope.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.c02.pair1.q04",
+      "type": "multiple",
+      "prompt": "What do all cells have in common that viruses lack? Select all that apply.",
+      "options": [
+        {
+          "text": "Ribosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Their own metabolism",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A cell membrane",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Nucleic acid",
+          "explanation": "No: viruses have nucleic acid too."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "A virus is only nucleic acid in a protein coat, sometimes with an envelope.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.c02.pair1.q05",
+      "type": "single",
+      "prompt": "How did Ivanovsky first show that viruses exist?",
+      "options": [
+        {
+          "text": "The infectious sap still caused disease after passing through filters that stop bacteria",
+          "explanation": "Right."
+        },
+        {
+          "text": "He saw them in a light microscope",
+          "explanation": "They are too small for it."
+        },
+        {
+          "text": "He grew them on a nutrient medium",
+          "explanation": "Viruses can't grow without living cells."
+        },
+        {
+          "text": "He saw them divide in two",
+          "explanation": "Viruses don't divide."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Viruses were first seen only with electron microscopes in the 1930s.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.c02.pair1.q06",
+      "type": "ordering",
+      "prompt": "Put these discoveries in order, from earliest to latest.",
+      "items": [
+        "Hooke names cells",
+        "Schwann's cell theory",
+        "Ivanovsky discovers viruses",
+        "D'Hérelle studies bacteriophages"
+      ],
+      "explanation": "1665, 1839, 1892, 1917.",
+      "difficulty": 2,
+      "tags": ["history"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 1, 4, 21 and 22)",
+    "reviewedAt": "2026-12-07"
+  }
+}
