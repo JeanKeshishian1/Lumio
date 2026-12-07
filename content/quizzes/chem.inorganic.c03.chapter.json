@@ -1,0 +1,183 @@
+{
+  "id": "chem.inorganic.c03.chapter",
+  "kind": "chapter",
+  "topicIds": [
+    "chem.inorganic.t19",
+    "chem.inorganic.t20",
+    "chem.inorganic.t21"
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.c03.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each reducing agent to a metal it is used to obtain.",
+      "pairs": [
+        {
+          "left": "Carbon monoxide",
+          "right": "Iron"
+        },
+        {
+          "left": "Aluminium",
+          "right": "Chromium"
+        },
+        {
+          "left": "Hydrogen",
+          "right": "Tungsten"
+        },
+        {
+          "left": "Magnesium",
+          "right": "Silicon (in the lab)"
+        }
+      ],
+      "explanation": "Carbon, CO, H₂ and active metals all serve as reducers in metallurgy.",
+      "difficulty": 2,
+      "tags": ["reducers"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q02",
+      "type": "single",
+      "prompt": "In group IVA, which element is the most metallic?",
+      "options": [
+        {
+          "text": "Lead",
+          "explanation": "Right: metallic character grows down the group."
+        },
+        {
+          "text": "Carbon",
+          "explanation": "Carbon is a non-metal."
+        },
+        {
+          "text": "Silicon",
+          "explanation": "Silicon is a non-metal (a semiconductor)."
+        },
+        {
+          "text": "Germanium",
+          "explanation": "Germanium is a semimetal."
+        }
+      ],
+      "answer": 0,
+      "explanation": "C and Si are non-metals; Sn and Pb are metals.",
+      "difficulty": 2,
+      "tags": ["trends"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q03",
+      "type": "multiple",
+      "prompt": "In which reactions is the group IVA element a reducing agent? Select all that apply.",
+      "options": [
+        {
+          "text": "2CuO + C → 2Cu + CO₂",
+          "explanation": "Yes."
+        },
+        {
+          "text": "SiO₂ + 2Mg → Si + 2MgO (silicon here)",
+          "explanation": "No: silicon is reduced here; magnesium is the reducer."
+        },
+        {
+          "text": "Si + O₂ → SiO₂",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+          "explanation": "Yes: carbon in CO goes from +2 to +4."
+        },
+        {
+          "text": "Ca + 2C → CaC₂",
+          "explanation": "No: carbon is the oxidiser here."
+        }
+      ],
+      "answer": [0, 2, 3],
+      "explanation": "Check whether the element's oxidation state rises (reducer) or falls (oxidiser).",
+      "difficulty": 2,
+      "tags": ["redox"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q04",
+      "type": "numeric",
+      "prompt": "What volume of CO₂ (STP) forms when iron(III) oxide is reduced by carbon monoxide to give 11.2 g of iron? (Ar(Fe) = 56)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "11.2 / 56 * 3 / 2 * 22.4",
+      "explanation": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. n(Fe) = 0.2 mol, so n(CO₂) = 0.2 × 3/2 = 0.3 mol = 6.72 L.",
+      "difficulty": 3,
+      "tags": ["metallurgy", "carbon"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q05",
+      "type": "single",
+      "prompt": "Which metal can't be obtained by reducing its oxide with carbon and is instead made by electrolysis of a melt?",
+      "options": [
+        {
+          "text": "Aluminium",
+          "explanation": "Right."
+        },
+        {
+          "text": "Iron",
+          "explanation": "Iron is made with coke and CO in a blast furnace."
+        },
+        {
+          "text": "Zinc",
+          "explanation": "Zinc oxide is reduced by carbon."
+        },
+        {
+          "text": "Copper",
+          "explanation": "Copper can be reduced by carbon."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Aluminium is too active; it is made by electrolysis of Al₂O₃ in molten cryolite.",
+      "difficulty": 2,
+      "tags": ["metallurgy"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q06",
+      "type": "true_false",
+      "prompt": "Glass, cement and ceramics are products of the silicate industry.",
+      "answer": true,
+      "explanation": "True. They are all made from silicon-containing minerals.",
+      "difficulty": 1,
+      "tags": ["materials"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q07",
+      "type": "matching",
+      "prompt": "Match each material to its main use.",
+      "pairs": [
+        {
+          "left": "Graphite",
+          "right": "Electrodes and pencils"
+        },
+        {
+          "left": "Crystalline silicon",
+          "right": "Computer chips and solar cells"
+        },
+        {
+          "left": "Duralumin",
+          "right": "Aircraft bodies"
+        },
+        {
+          "left": "Activated charcoal",
+          "right": "Gas masks and filters"
+        }
+      ],
+      "explanation": "Properties decide uses.",
+      "difficulty": 1,
+      "tags": ["materials"]
+    },
+    {
+      "id": "chem.inorganic.c03.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "Iron with up to about 2% carbon is called ___.",
+      "answer": ["steel"],
+      "explanation": "With more carbon it is cast iron.",
+      "difficulty": 1,
+      "tags": ["alloys"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
