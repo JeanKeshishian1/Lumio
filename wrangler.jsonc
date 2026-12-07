@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "lumio",
-  "main": ".open-next/worker.js",
+  "main": "worker.ts",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
@@ -16,4 +16,6 @@
     },
   ],
   "observability": { "enabled": true },
+  // Scheduled jobs (docs/PLAN.md 7), handled in worker.ts.
+  "triggers": { "crons": ["0 * * * *"] },
 }
