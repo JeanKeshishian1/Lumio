@@ -1,0 +1,366 @@
+{
+  "id": "bio.general.t29",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c10",
+  "number": 29,
+  "title": "Fertilization",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What fertilisation is",
+        "body": "**Fertilisation** is the fusion of a male and a female gamete, a sperm and an egg, which forms a **zygote**, the first cell of a new organism. The haploid nuclei of the two gametes (n + n) combine into one **diploid** nucleus (2n).\n\nIn humans fertilisation is **internal** and usually happens in the upper, wide part (**ampulla**) of the **oviduct** (fallopian tube). The timing is tight: the egg can be fertilised for only about **12–24 hours** after ovulation, while sperm survive in the female tract for up to about **5 days**. Of the millions of sperm released, only a few hundred reach the egg, and normally **only one** fertilises it."
+      },
+      {
+        "heading": "Stages of fertilisation",
+        "body": "**Meeting.** In the female tract sperm undergo **capacitation**, a final maturation that makes them able to fertilise. They are guided towards the egg partly by chemical signals (**chemotaxis**).\n\n**Acrosome reaction.** When a sperm reaches the egg, its **acrosome** releases **enzymes** (such as hyaluronidase and acrosin). These loosen the **corona radiata** and digest a path through the **zona pellucida**.\n\n**Fusion of membranes.** The sperm's membrane fuses with the egg's plasma membrane, and the sperm nucleus (with its centriole) enters the egg. The tail usually stays outside or breaks down.\n\n**Block to polyspermy.** The egg immediately stops other sperm from entering. In the **cortical reaction**, cortical granules release their contents, which harden the zona pellucida so no other sperm can pass.\n\n**Activation of the egg.** Sperm entry wakes the egg up. The human egg now **completes meiosis II** and releases the **second polar body**. Its metabolism and protein synthesis speed up.\n\n**Fusion of nuclei.** The sperm and egg nuclei swell into the **male and female pronuclei**. They move towards each other, their chromosomes come together on the first spindle, and the **zygote (2n = 46)** is formed. It soon begins to divide (cleavage)."
+      },
+      {
+        "heading": "Monospermy and polyspermy",
+        "body": "In most animals, including humans, only **one sperm** enters the egg (**monospermy**). If two sperm got in, the embryo would have too many chromosomes (3n) and couldn't develop normally.\n\nIn some animals with yolky eggs, such as **birds**, **reptiles** and some insects, several sperm normally enter (**physiological polyspermy**), but **only one** male nucleus fuses with the egg nucleus; the rest break down."
+      },
+      {
+        "heading": "Biological significance",
+        "body": "- **Restores the diploid number**: n + n = 2n, so with meiosis it keeps the chromosome number constant across generations.\n- **Combines genes of two parents**: the offspring gets half its genes from each, which gives new combinations and **variation**.\n- **Activates the egg** to start developing.\n- **Determines the sex** of the child in humans: a sperm with **X** gives a girl (46,XX), a sperm with **Y** a boy (46,XY).\n\nWhen natural fertilisation isn't possible, eggs and sperm can be joined in the lab: **in vitro fertilisation** (IVF). The first IVF baby, Louise Brown, was born in 1978 in England."
+      }
+    ],
+    "keyPoints": [
+      "Fertilisation joins a sperm and an egg into a diploid zygote (n + n = 2n).",
+      "In humans it usually happens in the ampulla of the oviduct within 12–24 hours of ovulation.",
+      "Stages: capacitation, acrosome reaction, membrane fusion, block to polyspermy, egg activation, fusion of pronuclei.",
+      "The cortical reaction hardens the zona pellucida so only one sperm enters (monospermy).",
+      "Sperm entry makes the egg complete meiosis II and release the second polar body.",
+      "Significance: restores 2n, combines parents' genes, activates development and sets sex (X or Y sperm)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t29.f01",
+      "front": "Fertilisation",
+      "back": "Fusion of sperm and egg to form a zygote."
+    },
+    {
+      "id": "bio.general.t29.f02",
+      "front": "Where fertilisation happens in humans",
+      "back": "Ampulla of the oviduct (fallopian tube)."
+    },
+    {
+      "id": "bio.general.t29.f03",
+      "front": "How long the egg can be fertilised",
+      "back": "About 12–24 hours after ovulation."
+    },
+    {
+      "id": "bio.general.t29.f04",
+      "front": "Capacitation",
+      "back": "Final maturation of sperm in the female tract."
+    },
+    {
+      "id": "bio.general.t29.f05",
+      "front": "Acrosome reaction",
+      "back": "Release of enzymes that digest a path through the egg coats."
+    },
+    {
+      "id": "bio.general.t29.f06",
+      "front": "Cortical reaction",
+      "back": "Cortical granules harden the zona, blocking more sperm."
+    },
+    {
+      "id": "bio.general.t29.f07",
+      "front": "Monospermy",
+      "back": "Only one sperm enters the egg."
+    },
+    {
+      "id": "bio.general.t29.f08",
+      "front": "Physiological polyspermy",
+      "back": "Several sperm enter, but only one nucleus fuses (birds, reptiles)."
+    },
+    {
+      "id": "bio.general.t29.f09",
+      "front": "Pronuclei",
+      "back": "Male and female nuclei in the egg before they unite."
+    },
+    {
+      "id": "bio.general.t29.f10",
+      "front": "Egg activation",
+      "back": "Completion of meiosis II and start of development."
+    },
+    {
+      "id": "bio.general.t29.f11",
+      "front": "Zygote",
+      "back": "Diploid cell formed by fertilisation (2n = 46 in humans)."
+    },
+    {
+      "id": "bio.general.t29.f12",
+      "front": "Sex determination at fertilisation",
+      "back": "X sperm → girl; Y sperm → boy."
+    },
+    {
+      "id": "bio.general.t29.f13",
+      "front": "IVF",
+      "back": "In vitro fertilisation; first baby born 1978."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t29.q01",
+      "type": "ordering",
+      "prompt": "Put the stages of fertilisation in order.",
+      "items": [
+        "Acrosome reaction",
+        "Fusion of sperm and egg membranes",
+        "Cortical reaction blocks other sperm",
+        "Egg completes meiosis II",
+        "Pronuclei unite into a zygote"
+      ],
+      "explanation": "Each step depends on the one before.",
+      "difficulty": 2,
+      "tags": ["stages"]
+    },
+    {
+      "id": "bio.general.t29.q02",
+      "type": "single",
+      "prompt": "What does the acrosome reaction do?",
+      "options": [
+        {
+          "text": "Releases enzymes that digest a path through the egg's coats",
+          "explanation": "Right."
+        },
+        {
+          "text": "Gives the sperm energy",
+          "explanation": "That's the midpiece mitochondria."
+        },
+        {
+          "text": "Blocks other sperm",
+          "explanation": "That is the cortical reaction."
+        },
+        {
+          "text": "Halves the chromosome number",
+          "explanation": "That is meiosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Enzymes loosen the corona radiata and zona pellucida.",
+      "difficulty": 2,
+      "tags": ["acrosome"]
+    },
+    {
+      "id": "bio.general.t29.q03",
+      "type": "single",
+      "prompt": "How does the human egg prevent a second sperm from entering?",
+      "options": [
+        {
+          "text": "The cortical reaction hardens the zona pellucida",
+          "explanation": "Right."
+        },
+        {
+          "text": "It swims away",
+          "explanation": "The egg can't move."
+        },
+        {
+          "text": "It forms a shell",
+          "explanation": "No."
+        },
+        {
+          "text": "The first sperm kills the others",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cortical granules release their contents after the first sperm enters.",
+      "difficulty": 2,
+      "tags": ["polyspermy"]
+    },
+    {
+      "id": "bio.general.t29.q04",
+      "type": "fill_blank",
+      "prompt": "In humans, fertilisation usually takes place in the ___ (fallopian tube).",
+      "answer": ["oviduct", "uterine tube"],
+      "explanation": "Specifically in its ampulla.",
+      "difficulty": 1,
+      "tags": ["place"]
+    },
+    {
+      "id": "bio.general.t29.q05",
+      "type": "true_false",
+      "prompt": "The human egg completes meiosis II only after a sperm enters it.",
+      "answer": true,
+      "explanation": "True. It then releases the second polar body.",
+      "difficulty": 2,
+      "tags": ["activation"]
+    },
+    {
+      "id": "bio.general.t29.q06",
+      "type": "single",
+      "prompt": "Why is entry of two sperm into a human egg harmful?",
+      "options": [
+        {
+          "text": "The zygote would have three chromosome sets (3n)",
+          "explanation": "Right."
+        },
+        {
+          "text": "The egg would become haploid",
+          "explanation": "No."
+        },
+        {
+          "text": "It would make twins",
+          "explanation": "Identical twins come from embryo splitting."
+        },
+        {
+          "text": "It would block the acrosome reaction",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Such an embryo can't develop normally.",
+      "difficulty": 3,
+      "tags": ["polyspermy"]
+    },
+    {
+      "id": "bio.general.t29.q07",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Capacitation",
+          "right": "Final maturation of sperm in the female tract"
+        },
+        {
+          "left": "Pronucleus",
+          "right": "Gamete nucleus inside the egg before union"
+        },
+        {
+          "left": "Zygote",
+          "right": "The diploid fertilised egg"
+        },
+        {
+          "left": "Monospermy",
+          "right": "Only one sperm enters"
+        }
+      ],
+      "explanation": "These terms follow the order of fertilisation.",
+      "difficulty": 2,
+      "tags": ["terms"]
+    },
+    {
+      "id": "bio.general.t29.q08",
+      "type": "multiple",
+      "prompt": "What is the biological significance of fertilisation? Select all that apply.",
+      "options": [
+        {
+          "text": "Restores the diploid chromosome number",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Combines genes of two parents",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Activates the egg to develop",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Produces gametes",
+          "explanation": "No: that is gametogenesis."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "It also determines sex in humans.",
+      "difficulty": 2,
+      "tags": ["significance"]
+    },
+    {
+      "id": "bio.general.t29.q09",
+      "type": "single",
+      "prompt": "A sperm carrying a Y chromosome fertilises an egg. What will the karyotype be?",
+      "options": [
+        {
+          "text": "46,XY",
+          "explanation": "Right: a boy."
+        },
+        {
+          "text": "46,XX",
+          "explanation": "That needs an X sperm."
+        },
+        {
+          "text": "45,X",
+          "explanation": "No."
+        },
+        {
+          "text": "47,XXY",
+          "explanation": "That needs an error in meiosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The egg always gives X.",
+      "difficulty": 2,
+      "tags": ["sex"]
+    },
+    {
+      "id": "bio.general.t29.q10",
+      "type": "true_false",
+      "prompt": "In birds, several sperm may enter the egg, but only one sperm nucleus fuses with the egg nucleus.",
+      "answer": true,
+      "explanation": "True. This is physiological polyspermy.",
+      "difficulty": 2,
+      "tags": ["polyspermy"]
+    },
+    {
+      "id": "bio.general.t29.q11",
+      "type": "single",
+      "prompt": "About how long after ovulation can a human egg be fertilised?",
+      "options": [
+        {
+          "text": "12–24 hours",
+          "explanation": "Right."
+        },
+        {
+          "text": "2 weeks",
+          "explanation": "Far too long."
+        },
+        {
+          "text": "5 minutes",
+          "explanation": "Far too short."
+        },
+        {
+          "text": "A whole menstrual cycle",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Sperm can wait in the tract for a few days, the egg can't.",
+      "difficulty": 2,
+      "tags": ["timing"]
+    },
+    {
+      "id": "bio.general.t29.q12",
+      "type": "numeric",
+      "prompt": "A cat has 2n = 38. How many chromosomes does each pronucleus contain before they unite?",
+      "answer": 19,
+      "unit": "",
+      "tolerance": 0,
+      "check": "38 / 2",
+      "explanation": "Each pronucleus is haploid: 38 / 2 = 19.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Fertilization, biological significance."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 28)",
+    "reviewedAt": "2026-12-07"
+  }
+}
