@@ -1,0 +1,439 @@
+{
+  "id": "bio.body.t06",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c02",
+  "number": 6,
+  "title": "The skeleton",
+  "subtopics": ["Structure of the human skeleton."],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Functions and composition of bone",
+        "body": "The **skeleton** and **muscles** together form the musculoskeletal system. The adult skeleton has about **206 bones**. It:\n\n- **supports** the body and gives it shape;\n- **protects** organs (skull: brain; chest: heart and lungs; spine: spinal cord);\n- makes **movement** possible, acting as levers for muscles;\n- makes **blood cells** in the **red bone marrow**;\n- **stores minerals**, especially calcium and phosphorus.\n\nBone is made of **organic matter** (mostly the protein collagen, about a third of its mass), which gives flexibility, and **mineral salts** (mainly calcium phosphate, about two thirds), which give hardness. A bone soaked in acid loses its minerals and becomes bendy; a burned bone loses its organic matter and crumbles. Children's bones have more organic matter and bend; older people's bones are more brittle."
+      },
+      {
+        "heading": "Structure and growth of a bone",
+        "body": "A long bone such as the femur has a **shaft** and two thickened **ends**. It is covered by the **periosteum**, a membrane rich in vessels and nerves, which lets the bone grow in thickness and heal after fractures. The shaft is built of dense **compact bone** around a cavity with **yellow marrow** (fat). The ends are made of **spongy bone**, whose plates are lined up along the lines of stress and whose spaces hold **red marrow**.\n\nBones grow in **length** at plates of cartilage between the shaft and the ends, until about 20–25 years of age.\n\nBy shape, bones are **long** (humerus, femur), **short** (wrist and ankle bones), **flat** (skull roof, ribs, shoulder blade, sternum) and **mixed** (vertebrae).\n\nBones are joined in three ways: **fixed** (the seams, or sutures, of the skull), **semi-movable**, through cartilage (vertebrae, ribs to the sternum), and **movable**, by **joints**. In a joint the bone surfaces are covered with smooth cartilage and enclosed in a **capsule** filled with lubricating **synovial fluid**, and **ligaments** hold the bones together."
+      },
+      {
+        "heading": "Skull and trunk",
+        "body": "The **skull** has a brain case and a facial part. All its bones are joined by fixed sutures except the **lower jaw**, the only movable skull bone.\n\nThe **spine** has 33–34 vertebrae in five regions:\n\n| Region | Vertebrae |\n|---|---|\n| Cervical (neck) | 7 |\n| Thoracic (chest) | 12 |\n| Lumbar (lower back) | 5 |\n| Sacral | 5, fused into the sacrum |\n| Coccygeal | 4–5, fused into the coccyx |\n\nThe spinal cord runs through the canal formed by the vertebral arches. The spine has **four curves** (forward at the neck and lower back, backward at the chest and sacrum), which act like a spring and soften shocks when walking.\n\nThe **chest** (rib cage) is formed by 12 thoracic vertebrae, **12 pairs of ribs** and the **sternum** (breastbone). The upper 7 pairs attach directly to the sternum, the next 3 through cartilage, and the last 2 pairs end freely (floating ribs)."
+      },
+      {
+        "heading": "The limbs and upright posture",
+        "body": "| | Upper limb | Lower limb |\n|---|---|---|\n| Girdle | shoulder blade and collarbone | pelvic (hip) bones |\n| Upper part | humerus | femur, the longest and strongest bone |\n| Lower part | radius and ulna | tibia and fibula (and kneecap) |\n| Hand / foot | wrist bones, metacarpals, finger bones | ankle bones, metatarsals, toe bones |\n\nUpright walking shaped the human skeleton: an **S-curved spine**, a broad, bowl-shaped **pelvis** that supports the internal organs, an **arched foot** that springs and cushions steps, a chest flattened front to back, and a hand with an **opposable thumb** for fine work.\n\n**First aid for fractures:** keep the injured part still with a **splint** that covers the joints above and below the break, and get medical help. For an open fracture, first cover the wound with a clean dressing."
+      }
+    ],
+    "keyPoints": [
+      "The skeleton supports, protects, moves, makes blood cells in red marrow and stores Ca and P.",
+      "Organic matter (collagen) gives flexibility; mineral salts (calcium phosphate) give hardness.",
+      "The periosteum lets bones grow in thickness and heal; growth in length happens at cartilage plates.",
+      "Spine: 7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4–5 coccygeal vertebrae; 4 curves; 12 pairs of ribs.",
+      "Upright posture: S-shaped spine, broad pelvis, arched foot, opposable thumb."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t06.f01",
+      "front": "Number of bones in an adult",
+      "back": "About 206."
+    },
+    {
+      "id": "bio.body.t06.f02",
+      "front": "Five functions of the skeleton",
+      "back": "Support, protection, movement, blood cell formation, mineral storage."
+    },
+    {
+      "id": "bio.body.t06.f03",
+      "front": "Organic part of bone",
+      "back": "Mainly collagen; gives flexibility (about 1/3 of mass)."
+    },
+    {
+      "id": "bio.body.t06.f04",
+      "front": "Mineral part of bone",
+      "back": "Mainly calcium phosphate; gives hardness (about 2/3 of mass)."
+    },
+    {
+      "id": "bio.body.t06.f05",
+      "front": "Periosteum",
+      "back": "Membrane covering bone; growth in thickness and healing."
+    },
+    {
+      "id": "bio.body.t06.f06",
+      "front": "Where blood cells are made",
+      "back": "Red bone marrow, in spongy bone."
+    },
+    {
+      "id": "bio.body.t06.f07",
+      "front": "Growth of bones in length",
+      "back": "At cartilage plates near the bone ends, until about 20–25 years."
+    },
+    {
+      "id": "bio.body.t06.f08",
+      "front": "Three kinds of bone connections",
+      "back": "Fixed (sutures), semi-movable (cartilage), movable (joints)."
+    },
+    {
+      "id": "bio.body.t06.f09",
+      "front": "Parts of a joint",
+      "back": "Cartilage-covered surfaces, capsule, synovial fluid, ligaments."
+    },
+    {
+      "id": "bio.body.t06.f10",
+      "front": "Only movable bone of the skull",
+      "back": "The lower jaw."
+    },
+    {
+      "id": "bio.body.t06.f11",
+      "front": "Vertebrae by region",
+      "back": "7 cervical, 12 thoracic, 5 lumbar, 5 sacral, 4–5 coccygeal."
+    },
+    {
+      "id": "bio.body.t06.f12",
+      "front": "Ribs",
+      "back": "12 pairs: 7 attach to the sternum, 3 via cartilage, 2 floating."
+    },
+    {
+      "id": "bio.body.t06.f13",
+      "front": "Longest and strongest bone",
+      "back": "The femur."
+    },
+    {
+      "id": "bio.body.t06.f14",
+      "front": "Bones of the forearm",
+      "back": "Radius and ulna."
+    },
+    {
+      "id": "bio.body.t06.f15",
+      "front": "First aid for a fracture",
+      "back": "Immobilise with a splint covering the joints above and below."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t06.q01",
+      "type": "multiple",
+      "prompt": "Which are functions of the skeleton? Select all that apply.",
+      "options": [
+        {
+          "text": "Protecting internal organs",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making blood cells",
+          "explanation": "Yes: in red bone marrow."
+        },
+        {
+          "text": "Storing calcium",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making hormones like insulin",
+          "explanation": "No: that is the pancreas."
+        },
+        {
+          "text": "Digesting food",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The skeleton also supports the body and allows movement.",
+      "difficulty": 1,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.body.t06.q02",
+      "type": "single",
+      "prompt": "A bone is soaked in hydrochloric acid for several days. What happens?",
+      "options": [
+        {
+          "text": "It becomes flexible, because the mineral salts dissolve",
+          "explanation": "Right: only the collagen remains."
+        },
+        {
+          "text": "It becomes brittle, because the organic matter dissolves",
+          "explanation": "That happens when a bone is burned."
+        },
+        {
+          "text": "Nothing changes",
+          "explanation": "Acid dissolves calcium salts."
+        },
+        {
+          "text": "It dissolves completely",
+          "explanation": "The organic part remains."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Acid removes calcium phosphate; burning removes collagen.",
+      "difficulty": 2,
+      "tags": ["composition"]
+    },
+    {
+      "id": "bio.body.t06.q03",
+      "type": "true_false",
+      "prompt": "Children's bones are more flexible than older people's because they contain more organic matter.",
+      "answer": true,
+      "explanation": "True. With age the mineral share rises and bones become more brittle.",
+      "difficulty": 1,
+      "tags": ["composition"]
+    },
+    {
+      "id": "bio.body.t06.q04",
+      "type": "single",
+      "prompt": "Which part of a bone lets it grow in thickness and heal after a fracture?",
+      "options": [
+        {
+          "text": "The periosteum",
+          "explanation": "Right."
+        },
+        {
+          "text": "The yellow marrow",
+          "explanation": "It stores fat."
+        },
+        {
+          "text": "The joint cartilage",
+          "explanation": "It covers joint surfaces."
+        },
+        {
+          "text": "The compact bone of the shaft",
+          "explanation": "It is made by the periosteum's cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Bone-forming cells of the periosteum lay down new bone.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t06.q05",
+      "type": "matching",
+      "prompt": "Match each bone to its shape type.",
+      "pairs": [
+        {
+          "left": "Femur",
+          "right": "Long"
+        },
+        {
+          "left": "Wrist bone",
+          "right": "Short"
+        },
+        {
+          "left": "Shoulder blade",
+          "right": "Flat"
+        },
+        {
+          "left": "Vertebra",
+          "right": "Mixed"
+        }
+      ],
+      "explanation": "Shape reflects function: levers, compact blocks, protective plates.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.body.t06.q06",
+      "type": "matching",
+      "prompt": "Match each bone connection to its type.",
+      "pairs": [
+        {
+          "left": "Bones of the skull roof",
+          "right": "Fixed (suture)"
+        },
+        {
+          "left": "Vertebrae",
+          "right": "Semi-movable (cartilage)"
+        },
+        {
+          "left": "Knee",
+          "right": "Movable (joint)"
+        },
+        {
+          "left": "Shoulder",
+          "right": "Movable (joint)"
+        }
+      ],
+      "explanation": "Mobility rises from sutures to cartilage links to joints.",
+      "difficulty": 2,
+      "tags": ["connections"]
+    },
+    {
+      "id": "bio.body.t06.q07",
+      "type": "single",
+      "prompt": "What reduces friction in a joint?",
+      "options": [
+        {
+          "text": "Smooth cartilage and synovial fluid",
+          "explanation": "Right."
+        },
+        {
+          "text": "The periosteum",
+          "explanation": "It covers the rest of the bone, not joint surfaces."
+        },
+        {
+          "text": "Red bone marrow",
+          "explanation": "It makes blood cells."
+        },
+        {
+          "text": "Ligaments",
+          "explanation": "Ligaments hold bones together."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cartilage gives smooth surfaces, and synovial fluid lubricates them.",
+      "difficulty": 1,
+      "tags": ["joints"]
+    },
+    {
+      "id": "bio.body.t06.q08",
+      "type": "matching",
+      "prompt": "Match each region of the spine to its number of vertebrae.",
+      "pairs": [
+        {
+          "left": "Cervical",
+          "right": "7"
+        },
+        {
+          "left": "Thoracic",
+          "right": "12"
+        },
+        {
+          "left": "Lumbar",
+          "right": "5"
+        }
+      ],
+      "explanation": "Plus 5 fused sacral and 4–5 fused coccygeal vertebrae.",
+      "difficulty": 2,
+      "tags": ["spine"]
+    },
+    {
+      "id": "bio.body.t06.q09",
+      "type": "fill_blank",
+      "prompt": "The only movable bone of the skull is the lower ___.",
+      "answer": ["jaw", "jawbone", "mandible"],
+      "explanation": "All the other skull bones are joined by fixed sutures.",
+      "difficulty": 1,
+      "tags": ["skull"]
+    },
+    {
+      "id": "bio.body.t06.q10",
+      "type": "single",
+      "prompt": "How many pairs of ribs are \"floating\", not attached to the sternum at all?",
+      "options": [
+        {
+          "text": "2",
+          "explanation": "Right: the 11th and 12th pairs."
+        },
+        {
+          "text": "3",
+          "explanation": "The 8th to 10th pairs attach through cartilage."
+        },
+        {
+          "text": "7",
+          "explanation": "The first 7 pairs attach directly."
+        },
+        {
+          "text": "12",
+          "explanation": "Most ribs reach the sternum."
+        }
+      ],
+      "answer": 0,
+      "explanation": "7 true + 3 false + 2 floating = 12 pairs.",
+      "difficulty": 2,
+      "tags": ["chest"]
+    },
+    {
+      "id": "bio.body.t06.q11",
+      "type": "ordering",
+      "prompt": "Order the bones of the arm from the shoulder to the fingertips.",
+      "items": [
+        "Humerus",
+        "Radius and ulna",
+        "Wrist bones",
+        "Metacarpals",
+        "Finger bones"
+      ],
+      "explanation": "Upper arm, forearm, wrist, palm, fingers.",
+      "difficulty": 2,
+      "tags": ["limbs"]
+    },
+    {
+      "id": "bio.body.t06.q12",
+      "type": "multiple",
+      "prompt": "Which skeletal features are linked to upright walking? Select all that apply.",
+      "options": [
+        {
+          "text": "An S-curved spine",
+          "explanation": "Yes: it absorbs shocks."
+        },
+        {
+          "text": "An arched foot",
+          "explanation": "Yes: it springs and cushions."
+        },
+        {
+          "text": "A broad, bowl-shaped pelvis",
+          "explanation": "Yes: it supports the organs."
+        },
+        {
+          "text": "A long tail",
+          "explanation": "No: humans have only a small coccyx."
+        },
+        {
+          "text": "A chest flattened from side to side",
+          "explanation": "No: in humans it is flattened front to back."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "These features balance and cushion an upright body.",
+      "difficulty": 2,
+      "tags": ["posture"]
+    },
+    {
+      "id": "bio.body.t06.q13",
+      "type": "single",
+      "prompt": "What is the main first aid for a closed fracture of the forearm?",
+      "options": [
+        {
+          "text": "Immobilise it with a splint that covers the wrist and elbow",
+          "explanation": "Right: the joints above and below the break."
+        },
+        {
+          "text": "Try to straighten the bone",
+          "explanation": "That can cause more damage; leave it to doctors."
+        },
+        {
+          "text": "Massage the area",
+          "explanation": "That is harmful."
+        },
+        {
+          "text": "Ask the person to keep moving the arm",
+          "explanation": "The arm must be kept still."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Keeping the broken bone still prevents further injury to vessels and nerves.",
+      "difficulty": 1,
+      "tags": ["first aid"]
+    }
+  ],
+  "sources": [
+    "Musculoskeletal system and its function:",
+    "Structure of the human skeleton."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 6 to 9)",
+    "reviewedAt": "2026-12-07"
+  }
+}
