@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210">
+  <!-- A chloroplast cut lengthwise. -->
+  <ellipse class="mint" cx="165" cy="104" rx="148" ry="70"/>
+  <ellipse class="surface" cx="165" cy="104" rx="140" ry="62"/>
+  <path class="thin" d="M70 98L130 80M70 110L130 132M130 90L195 98M130 122L195 110M195 98L258 86M195 110L258 130"/>
+  <rect class="mint thin" x="56" y="88" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="56" y="96" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="56" y="104" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="56" y="112" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="68" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="76" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="84" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="92" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="112" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="120" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="128" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="116" y="136" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="181" y="88" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="181" y="96" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="181" y="104" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="181" y="112" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="74" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="82" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="90" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="98" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="110" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="118" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="126" width="28" height="7" rx="3.5"/>
+  <rect class="mint thin" x="244" y="134" width="28" height="7" rx="3.5"/>
+  <circle class="lilac-ink" cx="226" cy="146" r="8"/>
+  <circle class="ink no-line" cx="100" cy="140" r="2.5"/>
+  <circle class="ink no-line" cx="164" cy="148" r="2.5"/>
+  <circle class="ink no-line" cx="296" cy="108" r="2.5"/>
+  <circle class="ink no-line" cx="172" cy="62" r="2.5"/>
+  <circle class="ink no-line" cx="226" cy="64" r="2.5"/>
+  <path class="lead" d="M40 64L28 22"/>
+  <text class="small" x="8" y="16">Double membrane</text>
+  <path class="lead" d="M258 72L280 22"/>
+  <text class="small" x="334" y="16" text-anchor="end">Granum</text>
+  <text class="small muted" x="334" y="30" text-anchor="end">(stack of thylakoids)</text>
+  <path class="lead" d="M118 148L96 196"/>
+  <text class="small" x="8" y="204">Stroma</text>
+  <path class="lead" d="M142 74L168 196"/>
+  <text class="small" x="170" y="204" text-anchor="middle">Thylakoid</text>
+  <path class="lead" d="M232 152L262 196"/>
+  <text class="small" x="334" y="204" text-anchor="end">Own DNA</text>
+</svg>
