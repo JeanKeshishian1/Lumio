@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Blood and plasma",
-        "body": "**Blood** is a liquid connective tissue. An adult has about **5 litres**, roughly 7–8% of body mass. It **transports** oxygen, carbon dioxide, nutrients, hormones and wastes; it **protects** the body by fighting infection and by clotting; and it **regulates** body temperature, water balance and pH (about 7.4).\n\nIf blood is kept from clotting and left to stand, it separates into two parts:\n\n- **plasma**, a pale yellow liquid, about **55%** of the volume;\n- **formed elements** (blood cells and platelets), about **45%**.\n\nPlasma is about **90% water**. It also holds **proteins** (about 7%: albumins, antibody globulins and the clotting protein **fibrinogen**), mineral salts (about 0.9%, mostly NaCl), glucose (about 0.1%), and other dissolved nutrients and wastes. A 0.9% NaCl solution has the same salt concentration as plasma and is called **physiological saline**. Plasma without fibrinogen is **serum**."
+        "body": "**Blood** is a liquid connective tissue. An adult has about **5 litres**, roughly 7–8% of body mass. It **transports** oxygen, carbon dioxide, nutrients, hormones and wastes; it **protects** the body by fighting infection and by clotting; and it **regulates** body temperature, water balance and pH (about 7.4).\n\nIf blood is kept from clotting and left to stand, it separates into two parts:\n\n- **plasma**, a pale yellow liquid, about **55%** of the volume;\n- **formed elements** (blood cells and platelets), about **45%**.\n\nPlasma is about **92% water**. It also holds **proteins** (about 7%: albumins, antibody globulins and the clotting protein **fibrinogen**), mineral salts (about 0.9%, mostly NaCl), glucose (about 0.1%), and other dissolved nutrients and wastes. A 0.9% NaCl solution has the same salt concentration as plasma and is called **physiological saline**. Plasma without fibrinogen is **serum**."
       },
       {
         "heading": "Red blood cells",
@@ -28,7 +28,7 @@
       },
       {
         "heading": "White blood cells and platelets",
-        "body": "**White blood cells (leukocytes)** have **nuclei**, are larger than red cells and much fewer: about **4,000–9,000 in 1 mm³**. They can squeeze out of capillaries and move like amoebas to sites of infection. They are formed in the red bone marrow; some lymphocytes mature in the thymus and lymph nodes.\n\n- **Neutrophils** and **monocytes** (which become **macrophages**) engulf and digest microbes: **phagocytosis**, discovered by I. I. Mechnikov.\n- **Lymphocytes** give specific **immunity**: B lymphocytes make **antibodies**; T lymphocytes attack infected cells and coordinate the response.\n- Eosinophils and basophils act in allergies and against parasites.\n\nA rise in white cell count is a sign of infection or inflammation.\n\n**Platelets (thrombocytes)** are small fragments of large bone-marrow cells, **without a nucleus**, about 2–4 µm. There are about **150,000–400,000 in 1 mm³**, and each lives about 10 days. Their job is **clotting**."
+        "body": "**White blood cells (leukocytes)** have **nuclei**, are larger than red cells and much fewer: about **5,000–10,000 in 1 mm³**. They can squeeze out of capillaries and move like amoebas to sites of infection. They are formed in the red bone marrow; T lymphocytes finish maturing in the thymus.\n\n- **Neutrophils** and **monocytes** (which become **macrophages**) engulf and digest microbes: **phagocytosis**, discovered by I. I. Mechnikov.\n- **Lymphocytes** give specific **immunity**: B lymphocytes make **antibodies**; T lymphocytes attack infected cells and coordinate the response.\n- Eosinophils and basophils act in allergies and against parasites.\n\nA rise in white cell count is a sign of infection or inflammation.\n\n**Platelets (thrombocytes)** are small fragments of large bone-marrow cells, **without a nucleus**, about 2–4 µm. There are about **150,000–400,000 in 1 mm³**, and each lives about 8–10 days. Their job is **clotting**."
       },
       {
         "heading": "Blood clotting",
@@ -37,7 +37,7 @@
     ],
     "keyPoints": [
       "Blood (about 5 L) is a liquid connective tissue: about 55% plasma and 45% formed elements.",
-      "Plasma is about 90% water, with proteins (including fibrinogen), salts (0.9%) and glucose (0.1%); serum is plasma without fibrinogen.",
+      "Plasma is about 92% water, with proteins (including fibrinogen), salts (0.9%) and glucose (0.1%); serum is plasma without fibrinogen.",
       "Red cells: biconcave, no nucleus, haemoglobin with iron carries O₂; made in red marrow, live about 120 days, destroyed in spleen and liver.",
       "White cells have nuclei and defend the body: phagocytes engulf microbes, lymphocytes give immunity and make antibodies.",
       "Platelets are nucleus-free fragments that start clotting.",
@@ -58,7 +58,7 @@
     {
       "id": "bio.body.t08.f03",
       "front": "Composition of plasma",
-      "back": "About 90% water, 7% proteins, 0.9% salts, 0.1% glucose."
+      "back": "About 92% water, 7% proteins, 0.9% salts, 0.1% glucose."
     },
     {
       "id": "bio.body.t08.f04",
@@ -98,7 +98,7 @@
     {
       "id": "bio.body.t08.f11",
       "front": "White blood cell count",
-      "back": "About 4,000–9,000 per mm³."
+      "back": "About 5,000–10,000 per mm³."
     },
     {
       "id": "bio.body.t08.f12",
@@ -138,7 +138,7 @@
         },
         {
           "text": "About 90%",
-          "explanation": "Plasma is about 90% water, but it is only 55% of blood."
+          "explanation": "Plasma is about 92% water, but it is only 55% of blood."
         },
         {
           "text": "About 25%",
@@ -379,7 +379,7 @@
         },
         {
           "left": "White blood cells",
-          "right": "4,000–9,000"
+          "right": "5,000–10,000"
         }
       ],
       "explanation": "Red cells far outnumber platelets, which far outnumber white cells.",
@@ -390,7 +390,7 @@
   "sources": ["Blood:", "Blood cells.", "Blood clotting."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 18)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Anatomy and Physiology 2e, sections 18.1 and 18.4, and Wikipedia's Blood and Platelet articles)",
     "reviewedAt": "2026-12-07"
   }
 }

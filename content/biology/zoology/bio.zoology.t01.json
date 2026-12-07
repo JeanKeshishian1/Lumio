@@ -403,7 +403,7 @@
         },
         {
           "text": "Fish",
-          "explanation": "There are about 36,000 fish species, still far fewer than insects."
+          "explanation": "There are more than 33,000 fish species, still far fewer than insects."
         }
       ],
       "answer": 0,
@@ -415,7 +415,7 @@
   "sources": ["General characteristics of animals."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Zhang 2011, Animal biodiversity)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Animal article)",
+    "reviewedAt": "2026-12-07"
   }
 }

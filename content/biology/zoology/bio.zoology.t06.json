@@ -403,7 +403,7 @@
   "sources": ["Type of mollusks. Grape Snail."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Helix pomatia references)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Helix pomatia article and Animal Diversity Web's Helix pomatia account)",
+    "reviewedAt": "2026-12-07"
   }
 }

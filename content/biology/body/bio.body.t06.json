@@ -24,11 +24,11 @@
       },
       {
         "heading": "Structure and growth of a bone",
-        "body": "A long bone such as the femur has a **shaft** and two thickened **ends**. It is covered by the **periosteum**, a membrane rich in vessels and nerves, which lets the bone grow in thickness and heal after fractures. The shaft is built of dense **compact bone** around a cavity with **yellow marrow** (fat). The ends are made of **spongy bone**, whose plates are lined up along the lines of stress and whose spaces hold **red marrow**.\n\nBones grow in **length** at plates of cartilage between the shaft and the ends, until about 20–25 years of age.\n\nBy shape, bones are **long** (humerus, femur), **short** (wrist and ankle bones), **flat** (skull roof, ribs, shoulder blade, sternum) and **mixed** (vertebrae).\n\nBones are joined in three ways: **fixed** (the seams, or sutures, of the skull), **semi-movable**, through cartilage (vertebrae, ribs to the sternum), and **movable**, by **joints**. In a joint the bone surfaces are covered with smooth cartilage and enclosed in a **capsule** filled with lubricating **synovial fluid**, and **ligaments** hold the bones together."
+        "body": "A long bone such as the femur has a **shaft** and two thickened **ends**. It is covered by the **periosteum**, a membrane rich in vessels and nerves, which lets the bone grow in thickness and heal after fractures. The shaft is built of dense **compact bone** around a cavity with **yellow marrow** (fat). The ends are made of **spongy bone**, whose plates are lined up along the lines of stress and whose spaces hold **red marrow**.\n\nBones grow in **length** at plates of cartilage between the shaft and the ends, until about 20–25 years of age.\n\nBy shape, bones are **long** (humerus, femur), **short** (wrist and ankle bones), **flat** (skull roof, ribs, shoulder blade, sternum) and **irregular**, also called mixed (vertebrae).\n\nBones are joined in three ways: **fixed** (the seams, or sutures, of the skull), **semi-movable**, through cartilage (vertebrae, ribs to the sternum), and **movable**, by **joints**. In a joint the bone surfaces are covered with smooth cartilage and enclosed in a **capsule** filled with lubricating **synovial fluid**, and **ligaments** hold the bones together."
       },
       {
         "heading": "Skull and trunk",
-        "body": "The **skull** has a brain case and a facial part. All its bones are joined by fixed sutures except the **lower jaw**, the only movable skull bone.\n\nThe **spine** has 33–34 vertebrae in five regions:\n\n| Region | Vertebrae |\n|---|---|\n| Cervical (neck) | 7 |\n| Thoracic (chest) | 12 |\n| Lumbar (lower back) | 5 |\n| Sacral | 5, fused into the sacrum |\n| Coccygeal | 4–5, fused into the coccyx |\n\nThe spinal cord runs through the canal formed by the vertebral arches. The spine has **four curves** (forward at the neck and lower back, backward at the chest and sacrum), which act like a spring and soften shocks when walking.\n\nThe **chest** (rib cage) is formed by 12 thoracic vertebrae, **12 pairs of ribs** and the **sternum** (breastbone). The upper 7 pairs attach directly to the sternum, the next 3 through cartilage, and the last 2 pairs end freely (floating ribs)."
+        "body": "The **skull** has a brain case and a facial part. All its bones are joined by fixed sutures except the **lower jaw**, the only movable skull bone.\n\nThe **spine** usually has 33 vertebrae (32 to 35) in five regions:\n\n| Region | Vertebrae |\n|---|---|\n| Cervical (neck) | 7 |\n| Thoracic (chest) | 12 |\n| Lumbar (lower back) | 5 |\n| Sacral | 5, fused into the sacrum |\n| Coccygeal | usually 4 (3 to 5), fused into the coccyx |\n\nThe spinal cord runs through the canal formed by the vertebral arches. The spine has **four curves** (forward at the neck and lower back, backward at the chest and sacrum), which act like a spring and soften shocks when walking.\n\nThe **chest** (rib cage) is formed by 12 thoracic vertebrae, **12 pairs of ribs** and the **sternum** (breastbone). The upper 7 pairs attach directly to the sternum, the next 3 through cartilage, and the last 2 pairs end freely (floating ribs)."
       },
       {
         "heading": "The limbs and upright posture",
@@ -235,7 +235,7 @@
         },
         {
           "left": "Vertebra",
-          "right": "Mixed"
+          "right": "Irregular (mixed)"
         }
       ],
       "explanation": "Shape reflects function: levers, compact blocks, protective plates.",
@@ -433,7 +433,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 6 to 9)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Anatomy and Physiology 2e, section 6.2, and Wikipedia's Vertebral column article)",
     "reviewedAt": "2026-12-07"
   }
 }

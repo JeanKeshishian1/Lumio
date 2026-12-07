@@ -380,7 +380,7 @@
   "sources": ["Type of Chordates: Lancelet."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.1, and Branchiostoma lanceolatum references)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Lancelet and Branchiostoma lanceolatum articles)",
     "reviewedAt": "2026-12-07"
   }
 }

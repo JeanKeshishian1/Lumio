@@ -33,11 +33,11 @@
       },
       {
         "heading": "How the skin controls body temperature",
-        "body": "Body temperature stays near **36.6 °C** because heat production and heat loss are balanced, under control of the **hypothalamus**. The skin is the main place where heat is lost.\n\n| When the body is too hot | When the body is too cold |\n|---|---|\n| skin vessels **widen**; more warm blood flows near the surface and gives off heat; skin turns red | skin vessels **narrow**; less blood reaches the surface; skin turns pale |\n| **sweating** increases; evaporating sweat cools the skin | sweating stops |\n| | hairs rise (goosebumps), and shivering muscles make heat |\n\nNormally about 0.5 L of sweat forms a day, but in heat and exercise it can be several litres, so we must drink more. Sweat cools badly in humid air, where it doesn't evaporate."
+        "body": "Body temperature stays at about **36.5–37.5 °C** because heat production and heat loss are balanced, under control of the **hypothalamus**. The skin is the main place where heat is lost.\n\n| When the body is too hot | When the body is too cold |\n|---|---|\n| skin vessels **widen**; more warm blood flows near the surface and gives off heat; skin turns red | skin vessels **narrow**; less blood reaches the surface; skin turns pale |\n| **sweating** increases; evaporating sweat cools the skin | sweating stops |\n| | hairs rise (goosebumps), and shivering muscles make heat |\n\nHow much sweat forms varies a lot: well under a litre on a cool, quiet day, but in heat and hard exercise up to a couple of litres an hour, so we must drink more. Sweat cools badly in humid air, where it doesn't evaporate."
       },
       {
         "heading": "Skin care and first aid",
-        "body": "Wash regularly to remove sweat, sebum and dirt; protect skin from strong sun to avoid **sunburn** and skin cancer; keep warm in frost.\n\n- **Burns**: cool the burned area under **cool running water** for 10–20 minutes, cover with a clean dressing, and don't burst blisters or apply oil. Large or deep burns need a doctor.\n- **Frostbite**: move into the warm and **warm the area gradually** (warm, not hot, water or body heat). Don't rub it with snow, which damages the skin further.\n- **Heat stroke**: move the person into the shade, loosen clothing, cool them with water and give them something to drink."
+        "body": "Wash regularly to remove sweat, sebum and dirt; protect skin from strong sun to avoid **sunburn** and skin cancer; keep warm in frost.\n\n- **Burns**: cool the burned area under **cool running water** for about 20 minutes, then cover it loosely with cling film or a clean, non-sticky dressing. Don't burst blisters or put on creams, oil or butter. Large or deep burns need a doctor.\n- **Frostbite**: move into the warm and **warm the area gradually** (warm, not hot, water or body heat). Don't rub it with snow, which damages the skin further.\n- **Heat stroke**: move the person into the shade, loosen clothing, cool them with water, and give them something to drink if they are fully conscious."
       }
     ],
     "keyPoints": [
@@ -118,7 +118,7 @@
     {
       "id": "bio.body.t13.f14",
       "front": "First aid for a burn",
-      "back": "Cool running water for 10–20 minutes, clean dressing."
+      "back": "Cool running water for about 20 minutes, then cover loosely (cling film or a clean, non-sticky dressing)."
     },
     {
       "id": "bio.body.t13.f15",
@@ -336,7 +336,7 @@
       "prompt": "What is the right first aid for a small burn?",
       "options": [
         {
-          "text": "Cool it under running water for 10–20 minutes",
+          "text": "Cool it under running water for about 20 minutes",
           "explanation": "Right."
         },
         {
@@ -396,7 +396,7 @@
   "sources": ["Skin structure and function."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 5, and NHS first-aid guidance on burns and frostbite)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Human skin, Perspiration and Human body temperature articles, and the NHS page on treating burns and scalds)",
     "reviewedAt": "2026-12-07"
   }
 }

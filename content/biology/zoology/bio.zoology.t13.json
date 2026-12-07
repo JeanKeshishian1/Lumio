@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "What makes a mammal",
-        "body": "**Mammals** are warm-blooded vertebrates that **feed their young with milk** from **mammary glands**. There are over 6,000 species, from tiny shrews to the blue whale, the largest animal that has ever lived. Their main features are:\n\n- **hair** (fur), which keeps the body warm;\n- skin rich in glands: **sweat glands** (cooling), **sebaceous glands** (oil for the hair), **scent glands** and **mammary glands**;\n- a **diaphragm**, a muscular sheet between the chest and abdomen that helps breathing;\n- **teeth of different kinds** set in sockets: incisors, canines, premolars and molars;\n- an **outer ear** (pinna) and **three tiny bones** in the middle ear;\n- almost always **seven neck vertebrae**, in a mouse and a giraffe alike."
+        "body": "**Mammals** are warm-blooded vertebrates that **feed their young with milk** from **mammary glands**. There are over 6,000 species, from tiny shrews to the blue whale, possibly the largest animal that has ever lived. Their main features are:\n\n- **hair** (fur), which keeps the body warm;\n- skin rich in glands: **sweat glands** (cooling), **sebaceous glands** (oil for the hair), **scent glands** and **mammary glands**;\n- a **diaphragm**, a muscular sheet between the chest and abdomen that helps breathing;\n- **teeth of different kinds** set in sockets: incisors, canines, premolars and molars;\n- an **outer ear** (pinna) and **three tiny bones** in the middle ear;\n- almost always **seven neck vertebrae**, in a mouse and a giraffe alike."
       },
       {
         "heading": "Body systems",
@@ -28,7 +28,7 @@
       },
       {
         "heading": "Reproduction",
-        "body": "Fertilisation is **internal**. There are three groups:\n\n- **Egg-laying mammals** (monotremes), the platypus and echidnas of Australia: they lay eggs but feed the hatched young with milk.\n- **Marsupials**, such as kangaroos and koalas: the young are born very small and grow in the mother's **pouch**, attached to a nipple.\n- **Placental mammals**, the great majority: the embryo develops in the **uterus**, fed through the **placenta**, and is born well formed.\n\nAll mammals care for their young, which raises their chances of survival."
+        "body": "Fertilisation is **internal**. There are three groups:\n\n- **Egg-laying mammals** (monotremes), the platypus and echidnas of Australia and New Guinea: they lay eggs but feed the hatched young with milk.\n- **Marsupials**, such as kangaroos and koalas: the young are born very small and grow in the mother's **pouch**, attached to a nipple.\n- **Placental mammals**, the great majority: the embryo develops in the **uterus**, fed through the **placenta**, and is born well formed.\n\nAll mammals care for their young, which raises their chances of survival."
       },
       {
         "heading": "Main orders",
@@ -410,7 +410,7 @@
   "sources": ["Class Mammals."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.6, and the Mammal Diversity Database)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Mammal article)",
     "reviewedAt": "2026-12-07"
   }
 }

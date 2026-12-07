@@ -13,7 +13,7 @@
     "sections": [
       {
         "heading": "A kingdom of their own",
-        "body": "**Fungi** are a separate kingdom of eukaryotes. They share some features with plants and some with animals.\n\n- Like **plants**, fungi don't move, grow throughout their lives and take in food by absorbing it through the cell wall.\n- Like **animals**, fungi have no chlorophyll and can't photosynthesise, so they are **heterotrophs**. Their cell walls contain **chitin** (the same substance as an insect's outer skeleton), and they store carbohydrate as **glycogen**, not starch.\n\nAbout 155,000 species have been named so far, from single-celled yeasts to huge underground networks, and scientists think millions more exist."
+        "body": "**Fungi** are a separate kingdom of eukaryotes. They share some features with plants and some with animals.\n\n- Like **plants**, fungi don't move, grow throughout their lives and take in food by absorbing it through the cell wall.\n- Like **animals**, fungi have no chlorophyll and can't photosynthesise, so they are **heterotrophs**. Their cell walls contain **chitin** (the same substance as an insect's outer skeleton), and they store carbohydrate as **glycogen**, not starch.\n\nAbout 148,000 species had been described by 2020, from single-celled yeasts to huge underground networks, and scientists think millions more exist."
       },
       {
         "heading": "Body and reproduction",
@@ -458,7 +458,7 @@
   "sources": ["Fungi. Cap mushrooms. Mold mushrooms. Parasitic fungi."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Fungus article and OpenStax Biology 2e, section 4.3)",
+    "reviewedAt": "2026-12-07"
   }
 }

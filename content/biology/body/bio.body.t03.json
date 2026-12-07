@@ -36,7 +36,7 @@
       },
       {
         "heading": "The brain",
-        "body": "The brain weighs about 1.3–1.4 kg and is protected by the skull, three membranes (meninges) and **cerebrospinal fluid**.\n\n| Part | Main functions |\n|---|---|\n| Medulla oblongata | breathing, heartbeat, blood vessel tone; coughing, sneezing, swallowing, vomiting |\n| Pons and midbrain | relay pathways; midbrain: reflexes to sudden light and sound, muscle tone |\n| Cerebellum | coordination, balance, smooth precise movements |\n| Diencephalon | **thalamus**: relays sensory signals to the cortex; **hypothalamus**: body temperature, hunger, thirst, control of the pituitary |\n| Cerebrum | two hemispheres joined by the corpus callosum; conscious thought, memory, speech, voluntary movement |\n\nThe medulla, pons and midbrain form the **brain stem**. The **cerebral cortex** is a 2–4 mm layer of grey matter with many folds (gyri) and grooves (sulci) that increase its area. Its lobes have different jobs: **frontal** (planning, voluntary movement, speech), **parietal** (touch, temperature, pain), **temporal** (hearing) and **occipital** (vision)."
+        "body": "The adult brain weighs about 1.2–1.4 kg and is protected by the skull, three membranes (meninges) and **cerebrospinal fluid**.\n\n| Part | Main functions |\n|---|---|\n| Medulla oblongata | breathing, heartbeat, blood vessel tone; coughing, sneezing, swallowing, vomiting |\n| Pons and midbrain | relay pathways; midbrain: reflexes to sudden light and sound, muscle tone |\n| Cerebellum | coordination, balance, smooth precise movements |\n| Diencephalon | **thalamus**: relays sensory signals to the cortex; **hypothalamus**: body temperature, hunger, thirst, control of the pituitary |\n| Cerebrum | two hemispheres joined by the corpus callosum; conscious thought, memory, speech, voluntary movement |\n\nThe medulla, pons and midbrain form the **brain stem**. The **cerebral cortex** is a 2–4 mm layer of grey matter with many folds (gyri) and grooves (sulci) that increase its area. Its lobes have different jobs: **frontal** (planning, voluntary movement, speech), **parietal** (touch, temperature, pain), **temporal** (hearing) and **occipital** (vision)."
       },
       {
         "heading": "Somatic and autonomic nervous system",
@@ -428,7 +428,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 12 to 15)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Spinal cord and Human brain articles)",
     "reviewedAt": "2026-12-07"
   }
 }

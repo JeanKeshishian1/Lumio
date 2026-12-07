@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Reptiles: the first true land vertebrates",
-        "body": "**Reptiles** were the first vertebrates fully adapted to life on land. They do not need water to breathe through the skin or to breed. There are over 12,000 living species in four orders:\n\n- **scaly reptiles**: lizards and snakes;\n- **turtles and tortoises**, with a bony shell;\n- **crocodilians**: crocodiles and alligators;\n- **beak-heads**: the tuatara of New Zealand.\n\nLike amphibians, reptiles are **cold-blooded**. They bask in the sun to warm up and are most active on warm days; in temperate climates they hibernate in winter.\n\nThe **sand lizard** is a common example. It has a head, a **neck** (so it can turn its head), a trunk, a long tail and two pairs of limbs set at the sides of the body, so it crawls with its belly close to the ground."
+        "body": "**Reptiles** were the first vertebrates fully adapted to life on land. They do not need water to breathe through the skin or to breed. There are about 12,000 living species in four orders:\n\n- **scaly reptiles**: lizards and snakes;\n- **turtles and tortoises**, with a bony shell;\n- **crocodilians**: crocodiles and alligators;\n- **beak-heads**: the tuatara of New Zealand.\n\nLike amphibians, reptiles are **cold-blooded**. They bask in the sun to warm up and are most active on warm days; in temperate climates they hibernate in winter.\n\nThe **sand lizard** is a common example. It has a head, a **neck** (so it can turn its head), a trunk, a long tail and two pairs of limbs set at the sides of the body, so it crawls with its belly close to the ground."
       },
       {
         "heading": "Skin, skeleton and breathing",
@@ -28,7 +28,7 @@
       },
       {
         "heading": "Circulation and other systems",
-        "body": "The heart has **three chambers**, but the ventricle has an **incomplete wall** (septum) that partly separates oxygen-rich and oxygen-poor blood, so the blood is less mixed than in amphibians. Crocodiles have a **four-chambered** heart. There are two circulations.\n\nMost lizards eat insects, worms and snails; snakes swallow prey whole, their jaws stretching wide. The gut ends in a **cloaca**. The kidneys save water by excreting waste as almost dry **uric acid**.\n\nThe forebrain hemispheres and cerebellum are larger than in amphibians, so reptiles' behaviour and movements are more complex."
+        "body": "The heart has **three chambers**, but the ventricle has an **incomplete wall** (septum) that partly separates oxygen-rich and oxygen-poor blood, so the blood is less mixed than in amphibians. Crocodiles have a **four-chambered** heart. There are two circulations.\n\nMost lizards eat insects, worms and snails; snakes swallow prey whole, their jaws stretching wide. The gut ends in a **cloaca**. Lizards, snakes and crocodiles save water by excreting waste as almost dry **uric acid** (turtles excrete mainly urea).\n\nThe forebrain hemispheres and cerebellum are larger than in amphibians, so reptiles' behaviour and movements are more complex."
       },
       {
         "heading": "Reproduction",
@@ -379,7 +379,7 @@
   "sources": ["Class Reptiles."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.4, and the Reptile Database species counts)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Reptile article)",
     "reviewedAt": "2026-12-07"
   }
 }

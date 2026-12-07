@@ -20,11 +20,11 @@
     "sections": [
       {
         "heading": "Arthropods",
-        "body": "**Arthropods** are the largest group of animals: more than three quarters of all known animal species. Their main features are:\n\n- a **segmented body** grouped into parts (head, thorax, abdomen, or a cephalothorax and abdomen);\n- **jointed limbs** (the name means \"jointed foot\");\n- a hard **exoskeleton** of **chitin**. It protects the body and anchors the muscles, but it cannot stretch, so the animal grows by **moulting**: it sheds the old cover and grows before the new one hardens;\n- an **open circulatory system** with a heart on the back (dorsal side);\n- a nervous system with a brain (supraoesophageal ganglion) and a **ventral nerve cord**.\n\nThe main classes are **crustaceans**, **arachnids** (spiders, ticks; 4 pairs of legs and no antennae) and **insects**."
+        "body": "**Arthropods** are the largest group of animals: more than four in five of all known animal species. Their main features are:\n\n- a **segmented body** grouped into parts (head, thorax, abdomen, or a cephalothorax and abdomen);\n- **jointed limbs** (the name means \"jointed foot\");\n- a hard **exoskeleton** of **chitin**. It protects the body and anchors the muscles, but it cannot stretch, so the animal grows by **moulting**: it sheds the old cover and grows before the new one hardens;\n- an **open circulatory system** with a heart on the back (dorsal side);\n- a nervous system with a brain (supraoesophageal ganglion) and a **ventral nerve cord**.\n\nThe main classes are **crustaceans**, **arachnids** (spiders, ticks; 4 pairs of legs and no antennae) and **insects**."
       },
       {
         "heading": "Crustaceans: the crayfish",
-        "body": "The **crayfish** lives in clean fresh water and hides under stones by day. Its body has a **cephalothorax**, covered by a shield (carapace), and a segmented **abdomen**. Its chitin cover is strengthened with lime.\n\n- The head carries **two pairs of antennae** (touch and smell) and two **compound eyes** on movable stalks.\n- The cephalothorax carries mouthparts and **five pairs of walking legs**; the first pair ends in large **claws**.\n- Under the abdomen are small swimming legs; the broad **tail fan** lets the crayfish dart backwards.\n\nIt breathes with **gills** at the bases of the legs. The heart pumps colourless blood into an open system. Waste is removed by **green glands** at the base of the antennae. The crayfish is omnivorous and also eats dead animals, which helps clean the water. The female carries her eggs, and later the young, under her abdomen. Crayfish need clean water, so they are a sign of a healthy river."
+        "body": "The **crayfish** lives in clean fresh water and hides under stones by day. Its body has a **cephalothorax**, covered by a shield (carapace), and a segmented **abdomen**. Its chitin cover is strengthened with lime.\n\n- The head carries **two pairs of antennae** (touch and smell) and two **compound eyes** on movable stalks.\n- The cephalothorax carries mouthparts and **five pairs of walking legs**; the first pair ends in large **claws**.\n- Under the abdomen are small swimming legs; the broad **tail fan** lets the crayfish dart backwards.\n\nIt breathes with **gills** at the bases of the legs. The heart pumps colourless blood into an open system. Waste is removed by **green glands** at the base of the antennae. The crayfish is omnivorous: it eats worms, water insects, snails and water plants. The female carries her eggs under her abdomen until they hatch. Crayfish need clean water rich in oxygen, so they vanish from polluted rivers."
       },
       {
         "heading": "Insects: body plan",
@@ -406,7 +406,7 @@
   "sources": ["Type of arthropods. Insects and crustaceans."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 28, and Britannica on crayfish and cockchafer)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Arthropod, Astacus astacus and Cockchafer articles)",
     "reviewedAt": "2026-12-07"
   }
 }
