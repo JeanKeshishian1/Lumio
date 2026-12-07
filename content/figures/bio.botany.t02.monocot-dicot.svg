@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 380">
+  <!-- Monocots and dicots compared, one feature per row. -->
+  <text x="150" y="20" text-anchor="middle">Monocots</text>
+  <text x="272" y="20" text-anchor="middle">Dicots</text>
+  <path class="lead" d="M4 30H336M4 100H336M4 170H336M4 240H336M4 310H336"/>
+  <text class="small" x="4" y="62">Seed</text>
+  <text class="small muted" x="4" y="76">leaves</text>
+  <text class="small" x="4" y="132">Leaf</text>
+  <text class="small muted" x="4" y="146">veins</text>
+  <text class="small" x="4" y="202">Stem</text>
+  <text class="small muted" x="4" y="216">bundles</text>
+  <text class="small" x="4" y="272">Roots</text>
+  <text class="small" x="4" y="342">Flower</text>
+  <text class="small muted" x="4" y="356">parts</text>
+  <path class="bold mint-ink" d="M150 88V50"/>
+  <path class="mint" d="M150 52Q180 32 190 36Q180 48 150 54Z"/>
+  <text class="small plain" x="136" y="82" text-anchor="end">one</text>
+  <path class="bold mint-ink" d="M272 88V52"/>
+  <ellipse class="mint" cx="254" cy="48" rx="18" ry="9"/>
+  <ellipse class="mint" cx="290" cy="48" rx="18" ry="9"/>
+  <text class="small plain" x="248" y="82" text-anchor="end">two</text>
+  <path class="thin" d="M90 88H210M212 88H332"/>
+  <path class="mint" d="M90 141Q150 111 210 129Q150 159 90 141Z"/>
+  <path class="thin" d="M94 140Q150 121 206 130M98 140Q150 131 204 130M98 141Q150 147 204 130"/>
+  <path class="mint" d="M226 135Q252 105 302 121Q320 135 302 149Q252 165 226 135Z"/>
+  <path class="thin" d="M220 135H312M252 135L266 121M252 135L266 149M272 135L286 122M272 135L286 148M290 135L300 126M290 135L300 144M264 126L270 117M280 144L274 153"/>
+  <circle class="mint" cx="150" cy="205" r="28"/>
+  <circle class="butter thin" cx="136" cy="193" r="3.5"/>
+  <circle class="butter thin" cx="154" cy="189" r="3.5"/>
+  <circle class="butter thin" cx="166" cy="201" r="3.5"/>
+  <circle class="butter thin" cx="144" cy="207" r="3.5"/>
+  <circle class="butter thin" cx="158" cy="219" r="3.5"/>
+  <circle class="butter thin" cx="132" cy="215" r="3.5"/>
+  <circle class="butter thin" cx="148" cy="201" r="3.5"/>
+  <circle class="butter thin" cx="168" cy="217" r="3.5"/>
+  <circle class="butter thin" cx="138" cy="203" r="3.5"/>
+  <circle class="butter thin" cx="152" cy="225" r="3.5"/>
+  <circle class="butter thin" cx="146" cy="183" r="3.5"/>
+  <circle class="mint" cx="272" cy="205" r="28"/>
+  <circle class="butter thin" cx="290.0" cy="205.0" r="4.5"/>
+  <circle class="butter thin" cx="284.7" cy="217.7" r="4.5"/>
+  <circle class="butter thin" cx="272.0" cy="223.0" r="4.5"/>
+  <circle class="butter thin" cx="259.3" cy="217.7" r="4.5"/>
+  <circle class="butter thin" cx="254.0" cy="205.0" r="4.5"/>
+  <circle class="butter thin" cx="259.3" cy="192.3" r="4.5"/>
+  <circle class="butter thin" cx="272.0" cy="187.0" r="4.5"/>
+  <circle class="butter thin" cx="284.7" cy="192.3" r="4.5"/>
+  <path class="thin" d="M90 250H210M212 250H332"/>
+  <path d="M150 250Q130 270 116 300M150 250Q142 274 136 304M150 250Q154 278 152 304M150 250Q164 272 168 302M150 250Q176 268 186 296"/>
+  <path class="bold" d="M272 250Q274 280 272 306"/>
+  <path class="thin" d="M272 262L250 274M273 270L296 280M273 282L252 294M273 290L292 300"/>
+  <ellipse class="lilac" cx="150.0" cy="331.0" rx="9" ry="9"/>
+  <ellipse class="lilac" cx="162.1" cy="352.0" rx="9" ry="9"/>
+  <ellipse class="lilac" cx="137.9" cy="352.0" rx="9" ry="9"/>
+  <circle class="butter" cx="150" cy="345" r="7"/>
+  <ellipse class="rose" cx="272.0" cy="331.0" rx="9" ry="9"/>
+  <ellipse class="rose" cx="285.3" cy="340.7" rx="9" ry="9"/>
+  <ellipse class="rose" cx="280.2" cy="356.3" rx="9" ry="9"/>
+  <ellipse class="rose" cx="263.8" cy="356.3" rx="9" ry="9"/>
+  <ellipse class="rose" cx="258.7" cy="340.7" rx="9" ry="9"/>
+  <circle class="butter" cx="272" cy="345" r="7"/>
+</svg>
