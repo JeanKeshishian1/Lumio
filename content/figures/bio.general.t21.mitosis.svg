@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 330">
+  <!-- The four phases of mitosis in an animal cell with 2n = 4 (homologues in two colours). -->
+  <ellipse class="butter" cx="88" cy="72" rx="78" ry="56"/>
+  <circle class="lilac thin dash" cx="88" cy="72" r="36"/>
+  <path class="rose-ink bold" d="M66.1 49.3L77.1 72.9"/>
+  <path class="rose-ink bold" d="M70.9 47.1L81.9 70.7"/>
+  <circle class="ink no-line" cx="74.0" cy="60.0" r="2.6"/>
+  <path class="sky-ink bold" d="M106.2 49.4L93.2 72.0"/>
+  <path class="sky-ink bold" d="M110.8 52.0L97.8 74.6"/>
+  <circle class="ink no-line" cx="102.0" cy="62.0" r="2.6"/>
+  <path class="sky-ink bold" d="M67.6 89.7L82.6 95.2"/>
+  <path class="sky-ink bold" d="M69.4 84.8L84.4 90.3"/>
+  <circle class="ink no-line" cx="76.0" cy="90.0" r="2.6"/>
+  <path class="rose-ink bold" d="M100.1 82.6L102.8 98.3"/>
+  <path class="rose-ink bold" d="M105.2 81.7L107.9 97.4"/>
+  <circle class="ink no-line" cx="104.0" cy="90.0" r="2.6"/>
+  <rect class="ink no-line" x="24" y="70.5" width="8" height="3"/>
+  <rect class="ink no-line" x="26.5" y="68" width="3" height="8"/>
+  <path class="thin" d="M28 64V58M28 80V86M36 72H42"/>
+  <rect class="ink no-line" x="144" y="70.5" width="8" height="3"/>
+  <rect class="ink no-line" x="146.5" y="68" width="3" height="8"/>
+  <path class="thin" d="M148 64V58M148 80V86M140 72H134"/>
+  <text x="88" y="150" text-anchor="middle">Prophase</text>
+  <ellipse class="butter" cx="262" cy="72" rx="78" ry="56"/>
+  <path class="thin" d="M200 72L257 36M324 72L267 36M200 72L257 60M324 72L267 60M200 72L257 84M324 72L267 84M200 72L257 108M324 72L267 108"/>
+  <path class="rose-ink bold" d="M259.4 27.0L259.4 45.0"/>
+  <path class="rose-ink bold" d="M264.6 27.0L264.6 45.0"/>
+  <circle class="ink no-line" cx="262.0" cy="36.0" r="2.6"/>
+  <path class="sky-ink bold" d="M259.4 54.0L259.4 66.0"/>
+  <path class="sky-ink bold" d="M264.6 54.0L264.6 66.0"/>
+  <circle class="ink no-line" cx="262.0" cy="60.0" r="2.6"/>
+  <path class="sky-ink bold" d="M259.4 75.0L259.4 93.0"/>
+  <path class="sky-ink bold" d="M264.6 75.0L264.6 93.0"/>
+  <circle class="ink no-line" cx="262.0" cy="84.0" r="2.6"/>
+  <path class="rose-ink bold" d="M259.4 102.0L259.4 114.0"/>
+  <path class="rose-ink bold" d="M264.6 102.0L264.6 114.0"/>
+  <circle class="ink no-line" cx="262.0" cy="108.0" r="2.6"/>
+  <rect class="ink no-line" x="194" y="70.5" width="8" height="3"/>
+  <rect class="ink no-line" x="196.5" y="68" width="3" height="8"/>
+  <rect class="ink no-line" x="322" y="70.5" width="8" height="3"/>
+  <rect class="ink no-line" x="324.5" y="68" width="3" height="8"/>
+  <text x="262" y="150" text-anchor="middle">Metaphase</text>
+  <ellipse class="butter" cx="88" cy="242" rx="78" ry="56"/>
+  <path class="thin" d="M26 242L58 212M150 242L118 212M26 242L58 232M150 242L118 232M26 242L58 252M150 242L118 252M26 242L58 272M150 242L118 272"/>
+  <path class="rose-ink bold" d="M68.4 202.9L58 212L68.4 221.1"/>
+  <circle class="ink no-line" cx="58" cy="212" r="2.6"/>
+  <path class="rose-ink bold" d="M107.6 202.9L118 212L107.6 221.1"/>
+  <circle class="ink no-line" cx="118" cy="212" r="2.6"/>
+  <path class="sky-ink bold" d="M64.4 226.4L58 232L64.4 237.6"/>
+  <circle class="ink no-line" cx="58" cy="232" r="2.6"/>
+  <path class="sky-ink bold" d="M111.6 226.4L118 232L111.6 237.6"/>
+  <circle class="ink no-line" cx="118" cy="232" r="2.6"/>
+  <path class="sky-ink bold" d="M68.4 242.9L58 252L68.4 261.1"/>
+  <circle class="ink no-line" cx="58" cy="252" r="2.6"/>
+  <path class="sky-ink bold" d="M107.6 242.9L118 252L107.6 261.1"/>
+  <circle class="ink no-line" cx="118" cy="252" r="2.6"/>
+  <path class="rose-ink bold" d="M64.4 266.4L58 272L64.4 277.6"/>
+  <circle class="ink no-line" cx="58" cy="272" r="2.6"/>
+  <path class="rose-ink bold" d="M111.6 266.4L118 272L111.6 277.6"/>
+  <circle class="ink no-line" cx="118" cy="272" r="2.6"/>
+  <rect class="ink no-line" x="20" y="240.5" width="8" height="3"/>
+  <rect class="ink no-line" x="22.5" y="238" width="3" height="8"/>
+  <rect class="ink no-line" x="148" y="240.5" width="8" height="3"/>
+  <rect class="ink no-line" x="150.5" y="238" width="3" height="8"/>
+  <text x="88" y="320" text-anchor="middle">Anaphase</text>
+  <path class="butter" d="M262 202C232 180 182 186 182 242C182 298 232 304 262 282C292 304 342 298 342 242C342 186 292 180 262 202Z"/>
+  <circle class="lilac" cx="222" cy="242" r="24"/>
+  <path class="rose-ink" d="M205 234q3.5 -5 7 0t7 0"/>
+  <path class="sky-ink" d="M221 232q3.5 -5 7 0t7 0"/>
+  <path class="sky-ink" d="M207 250q3.5 -5 7 0t7 0"/>
+  <path class="rose-ink" d="M223 250q3.5 -5 7 0t7 0"/>
+  <circle class="lilac" cx="302" cy="242" r="24"/>
+  <path class="rose-ink" d="M285 234q3.5 -5 7 0t7 0"/>
+  <path class="sky-ink" d="M301 232q3.5 -5 7 0t7 0"/>
+  <path class="sky-ink" d="M287 250q3.5 -5 7 0t7 0"/>
+  <path class="rose-ink" d="M303 250q3.5 -5 7 0t7 0"/>
+  <text x="262" y="320" text-anchor="middle">Telophase</text>
+</svg>
