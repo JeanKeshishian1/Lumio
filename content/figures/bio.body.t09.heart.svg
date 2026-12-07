@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 344">
+  <!-- Simplified heart cut open, seen from the front: the learner's right
+       side of the heart is on the left of the picture. -->
+  <!-- Heart wall (myocardium) -->
+  <path class="peach" d="M52 112Q52 96 68 96H276Q292 96 292 112V220Q292 270 245 305Q215 328 185 322Q140 312 100 280Q52 242 52 200Z"/>
+
+  <!-- Vessels: outline stroke, then pastel stroke -->
+  <g>
+    <!-- Pulmonary artery branches (pass under the aortic arch) -->
+    <path class="tube" d="M156 74H112M156 74H226"/>
+    <path class="tube-sky" d="M156 74H112M156 74H226"/>
+    <!-- Pulmonary trunk -->
+    <path class="tube" d="M156 210V74"/>
+    <path class="tube-sky" d="M156 210V74"/>
+    <!-- Aorta -->
+    <path class="tube" d="M186 210V34Q186 18 202 18H238Q254 18 254 34V74"/>
+    <path class="tube-rose" d="M186 210V34Q186 18 202 18H238Q254 18 254 34V74"/>
+    <!-- Superior vena cava -->
+    <path class="tube" d="M91 6V116"/>
+    <path class="tube-sky" d="M91 6V116"/>
+    <!-- Inferior vena cava -->
+    <path class="tube" d="M72 150H38V334"/>
+    <path class="tube-sky" d="M72 150H38V334"/>
+    <!-- Pulmonary veins -->
+    <path class="tube" d="M272 132H344M272 156H344"/>
+    <path class="tube-rose" d="M272 132H344M272 156H344"/>
+  </g>
+
+  <!-- Right side: oxygen-poor blood -->
+  <path class="sky no-line" d="M80 108H124Q140 108 140 124V164Q140 176 128 180L124 186Q128 192 138 192H164V290Q132 290 104 266Q72 238 70 206Q70 192 82 190L84 186L80 180Q64 176 64 164V124Q64 108 80 108Z"/>
+  <path d="M100 108H124Q140 108 140 124V164Q140 176 128 180L124 186Q128 192 138 192H148M164 192V290Q132 290 104 266Q72 238 70 206Q70 192 82 190L84 186L80 180Q64 176 64 164V159M64 141V124Q64 108 80 108H82"/>
+
+  <!-- Left side: oxygen-rich blood -->
+  <path class="rose no-line" d="M212 108H268Q280 108 280 120V166Q280 176 270 180L258 186Q264 192 272 192V220Q270 262 236 288Q208 304 178 300V192H206Q214 192 216 186L212 180Q200 176 200 166V120Q200 108 212 108Z"/>
+  <path d="M194 192H206Q214 192 216 186L212 180Q200 176 200 166V120Q200 108 212 108H268Q280 108 280 120V123M280 141V147M280 165V166Q280 176 270 180L258 186Q264 192 272 192V220Q270 262 236 288Q208 304 178 300V192"/>
+
+  <!-- Semilunar valves: little cups at the exits -->
+  <path class="thin" d="M149 190Q152.5 184 156 190Q159.5 184 163 190M179 190Q182.5 184 186 190Q189.5 184 193 190"/>
+
+  <!-- Atrioventricular valves: flaps, tendon cords and small muscles -->
+  <path d="M86 186Q92 196 96 204M122 186Q116 196 112 204M218 186Q224 196 228 204M256 186Q250 196 246 204"/>
+  <path class="thin" d="M96 204L99 211M112 204L109 211M228 204L231 211M246 204L243 211"/>
+  <ellipse class="peach thin" cx="99" cy="215" rx="4" ry="5"/>
+  <ellipse class="peach thin" cx="109" cy="215" rx="4" ry="5"/>
+  <ellipse class="peach thin" cx="231" cy="215" rx="4" ry="5"/>
+  <ellipse class="peach thin" cx="243" cy="215" rx="4" ry="5"/>
+
+  <!-- Flow arrows -->
+  <g class="ink no-line">
+    <path d="M86 18L96 18L91 26Z"/>
+    <path d="M33 304L43 304L38 296Z"/>
+    <path d="M114 69L114 79L106 74Z"/>
+    <path d="M224 69L224 79L232 74Z"/>
+    <path d="M249 66L259 66L254 74Z"/>
+    <path d="M330 127L330 137L322 132Z"/>
+    <path d="M330 151L330 161L322 156Z"/>
+  </g>
+
+  <!-- Chamber labels -->
+  <text x="102" y="140" text-anchor="middle">Right</text>
+  <text x="102" y="157" text-anchor="middle">atrium</text>
+  <text x="240" y="140" text-anchor="middle">Left</text>
+  <text x="240" y="157" text-anchor="middle">atrium</text>
+  <text x="128" y="240" text-anchor="middle">Right</text>
+  <text x="128" y="257" text-anchor="middle">ventricle</text>
+  <text x="226" y="240" text-anchor="middle">Left</text>
+  <text x="226" y="257" text-anchor="middle">ventricle</text>
+
+  <!-- Vessel labels -->
+  <text class="small" x="76" y="30" text-anchor="end">Superior</text>
+  <text class="small" x="76" y="45" text-anchor="end">vena cava</text>
+  <text class="small" x="140" y="42" text-anchor="middle">Pulmonary</text>
+  <text class="small" x="140" y="56" text-anchor="middle">artery</text>
+  <text class="small" x="268" y="44">Aorta</text>
+  <text class="small" x="348" y="70" text-anchor="end">Pulmonary</text>
+  <text class="small" x="348" y="84" text-anchor="end">veins</text>
+  <text class="small" x="54" y="338">Inferior vena cava</text>
+</svg>
