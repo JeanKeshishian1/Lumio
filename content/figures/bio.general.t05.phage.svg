@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 290">
+  <!-- Bacteriophage T4, much enlarged, landing on a bacterium. -->
+  <!-- Bacterial wall -->
+  <path class="peach" d="M0 250Q170 238 340 250V290H0Z"/>
+  <!-- Head: many-sided protein capsid with DNA inside -->
+  <path class="lilac" d="M140 22L170 8L200 22V78L170 92L140 78Z"/>
+  <path class="rose-ink" d="M156 30Q184 34 160 46Q148 56 178 58Q192 62 168 72Q156 78 176 82"/>
+  <!-- Collar, tail with sheath -->
+  <path class="surface" d="M160 92H180V100H160Z"/>
+  <path class="mint" d="M158 100H182V190H158Z"/>
+  <path class="thin" d="M158 112H182M158 124H182M158 136H182M158 148H182M158 160H182M158 172H182"/>
+  <path class="thin" d="M170 100V190"/>
+  <!-- Base plate and tail fibres -->
+  <path class="butter" d="M146 190H194V200H146Z"/>
+  <path d="M150 198L116 222L132 248M190 198L224 222L208 248M156 200L140 226L150 247M184 200L200 226L190 247"/>
+  <!-- Labels -->
+  <path class="lead" d="M202 30L248 24"/>
+  <text class="small" x="252" y="22">Head</text>
+  <text class="small muted" x="252" y="36">(protein coat)</text>
+  <path class="lead" d="M176 66L248 66"/>
+  <text class="small" x="252" y="70">DNA</text>
+  <path class="lead" d="M184 140L248 132"/>
+  <text class="small" x="252" y="128">Tail with</text>
+  <text class="small" x="252" y="142">contractile</text>
+  <text class="small" x="252" y="156">sheath</text>
+  <path class="lead" d="M146 195L96 180"/>
+  <text class="small" x="92" y="176" text-anchor="end">Base plate</text>
+  <path class="lead" d="M120 226L86 226"/>
+  <text class="small" x="82" y="230" text-anchor="end">Tail fibres</text>
+  <text class="small" x="170" y="278" text-anchor="middle">Bacterial wall</text>
+</svg>

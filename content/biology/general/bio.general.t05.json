@@ -32,7 +32,12 @@
       },
       {
         "heading": "Bacteriophages",
-        "body": "**Bacteriophages** (\"bacteria eaters\"), discovered by Frederick Twort (1915) and Félix d'Hérelle (1917), are viruses that infect **bacteria**. The best studied, **phage T4**, has:\n\n- a **head** (a many-sided protein capsid) containing **DNA**;\n- a hollow **tail** with a contractile **sheath**;\n- a **base plate** with **tail fibres** that grip the bacterial wall.\n\nThe phage attaches to the bacterium, an enzyme in its tail makes a hole in the wall, the sheath contracts and **only the DNA is injected**, like a syringe; the empty protein coat stays outside. In the **lytic cycle**, the bacterium makes new phages and **bursts** within about half an hour, releasing a hundred or more. In the **lysogenic cycle**, the phage DNA is built into the bacterial chromosome and copied with it for many generations before turning lytic.\n\nPhages are used to **treat** some bacterial infections (phage therapy) and as tools in genetic engineering."
+        "body": "**Bacteriophages** (\"bacteria eaters\"), discovered by Frederick Twort (1915) and Félix d'Hérelle (1917), are viruses that infect **bacteria**. The best studied, **phage T4**, has:\n\n- a **head** (a many-sided protein capsid) containing **DNA**;\n- a hollow **tail** with a contractile **sheath**;\n- a **base plate** with **tail fibres** that grip the bacterial wall.\n\nThe phage attaches to the bacterium, an enzyme in its tail makes a hole in the wall, the sheath contracts and **only the DNA is injected**, like a syringe; the empty protein coat stays outside. In the **lytic cycle**, the bacterium makes new phages and **bursts** within about half an hour, releasing a hundred or more. In the **lysogenic cycle**, the phage DNA is built into the bacterial chromosome and copied with it for many generations before turning lytic.\n\nPhages are used to **treat** some bacterial infections (phage therapy) and as tools in genetic engineering.",
+        "figure": {
+          "file": "bio.general.t05.phage.svg",
+          "alt": "Bacteriophage T4 standing on a bacterial wall. A many-sided protein head holds the DNA; below it is a hollow tail wrapped in a contractile sheath, ending in a base plate with tail fibres that grip the bacterium.",
+          "caption": "Phage T4: the head holds the DNA, which is injected through the tail when the sheath contracts."
+        }
       },
       {
         "heading": "Viruses and disease",
