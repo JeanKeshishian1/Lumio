@@ -1,0 +1,188 @@
+{
+  "id": "chem.organic.c03.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.organic.t32", "chem.organic.t33", "chem.organic.t34"],
+  "questions": [
+    {
+      "id": "chem.organic.c03.chapter.q01",
+      "type": "single",
+      "prompt": "Which compound is a phenol rather than an alcohol?",
+      "options": [
+        {
+          "text": "C₆H₅OH",
+          "explanation": "Right: –OH directly on the ring."
+        },
+        {
+          "text": "C₆H₅CH₂OH",
+          "explanation": "–OH on a side-chain carbon: an aromatic alcohol."
+        },
+        {
+          "text": "C₂H₄(OH)₂",
+          "explanation": "A diol."
+        },
+        {
+          "text": "C₃H₅(OH)₃",
+          "explanation": "A triol."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phenols have –OH bonded to an aromatic carbon.",
+      "difficulty": 2,
+      "tags": ["hydroxyl compounds"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each test to the substance it detects.",
+      "pairs": [
+        {
+          "left": "Violet colour with FeCl₃",
+          "right": "Phenol"
+        },
+        {
+          "left": "Bright blue solution with fresh Cu(OH)₂",
+          "right": "Glycerol"
+        },
+        {
+          "left": "Hot black CuO wire turns red",
+          "right": "Ethanol"
+        },
+        {
+          "left": "Decolourises hot KMnO₄ but not bromine water",
+          "right": "Toluene"
+        }
+      ],
+      "explanation": "Each functional group or ring has its own sign.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q03",
+      "type": "ordering",
+      "prompt": "Put these in order from the weakest to the strongest acid.",
+      "items": ["Ethanol", "Phenol", "Carbonic acid"],
+      "explanation": "Ethanol doesn't react with NaOH; phenol does; CO₂ releases phenol from phenoxide.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q04",
+      "type": "single",
+      "prompt": "Which pair shows the benzene ring changing how a neighbouring group reacts?",
+      "options": [
+        {
+          "text": "Phenol reacts with NaOH; ethanol doesn't",
+          "explanation": "Right: the ring makes –OH more acidic."
+        },
+        {
+          "text": "Benzene and toluene both burn",
+          "explanation": "Burning shows nothing about mutual influence."
+        },
+        {
+          "text": "Ethanol and glycerol both react with sodium",
+          "explanation": "Neither has a ring."
+        },
+        {
+          "text": "Benzene adds hydrogen on nickel",
+          "explanation": "That is a reaction of the ring itself."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Likewise toluene's CH₃ is oxidised by KMnO₄ but methane's isn't.",
+      "difficulty": 3,
+      "tags": ["mutual influence"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q05",
+      "type": "multiple",
+      "prompt": "Which substitutions on the ring need no catalyst? Select all that apply.",
+      "options": [
+        {
+          "text": "Phenol + bromine water",
+          "explanation": "Yes: the –OH activates the ring."
+        },
+        {
+          "text": "Benzene + Br₂",
+          "explanation": "No: needs FeBr₃."
+        },
+        {
+          "text": "Benzene + CH₃Cl",
+          "explanation": "No: needs AlCl₃."
+        },
+        {
+          "text": "Toluene + Cl₂ in the ring",
+          "explanation": "No: needs FeCl₃."
+        }
+      ],
+      "answer": [0],
+      "explanation": "Only phenol's strongly activated ring brominates at once.",
+      "difficulty": 3,
+      "tags": ["substitution"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q06",
+      "type": "true_false",
+      "prompt": "Benzene, methanol, ethylene glycol and phenol are all toxic.",
+      "answer": true,
+      "explanation": "True. Benzene is carcinogenic, methanol and ethylene glycol are deadly if swallowed, and phenol burns the skin. Glycerol is the harmless one in this chapter.",
+      "difficulty": 1,
+      "tags": ["safety"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q07",
+      "type": "single",
+      "prompt": "Which reaction gives ethylene glycol?",
+      "options": [
+        {
+          "text": "Ethene + aqueous KMnO₄",
+          "explanation": "Right: mild oxidation."
+        },
+        {
+          "text": "Ethene + water (H₃PO₄)",
+          "explanation": "That gives ethanol."
+        },
+        {
+          "text": "Ethanol + conc. H₂SO₄",
+          "explanation": "That gives ethene or diethyl ether."
+        },
+        {
+          "text": "Benzene + ethene",
+          "explanation": "That gives ethylbenzene."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each carbon of the double bond gains an –OH.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q08",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is released when 0.2 mol of glycerol reacts with excess sodium?",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "0.2 * 1.5 * 22.4",
+      "explanation": "Three –OH groups: 1 mol glycerol gives 1.5 mol H₂; 0.3 mol × 22.4 = 6.72 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.organic.c03.chapter.q09",
+      "type": "numeric",
+      "prompt": "A mixture of 0.1 mol phenol and 0.1 mol ethanol reacts with excess sodium. What volume of hydrogen (STP) is released?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "(0.1 + 0.1) / 2 * 22.4",
+      "explanation": "Both have one –OH: 0.2 mol of –OH gives 0.1 mol H₂ = 2.24 L.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 15 to 17)",
+    "reviewedAt": "2026-12-07"
+  }
+}

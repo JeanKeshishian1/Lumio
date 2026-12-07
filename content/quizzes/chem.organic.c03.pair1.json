@@ -1,0 +1,136 @@
+{
+  "id": "chem.organic.c03.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.organic.t32", "chem.organic.t33"],
+  "questions": [
+    {
+      "id": "chem.organic.c03.pair1.q01",
+      "type": "single",
+      "prompt": "Why does ethanol mix with water in any ratio while benzene doesn't dissolve?",
+      "options": [
+        {
+          "text": "Ethanol's –OH forms hydrogen bonds with water",
+          "explanation": "Right."
+        },
+        {
+          "text": "Benzene is heavier than water",
+          "explanation": "It is lighter, and density isn't the reason."
+        },
+        {
+          "text": "Ethanol is ionic",
+          "explanation": "It is covalent."
+        },
+        {
+          "text": "Benzene reacts with water",
+          "explanation": "It doesn't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Benzene is a non-polar hydrocarbon with no –OH group.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.organic.c03.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each substance to how it behaves with the reagent.",
+      "pairs": [
+        {
+          "left": "Benzene + bromine water",
+          "right": "No reaction"
+        },
+        {
+          "left": "Toluene + hot KMnO₄",
+          "right": "Decolourised: benzoic acid forms"
+        },
+        {
+          "left": "Ethanol + sodium",
+          "right": "Hydrogen bubbles"
+        }
+      ],
+      "explanation": "The benzene ring resists addition, the ring activates toluene's CH₃, and the –OH of alcohols reacts with sodium.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c03.pair1.q03",
+      "type": "true_false",
+      "prompt": "Both benzene and ethanol react by substitution with a hydrogen halide or halogen under the right conditions.",
+      "answer": true,
+      "explanation": "True. Benzene + Br₂ (FeBr₃) → C₆H₅Br; ethanol + HBr → C₂H₅Br.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.c03.pair1.q04",
+      "type": "single",
+      "prompt": "Ethanol heated with concentrated H₂SO₄ above 140 °C gives a gas. What does that gas give with benzene and an AlCl₃ catalyst?",
+      "options": [
+        {
+          "text": "Ethylbenzene",
+          "explanation": "Right: ethene alkylates benzene."
+        },
+        {
+          "text": "Toluene",
+          "explanation": "That needs a CH₃ group."
+        },
+        {
+          "text": "Diethyl ether",
+          "explanation": "That forms below 140 °C and doesn't react with benzene."
+        },
+        {
+          "text": "Nitrobenzene",
+          "explanation": "That needs nitric acid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "C₂H₅OH → C₂H₄ + H₂O; C₆H₆ + C₂H₄ → C₆H₅C₂H₅.",
+      "difficulty": 2,
+      "tags": ["dehydration"]
+    },
+    {
+      "id": "chem.organic.c03.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which pairs are isomers? Select all that apply.",
+      "options": [
+        {
+          "text": "Ethanol and dimethyl ether",
+          "explanation": "Yes: both C₂H₆O."
+        },
+        {
+          "text": "Ethylbenzene and p-xylene",
+          "explanation": "Yes: both C₈H₁₀."
+        },
+        {
+          "text": "Propan-1-ol and propan-2-ol",
+          "explanation": "Yes: both C₃H₈O."
+        },
+        {
+          "text": "Benzene and toluene",
+          "explanation": "No: homologues."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Homologues differ by CH₂; isomers share a formula.",
+      "difficulty": 2,
+      "tags": ["formulas"]
+    },
+    {
+      "id": "chem.organic.c03.pair1.q06",
+      "type": "numeric",
+      "prompt": "23 g of ethanol is dehydrated to ethene, and all the ethene is used to alkylate benzene. What mass of ethylbenzene forms? (M: C₂H₅OH 46, C₈H₁₀ 106 g/mol)",
+      "answer": 53,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "23 / 46 * 106",
+      "explanation": "0.5 mol ethanol → 0.5 mol ethene (11.2 L) → 0.5 mol ethylbenzene = 53 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 15 to 17)",
+    "reviewedAt": "2026-12-07"
+  }
+}
