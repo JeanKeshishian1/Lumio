@@ -1,0 +1,182 @@
+{
+  "id": "chem.inorganic.c01.chapter",
+  "kind": "chapter",
+  "topicIds": [
+    "chem.inorganic.t13",
+    "chem.inorganic.t14",
+    "chem.inorganic.t15"
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.c01.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each gas to a way of making it.",
+      "pairs": [
+        {
+          "left": "Hydrogen",
+          "right": "Zinc with hydrochloric acid"
+        },
+        {
+          "left": "Chlorine",
+          "right": "MnO₂ with concentrated HCl"
+        },
+        {
+          "left": "Oxygen",
+          "right": "Heating potassium permanganate"
+        },
+        {
+          "left": "Ozone",
+          "right": "Electric discharge through oxygen"
+        }
+      ],
+      "explanation": "One lab method for each gas of this chapter.",
+      "difficulty": 1,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each gas to its test.",
+      "pairs": [
+        {
+          "left": "Hydrogen",
+          "right": "A lit splint gives a squeaky pop"
+        },
+        {
+          "left": "Oxygen",
+          "right": "A glowing splint relights"
+        },
+        {
+          "left": "Chlorine",
+          "right": "Moist potassium iodide–starch paper turns blue"
+        }
+      ],
+      "explanation": "Hydrogen burns, oxygen supports burning, and chlorine frees iodine from KI.",
+      "difficulty": 1,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q03",
+      "type": "single",
+      "prompt": "Which of these gases is lighter than air?",
+      "options": [
+        {
+          "text": "Hydrogen",
+          "explanation": "Right: M = 2 g/mol, far below 29."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "M = 32, slightly heavier than air."
+        },
+        {
+          "text": "Chlorine",
+          "explanation": "M = 71, much heavier."
+        },
+        {
+          "text": "Ozone",
+          "explanation": "M = 48, heavier."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Compare each molar mass with 29 g/mol for air.",
+      "difficulty": 1,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q04",
+      "type": "multiple",
+      "prompt": "Which substances free iodine from potassium iodide solution? Select all that apply.",
+      "options": [
+        {
+          "text": "Chlorine",
+          "explanation": "Yes: Cl₂ + 2KI → 2KCl + I₂."
+        },
+        {
+          "text": "Ozone",
+          "explanation": "Yes: 2KI + O₃ + H₂O → I₂ + 2KOH + O₂."
+        },
+        {
+          "text": "Hydrogen peroxide (acidified)",
+          "explanation": "Yes: 2KI + H₂O₂ + H₂SO₄ → I₂ + K₂SO₄ + 2H₂O."
+        },
+        {
+          "text": "Hydrogen",
+          "explanation": "No: hydrogen is a reducing agent."
+        },
+        {
+          "text": "Oxygen (at room temperature)",
+          "explanation": "No: this is how ozone is told apart from oxygen."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Only oxidisers stronger than iodine can take electrons from iodide ions.",
+      "difficulty": 2,
+      "tags": ["redox"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q05",
+      "type": "single",
+      "prompt": "In which reaction is the oxygen of H₂O₂ only reduced?",
+      "options": [
+        {
+          "text": "PbS + 4H₂O₂ → PbSO₄ + 4H₂O",
+          "explanation": "Right: O goes from −1 to −2."
+        },
+        {
+          "text": "2KMnO₄ + 5H₂O₂ + 3H₂SO₄ → … + 5O₂ + …",
+          "explanation": "Here O is oxidised from −1 to 0."
+        },
+        {
+          "text": "2H₂O₂ → 2H₂O + O₂",
+          "explanation": "Here O is both reduced (to −2) and oxidised (to 0)."
+        },
+        {
+          "text": "BaO₂ + H₂SO₄ → BaSO₄ + H₂O₂",
+          "explanation": "Not a redox reaction."
+        }
+      ],
+      "answer": 0,
+      "explanation": "H₂O₂ is an oxidiser towards PbS and a reducer towards KMnO₄.",
+      "difficulty": 2,
+      "tags": ["peroxide", "redox"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q06",
+      "type": "numeric",
+      "prompt": "What mass of potassium permanganate must be heated to give the oxygen needed to burn 2.24 L of hydrogen (STP)? (M(KMnO₄) = 158 g/mol)",
+      "answer": 15.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.24 / 22.4 / 2 * 2 * 158",
+      "explanation": "2H₂ + O₂ → 2H₂O: 0.1 mol H₂ needs 0.05 mol O₂. 2KMnO₄ → … + O₂, so 0.1 mol KMnO₄ = 15.8 g.",
+      "difficulty": 3,
+      "tags": ["hydrogen", "oxygen"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q07",
+      "type": "numeric",
+      "prompt": "What is the mass fraction of oxygen in hydrogen peroxide, H₂O₂?",
+      "answer": 94.1,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "32 / 34 * 100",
+      "explanation": "ω(O) = 32 / 34 × 100% ≈ 94.1% (compared with 88.9% in water).",
+      "difficulty": 2,
+      "tags": ["peroxide", "calculation"]
+    },
+    {
+      "id": "chem.inorganic.c01.chapter.q08",
+      "type": "true_false",
+      "prompt": "Hydrogen, chlorine and oxygen all exist as diatomic molecules at room temperature.",
+      "answer": true,
+      "explanation": "True: H₂, Cl₂ and O₂. Ozone, O₃, is triatomic.",
+      "difficulty": 1,
+      "tags": ["properties"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
