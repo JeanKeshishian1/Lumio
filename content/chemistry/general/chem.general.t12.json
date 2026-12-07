@@ -1,0 +1,413 @@
+{
+  "id": "chem.general.t12",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c04",
+  "number": 12,
+  "title": "Classes of inorganic compounds",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Oxides",
+        "body": "**Oxides** are compounds of two elements, one of which is oxygen in the −2 state.\n\n- **Basic oxides** are oxides of metals in low oxidation states (+1, +2): Na₂O, CaO, MgO, CuO, FeO. They react with acids to give a salt and water: CaO + 2HCl → CaCl₂ + H₂O. Oxides of the most active metals react with water to give alkalis: Na₂O + H₂O → 2NaOH.\n- **Acidic oxides** are oxides of non-metals (CO₂, SO₂, SO₃, P₂O₅, SiO₂) and of metals in high oxidation states (CrO₃, Mn₂O₇). They react with bases: CO₂ + 2NaOH → Na₂CO₃ + H₂O. Most react with water to give acids: SO₃ + H₂O → H₂SO₄ (SiO₂ does not).\n- **Amphoteric oxides** (ZnO, Al₂O₃, BeO, Cr₂O₃) react with both acids and alkalis: ZnO + 2HCl → ZnCl₂ + H₂O; ZnO + 2NaOH → Na₂ZnO₂ + H₂O (on fusing).\n- **Non-salt-forming oxides** (CO, NO, N₂O) form no salts.\n\nBasic and acidic oxides react with each other: CaO + CO₂ → CaCO₃."
+      },
+      {
+        "heading": "Acids and bases",
+        "body": "**Acids** give H⁺ ions in water. They are *oxygen-free* (HCl, HBr, H₂S) or *oxyacids* (HNO₃, H₂SO₄, H₃PO₄), and *monobasic* (HCl), *dibasic* (H₂SO₄) or *tribasic* (H₃PO₄) by the number of H⁺ they can give. **Strong** acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. **Weak**: H₂S, H₂CO₃, H₂SO₃, HF, CH₃COOH. Acids turn litmus red and react with:\n\n- metals before hydrogen: Zn + 2HCl → ZnCl₂ + H₂↑ (nitric acid and concentrated sulfuric acid react differently);\n- basic oxides and bases (**neutralisation**): NaOH + HCl → NaCl + H₂O;\n- salts, when a gas, precipitate or weaker acid forms: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑.\n\n**Bases** contain OH⁻ groups. Soluble bases are **alkalis**: LiOH, NaOH, KOH, Ba(OH)₂, and slightly soluble Ca(OH)₂. They turn phenolphthalein crimson and react with acids, acidic oxides and salts (if a precipitate forms): CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄. **Insoluble bases** such as Cu(OH)₂ and Fe(OH)₃ break down on heating: Cu(OH)₂ → CuO + H₂O. **Amphoteric hydroxides** (Zn(OH)₂, Al(OH)₃) dissolve in both acids and alkalis."
+      },
+      {
+        "heading": "Salts",
+        "body": "**Salts** are made of metal (or ammonium) cations and acid-residue anions.\n\n- **Normal salts:** all H of the acid replaced: NaCl, K₂SO₄, Ca₃(PO₄)₂.\n- **Acid salts:** some H left: NaHCO₃ (baking soda), NaHSO₄, KH₂PO₄. They form with an excess of a polybasic acid.\n- **Basic salts:** some OH left: CuOHCl, (CuOH)₂CO₃ (malachite).\n- **Double salts:** two cations: KAl(SO₄)₂·12H₂O (alum).\n- **Complex salts:** a complex ion: Na[Al(OH)₄].\n\nWays to make salts include metal + non-metal (2Na + Cl₂ → 2NaCl), metal + acid, oxide + acid, base + acid, and two salts in solution when a precipitate forms (AgNO₃ + NaCl → AgCl↓ + NaNO₃)."
+      },
+      {
+        "heading": "Hydrolysis of salts",
+        "body": "**Hydrolysis** is the reaction of salt ions with water. It happens when the salt contains the ion of a **weak** acid or a **weak** base, and it shifts the pH. The rule: the solution shows the character of the *stronger* partner.\n\n| Salt made from | Example | Hydrolysis | Solution |\n|---|---|---|---|\n| strong base + strong acid | NaCl, K₂SO₄, KNO₃ | none | neutral, pH = 7 |\n| strong base + weak acid | Na₂CO₃, K₂S, CH₃COONa | by the anion | alkaline, pH > 7 |\n| weak base + strong acid | NH₄Cl, CuSO₄, ZnCl₂, AlCl₃ | by the cation | acidic, pH < 7 |\n| weak base + weak acid | CH₃COONH₄, Al₂S₃ | both ions | near neutral |\n\nFor example, CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ makes soda solution alkaline, and Cu²⁺ + H₂O ⇌ CuOH⁺ + H⁺ makes copper sulfate solution acidic. Some salts of a weak base and a weak acid, such as Al₂S₃, are hydrolysed completely: Al₂S₃ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑, so they cannot exist in water."
+      }
+    ],
+    "keyPoints": [
+      "Oxides are basic (low-valent metals), acidic (non-metals, high-valent metals), amphoteric (ZnO, Al₂O₃) or non-salt-forming (CO, NO, N₂O).",
+      "Acids give H⁺; strong ones are HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄.",
+      "Bases contain OH⁻; soluble bases are alkalis; insoluble bases decompose on heating.",
+      "Salts are normal, acid (NaHCO₃), basic (CuOHCl), double or complex.",
+      "Hydrolysis needs a weak partner; the solution shows the stronger partner's character: Na₂CO₃ alkaline, CuSO₄ acidic, NaCl neutral."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t12.f01",
+      "front": "Basic oxides",
+      "back": "Oxides of metals in +1/+2 states (Na₂O, CaO, CuO); react with acids."
+    },
+    {
+      "id": "chem.general.t12.f02",
+      "front": "Acidic oxides",
+      "back": "Oxides of non-metals and high-valent metals (CO₂, SO₃, P₂O₅, CrO₃); react with bases."
+    },
+    {
+      "id": "chem.general.t12.f03",
+      "front": "Amphoteric oxides",
+      "back": "ZnO, Al₂O₃, BeO, Cr₂O₃: react with both acids and alkalis."
+    },
+    {
+      "id": "chem.general.t12.f04",
+      "front": "Non-salt-forming oxides",
+      "back": "CO, NO, N₂O"
+    },
+    {
+      "id": "chem.general.t12.f05",
+      "front": "Strong acids",
+      "back": "HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄"
+    },
+    {
+      "id": "chem.general.t12.f06",
+      "front": "Basicity of an acid",
+      "back": "The number of H⁺ it can give: HCl monobasic, H₂SO₄ dibasic, H₃PO₄ tribasic."
+    },
+    {
+      "id": "chem.general.t12.f07",
+      "front": "Alkalis",
+      "back": "Water-soluble bases: LiOH, NaOH, KOH, Ba(OH)₂, Ca(OH)₂ (slightly)."
+    },
+    {
+      "id": "chem.general.t12.f08",
+      "front": "Neutralisation",
+      "back": "Acid + base → salt + water, e.g. NaOH + HCl → NaCl + H₂O."
+    },
+    {
+      "id": "chem.general.t12.f09",
+      "front": "Amphoteric hydroxides",
+      "back": "Zn(OH)₂, Al(OH)₃: dissolve in acids and in alkalis."
+    },
+    {
+      "id": "chem.general.t12.f10",
+      "front": "Acid salt",
+      "back": "Some H of the acid remains: NaHCO₃, NaHSO₄."
+    },
+    {
+      "id": "chem.general.t12.f11",
+      "front": "Basic salt",
+      "back": "Some OH of the base remains: CuOHCl, (CuOH)₂CO₃."
+    },
+    {
+      "id": "chem.general.t12.f12",
+      "front": "Hydrolysis of salts",
+      "back": "Reaction of a salt's weak-acid or weak-base ion with water, changing the pH."
+    },
+    {
+      "id": "chem.general.t12.f13",
+      "front": "pH of Na₂CO₃ solution",
+      "back": "Alkaline (pH > 7): strong base + weak acid."
+    },
+    {
+      "id": "chem.general.t12.f14",
+      "front": "pH of CuSO₄ or NH₄Cl solution",
+      "back": "Acidic (pH < 7): weak base + strong acid."
+    },
+    {
+      "id": "chem.general.t12.f15",
+      "front": "pH of NaCl solution",
+      "back": "Neutral (pH = 7): no hydrolysis."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "chem.general.t12.q01",
+      "type": "single",
+      "prompt": "Which of these is an acidic oxide?",
+      "options": [
+        {
+          "text": "SO₃",
+          "explanation": "Right: it gives H₂SO₄ with water."
+        },
+        {
+          "text": "CaO",
+          "explanation": "A basic oxide: it gives Ca(OH)₂."
+        },
+        {
+          "text": "ZnO",
+          "explanation": "Amphoteric."
+        },
+        {
+          "text": "CO",
+          "explanation": "Non-salt-forming."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Oxides of non-metals in high oxidation states, such as SO₃, are acidic.",
+      "difficulty": 1,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.general.t12.q02",
+      "type": "matching",
+      "prompt": "Match each oxide to its type.",
+      "pairs": [
+        {
+          "left": "Na₂O",
+          "right": "Basic"
+        },
+        {
+          "left": "P₂O₅",
+          "right": "Acidic"
+        },
+        {
+          "left": "Al₂O₃",
+          "right": "Amphoteric"
+        },
+        {
+          "left": "NO",
+          "right": "Non-salt-forming"
+        }
+      ],
+      "explanation": "Active metal oxide → basic; non-metal oxide → acidic; Al₂O₃ reacts with acids and alkalis; NO forms no salts.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.general.t12.q03",
+      "type": "multiple",
+      "prompt": "Which oxides react with both hydrochloric acid and sodium hydroxide? Select all that apply.",
+      "options": [
+        {
+          "text": "ZnO",
+          "explanation": "Yes: amphoteric."
+        },
+        {
+          "text": "Al₂O₃",
+          "explanation": "Yes: amphoteric."
+        },
+        {
+          "text": "CaO",
+          "explanation": "No: basic, it reacts only with acids."
+        },
+        {
+          "text": "CO₂",
+          "explanation": "No: acidic, it reacts only with bases."
+        },
+        {
+          "text": "CuO",
+          "explanation": "No: basic."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Only amphoteric oxides react with both acids and alkalis.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.general.t12.q04",
+      "type": "single",
+      "prompt": "Which acid is weak?",
+      "options": [
+        {
+          "text": "H₂CO₃",
+          "explanation": "Right: carbonic acid is weak and unstable."
+        },
+        {
+          "text": "HCl",
+          "explanation": "Strong."
+        },
+        {
+          "text": "HNO₃",
+          "explanation": "Strong."
+        },
+        {
+          "text": "H₂SO₄",
+          "explanation": "Strong."
+        }
+      ],
+      "answer": 0,
+      "explanation": "HCl, HNO₃ and H₂SO₄ are strong; carbonic acid is weak.",
+      "difficulty": 1,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.general.t12.q05",
+      "type": "fill_blank",
+      "prompt": "Phosphoric acid, H₃PO₄, is a ___ acid, because it can give three H⁺ ions.",
+      "answer": ["tribasic", "three-basic", "triprotic"],
+      "explanation": "Basicity is the number of hydrogen ions an acid molecule can give.",
+      "difficulty": 1,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.general.t12.q06",
+      "type": "single",
+      "prompt": "What happens when copper(II) hydroxide is heated?",
+      "options": [
+        {
+          "text": "It breaks down into CuO and water",
+          "explanation": "Right: Cu(OH)₂ → CuO + H₂O."
+        },
+        {
+          "text": "It melts without change",
+          "explanation": "Insoluble bases decompose on heating."
+        },
+        {
+          "text": "It gives copper metal and oxygen",
+          "explanation": "The product is copper(II) oxide."
+        },
+        {
+          "text": "Nothing; bases are stable to heat",
+          "explanation": "NaOH and KOH are stable to heat, but insoluble bases are not."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Insoluble bases lose water on heating and leave the oxide.",
+      "difficulty": 2,
+      "tags": ["bases"]
+    },
+    {
+      "id": "chem.general.t12.q07",
+      "type": "true_false",
+      "prompt": "All bases are alkalis.",
+      "answer": false,
+      "explanation": "False. Only water-soluble bases (NaOH, KOH...) are alkalis; Cu(OH)₂ and Fe(OH)₃ are insoluble bases.",
+      "difficulty": 1,
+      "tags": ["bases"]
+    },
+    {
+      "id": "chem.general.t12.q08",
+      "type": "matching",
+      "prompt": "Match each salt to its type.",
+      "pairs": [
+        {
+          "left": "NaHCO₃",
+          "right": "Acid salt"
+        },
+        {
+          "left": "CuOHCl",
+          "right": "Basic salt"
+        },
+        {
+          "left": "K₂SO₄",
+          "right": "Normal salt"
+        },
+        {
+          "left": "KAl(SO₄)₂",
+          "right": "Double salt"
+        }
+      ],
+      "explanation": "Leftover H → acid salt; leftover OH → basic salt; two cations → double salt.",
+      "difficulty": 2,
+      "tags": ["salts"]
+    },
+    {
+      "id": "chem.general.t12.q09",
+      "type": "single",
+      "prompt": "Which pair reacts in solution?",
+      "options": [
+        {
+          "text": "AgNO₃ and NaCl",
+          "explanation": "Right: a white AgCl precipitate forms."
+        },
+        {
+          "text": "NaNO₃ and KCl",
+          "explanation": "All possible products are soluble, so nothing happens."
+        },
+        {
+          "text": "NaCl and KNO₃",
+          "explanation": "No precipitate, gas or water forms."
+        },
+        {
+          "text": "Cu and HCl",
+          "explanation": "Copper is after hydrogen and doesn't displace it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ion exchange reactions go when a precipitate, gas or weak electrolyte forms.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.general.t12.q10",
+      "type": "single",
+      "prompt": "Which salt solution is alkaline?",
+      "options": [
+        {
+          "text": "Na₂CO₃",
+          "explanation": "Right: strong base + weak acid; CO₃²⁻ is hydrolysed."
+        },
+        {
+          "text": "NaCl",
+          "explanation": "Neutral: no hydrolysis."
+        },
+        {
+          "text": "NH₄Cl",
+          "explanation": "Acidic: NH₄⁺ is hydrolysed."
+        },
+        {
+          "text": "CuSO₄",
+          "explanation": "Acidic: Cu²⁺ is hydrolysed."
+        }
+      ],
+      "answer": 0,
+      "explanation": "CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻, so the solution is alkaline.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.general.t12.q11",
+      "type": "matching",
+      "prompt": "Match each salt solution to its medium.",
+      "pairs": [
+        {
+          "left": "K₂S",
+          "right": "Alkaline"
+        },
+        {
+          "left": "ZnCl₂",
+          "right": "Acidic"
+        },
+        {
+          "left": "KNO₃",
+          "right": "Neutral"
+        }
+      ],
+      "explanation": "K₂S: strong base + weak acid → alkaline. ZnCl₂: weak base + strong acid → acidic. KNO₃: strong + strong → neutral.",
+      "difficulty": 3,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.general.t12.q12",
+      "type": "true_false",
+      "prompt": "Aluminium sulfide, Al₂S₃, cannot be obtained by mixing solutions, because water decomposes it completely.",
+      "answer": true,
+      "explanation": "True. Al₂S₃ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑: both ions are from weak partners, so hydrolysis is complete.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.general.t12.q13",
+      "type": "numeric",
+      "prompt": "What mass of sodium hydroxide is needed to neutralise 0.1 mol of sulfuric acid completely? (M(NaOH) = 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.1 * 2 * 40",
+      "explanation": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, so 0.2 mol NaOH = 0.2 × 40 = 8 g.",
+      "difficulty": 2,
+      "tags": ["neutralisation"]
+    }
+  ],
+  "sources": [
+    "Main classes of inorganic compounds: oxides, acids, bases and salts. Hydrolysis of salts."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 4, 14 and 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
