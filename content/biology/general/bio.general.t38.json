@@ -1,0 +1,416 @@
+{
+  "id": "bio.general.t38",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c13",
+  "number": 38,
+  "title": "Rh factor and Rh conflict",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The Rh factor",
+        "body": "The **Rh factor** is a protein **antigen** on the surface of **red blood cells**. It was discovered in **1940** by **K. Landsteiner and A. Wiener** in experiments with blood of **rhesus monkeys**, which gave it its name. The most important Rh antigen is called **D**.\n\n- People whose red cells carry the D antigen are **Rh-positive (Rh+)**: about **85%** of Europeans.\n- People without it are **Rh-negative (Rh−)**: about **15%** of Europeans, fewer in Asia and Africa.\n\nIn a simplified model, the Rh factor is controlled by one gene (on chromosome 1) with two alleles: **D** (Rh+) is **dominant** over **d** (Rh−).\n\n| Genotype | Phenotype |\n| --- | --- |\n| DD | Rh+ |\n| Dd | Rh+ |\n| dd | Rh− |\n\nSo two Rh+ parents who are both **Dd** can have an Rh− child (dd) with probability 1/4."
+      },
+      {
+        "heading": "Rh antibodies",
+        "body": "Unlike the ABO system, Rh− people **don't** have anti-D antibodies in their plasma from birth. They make them only after their immune system meets Rh+ red cells (**sensitisation**), which can happen in two ways:\n\n- a **transfusion** of Rh+ blood;\n- **pregnancy** with an Rh+ baby.\n\nThe first contact rarely causes harm, because antibodies form slowly. But after sensitisation, a second contact with Rh+ cells triggers a fast, strong antibody response that destroys them. That is why an **Rh− person must receive Rh− blood**."
+      },
+      {
+        "heading": "Rh conflict",
+        "body": "**Rh conflict** (Rh incompatibility) can occur when an **Rh− mother** carries an **Rh+ baby**, who inherited D from an Rh+ father.\n\n**First pregnancy.** The blood of mother and fetus normally doesn't mix, so the first baby is usually unharmed. But during **birth** (or a miscarriage, abortion or injury), some fetal Rh+ red cells enter the mother's blood. She then produces **anti-D antibodies**.\n\n**Next pregnancy with an Rh+ baby.** The mother's anti-D antibodies (of the IgG class) are small enough to **cross the placenta**. They attack and destroy the fetus's red blood cells. This causes **haemolytic disease of the newborn** (erythroblastosis fetalis): **anaemia**, **jaundice** from bilirubin released by broken red cells, and in severe cases brain damage, swelling or death of the fetus.\n\nThe risk grows with each Rh+ pregnancy. There is **no conflict** if the mother is Rh+, or if both the mother and the baby are Rh−."
+      },
+      {
+        "heading": "Prevention and treatment",
+        "body": "Every pregnant woman has her blood group and Rh factor tested.\n\nAn Rh− mother is given an injection of **anti-D immunoglobulin** around the **28th week** of pregnancy and again within **72 hours** after the birth of an Rh+ baby (and after a miscarriage or abortion). These ready-made antibodies remove any fetal Rh+ cells from her blood **before her own immune system notices them**, so she doesn't become sensitised. This simple measure has made severe Rh disease rare.\n\nIf a baby is already affected, doctors can treat it with light therapy for jaundice, or with **exchange transfusion** or transfusion in the womb."
+      }
+    ],
+    "keyPoints": [
+      "The Rh factor is antigen D on red cells (Landsteiner and Wiener, 1940); about 85% of Europeans are Rh+.",
+      "Simplified genetics: D (Rh+) is dominant over d (Rh−); Rh− = dd.",
+      "Rh− people make anti-D only after exposure to Rh+ cells (transfusion or pregnancy).",
+      "Rh conflict: Rh− mother, Rh+ baby; sensitisation usually at the first birth, harm in later Rh+ pregnancies.",
+      "Maternal anti-D crosses the placenta and destroys fetal red cells: haemolytic disease of the newborn.",
+      "Prevention: anti-D immunoglobulin at about 28 weeks and within 72 hours after delivery."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t38.f01",
+      "front": "Rh factor",
+      "back": "Antigen D on the surface of red blood cells."
+    },
+    {
+      "id": "bio.general.t38.f02",
+      "front": "Discoverers of the Rh factor",
+      "back": "Landsteiner and Wiener, 1940."
+    },
+    {
+      "id": "bio.general.t38.f03",
+      "front": "Share of Rh+ Europeans",
+      "back": "About 85%."
+    },
+    {
+      "id": "bio.general.t38.f04",
+      "front": "Rh− genotype",
+      "back": "dd."
+    },
+    {
+      "id": "bio.general.t38.f05",
+      "front": "Rh+ genotypes",
+      "back": "DD or Dd."
+    },
+    {
+      "id": "bio.general.t38.f06",
+      "front": "Natural anti-D antibodies?",
+      "back": "No: they form only after exposure."
+    },
+    {
+      "id": "bio.general.t38.f07",
+      "front": "Ways of Rh sensitisation",
+      "back": "Rh+ transfusion or pregnancy with an Rh+ baby."
+    },
+    {
+      "id": "bio.general.t38.f08",
+      "front": "Rh conflict",
+      "back": "Rh− mother with an Rh+ baby."
+    },
+    {
+      "id": "bio.general.t38.f09",
+      "front": "Why the first Rh+ baby is usually safe",
+      "back": "Sensitisation mostly happens at birth."
+    },
+    {
+      "id": "bio.general.t38.f10",
+      "front": "Haemolytic disease of the newborn",
+      "back": "Maternal anti-D destroys fetal red cells."
+    },
+    {
+      "id": "bio.general.t38.f11",
+      "front": "Signs in the baby",
+      "back": "Anaemia and jaundice."
+    },
+    {
+      "id": "bio.general.t38.f12",
+      "front": "Prevention of Rh conflict",
+      "back": "Anti-D immunoglobulin for the Rh− mother."
+    },
+    {
+      "id": "bio.general.t38.f13",
+      "front": "Timing of anti-D injections",
+      "back": "About week 28 and within 72 hours after birth."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t38.e01",
+      "prompt": "An Rh− mother (dd) and a heterozygous Rh+ father (Dd) have a child. What is the probability, in %, that the child is Rh+?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["The mother always passes d.", "The father passes D or d."],
+      "solution": "1. dd × Dd gives 1 Dd : 1 dd.\n2. Rh+ = **50%**."
+    },
+    {
+      "id": "bio.general.t38.e02",
+      "prompt": "An Rh− mother (dd) and a homozygous Rh+ father (DD) have a child. What is the probability, in %, that the child is Rh+?",
+      "answer": 100,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100",
+      "hints": ["The father can only pass D."],
+      "solution": "1. dd × DD gives only Dd.\n2. All children are Rh+: **100%**."
+    },
+    {
+      "id": "bio.general.t38.e03",
+      "prompt": "Two Rh+ parents are both Dd. What is the probability, in %, that their child is Rh−?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "hints": ["Rh− = dd."],
+      "solution": "1. P(dd) = 1/2 × 1/2.\n2. **25%**."
+    },
+    {
+      "id": "bio.general.t38.e04",
+      "prompt": "A mother is group O, Rh− (ii dd). The father is group A, Rh+ (Iᴬi Dd). What is the probability, in %, that the child is group O and Rh−?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0.5 * 0.5 * 100",
+      "hints": [
+        "Treat each gene separately, then multiply.",
+        "P(ii) and P(dd) are each 1/2."
+      ],
+      "solution": "1. P(group O) = P(ii) = 1/2.\n2. P(Rh−) = P(dd) = 1/2.\n3. 1/2 × 1/2 = 1/4 = **25%**."
+    },
+    {
+      "id": "bio.general.t38.e05",
+      "prompt": "In a town of 2,000 Europeans, about 15% are Rh−. How many people is that?",
+      "answer": 300,
+      "unit": "people",
+      "tolerance": 0,
+      "check": "2000 * 0.15",
+      "hints": ["Multiply the total by 0.15."],
+      "solution": "2,000 × 0.15 = **300** people."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t38.q01",
+      "type": "single",
+      "prompt": "What is the Rh factor?",
+      "options": [
+        {
+          "text": "An antigen (D) on red blood cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "An antibody in plasma",
+          "explanation": "Anti-D is the antibody."
+        },
+        {
+          "text": "A white blood cell",
+          "explanation": "No."
+        },
+        {
+          "text": "A blood clotting factor",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It was named after rhesus monkeys.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t38.q02",
+      "type": "matching",
+      "prompt": "Match each genotype to its Rh phenotype.",
+      "pairs": [
+        {
+          "left": "DD",
+          "right": "Rh+"
+        },
+        {
+          "left": "Dd",
+          "right": "Rh+"
+        },
+        {
+          "left": "dd",
+          "right": "Rh−"
+        }
+      ],
+      "explanation": "D is dominant.",
+      "difficulty": 2,
+      "tags": ["genotypes"]
+    },
+    {
+      "id": "bio.general.t38.q03",
+      "type": "true_false",
+      "prompt": "Rh− people have anti-D antibodies in their plasma from birth.",
+      "answer": false,
+      "explanation": "False. Unlike ABO antibodies, anti-D forms only after exposure to Rh+ cells.",
+      "difficulty": 2,
+      "tags": ["antibodies"]
+    },
+    {
+      "id": "bio.general.t38.q04",
+      "type": "single",
+      "prompt": "Which combination can lead to Rh conflict?",
+      "options": [
+        {
+          "text": "Rh− mother with an Rh+ baby",
+          "explanation": "Right."
+        },
+        {
+          "text": "Rh+ mother with an Rh− baby",
+          "explanation": "The baby can't make enough antibodies to harm the mother."
+        },
+        {
+          "text": "Rh− mother with an Rh− baby",
+          "explanation": "No D antigen is involved."
+        },
+        {
+          "text": "Rh+ mother with an Rh+ baby",
+          "explanation": "No conflict."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The mother's anti-D attacks the baby's red cells.",
+      "difficulty": 2,
+      "tags": ["conflict"]
+    },
+    {
+      "id": "bio.general.t38.q05",
+      "type": "ordering",
+      "prompt": "Put the events of Rh conflict in order.",
+      "items": [
+        "Rh− mother carries her first Rh+ baby",
+        "Fetal red cells enter her blood at birth",
+        "She makes anti-D antibodies",
+        "In the next Rh+ pregnancy, anti-D crosses the placenta",
+        "The baby's red cells are destroyed"
+      ],
+      "explanation": "That is why later pregnancies are at risk.",
+      "difficulty": 2,
+      "tags": ["conflict"]
+    },
+    {
+      "id": "bio.general.t38.q06",
+      "type": "single",
+      "prompt": "Why is the first Rh+ baby of an Rh− mother usually not affected?",
+      "options": [
+        {
+          "text": "The mother is mostly sensitised only at delivery",
+          "explanation": "Right."
+        },
+        {
+          "text": "The first baby is always Rh−",
+          "explanation": "No."
+        },
+        {
+          "text": "The placenta blocks all antibodies forever",
+          "explanation": "IgG antibodies can cross."
+        },
+        {
+          "text": "Anti-D is made only by men",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fetal blood enters the mother's mostly at birth.",
+      "difficulty": 2,
+      "tags": ["first pregnancy"]
+    },
+    {
+      "id": "bio.general.t38.q07",
+      "type": "multiple",
+      "prompt": "Which are signs of haemolytic disease of the newborn? Select all that apply.",
+      "options": [
+        {
+          "text": "Anaemia",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Jaundice",
+          "explanation": "Yes: bilirubin from broken red cells."
+        },
+        {
+          "text": "Extra fingers",
+          "explanation": "No."
+        },
+        {
+          "text": "Swelling in severe cases",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Red cells are destroyed faster than they form.",
+      "difficulty": 2,
+      "tags": ["disease"]
+    },
+    {
+      "id": "bio.general.t38.q08",
+      "type": "single",
+      "prompt": "How does anti-D immunoglobulin prevent Rh conflict?",
+      "options": [
+        {
+          "text": "It removes fetal Rh+ cells before the mother's immune system reacts to them",
+          "explanation": "Right."
+        },
+        {
+          "text": "It turns the baby Rh−",
+          "explanation": "It doesn't change the baby."
+        },
+        {
+          "text": "It turns the mother Rh+",
+          "explanation": "No."
+        },
+        {
+          "text": "It kills the mother's antibodies after they form",
+          "explanation": "It prevents their formation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "So the mother never becomes sensitised.",
+      "difficulty": 3,
+      "tags": ["prevention"]
+    },
+    {
+      "id": "bio.general.t38.q09",
+      "type": "fill_blank",
+      "prompt": "An Rh− mother receives anti-D immunoglobulin within ___ hours after giving birth to an Rh+ baby.",
+      "answer": ["72"],
+      "explanation": "It is also given at about week 28.",
+      "difficulty": 2,
+      "tags": ["prevention"]
+    },
+    {
+      "id": "bio.general.t38.q10",
+      "type": "numeric",
+      "prompt": "An Rh− woman (dd) and a heterozygous Rh+ man (Dd) have children. What percentage are expected to be Rh+?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "explanation": "dd × Dd gives 1 Dd : 1 dd.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t38.q11",
+      "type": "true_false",
+      "prompt": "An Rh− patient should receive Rh− blood.",
+      "answer": true,
+      "explanation": "True. Rh+ blood could sensitise them.",
+      "difficulty": 2,
+      "tags": ["transfusion"]
+    },
+    {
+      "id": "bio.general.t38.q12",
+      "type": "single",
+      "prompt": "Who discovered the Rh factor?",
+      "options": [
+        {
+          "text": "Landsteiner and Wiener",
+          "explanation": "Right, in 1940."
+        },
+        {
+          "text": "Mendel",
+          "explanation": "He studied peas."
+        },
+        {
+          "text": "Watson and Crick",
+          "explanation": "They found DNA's structure."
+        },
+        {
+          "text": "Morgan",
+          "explanation": "He studied fruit flies."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Landsteiner had also found ABO groups.",
+      "difficulty": 2,
+      "tags": ["history"]
+    }
+  ],
+  "sources": ["Rh factor. Rh conflict."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 18, NCBI Bookshelf: Dean, Blood Groups and Red Cell Antigens, and MedlinePlus: Rh incompatibility)",
+    "reviewedAt": "2026-12-07"
+  }
+}
