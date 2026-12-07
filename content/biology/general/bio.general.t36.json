@@ -1,0 +1,425 @@
+{
+  "id": "bio.general.t36",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c12",
+  "number": 36,
+  "title": "Lethal and sublethal genes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Lethal and sublethal genes",
+        "body": "Some alleles seriously harm the organism that carries them.\n\n- **Lethal genes** cause **death** before the organism can reproduce, often already as an embryo.\n- **Sublethal** (semilethal) genes **lower viability**: they kill only part of the carriers, shorten life or reduce fertility, but some individuals survive and reproduce.\n\nMost lethal alleles are **recessive**: they kill only **homozygotes** (aa), while heterozygous **carriers** (Aa) live normally and pass the allele on. **Dominant lethal** alleles kill even in one copy, so they are removed in the same generation in which they arise and are rarely seen.\n\nSome alleles are dominant for a **visible trait** but **recessive for lethality**: one copy changes the phenotype, two copies kill."
+      },
+      {
+        "heading": "Yellow mice: the classic example",
+        "body": "In 1905 the French biologist **L. Cuénot** crossed yellow mice with each other. He never got pure-breeding yellow mice, and the offspring were always about **2 yellow : 1 non-yellow** (agouti), not the expected 3 : 1.\n\nThe explanation: the yellow allele **Aʸ** is **dominant** over the normal agouti allele **A** for **coat colour**, but **recessive lethal**. **AʸAʸ** embryos die in the uterus.\n\n| | Aʸ | A |\n| --- | --- | --- |\n| **Aʸ** | AʸAʸ (dies) | AʸA (yellow) |\n| **A** | AʸA (yellow) | AA (agouti) |\n\nOf the surviving offspring:\n\n- phenotypes **2 yellow : 1 agouti**;\n- genotypes **2 AʸA : 1 AA**;\n- every yellow mouse is **heterozygous**;\n- litters are about **one quarter smaller**.\n\nA **2 : 1** ratio in a cross of two hybrids is therefore a sign of a recessive lethal allele."
+      },
+      {
+        "heading": "Other examples",
+        "body": "**Animals:**\n\n- **Manx cats**: tailless cats are heterozygous; homozygous embryos die early. Manx × Manx gives 2 tailless : 1 tailed.\n- **Platinum foxes** and **grey karakul (shirazi) sheep**: the attractive coat colour is heterozygous; homozygotes die (grey lambs from digestive defects soon after birth).\n- **Creeper chickens**: short-legged heterozygotes; homozygous embryos die.\n\n**Humans:**\n\n- **Tay-Sachs disease** (autosomal recessive): fat builds up in nerve cells and affected children usually die in early childhood.\n- **Sickle cell anaemia** (autosomal recessive): homozygotes (HbS HbS) have severe disease and, without treatment, often die young, so the allele acts as **sublethal**. Heterozygotes are mostly healthy and are **protected against malaria**, which keeps the allele common in Africa.\n- **Haemophilia** and **Duchenne muscular dystrophy** were sublethal before modern treatment.\n\nA late-acting dominant allele such as **Huntington's disease** isn't counted as lethal in genetics, because symptoms usually begin after the age of reproduction."
+      },
+      {
+        "heading": "Why lethal genes persist",
+        "body": "Recessive lethal alleles hide in **heterozygous carriers**, who are healthy, so natural selection removes them only slowly. Each person probably carries a few such alleles. When relatives have children together (**consanguineous marriage**), both parents are more likely to carry the same rare allele, so the risk of **homozygous** (affected) children rises. This is one reason marriages between close relatives are discouraged."
+      }
+    ],
+    "keyPoints": [
+      "Lethal genes cause death before reproduction; sublethal genes lower viability or kill only some carriers.",
+      "Most lethal alleles are recessive: they kill homozygotes, while heterozygous carriers survive.",
+      "Yellow mice (Cuénot, 1905): Aʸ is dominant for colour but recessive lethal; yellow × yellow gives 2 : 1.",
+      "A 2 : 1 ratio from two hybrids suggests a recessive lethal allele; all survivors with the trait are heterozygous.",
+      "Examples: Manx cats, platinum foxes, grey karakul sheep; Tay-Sachs and sickle cell anaemia in humans.",
+      "Recessive lethals persist in carriers; consanguineous marriages raise the risk of affected children."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t36.f01",
+      "front": "Lethal gene",
+      "back": "Causes death before reproductive age."
+    },
+    {
+      "id": "bio.general.t36.f02",
+      "front": "Sublethal gene",
+      "back": "Lowers viability; some carriers survive."
+    },
+    {
+      "id": "bio.general.t36.f03",
+      "front": "Recessive lethal",
+      "back": "Kills only homozygotes; carriers survive."
+    },
+    {
+      "id": "bio.general.t36.f04",
+      "front": "Dominant lethal",
+      "back": "Kills even in one copy; rarely passed on."
+    },
+    {
+      "id": "bio.general.t36.f05",
+      "front": "Yellow mice ratio (Aʸ × Aʸ heterozygotes)",
+      "back": "2 yellow : 1 agouti."
+    },
+    {
+      "id": "bio.general.t36.f06",
+      "front": "Who discovered lethal yellow in mice",
+      "back": "L. Cuénot, 1905."
+    },
+    {
+      "id": "bio.general.t36.f07",
+      "front": "Genotype of every yellow mouse",
+      "back": "Heterozygous (AʸA)."
+    },
+    {
+      "id": "bio.general.t36.f08",
+      "front": "Manx × Manx",
+      "back": "2 tailless : 1 tailed."
+    },
+    {
+      "id": "bio.general.t36.f09",
+      "front": "Tay-Sachs disease",
+      "back": "Recessive lethal; death in early childhood."
+    },
+    {
+      "id": "bio.general.t36.f10",
+      "front": "Sickle cell anaemia",
+      "back": "Recessive, sublethal; carriers resist malaria."
+    },
+    {
+      "id": "bio.general.t36.f11",
+      "front": "Why Huntington's isn't called lethal in genetics",
+      "back": "Symptoms start after reproductive age."
+    },
+    {
+      "id": "bio.general.t36.f12",
+      "front": "Consanguineous marriage risk",
+      "back": "More homozygous children with recessive disorders."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t36.e01",
+      "prompt": "Two yellow mice (AʸA × AʸA) have litters totalling 36 live young. How many are expected to be yellow?",
+      "answer": 24,
+      "unit": "young",
+      "tolerance": 0,
+      "check": "36 * 2 / 3",
+      "hints": ["AʸAʸ embryos die.", "The survivors are 2 yellow : 1 agouti."],
+      "solution": "1. Live young are 2/3 yellow.\n2. 36 × 2/3 = **24** yellow."
+    },
+    {
+      "id": "bio.general.t36.e02",
+      "prompt": "Yellow × yellow mice: what percentage of the conceived embryos die? ",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "hints": ["Use a Punnett square for AʸA × AʸA.", "Which box is AʸAʸ?"],
+      "solution": "1. AʸAʸ = 1 of 4 boxes.\n2. **25%** of embryos die."
+    },
+    {
+      "id": "bio.general.t36.e03",
+      "prompt": "A yellow mouse (AʸA) is crossed with an agouti mouse (AA). What percentage of the offspring are yellow?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["No AʸAʸ can form in this cross."],
+      "solution": "1. AʸA × AA gives 1 AʸA : 1 AA.\n2. **50%** yellow, and no embryos die."
+    },
+    {
+      "id": "bio.general.t36.e04",
+      "prompt": "Two Manx cats have 9 live kittens. How many are expected to have tails?",
+      "answer": 3,
+      "unit": "kittens",
+      "tolerance": 0,
+      "check": "9 / 3",
+      "hints": [
+        "Homozygous Manx embryos die.",
+        "Survivors: 2 tailless : 1 tailed."
+      ],
+      "solution": "1. Tailed = 1/3 of live kittens.\n2. 9 / 3 = **3** kittens."
+    },
+    {
+      "id": "bio.general.t36.e05",
+      "prompt": "Both parents carry a recessive lethal allele (Aa × Aa). What is the probability, in %, that a child who survives is a carrier? Round to one decimal.",
+      "answer": 66.7,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "200 / 3",
+      "hints": [
+        "Remove aa from the possibilities.",
+        "Survivors are AA and Aa in a 1 : 2 ratio."
+      ],
+      "solution": "1. Survivors: 1 AA : 2 Aa.\n2. Carriers = 2/3 = **66.7%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t36.q01",
+      "type": "single",
+      "prompt": "What is a lethal gene?",
+      "options": [
+        {
+          "text": "An allele that causes death before reproductive age",
+          "explanation": "Right."
+        },
+        {
+          "text": "An allele that increases fertility",
+          "explanation": "No."
+        },
+        {
+          "text": "Any dominant allele",
+          "explanation": "Most lethal alleles are recessive."
+        },
+        {
+          "text": "A gene on the Y chromosome",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Death often happens already as an embryo.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t36.q02",
+      "type": "single",
+      "prompt": "Crossing two yellow mice gives what ratio among the live offspring?",
+      "options": [
+        {
+          "text": "2 yellow : 1 agouti",
+          "explanation": "Right."
+        },
+        {
+          "text": "3 yellow : 1 agouti",
+          "explanation": "AʸAʸ embryos die, removing one yellow class."
+        },
+        {
+          "text": "1 yellow : 1 agouti",
+          "explanation": "That is yellow × agouti."
+        },
+        {
+          "text": "All yellow",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "AʸAʸ embryos die in the uterus.",
+      "difficulty": 2,
+      "tags": ["mice"]
+    },
+    {
+      "id": "bio.general.t36.q03",
+      "type": "true_false",
+      "prompt": "Every live yellow mouse is heterozygous.",
+      "answer": true,
+      "explanation": "True. Homozygous AʸAʸ embryos die.",
+      "difficulty": 2,
+      "tags": ["mice"]
+    },
+    {
+      "id": "bio.general.t36.q04",
+      "type": "matching",
+      "prompt": "Match each example to its genotype fact.",
+      "pairs": [
+        {
+          "left": "Yellow mouse",
+          "right": "Heterozygous; AʸAʸ dies"
+        },
+        {
+          "left": "Tailless Manx cat",
+          "right": "Heterozygous; homozygote dies"
+        },
+        {
+          "left": "Sickle cell carrier",
+          "right": "Heterozygous; protected from malaria"
+        }
+      ],
+      "explanation": "In all three, the heterozygote survives.",
+      "difficulty": 2,
+      "tags": ["examples"]
+    },
+    {
+      "id": "bio.general.t36.q05",
+      "type": "single",
+      "prompt": "How does a sublethal gene differ from a lethal one?",
+      "options": [
+        {
+          "text": "It lowers viability, but some carriers survive and reproduce",
+          "explanation": "Right."
+        },
+        {
+          "text": "It always kills before birth",
+          "explanation": "That is lethal."
+        },
+        {
+          "text": "It has no effect",
+          "explanation": "No."
+        },
+        {
+          "text": "It is always dominant",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It reduces survival rather than ending it for all.",
+      "difficulty": 2,
+      "tags": ["sublethal"]
+    },
+    {
+      "id": "bio.general.t36.q06",
+      "type": "numeric",
+      "prompt": "Two yellow mice have 12 live young. About how many are agouti?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0,
+      "check": "12 / 3",
+      "explanation": "1/3 of live young are agouti: 12 / 3 = 4.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t36.q07",
+      "type": "single",
+      "prompt": "A cross of two hybrids gives a 2 : 1 ratio instead of 3 : 1. What is the most likely explanation?",
+      "options": [
+        {
+          "text": "The homozygous dominant genotype is lethal",
+          "explanation": "Right."
+        },
+        {
+          "text": "The recessive allele is lethal in heterozygotes",
+          "explanation": "Heterozygotes survive here."
+        },
+        {
+          "text": "The genes are linked",
+          "explanation": "That affects two genes."
+        },
+        {
+          "text": "The parents were pure lines",
+          "explanation": "Pure lines don't segregate."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The AA class is missing.",
+      "difficulty": 3,
+      "tags": ["ratio"]
+    },
+    {
+      "id": "bio.general.t36.q08",
+      "type": "true_false",
+      "prompt": "Dominant lethal alleles are common in populations.",
+      "answer": false,
+      "explanation": "False. Carriers die, so the allele is lost in the generation it appears.",
+      "difficulty": 2,
+      "tags": ["dominant"]
+    },
+    {
+      "id": "bio.general.t36.q09",
+      "type": "single",
+      "prompt": "Which human disease is caused by a recessive lethal allele, with death in early childhood?",
+      "options": [
+        {
+          "text": "Tay-Sachs disease",
+          "explanation": "Right."
+        },
+        {
+          "text": "Huntington's disease",
+          "explanation": "Dominant, late onset."
+        },
+        {
+          "text": "Colour blindness",
+          "explanation": "Not lethal."
+        },
+        {
+          "text": "Polydactyly",
+          "explanation": "Not lethal."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fat builds up in nerve cells.",
+      "difficulty": 2,
+      "tags": ["human"]
+    },
+    {
+      "id": "bio.general.t36.q10",
+      "type": "single",
+      "prompt": "Why does the sickle cell allele stay common in some malaria regions?",
+      "options": [
+        {
+          "text": "Heterozygotes are protected against malaria",
+          "explanation": "Right."
+        },
+        {
+          "text": "Homozygotes are protected and healthy",
+          "explanation": "Homozygotes are ill."
+        },
+        {
+          "text": "The allele is dominant lethal",
+          "explanation": "It is recessive."
+        },
+        {
+          "text": "Mosquitoes carry the allele",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carrier advantage balances the loss of homozygotes.",
+      "difficulty": 3,
+      "tags": ["sickle"]
+    },
+    {
+      "id": "bio.general.t36.q11",
+      "type": "fill_blank",
+      "prompt": "Recessive lethal alleles survive in a population hidden in healthy heterozygous ___.",
+      "answer": ["carriers"],
+      "explanation": "Selection can't act on alleles it can't see.",
+      "difficulty": 2,
+      "tags": ["persistence"]
+    },
+    {
+      "id": "bio.general.t36.q12",
+      "type": "multiple",
+      "prompt": "Why do marriages between close relatives raise the risk of recessive disease? Select all that apply.",
+      "options": [
+        {
+          "text": "Relatives may carry the same rare allele from a shared ancestor",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Their children are more likely to be homozygous",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It creates new mutations",
+          "explanation": "No."
+        },
+        {
+          "text": "It makes dominant alleles recessive",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Shared ancestry means shared alleles.",
+      "difficulty": 2,
+      "tags": ["consanguinity"]
+    }
+  ],
+  "sources": ["Lethal and sublethal genes."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, Griffiths, Introduction to Genetic Analysis, chapter 6, and MedlinePlus Genetics)",
+    "reviewedAt": "2026-12-07"
+  }
+}
