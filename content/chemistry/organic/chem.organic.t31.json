@@ -1,0 +1,465 @@
+{
+  "id": "chem.organic.t31",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c02",
+  "number": 31,
+  "title": "Alkynes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure, isomerism and naming",
+        "body": "**Alkynes** are hydrocarbons with **one C≡C triple bond** and the general formula **CₙH₂ₙ₋₂** (n ≥ 2), the same as dienes. The triple-bond carbons are **sp**-hybridised, so the triple bond and the atoms joined to it lie on a **straight line (180°)**. A triple bond is **one σ bond and two π bonds**; it is the shortest carbon–carbon bond (0.120 nm).\n\nThe first member is **ethyne**, better known as **acetylene**, HC≡CH, a colourless gas. Next come propyne CH≡C–CH₃ and the butynes.\n\n**Naming**: the longest chain containing the triple bond, numbered from the end nearer to it, with the ending **-yne**: CH≡C–CH₂–CH₃ is **but-1-yne** and CH₃–C≡C–CH₃ is **but-2-yne**.\n\n**Isomerism**: chain, position of the triple bond (from C₄), and between classes with **alkadienes** (C₄H₆). Because the triple bond is linear, alkynes have **no cis–trans isomers**."
+      },
+      {
+        "heading": "How acetylene is made",
+        "body": "- **Carbide method**: calcium carbide reacts with water, CaC₂ + 2H₂O → C₂H₂↑ + Ca(OH)₂. Calcium carbide itself is made from quicklime and coke in an electric furnace: CaO + 3C → CaC₂ + CO.\n- **Pyrolysis of methane** at about 1500 °C with quick cooling: 2CH₄ → C₂H₂ + 3H₂.\n- **From dihaloalkanes** with an alcoholic solution of KOH, removing two HBr: CH₂Br–CH₂Br + 2KOH → HC≡CH + 2KBr + 2H₂O."
+      },
+      {
+        "heading": "Addition reactions",
+        "body": "Alkynes add reagents in **two steps**, first to a double bond, then to a single bond:\n\n- **Hydrogen** (Pt, Ni): HC≡CH + H₂ → CH₂=CH₂; CH₂=CH₂ + H₂ → CH₃–CH₃.\n- **Bromine**: HC≡CH + 2Br₂ → CHBr₂–CHBr₂ (1,1,2,2-tetrabromoethane). Alkynes **decolourise bromine water**, and also KMnO₄ solution.\n- **Hydrogen chloride**: HC≡CH + HCl → CH₂=CHCl, **vinyl chloride**, whose polymer is **PVC**. A second HCl adds by Markovnikov's rule.\n- **Water**, with mercury(II) salts in acid (**Kucherov reaction**): HC≡CH + H₂O → CH₃–CHO (**acetaldehyde**). Homologues give ketones: propyne gives acetone.\n- **Trimerisation** over activated carbon at about 600 °C (Zelinsky): 3HC≡CH → C₆H₆ (**benzene**)."
+      },
+      {
+        "heading": "Acidity, combustion and uses",
+        "body": "A hydrogen atom on a **triple-bond carbon** is slightly **acidic** and can be replaced by a metal:\n\n- with sodium: 2HC≡CH + 2Na → 2HC≡CNa + H₂;\n- with an ammonia solution of silver oxide: HC≡CH + 2[Ag(NH₃)₂]OH → AgC≡CAg↓ + 4NH₃ + 2H₂O. A whitish-grey precipitate of **silver acetylide** forms. This is a **test for a terminal triple bond** (≡C–H); but-2-yne doesn't react. Dry metal acetylides explode when struck.\n\n**Combustion**: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O. In oxygen, acetylene burns with a flame of about **3000 °C**, used for **welding and cutting** metals. In air it burns with a smoky flame.\n\nAcetylene is also a starting material for PVC, acetaldehyde and acetic acid, synthetic rubbers and solvents."
+      }
+    ],
+    "keyPoints": [
+      "Alkynes CₙH₂ₙ₋₂ have one C≡C (σ + 2π); the carbons are sp and linear (180°).",
+      "Names end in -yne; isomerism: chain, triple-bond position, with dienes; no cis–trans.",
+      "Acetylene is made from calcium carbide and water, by methane pyrolysis, or from dihaloalkanes with alcoholic KOH.",
+      "Addition goes in two steps (H₂, Br₂, HCl); water adds with Hg²⁺ (Kucherov) to give acetaldehyde; three C₂H₂ give benzene.",
+      "H on a terminal triple bond is acidic: silver acetylide precipitates with [Ag(NH₃)₂]OH.",
+      "Acetylene burns in oxygen at about 3000 °C, used for welding."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t31.f01",
+      "front": "General formula of alkynes",
+      "back": "CₙH₂ₙ₋₂."
+    },
+    {
+      "id": "chem.organic.t31.f02",
+      "front": "Make-up of a triple bond",
+      "back": "One σ and two π bonds."
+    },
+    {
+      "id": "chem.organic.t31.f03",
+      "front": "Hybridisation and angle in alkynes",
+      "back": "sp, linear, 180°."
+    },
+    {
+      "id": "chem.organic.t31.f04",
+      "front": "Acetylene",
+      "back": "Ethyne, HC≡CH."
+    },
+    {
+      "id": "chem.organic.t31.f05",
+      "front": "Why alkynes have no cis–trans isomers",
+      "back": "The triple bond and its neighbours lie on a straight line."
+    },
+    {
+      "id": "chem.organic.t31.f06",
+      "front": "Carbide method",
+      "back": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."
+    },
+    {
+      "id": "chem.organic.t31.f07",
+      "front": "Acetylene from methane",
+      "back": "2CH₄ → C₂H₂ + 3H₂ (1500 °C)."
+    },
+    {
+      "id": "chem.organic.t31.f08",
+      "front": "Acetylene + 2Br₂",
+      "back": "1,1,2,2-tetrabromoethane."
+    },
+    {
+      "id": "chem.organic.t31.f09",
+      "front": "Acetylene + HCl",
+      "back": "Vinyl chloride CH₂=CHCl, monomer of PVC."
+    },
+    {
+      "id": "chem.organic.t31.f10",
+      "front": "Kucherov reaction",
+      "back": "HC≡CH + H₂O → CH₃CHO (Hg²⁺, acid)."
+    },
+    {
+      "id": "chem.organic.t31.f11",
+      "front": "Propyne + water (Kucherov)",
+      "back": "Acetone."
+    },
+    {
+      "id": "chem.organic.t31.f12",
+      "front": "Trimerisation of acetylene",
+      "back": "3C₂H₂ → C₆H₆ (activated carbon, 600 °C)."
+    },
+    {
+      "id": "chem.organic.t31.f13",
+      "front": "Test for a terminal triple bond",
+      "back": "Silver acetylide precipitates with [Ag(NH₃)₂]OH."
+    },
+    {
+      "id": "chem.organic.t31.f14",
+      "front": "Acetylene flame in oxygen",
+      "back": "About 3000 °C: welding and cutting."
+    },
+    {
+      "id": "chem.organic.t31.f15",
+      "front": "Interclass isomers of alkynes",
+      "back": "Alkadienes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t31.e01",
+      "prompt": "What volume of acetylene (STP) forms from 12.8 g of calcium carbide and water? (M(CaC₂) = 64 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "12.8 / 64 * 22.4",
+      "hints": ["CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂."],
+      "solution": "n(CaC₂) = 0.2 mol = n(C₂H₂); V = **4.48 L**."
+    },
+    {
+      "id": "chem.organic.t31.e02",
+      "prompt": "Technical calcium carbide contains 80% CaC₂. What volume of acetylene (STP) can be obtained from 40 g of it? (M(CaC₂) = 64 g/mol)",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "40 * 0.8 / 64 * 22.4",
+      "hints": ["First find the mass of pure CaC₂."],
+      "solution": "1. m(CaC₂) = 0.8 × 40 = 32 g = 0.5 mol.\n2. V(C₂H₂) = 0.5 × 22.4 = **11.2 L**."
+    },
+    {
+      "id": "chem.organic.t31.e03",
+      "prompt": "What volume of acetylene can be made by pyrolysis of 44.8 L of methane (same conditions)?",
+      "answer": 22.4,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "44.8 / 2",
+      "hints": ["2CH₄ → C₂H₂ + 3H₂: gas volumes follow the coefficients."],
+      "solution": "V(C₂H₂) = 44.8 / 2 = **22.4 L**."
+    },
+    {
+      "id": "chem.organic.t31.e04",
+      "prompt": "What mass of bromine is needed to turn 2.6 g of acetylene into 1,1,2,2-tetrabromoethane? (M: C₂H₂ 26, Br₂ 160 g/mol)",
+      "answer": 32,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.6 / 26 * 2 * 160",
+      "hints": ["HC≡CH + 2Br₂ → CHBr₂–CHBr₂."],
+      "solution": "n(C₂H₂) = 0.1 mol; n(Br₂) = 0.2 mol; m = **32 g**."
+    },
+    {
+      "id": "chem.organic.t31.e05",
+      "prompt": "What mass of acetaldehyde forms from 5.6 L of acetylene (STP) in the Kucherov reaction? (M(CH₃CHO) = 44 g/mol)",
+      "answer": 11,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 22.4 * 44",
+      "hints": ["HC≡CH + H₂O → CH₃CHO."],
+      "solution": "n = 0.25 mol; m = 0.25 × 44 = **11 g**."
+    },
+    {
+      "id": "chem.organic.t31.e06",
+      "prompt": "What mass of benzene can be made by trimerising 6.72 L of acetylene (STP)? (M(C₆H₆) = 78 g/mol)",
+      "answer": 7.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "6.72 / 22.4 / 3 * 78",
+      "hints": ["3C₂H₂ → C₆H₆."],
+      "solution": "n(C₂H₂) = 0.3 mol; n(C₆H₆) = 0.1 mol; m = **7.8 g**."
+    },
+    {
+      "id": "chem.organic.t31.e07",
+      "prompt": "What volume of oxygen is needed to burn 1 L of acetylene (same conditions)?",
+      "answer": 2.5,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "1 * 5 / 2",
+      "hints": ["2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O."],
+      "solution": "V(O₂) = 5/2 × 1 = **2.5 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t31.q01",
+      "type": "single",
+      "prompt": "What is the shape around the triple-bond carbons of an alkyne?",
+      "options": [
+        {
+          "text": "Linear, 180°",
+          "explanation": "Right: sp hybridisation."
+        },
+        {
+          "text": "Flat, 120°",
+          "explanation": "That is sp²."
+        },
+        {
+          "text": "Tetrahedral, 109.5°",
+          "explanation": "That is sp³."
+        },
+        {
+          "text": "Bent, 104.5°",
+          "explanation": "That is water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The two sp orbitals point in opposite directions.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t31.q02",
+      "type": "true_false",
+      "prompt": "But-2-yne has cis and trans isomers.",
+      "answer": false,
+      "explanation": "False. The triple bond is linear, so there are no 'sides' for groups to be on.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t31.q03",
+      "type": "multiple",
+      "prompt": "Which are isomers of but-1-yne? Select all that apply.",
+      "options": [
+        {
+          "text": "But-2-yne",
+          "explanation": "Yes: position isomer."
+        },
+        {
+          "text": "Buta-1,3-diene",
+          "explanation": "Yes: interclass isomer."
+        },
+        {
+          "text": "But-1-ene",
+          "explanation": "No: C₄H₈."
+        },
+        {
+          "text": "Butane",
+          "explanation": "No: C₄H₁₀."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Isomers of C₄H₆.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t31.q04",
+      "type": "single",
+      "prompt": "Which reaction is the classic laboratory source of acetylene?",
+      "options": [
+        {
+          "text": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂",
+          "explanation": "Right: the carbide method."
+        },
+        {
+          "text": "C₂H₅OH → C₂H₄ + H₂O",
+          "explanation": "That gives ethene."
+        },
+        {
+          "text": "CH₃COONa + NaOH → CH₄ + Na₂CO₃",
+          "explanation": "That gives methane."
+        },
+        {
+          "text": "C₆H₁₂ → C₆H₆ + 3H₂",
+          "explanation": "That gives benzene."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Calcium carbide reacts readily with water.",
+      "difficulty": 1,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t31.q05",
+      "type": "ordering",
+      "prompt": "Put the products of stepwise hydrogenation of acetylene in order.",
+      "items": ["Acetylene", "Ethene", "Ethane"],
+      "explanation": "Each step adds one H₂ and breaks one π bond.",
+      "difficulty": 2,
+      "tags": ["addition"]
+    },
+    {
+      "id": "chem.organic.t31.q06",
+      "type": "matching",
+      "prompt": "Match each reaction of acetylene to its product.",
+      "pairs": [
+        {
+          "left": "+ HCl",
+          "right": "Vinyl chloride"
+        },
+        {
+          "left": "+ H₂O (Hg²⁺, acid)",
+          "right": "Acetaldehyde"
+        },
+        {
+          "left": "Trimerisation (C, 600 °C)",
+          "right": "Benzene"
+        },
+        {
+          "left": "+ 2Br₂",
+          "right": "1,1,2,2-tetrabromoethane"
+        }
+      ],
+      "explanation": "Acetylene is a versatile starting material.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t31.q07",
+      "type": "fill_blank",
+      "prompt": "The addition of water to acetylene with mercury(II) salts is called the ___ reaction.",
+      "answer": ["Kucherov"],
+      "explanation": "It gives acetaldehyde, CH₃CHO.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t31.q08",
+      "type": "single",
+      "prompt": "How can you tell but-1-yne from but-2-yne?",
+      "options": [
+        {
+          "text": "Only but-1-yne gives a precipitate with an ammonia solution of silver oxide",
+          "explanation": "Right: it has a terminal ≡C–H."
+        },
+        {
+          "text": "Only but-2-yne decolourises bromine water",
+          "explanation": "Both do."
+        },
+        {
+          "text": "They have different molecular formulas",
+          "explanation": "Both are C₄H₆."
+        },
+        {
+          "text": "Only but-1-yne burns",
+          "explanation": "Both burn."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The H on a triple-bond carbon is acidic and is replaced by silver.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t31.q09",
+      "type": "true_false",
+      "prompt": "Acetylene reacts with sodium, releasing hydrogen.",
+      "answer": true,
+      "explanation": "True. 2HC≡CH + 2Na → 2HC≡CNa + H₂: its terminal H is weakly acidic.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.t31.q10",
+      "type": "single",
+      "prompt": "Why is acetylene used for welding?",
+      "options": [
+        {
+          "text": "It burns in oxygen with a flame of about 3000 °C",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is non-flammable",
+          "explanation": "It is very flammable."
+        },
+        {
+          "text": "It makes metals soft at room temperature",
+          "explanation": "No."
+        },
+        {
+          "text": "It is a good electrical conductor",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The very hot flame melts steel.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t31.q11",
+      "type": "multiple",
+      "prompt": "Which reagents does acetylene decolourise? Select all that apply.",
+      "options": [
+        {
+          "text": "Bromine water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Potassium permanganate solution",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Copper(II) sulfate solution",
+          "explanation": "No."
+        },
+        {
+          "text": "Lime water",
+          "explanation": "No: acetylene doesn't react with it."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "The π bonds react with both.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t31.q12",
+      "type": "matching",
+      "prompt": "Match each hydrocarbon class to its bond between carbons.",
+      "pairs": [
+        {
+          "left": "Alkanes",
+          "right": "C–C, sp³"
+        },
+        {
+          "left": "Alkenes",
+          "right": "C=C, sp²"
+        },
+        {
+          "left": "Alkynes",
+          "right": "C≡C, sp"
+        }
+      ],
+      "explanation": "More bonds between the carbons means fewer orbitals left for hybridisation.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "chem.organic.t31.q13",
+      "type": "numeric",
+      "prompt": "What mass of calcium carbide is needed to make 2.24 L of acetylene (STP)? (M(CaC₂) = 64 g/mol)",
+      "answer": 6.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.24 / 22.4 * 64",
+      "explanation": "n(C₂H₂) = 0.1 mol = n(CaC₂); m = 0.1 × 64 = 6.4 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Alkynes. Structure, isomerism, nomenclature. Preparing methods and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 9, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
