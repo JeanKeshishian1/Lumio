@@ -1,0 +1,432 @@
+{
+  "id": "bio.general.exam",
+  "kind": "exam",
+  "topicIds": [
+    "bio.general.t01",
+    "bio.general.t02",
+    "bio.general.t03",
+    "bio.general.t04",
+    "bio.general.t05",
+    "bio.general.t06",
+    "bio.general.t07",
+    "bio.general.t08",
+    "bio.general.t09",
+    "bio.general.t10",
+    "bio.general.t11",
+    "bio.general.t12",
+    "bio.general.t13",
+    "bio.general.t14",
+    "bio.general.t15",
+    "bio.general.t16",
+    "bio.general.t17",
+    "bio.general.t18",
+    "bio.general.t19",
+    "bio.general.t20",
+    "bio.general.t21",
+    "bio.general.t22",
+    "bio.general.t23",
+    "bio.general.t24",
+    "bio.general.t25",
+    "bio.general.t26",
+    "bio.general.t27",
+    "bio.general.t28",
+    "bio.general.t29",
+    "bio.general.t30",
+    "bio.general.t31",
+    "bio.general.t32",
+    "bio.general.t33",
+    "bio.general.t34",
+    "bio.general.t35",
+    "bio.general.t36",
+    "bio.general.t37",
+    "bio.general.t38",
+    "bio.general.t39",
+    "bio.general.t40",
+    "bio.general.t41",
+    "bio.general.t42",
+    "bio.general.t43",
+    "bio.general.t44",
+    "bio.general.t45",
+    "bio.general.t46",
+    "bio.general.t47",
+    "bio.general.t48",
+    "bio.general.t49",
+    "bio.general.t50",
+    "bio.general.t51",
+    "bio.general.t52",
+    "bio.general.t53",
+    "bio.general.t54",
+    "bio.general.t55",
+    "bio.general.t56",
+    "bio.general.t57",
+    "bio.general.t58",
+    "bio.general.t59"
+  ],
+  "questions": [
+    {
+      "id": "bio.general.exam.q01",
+      "type": "matching",
+      "prompt": "Match each biopolymer to its monomer.",
+      "pairs": [
+        {
+          "left": "Protein",
+          "right": "Amino acid"
+        },
+        {
+          "left": "Nucleic acid",
+          "right": "Nucleotide"
+        },
+        {
+          "left": "Starch",
+          "right": "Glucose"
+        }
+      ],
+      "explanation": "Polymers are chains of monomers.",
+      "difficulty": 1,
+      "tags": ["chemistry"]
+    },
+    {
+      "id": "bio.general.exam.q02",
+      "type": "numeric",
+      "prompt": "A DNA molecule contains 20% adenine. What percentage of its nucleotides are guanine?",
+      "answer": 30,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "(100 - 2 * 20) / 2",
+      "explanation": "A = T = 20%, so G + C = 60% and G = 30% (Chargaff's rules).",
+      "difficulty": 2,
+      "tags": ["DNA"]
+    },
+    {
+      "id": "bio.general.exam.q03",
+      "type": "multiple",
+      "prompt": "Which features do bacteria have? Select all that apply.",
+      "options": [
+        {
+          "text": "No nucleus",
+          "explanation": "Yes: DNA lies in the nucleoid."
+        },
+        {
+          "text": "A circular DNA molecule",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Small (70S) ribosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "No: they are eukaryotic organelles."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Prokaryotes lack membranous organelles.",
+      "difficulty": 2,
+      "tags": ["prokaryotes"]
+    },
+    {
+      "id": "bio.general.exam.q04",
+      "type": "single",
+      "prompt": "Where are proteins synthesised in the cell?",
+      "options": [
+        {
+          "text": "On ribosomes",
+          "explanation": "Right."
+        },
+        {
+          "text": "In lysosomes",
+          "explanation": "They digest."
+        },
+        {
+          "text": "In the Golgi apparatus",
+          "explanation": "It packages and modifies."
+        },
+        {
+          "text": "In the cell centre",
+          "explanation": "It organises the spindle."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ribosomes are non-membranous organelles.",
+      "difficulty": 1,
+      "tags": ["organelles"]
+    },
+    {
+      "id": "bio.general.exam.q05",
+      "type": "numeric",
+      "prompt": "A protein has 150 amino acids. How many nucleotides of mRNA code for it, not counting the stop codon?",
+      "answer": 450,
+      "unit": "",
+      "tolerance": 0,
+      "check": "150 * 3",
+      "explanation": "Each amino acid is coded by a triplet.",
+      "difficulty": 2,
+      "tags": ["genetic code"]
+    },
+    {
+      "id": "bio.general.exam.q06",
+      "type": "ordering",
+      "prompt": "Put the phases of mitosis in order.",
+      "items": ["Prophase", "Metaphase", "Anaphase", "Telophase"],
+      "explanation": "Interphase comes before them.",
+      "difficulty": 1,
+      "tags": ["mitosis"]
+    },
+    {
+      "id": "bio.general.exam.q07",
+      "type": "single",
+      "prompt": "What is the result of meiosis in a diploid cell?",
+      "options": [
+        {
+          "text": "Four haploid cells, genetically different",
+          "explanation": "Right."
+        },
+        {
+          "text": "Two diploid cells, identical",
+          "explanation": "That is mitosis."
+        },
+        {
+          "text": "Four diploid cells",
+          "explanation": "Chromosome number is halved."
+        },
+        {
+          "text": "One haploid cell",
+          "explanation": "Four are formed (one egg plus polar bodies in oogenesis)."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Crossing over and independent assortment make them differ.",
+      "difficulty": 2,
+      "tags": ["meiosis"]
+    },
+    {
+      "id": "bio.general.exam.q08",
+      "type": "fill_blank",
+      "prompt": "One primary spermatocyte gives four sperm, but one primary oocyte gives ___ egg.",
+      "answer": ["one", "1", "a single"],
+      "explanation": "The other cells become polar bodies.",
+      "difficulty": 2,
+      "tags": ["gametogenesis"]
+    },
+    {
+      "id": "bio.general.exam.q09",
+      "type": "numeric",
+      "prompt": "AaBb × AaBb (genes on different chromosomes) gives 160 offspring. About how many are aabb?",
+      "answer": 10,
+      "unit": "",
+      "tolerance": 0,
+      "check": "160 / 16",
+      "explanation": "aabb is 1/16 of the offspring.",
+      "difficulty": 3,
+      "tags": ["dihybrid"]
+    },
+    {
+      "id": "bio.general.exam.q10",
+      "type": "single",
+      "prompt": "The mother is group O and the father is group AB. Which groups can their children have?",
+      "options": [
+        {
+          "text": "A or B",
+          "explanation": "Right: the children are Iᴬi or Iᴮi."
+        },
+        {
+          "text": "O or AB",
+          "explanation": "Neither is possible here."
+        },
+        {
+          "text": "Only AB",
+          "explanation": "The mother gives only i."
+        },
+        {
+          "text": "Any group",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "ii × IᴬIᴮ gives Iᴬi and Iᴮi.",
+      "difficulty": 2,
+      "tags": ["blood groups"]
+    },
+    {
+      "id": "bio.general.exam.q11",
+      "type": "single",
+      "prompt": "When can Rh conflict develop?",
+      "options": [
+        {
+          "text": "An Rh-negative mother carries an Rh-positive fetus",
+          "explanation": "Right, mostly in later pregnancies."
+        },
+        {
+          "text": "An Rh-positive mother carries an Rh-negative fetus",
+          "explanation": "No antibodies form then."
+        },
+        {
+          "text": "Both parents are Rh-negative",
+          "explanation": "The fetus is Rh-negative too."
+        },
+        {
+          "text": "The mother is group O",
+          "explanation": "That is the ABO system."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The mother makes antibodies against Rh-positive red cells.",
+      "difficulty": 2,
+      "tags": ["Rh"]
+    },
+    {
+      "id": "bio.general.exam.q12",
+      "type": "true_false",
+      "prompt": "A colour-blind son inherited the colour-blindness allele from his father.",
+      "answer": false,
+      "explanation": "False. Sons get their X chromosome from their mother.",
+      "difficulty": 2,
+      "tags": ["sex-linked"]
+    },
+    {
+      "id": "bio.general.exam.q13",
+      "type": "matching",
+      "prompt": "Match each example to its type of variation.",
+      "pairs": [
+        {
+          "left": "A tan",
+          "right": "Modification"
+        },
+        {
+          "left": "A new allele mix after crossing over",
+          "right": "Recombinative"
+        },
+        {
+          "left": "Trisomy 21",
+          "right": "Mutation"
+        }
+      ],
+      "explanation": "Only the last two are hereditary.",
+      "difficulty": 2,
+      "tags": ["variation"]
+    },
+    {
+      "id": "bio.general.exam.q14",
+      "type": "single",
+      "prompt": "Which is the elementary unit of evolution?",
+      "options": [
+        {
+          "text": "The population",
+          "explanation": "Right."
+        },
+        {
+          "text": "The individual",
+          "explanation": "Its genotype doesn't change."
+        },
+        {
+          "text": "The ecosystem",
+          "explanation": "No."
+        },
+        {
+          "text": "The cell",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Its gene pool changes over generations.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.general.exam.q15",
+      "type": "matching",
+      "prompt": "Match each example to the concept.",
+      "pairs": [
+        {
+          "left": "Bat wing and whale flipper",
+          "right": "Homologous organs"
+        },
+        {
+          "left": "Hoverfly that looks like a wasp",
+          "right": "Mimicry"
+        },
+        {
+          "left": "Finches on separate islands",
+          "right": "Geographical speciation"
+        },
+        {
+          "left": "Lungs in land vertebrates",
+          "right": "Aromorphosis"
+        }
+      ],
+      "explanation": "Evidence, adaptation, speciation, paths.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.general.exam.q16",
+      "type": "numeric",
+      "prompt": "Producers in an ecosystem store 50,000 kJ. Using the 10% rule, how much energy reaches the second-order consumers?",
+      "answer": 500,
+      "unit": "kJ",
+      "tolerance": 0,
+      "check": "50000 * 0.1 * 0.1",
+      "explanation": "50,000 → 5,000 → 500 kJ.",
+      "difficulty": 2,
+      "tags": ["ecosystems"]
+    },
+    {
+      "id": "bio.general.exam.q17",
+      "type": "matching",
+      "prompt": "Match each pair to the relationship.",
+      "pairs": [
+        {
+          "left": "Fungus and alga in a lichen",
+          "right": "Mutualism"
+        },
+        {
+          "left": "Tapeworm and human",
+          "right": "Parasitism"
+        },
+        {
+          "left": "Owl and mouse",
+          "right": "Predation"
+        },
+        {
+          "left": "Two plants shading each other",
+          "right": "Competition"
+        }
+      ],
+      "explanation": "+/+, +/−, +/−, −/−.",
+      "difficulty": 2,
+      "tags": ["relationships"]
+    },
+    {
+      "id": "bio.general.exam.q18",
+      "type": "single",
+      "prompt": "What is a bacteriophage?",
+      "options": [
+        {
+          "text": "A virus that infects bacteria",
+          "explanation": "Right."
+        },
+        {
+          "text": "A bacterium that eats viruses",
+          "explanation": "No."
+        },
+        {
+          "text": "A white blood cell",
+          "explanation": "No."
+        },
+        {
+          "text": "A kind of plasmid",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phages inject their nucleic acid into bacteria.",
+      "difficulty": 2,
+      "tags": ["viruses"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 3, 4, 10 to 19 and 44 to 46)",
+    "reviewedAt": "2026-12-07"
+  }
+}
