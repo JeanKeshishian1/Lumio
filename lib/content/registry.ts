@@ -156,6 +156,8 @@ export const quizBankFiles: Record<string, Loader> = {
     import("@/content/quizzes/bio.body.c04.pair1.json"),
   "bio.body.c04.chapter": () =>
     import("@/content/quizzes/bio.body.c04.chapter.json"),
+  "bio.body.c05.chapter": () =>
+    import("@/content/quizzes/bio.body.c05.chapter.json"),
   "chem.general.c01.pair1": () =>
     import("@/content/quizzes/chem.general.c01.pair1.json"),
   "chem.general.c01.chapter": () =>
