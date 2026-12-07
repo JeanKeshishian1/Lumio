@@ -205,6 +205,13 @@ Note: on iPhone, web push only works once the app is added to the Home Screen
 - The close runs from an hourly cron and is idempotent (keyed by date). The app
   also runs the same check on open, so a missed cron run can't lose a streak.
 - Longest streak is kept for badges.
+- How it runs (rules in `lib/domain/streak.ts`): counted days are read from what
+  the learner already saves (explanation sections and decks in `step_progress`,
+  finished quizzes of every kind in `quiz_attempts`, `exercises_done_at`), turned
+  into local dates. A review session always asks every due item (up to 20), so any
+  finished one meets "5+ items or all due". The streak starts the day the learner
+  first opens Today; earlier days are never held against them. Today's flame
+  lights as soon as something counts; the day itself is closed after midnight.
 
 ### 3.7 Fun layer
 - **XP**: +5 per explanation section read, +10 per correct quiz answer, +20 per
@@ -408,8 +415,8 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope_id, counts, score, passed, started_at, finished_at |
 | `quiz_answers` | attempt_id, question_id, given (JSON, shape in `lib/quiz/grade.ts`), correct, answered_at |
 | `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result, last_wrong_given (for the notebook) |
-| `streak_days` | local_date (PK), status (active/frozen/missed), counted_events |
-| `streak_state` | current, longest, freezes_used_this_month, month_key |
+| `streak_days` | local_date (PK), status (active/frozen/missed), closed_at |
+| `streak_state` | current, longest, last_closed (local date), freeze_month, freezes_used |
 | `xp_events` | source, amount, created_at |
 | `badges` | badge_id, earned_at |
 | `push_subscriptions` | endpoint, keys, created_at |
@@ -486,6 +493,11 @@ All rule logic (streak close, freeze use, reminder time picking, review scheduli
 ladder unlocks, XP/levels) lives in pure TypeScript functions in `lib/domain/`,
 shared by the app pages and the scheduled handler (same Worker, same codebase), and covered by unit tests with fixed
 clocks and time zones (including DST changes).
+
+The Worker entry is `worker.ts`: OpenNext's generated fetch handler plus a
+`scheduled` handler that runs the jobs in `jobs/`. Schedules live in
+`wrangler.jsonc` (`triggers.crons`). Jobs use `SUPABASE_SECRET_KEY` (bypasses RLS)
+and act per profile.
 
 ---
 

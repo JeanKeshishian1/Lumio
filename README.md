@@ -117,13 +117,15 @@ scripts/        dev scripts (content:check)
 lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
-                days, spaced review)
+                days, spaced review, streak and freezes)
 lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes, exams and review items
 lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
                 describing answers for the mistakes notebook
 lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
+worker.ts       Cloudflare Worker entry: the app plus the Cron Trigger jobs
+jobs/           scheduled jobs (close-day closes the streak's finished days)
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
