@@ -23,7 +23,8 @@ jobs:
       - run: npm run format:check
       - run: npm run typecheck
       - run: npm test
-      - run: npm run content:check
+      # Every syllabus topic has a file now, so a missing one fails CI.
+      - run: npm run content:check -- --require-all
       # Builds the Next.js app and bundles it as a Cloudflare Worker,
       # so anything that won't run on Workers fails here, not in deploy.
       - run: npx opennextjs-cloudflare build
