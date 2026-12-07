@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 230">
+  <!-- A rod-shaped bacterium (bacillus), cut open. -->
+  <!-- Flagellum -->
+  <path class="bold" d="M272 112Q296 92 312 112Q328 132 344 112"/>
+  <!-- Pili -->
+  <path class="thin" d="M110 40L104 24M150 36L150 22M190 36L196 20M230 40L238 26M110 184L104 200M190 188L194 204"/>
+  <!-- Capsule, cell wall, membrane -->
+  <rect class="mint" x="48" y="34" width="232" height="156" rx="78"/>
+  <rect class="butter" x="60" y="46" width="208" height="132" rx="66"/>
+  <rect class="surface" x="68" y="54" width="192" height="116" rx="58"/>
+  <!-- Nucleoid: a single circular chromosome -->
+  <path class="lilac-ink bold" d="M126 96Q140 76 164 86Q190 74 200 98Q218 116 196 130Q184 150 160 138Q134 146 128 126Q110 112 126 96Z"/>
+  <!-- Plasmids -->
+  <circle class="lilac-ink" cx="226" cy="84" r="9"/>
+  <circle class="lilac-ink" cx="104" cy="140" r="7"/>
+  <!-- Ribosomes -->
+  <circle class="ink no-line" cx="98" cy="96" r="3"/>
+  <circle class="ink no-line" cx="108" cy="80" r="3"/>
+  <circle class="ink no-line" cx="92" cy="118" r="3"/>
+  <circle class="ink no-line" cx="222" cy="120" r="3"/>
+  <circle class="ink no-line" cx="234" cy="138" r="3"/>
+  <circle class="ink no-line" cx="210" cy="148" r="3"/>
+  <circle class="ink no-line" cx="140" cy="158" r="3"/>
+  <circle class="ink no-line" cx="180" cy="72" r="3"/>
+  <circle class="ink no-line" cx="240" cy="106" r="3"/>
+  <!-- Labels -->
+  <text class="small" x="8" y="18">Capsule</text>
+  <path class="lead" d="M38 22L60 48"/>
+  <path class="lead" d="M112 174L44 200"/>
+  <text class="small" x="8" y="214">Cell wall</text>
+  <path class="lead" d="M150 170L112 214"/>
+  <text class="small" x="76" y="228">Membrane</text>
+  <text class="small" x="164" y="112" text-anchor="middle">Nucleoid</text>
+  <path class="lead" d="M232 78L262 20"/>
+  <text class="small" x="266" y="18">Plasmid</text>
+  <path class="lead" d="M236 140L270 206"/>
+  <text class="small" x="272" y="216">Ribosomes</text>
+  <text class="small" x="346" y="88" text-anchor="end">Flagellum</text>
+  <text class="small" x="150" y="14" text-anchor="middle">Pili</text>
+</svg>
