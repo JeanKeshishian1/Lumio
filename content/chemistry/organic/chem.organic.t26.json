@@ -1,0 +1,464 @@
+{
+  "id": "chem.organic.t26",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c01",
+  "number": 26,
+  "title": "Organic compounds and structural theory",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What organic chemistry studies",
+        "body": "**Organic chemistry** is the chemistry of **carbon compounds** (except the simplest ones, such as CO, CO₂, carbonic acid and carbonates, which are treated as inorganic). Besides carbon, organic molecules usually contain **hydrogen**, often oxygen and nitrogen, and sometimes sulfur, phosphorus or halogens. Many millions of organic compounds are known, far more than inorganic ones, because carbon atoms can link to each other in long **chains**, branches and **rings**.\n\nOnce it was thought that organic substances could only be made by living things. In **1828 Friedrich Wöhler** made **urea**, a substance from urine, from an inorganic salt, and many syntheses followed.\n\nTypical features of organic compounds:\n\n- bonds are mainly **covalent**, so many are gases, liquids or low-melting solids;\n- most **burn**, giving CO₂ and H₂O;\n- many dissolve poorly in water but well in organic solvents;\n- their reactions are often slow and need heat or catalysts;\n- **isomerism** is very common."
+      },
+      {
+        "heading": "The theory of chemical structure",
+        "body": "The **theory of chemical structure** was put forward by **A. M. Butlerov** in 1861. Its main points:\n\n1. Atoms in a molecule are joined in a **definite order**, according to their **valence**. Carbon in organic compounds is always **tetravalent**.\n2. The properties of a substance depend not only on its **composition** but also on its **structure** (the order in which the atoms are joined).\n3. Atoms and groups of atoms in a molecule **influence each other**.\n4. The structure of a molecule can be worked out from its properties, and its properties predicted from its structure.\n\nPoint 2 explains **isomerism**: **isomers** have the **same molecular formula** but **different structures**, and so different properties. For example, C₄H₁₀ is both **butane** (a straight chain) and **2-methylpropane** (isobutane, a branched chain), and C₂H₆O is both **ethanol** (a liquid alcohol) and **dimethyl ether** (a gas).\n\nIsomerism can be **structural** (different chain, different position of a group or multiple bond, or a different class of compound) or **spatial** (the same order of atoms but a different arrangement in space, such as cis–trans isomers)."
+      },
+      {
+        "heading": "The carbon atom and its bonds",
+        "body": "In the ground state carbon has two unpaired electrons (2s²2p²). When it forms bonds, one 2s electron moves to the empty 2p orbital, giving **four unpaired electrons**, so carbon forms **four bonds**. Its orbitals mix (**hybridise**) in three ways:\n\n| Hybridisation | Shape, angle | Bonds | Example |\n|---|---|---|---|\n| **sp³** | tetrahedral, 109.5° | four single (σ) bonds | methane, alkanes |\n| **sp²** | flat triangle, 120° | a double bond = σ + π | ethene, alkenes |\n| **sp** | linear, 180° | a triple bond = σ + 2π | ethyne, alkynes |\n\nA **σ bond** forms by overlap along the line between the nuclei; a **π bond** forms by side-on overlap of p orbitals, is weaker, and is where double and triple bonds react. Bonds get **shorter** from single (0.154 nm) to double (0.134 nm) to triple (0.120 nm).\n\nOrganic molecules are written as **molecular formulas** (C₂H₆O), **full structural formulas** showing every bond, or **condensed formulas** (CH₃–CH₂–OH)."
+      },
+      {
+        "heading": "Classifying organic compounds",
+        "body": "By the **carbon skeleton**, compounds are **acyclic** (open chains) or **cyclic** (rings). Rings made only of carbon are **carbocyclic** (alicyclic or aromatic); rings that also contain N, O or S are **heterocyclic**. Hydrocarbons are **saturated** (single bonds only) or **unsaturated** (with double or triple bonds).\n\nBy **functional group**, the group of atoms that gives a class its typical reactions:\n\n| Group | Class | Example |\n|---|---|---|\n| –OH | alcohols | CH₃OH |\n| –CHO | aldehydes | HCHO |\n| –COOH | carboxylic acids | CH₃COOH |\n| –NH₂ | amines | CH₃NH₂ |\n| –Cl, –Br | halogen derivatives | CH₃Cl |\n\nA **homologous series** is a family of compounds with the same general formula and similar properties, whose neighbouring members differ by **CH₂** (the homologous difference).\n\nMain **types of reactions**: **substitution** (one atom replaced by another), **addition** (atoms add across a double or triple bond), **elimination** (a small molecule such as H₂O or HCl is removed), and **isomerisation**. A bond can break **homolytically**, each atom keeping one electron (giving **free radicals**), or **heterolytically**, one atom taking both electrons (giving **ions**)."
+      }
+    ],
+    "keyPoints": [
+      "Organic chemistry studies carbon compounds; carbon atoms form chains, branches and rings. Wöhler made urea in 1828.",
+      "Butlerov's theory (1861): atoms join in a definite order by valence (C is tetravalent); properties depend on structure; atoms influence each other.",
+      "Isomers have the same molecular formula but different structures and properties (butane and 2-methylpropane; ethanol and dimethyl ether).",
+      "Carbon is sp³ (109.5°, single bonds), sp² (120°, double bond σ + π) or sp (180°, triple bond σ + 2π).",
+      "Compounds are classed by skeleton and by functional group; homologues differ by CH₂.",
+      "Reaction types: substitution, addition, elimination, isomerisation; bonds break into radicals or ions."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t26.f01",
+      "front": "Organic chemistry",
+      "back": "The chemistry of carbon compounds (except CO, CO₂, carbonates and a few others)."
+    },
+    {
+      "id": "chem.organic.t26.f02",
+      "front": "Wöhler, 1828",
+      "back": "Made urea from an inorganic salt, showing organic substances can be synthesised."
+    },
+    {
+      "id": "chem.organic.t26.f03",
+      "front": "Butlerov's theory",
+      "back": "Atoms join in a definite order by valence; properties depend on composition and structure."
+    },
+    {
+      "id": "chem.organic.t26.f04",
+      "front": "Valence of carbon in organic compounds",
+      "back": "Four."
+    },
+    {
+      "id": "chem.organic.t26.f05",
+      "front": "Isomers",
+      "back": "Same molecular formula, different structure and properties."
+    },
+    {
+      "id": "chem.organic.t26.f06",
+      "front": "Isomers of C₄H₁₀",
+      "back": "Butane and 2-methylpropane (isobutane)."
+    },
+    {
+      "id": "chem.organic.t26.f07",
+      "front": "Isomers of C₂H₆O",
+      "back": "Ethanol and dimethyl ether."
+    },
+    {
+      "id": "chem.organic.t26.f08",
+      "front": "sp³ carbon",
+      "back": "Tetrahedral, 109.5°, four σ bonds (alkanes)."
+    },
+    {
+      "id": "chem.organic.t26.f09",
+      "front": "sp² carbon",
+      "back": "Flat, 120°, double bond: σ + π (alkenes)."
+    },
+    {
+      "id": "chem.organic.t26.f10",
+      "front": "sp carbon",
+      "back": "Linear, 180°, triple bond: σ + 2π (alkynes)."
+    },
+    {
+      "id": "chem.organic.t26.f11",
+      "front": "π bond",
+      "back": "Side-on overlap of p orbitals; weaker than σ, reactive."
+    },
+    {
+      "id": "chem.organic.t26.f12",
+      "front": "Functional group",
+      "back": "Group of atoms that gives a class its typical properties, e.g. –OH, –COOH."
+    },
+    {
+      "id": "chem.organic.t26.f13",
+      "front": "Homologous difference",
+      "back": "CH₂."
+    },
+    {
+      "id": "chem.organic.t26.f14",
+      "front": "Homolytic bond breaking",
+      "back": "Each atom keeps one electron: free radicals form."
+    },
+    {
+      "id": "chem.organic.t26.f15",
+      "front": "Heterolytic bond breaking",
+      "back": "One atom takes both electrons: ions form."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t26.e01",
+      "prompt": "What is the mass fraction of carbon in methane, CH₄? (Ar: C 12, H 1)",
+      "answer": 75,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "12 / 16 * 100",
+      "hints": ["M(CH₄) = 12 + 4 = 16 g/mol."],
+      "solution": "ω(C) = 12 / 16 × 100% = **75%**."
+    },
+    {
+      "id": "chem.organic.t26.e02",
+      "prompt": "What is the mass fraction of hydrogen in ethane, C₂H₆? (Ar: C 12, H 1)",
+      "answer": 20,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "6 / 30 * 100",
+      "hints": ["M(C₂H₆) = 24 + 6 = 30 g/mol."],
+      "solution": "ω(H) = 6 / 30 × 100% = **20%**."
+    },
+    {
+      "id": "chem.organic.t26.e03",
+      "prompt": "A hydrocarbon has a density relative to air of 2. What is its molar mass? (M(air) = 29 g/mol)",
+      "answer": 58,
+      "unit": "g/mol",
+      "tolerance": 0.1,
+      "check": "2 * 29",
+      "hints": ["M = D(air) × 29."],
+      "solution": "M = 2 × 29 = **58 g/mol** (this is C₄H₁₀, butane)."
+    },
+    {
+      "id": "chem.organic.t26.e04",
+      "prompt": "A hydrocarbon contains 85.71% carbon, and its density relative to hydrogen is 21. How many carbon atoms are in its molecule? (Ar: C 12, H 1)",
+      "answer": 3,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "21 * 2 * 0.8571 / 12",
+      "hints": [
+        "M = D(H₂) × 2 = 42 g/mol.",
+        "Mass of carbon in one mole = 0.8571 × 42."
+      ],
+      "solution": "1. M = 21 × 2 = 42 g/mol.\n2. m(C) = 0.8571 × 42 = 36 g, so n(C) = 36 / 12 = **3**.\n3. m(H) = 42 − 36 = 6 g, so the formula is C₃H₆."
+    },
+    {
+      "id": "chem.organic.t26.e05",
+      "prompt": "0.1 mol of a hydrocarbon burns to give 8.8 g of CO₂ and 5.4 g of H₂O. How many hydrogen atoms are in its molecule? (M: CO₂ 44, H₂O 18 g/mol)",
+      "answer": 6,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "5.4 / 18 * 2 / 0.1",
+      "hints": [
+        "Each H₂O holds 2 H atoms.",
+        "Divide the moles of H by the moles of hydrocarbon."
+      ],
+      "solution": "1. n(H₂O) = 0.3 mol, so n(H) = 0.6 mol.\n2. Per molecule: 0.6 / 0.1 = **6** H atoms.\n3. n(CO₂) = 0.2 mol gives 2 C atoms: the formula is C₂H₆."
+    },
+    {
+      "id": "chem.organic.t26.e06",
+      "prompt": "2.3 g of an organic substance burns to give 4.4 g of CO₂ and 2.7 g of H₂O. What mass of oxygen did the sample contain? (Ar: C 12, H 1, O 16)",
+      "answer": 0.8,
+      "unit": "g",
+      "tolerance": 0.01,
+      "check": "2.3 - 4.4 / 44 * 12 - 2.7 / 18 * 2",
+      "hints": [
+        "Find the masses of C and H from CO₂ and H₂O.",
+        "Whatever is left of 2.3 g is oxygen."
+      ],
+      "solution": "1. m(C) = 4.4 / 44 × 12 = 1.2 g.\n2. m(H) = 2.7 / 18 × 2 = 0.3 g.\n3. m(O) = 2.3 − 1.2 − 0.3 = **0.8 g**.\n4. C : H : O = 0.1 : 0.3 : 0.05 = 2 : 6 : 1, so the formula is C₂H₆O."
+    },
+    {
+      "id": "chem.organic.t26.e07",
+      "prompt": "What volume of CO₂ (STP) forms when 1.12 L of propane, C₃H₈, burns completely?",
+      "answer": 3.36,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "1.12 * 3",
+      "hints": [
+        "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O: gas volumes are in the ratio of the coefficients."
+      ],
+      "solution": "V(CO₂) = 3 × 1.12 = **3.36 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t26.q01",
+      "type": "single",
+      "prompt": "Why are there so many organic compounds?",
+      "options": [
+        {
+          "text": "Carbon atoms bond to each other in chains, branches and rings",
+          "explanation": "Right."
+        },
+        {
+          "text": "Carbon is the most abundant element on Earth",
+          "explanation": "It isn't."
+        },
+        {
+          "text": "Organic compounds are ionic",
+          "explanation": "They are mainly covalent."
+        },
+        {
+          "text": "Carbon has eight valence electrons",
+          "explanation": "It has four."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carbon's ability to form stable C–C bonds gives endless skeletons.",
+      "difficulty": 1,
+      "tags": ["general"]
+    },
+    {
+      "id": "chem.organic.t26.q02",
+      "type": "fill_blank",
+      "prompt": "In 1828 Wöhler synthesised ___ from an inorganic salt.",
+      "answer": ["urea"],
+      "explanation": "It showed that organic substances don't need a 'life force' to form.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "chem.organic.t26.q03",
+      "type": "multiple",
+      "prompt": "Which are points of Butlerov's theory of chemical structure? Select all that apply.",
+      "options": [
+        {
+          "text": "Atoms join in a definite order according to their valence",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Properties depend on structure, not only composition",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Atoms in a molecule influence each other",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Carbon is divalent in organic compounds",
+          "explanation": "No: it is tetravalent."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "These ideas explain isomerism and the behaviour of functional groups.",
+      "difficulty": 2,
+      "tags": ["structure theory"]
+    },
+    {
+      "id": "chem.organic.t26.q04",
+      "type": "single",
+      "prompt": "What do isomers have in common?",
+      "options": [
+        {
+          "text": "The same molecular formula",
+          "explanation": "Right."
+        },
+        {
+          "text": "The same structure",
+          "explanation": "Their structures differ."
+        },
+        {
+          "text": "The same properties",
+          "explanation": "Their properties differ."
+        },
+        {
+          "text": "The same boiling point",
+          "explanation": "Usually not."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Isomers share composition but differ in the order or arrangement of atoms.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t26.q05",
+      "type": "true_false",
+      "prompt": "Ethanol and dimethyl ether are isomers.",
+      "answer": true,
+      "explanation": "True. Both are C₂H₆O, but one is an alcohol and the other an ether.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t26.q06",
+      "type": "matching",
+      "prompt": "Match each hybridisation to its bond angle.",
+      "pairs": [
+        {
+          "left": "sp³",
+          "right": "109.5°"
+        },
+        {
+          "left": "sp²",
+          "right": "120°"
+        },
+        {
+          "left": "sp",
+          "right": "180°"
+        }
+      ],
+      "explanation": "More s character gives a wider angle.",
+      "difficulty": 2,
+      "tags": ["hybridisation"]
+    },
+    {
+      "id": "chem.organic.t26.q07",
+      "type": "matching",
+      "prompt": "Match each bond to its make-up.",
+      "pairs": [
+        {
+          "left": "C–C single bond",
+          "right": "One σ bond"
+        },
+        {
+          "left": "C=C double bond",
+          "right": "One σ and one π bond"
+        },
+        {
+          "left": "C≡C triple bond",
+          "right": "One σ and two π bonds"
+        }
+      ],
+      "explanation": "Every multiple bond contains one σ bond; the rest are π bonds.",
+      "difficulty": 2,
+      "tags": ["bonds"]
+    },
+    {
+      "id": "chem.organic.t26.q08",
+      "type": "ordering",
+      "prompt": "Order the carbon–carbon bonds from the longest to the shortest.",
+      "items": ["C–C (0.154 nm)", "C=C (0.134 nm)", "C≡C (0.120 nm)"],
+      "explanation": "More shared electron pairs pull the atoms closer.",
+      "difficulty": 2,
+      "tags": ["bonds"]
+    },
+    {
+      "id": "chem.organic.t26.q09",
+      "type": "matching",
+      "prompt": "Match each functional group to its class.",
+      "pairs": [
+        {
+          "left": "–OH",
+          "right": "Alcohols"
+        },
+        {
+          "left": "–CHO",
+          "right": "Aldehydes"
+        },
+        {
+          "left": "–COOH",
+          "right": "Carboxylic acids"
+        },
+        {
+          "left": "–NH₂",
+          "right": "Amines"
+        }
+      ],
+      "explanation": "The functional group decides the typical reactions of a class.",
+      "difficulty": 1,
+      "tags": ["functional groups"]
+    },
+    {
+      "id": "chem.organic.t26.q10",
+      "type": "single",
+      "prompt": "By which group do neighbouring members of a homologous series differ?",
+      "options": [
+        {
+          "text": "CH₂",
+          "explanation": "Right: the homologous difference."
+        },
+        {
+          "text": "CH₃",
+          "explanation": "That is a methyl group, not the difference."
+        },
+        {
+          "text": "OH",
+          "explanation": "That is a functional group."
+        },
+        {
+          "text": "H₂",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Methane CH₄, ethane C₂H₆ and propane C₃H₈ each differ by CH₂.",
+      "difficulty": 1,
+      "tags": ["homologues"]
+    },
+    {
+      "id": "chem.organic.t26.q11",
+      "type": "matching",
+      "prompt": "Match each reaction to its type.",
+      "pairs": [
+        {
+          "left": "CH₄ + Cl₂ → CH₃Cl + HCl",
+          "right": "Substitution"
+        },
+        {
+          "left": "CH₂=CH₂ + H₂ → CH₃–CH₃",
+          "right": "Addition"
+        },
+        {
+          "left": "C₂H₅OH → CH₂=CH₂ + H₂O",
+          "right": "Elimination"
+        }
+      ],
+      "explanation": "These three types cover most organic reactions.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t26.q12",
+      "type": "true_false",
+      "prompt": "Homolytic breaking of a bond gives free radicals.",
+      "answer": true,
+      "explanation": "True. Each atom keeps one electron of the shared pair.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t26.q13",
+      "type": "numeric",
+      "prompt": "What is the molar mass of a gas whose density relative to hydrogen is 15? (M(H₂) = 2 g/mol)",
+      "answer": 30,
+      "unit": "g/mol",
+      "tolerance": 0.1,
+      "check": "15 * 2",
+      "explanation": "M = 15 × 2 = 30 g/mol (for example ethane, C₂H₆).",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["General description of organic compounds. Structural theory."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 8 and 20, and the IUPAC Gold Book)",
+    "reviewedAt": "2026-12-07"
+  }
+}
