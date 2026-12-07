@@ -100,8 +100,9 @@ app/            routes and layouts; globals.css holds the theme tokens
                 a topic page, with flashcards/, exercises/ and quiz/ under it;
                 learn/[subject]/ladder/[bank] a pair or chapter quiz,
                 exam/[section] a section exam, mock/ a timed mock exam), review
-                (questions/, flashcards/ and the mistakes/ notebook), progress, me (settings such as
-                me/appearance)
+                (questions/, flashcards/ and the mistakes/ notebook), quick/[id] (the
+                one-question screen a reminder opens), progress, me (settings such as
+                me/appearance and me/reminders)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Lumio can be added to the home screen
@@ -118,7 +119,7 @@ scripts/        dev scripts (content:check, vapid:keys)
 lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
-                days, spaced review, streak and freezes, XP, levels and badges, Today's greeting and
+                days, spaced review, streak and freezes, reminder times, XP, levels and badges, Today's greeting and
                 Lumi's mood)
 lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes, exams and review items
 lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
@@ -129,7 +130,9 @@ lib/push/       Web Push (encryption and VAPID with WebCrypto) and what the
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
 worker.ts       Cloudflare Worker entry: the app plus the Cron Trigger jobs
-jobs/           scheduled jobs (close-day closes the streak's finished days)
+jobs/           scheduled jobs (close-day closes the streak's finished days,
+                reminders plans and sends the daily nudges)
+lib/reminders/  picks the small task a reminder opens and writes its message
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
