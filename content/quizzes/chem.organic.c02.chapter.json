@@ -1,0 +1,210 @@
+{
+  "id": "chem.organic.c02.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.organic.t29", "chem.organic.t30", "chem.organic.t31"],
+  "questions": [
+    {
+      "id": "chem.organic.c02.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each molecule to the hybridisation of its carbons.",
+      "pairs": [
+        {
+          "left": "Ethane",
+          "right": "sp³"
+        },
+        {
+          "left": "Ethene",
+          "right": "sp²"
+        },
+        {
+          "left": "Acetylene",
+          "right": "sp"
+        }
+      ],
+      "explanation": "Single, double and triple bonds go with sp³, sp² and sp.",
+      "difficulty": 2,
+      "tags": ["hybridisation"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q02",
+      "type": "multiple",
+      "prompt": "Which hydrocarbons decolourise bromine water? Select all that apply.",
+      "options": [
+        {
+          "text": "Propene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Buta-1,3-diene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Acetylene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Propane",
+          "explanation": "No: saturated."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Any C=C or C≡C bond adds bromine.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q03",
+      "type": "single",
+      "prompt": "Which reagent tells acetylene apart from ethene?",
+      "options": [
+        {
+          "text": "Ammonia solution of silver oxide",
+          "explanation": "Right: only acetylene gives a precipitate (silver acetylide)."
+        },
+        {
+          "text": "Bromine water",
+          "explanation": "Both decolourise it."
+        },
+        {
+          "text": "Potassium permanganate",
+          "explanation": "Both decolourise it."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "Both burn."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only a terminal triple bond has an acidic H that silver can replace.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q04",
+      "type": "matching",
+      "prompt": "Match each reaction to the hydrocarbon it gives.",
+      "pairs": [
+        {
+          "left": "CaC₂ + 2H₂O",
+          "right": "Acetylene"
+        },
+        {
+          "left": "C₂H₅OH, conc. H₂SO₄, >140 °C",
+          "right": "Ethene"
+        },
+        {
+          "left": "2C₂H₅OH, catalyst, 400–500 °C",
+          "right": "Buta-1,3-diene"
+        },
+        {
+          "left": "3C₂H₂, activated carbon, 600 °C",
+          "right": "Benzene"
+        }
+      ],
+      "explanation": "Small molecules are joined or stripped to build new hydrocarbons.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q05",
+      "type": "single",
+      "prompt": "Which product forms when propyne reacts with water in the Kucherov reaction?",
+      "options": [
+        {
+          "text": "Acetone",
+          "explanation": "Right: water adds by Markovnikov's rule, then the product rearranges to a ketone."
+        },
+        {
+          "text": "Acetaldehyde",
+          "explanation": "That comes from acetylene."
+        },
+        {
+          "text": "Propan-1-ol",
+          "explanation": "No."
+        },
+        {
+          "text": "Propene",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only acetylene itself gives an aldehyde; its homologues give ketones.",
+      "difficulty": 2,
+      "tags": ["Markovnikov"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q06",
+      "type": "ordering",
+      "prompt": "Order the C–C bonds by strength, from weakest to strongest.",
+      "items": ["C–C in ethane", "C=C in ethene", "C≡C in acetylene"],
+      "explanation": "Each extra π bond adds strength and shortens the bond, though π bonds react more easily.",
+      "difficulty": 2,
+      "tags": ["bonds"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q07",
+      "type": "true_false",
+      "prompt": "Vinyl chloride, the monomer of PVC, is made by adding HCl to acetylene.",
+      "answer": true,
+      "explanation": "True. HC≡CH + HCl → CH₂=CHCl.",
+      "difficulty": 2,
+      "tags": ["polymers"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q08",
+      "type": "multiple",
+      "prompt": "Which compounds have the formula C₄H₆? Select all that apply.",
+      "options": [
+        {
+          "text": "But-1-yne",
+          "explanation": "Yes."
+        },
+        {
+          "text": "But-2-yne",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Buta-1,3-diene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "But-2-ene",
+          "explanation": "No: C₄H₈."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Alkynes and dienes share the formula CₙH₂ₙ₋₂.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q09",
+      "type": "numeric",
+      "prompt": "A mixture of 1.12 L of ethene and 1.12 L of acetylene (STP) is passed through bromine water. What mass of bromine reacts? (M(Br₂) = 160 g/mol)",
+      "answer": 24,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "(1.12 / 22.4 * 1 + 1.12 / 22.4 * 2) * 160",
+      "explanation": "Ethene takes 0.05 mol Br₂ and acetylene 0.1 mol, so 0.15 mol × 160 = 24 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.organic.c02.chapter.q10",
+      "type": "numeric",
+      "prompt": "A hydrocarbon of the CₙH₂ₙ₋₂ series has a density relative to hydrogen of 27. How many carbon atoms does it have? (Ar: C 12, H 1)",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "(27 * 2 + 2) / 14",
+      "explanation": "M = 54 g/mol; 14n − 2 = 54 gives n = 4: C₄H₆ (a butyne or butadiene).",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 7 to 9 and 14)",
+    "reviewedAt": "2026-12-07"
+  }
+}

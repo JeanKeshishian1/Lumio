@@ -1,0 +1,136 @@
+{
+  "id": "chem.organic.c02.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.organic.t29", "chem.organic.t30"],
+  "questions": [
+    {
+      "id": "chem.organic.c02.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each compound to its general formula.",
+      "pairs": [
+        {
+          "left": "Propene",
+          "right": "CₙH₂ₙ"
+        },
+        {
+          "left": "Buta-1,3-diene",
+          "right": "CₙH₂ₙ₋₂"
+        },
+        {
+          "left": "Propane",
+          "right": "CₙH₂ₙ₊₂"
+        }
+      ],
+      "explanation": "Each double bond takes away two hydrogens.",
+      "difficulty": 2,
+      "tags": ["formulas"]
+    },
+    {
+      "id": "chem.organic.c02.pair1.q02",
+      "type": "single",
+      "prompt": "How much bromine (in moles) adds to 1 mol of buta-1,3-diene, compared with 1 mol of ethene?",
+      "options": [
+        {
+          "text": "2 mol for the diene, 1 mol for ethene",
+          "explanation": "Right: one Br₂ per double bond."
+        },
+        {
+          "text": "1 mol for each",
+          "explanation": "The diene has two double bonds."
+        },
+        {
+          "text": "4 mol for the diene",
+          "explanation": "Each double bond adds one Br₂."
+        },
+        {
+          "text": "None for either",
+          "explanation": "Both decolourise bromine water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Count the double bonds to find the moles of Br₂.",
+      "difficulty": 2,
+      "tags": ["addition"]
+    },
+    {
+      "id": "chem.organic.c02.pair1.q03",
+      "type": "true_false",
+      "prompt": "Polymerising ethene gives a rubber, while polymerising butadiene gives a hard plastic.",
+      "answer": false,
+      "explanation": "False. Ethene gives polyethylene, a plastic; butadiene gives a rubber, whose units keep a double bond.",
+      "difficulty": 2,
+      "tags": ["polymers"]
+    },
+    {
+      "id": "chem.organic.c02.pair1.q04",
+      "type": "single",
+      "prompt": "Which starting material can give either ethene or buta-1,3-diene, depending on conditions?",
+      "options": [
+        {
+          "text": "Ethanol",
+          "explanation": "Right: dehydration gives ethene; Lebedev's method gives butadiene."
+        },
+        {
+          "text": "Methane",
+          "explanation": "It gives acetylene by pyrolysis."
+        },
+        {
+          "text": "Benzene",
+          "explanation": "No."
+        },
+        {
+          "text": "Calcium carbide",
+          "explanation": "It gives acetylene."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ethanol is a key raw material for both monomers.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.c02.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which can show cis–trans isomerism? Select all that apply.",
+      "options": [
+        {
+          "text": "But-2-ene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Penta-1,3-diene",
+          "explanation": "Yes: at its C3=C4 double bond."
+        },
+        {
+          "text": "Propene",
+          "explanation": "No: one double-bond carbon has two H."
+        },
+        {
+          "text": "But-1-ene",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Each double-bond carbon must carry two different groups.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.c02.pair1.q06",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is needed to turn 0.1 mol of buta-1,3-diene into butane?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "0.1 * 2 * 22.4",
+      "explanation": "C₄H₆ + 2H₂ → C₄H₁₀: 0.2 mol H₂ = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 7 to 9 and 14)",
+    "reviewedAt": "2026-12-07"
+  }
+}
