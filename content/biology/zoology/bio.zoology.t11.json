@@ -1,0 +1,385 @@
+{
+  "id": "bio.zoology.t11",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c04",
+  "number": 11,
+  "title": "Reptiles",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Reptiles: the first true land vertebrates",
+        "body": "**Reptiles** were the first vertebrates fully adapted to life on land. They do not need water to breathe through the skin or to breed. There are over 12,000 living species in four orders:\n\n- **scaly reptiles**: lizards and snakes;\n- **turtles and tortoises**, with a bony shell;\n- **crocodilians**: crocodiles and alligators;\n- **beak-heads**: the tuatara of New Zealand.\n\nLike amphibians, reptiles are **cold-blooded**. They bask in the sun to warm up and are most active on warm days; in temperate climates they hibernate in winter.\n\nThe **sand lizard** is a common example. It has a head, a **neck** (so it can turn its head), a trunk, a long tail and two pairs of limbs set at the sides of the body, so it crawls with its belly close to the ground."
+      },
+      {
+        "heading": "Skin, skeleton and breathing",
+        "body": "The **skin is dry** and almost without glands. It is covered with **horny scales** (or plates) that stop water loss, so reptiles can live even in deserts. Because the scales don't grow, reptiles **moult** from time to time; a snake sheds its whole skin in one piece.\n\nThe skeleton is stronger than an amphibian's. The spine has several neck vertebrae, and **ribs** join the breastbone to form a **rib cage** (snakes have many ribs but no breastbone).\n\nReptiles breathe **only with lungs**, which have many internal folds and so a larger surface than an amphibian's. Air is drawn in and pushed out by movements of the rib cage. When attacked, the lizard can shed its tail (**autotomy**); the tail wriggles to distract the enemy, and a new one regrows."
+      },
+      {
+        "heading": "Circulation and other systems",
+        "body": "The heart has **three chambers**, but the ventricle has an **incomplete wall** (septum) that partly separates oxygen-rich and oxygen-poor blood, so the blood is less mixed than in amphibians. Crocodiles have a **four-chambered** heart. There are two circulations.\n\nMost lizards eat insects, worms and snails; snakes swallow prey whole, their jaws stretching wide. The gut ends in a **cloaca**. The kidneys save water by excreting waste as almost dry **uric acid**.\n\nThe forebrain hemispheres and cerebellum are larger than in amphibians, so reptiles' behaviour and movements are more complex."
+      },
+      {
+        "heading": "Reproduction",
+        "body": "Reptiles have **internal fertilisation**. The female lays a few large **eggs** on land, in sand or soil. The egg is rich in **yolk** and protected by a leathery or limy **shell** and by membranes that keep the embryo in its own fluid, so it does not dry out. The young hatch looking like small adults: there is **no larval stage** and no metamorphosis.\n\nSome reptiles, such as the viviparous lizard and the adder, keep the eggs inside the body until the young hatch, so they bear live young. This helps them live in cold climates.\n\nVenomous snakes such as the **adder** (common viper) are dangerous, but their venom is also used to make medicines. Many lizards and snakes control insects and rodents."
+      }
+    ],
+    "keyPoints": [
+      "Reptiles are the first vertebrates fully adapted to land: they need no water to breathe or breed.",
+      "Dry skin with horny scales prevents water loss; reptiles moult.",
+      "They breathe only with lungs, using rib-cage movements; they have a neck.",
+      "Three-chambered heart with a partial septum in the ventricle (crocodiles: four chambers); cold-blooded.",
+      "Internal fertilisation; large-yolked eggs with a shell are laid on land; no larva."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t11.f01",
+      "front": "Four orders of reptiles",
+      "back": "Scaly reptiles (lizards, snakes), turtles, crocodilians, beak-heads (tuatara)."
+    },
+    {
+      "id": "bio.zoology.t11.f02",
+      "front": "Reptile skin",
+      "back": "Dry, almost without glands, covered with horny scales."
+    },
+    {
+      "id": "bio.zoology.t11.f03",
+      "front": "Why reptiles can live in deserts",
+      "back": "Scaly skin and uric acid excretion save water."
+    },
+    {
+      "id": "bio.zoology.t11.f04",
+      "front": "Why reptiles moult",
+      "back": "Their horny scales don't grow with the body."
+    },
+    {
+      "id": "bio.zoology.t11.f05",
+      "front": "Rib cage",
+      "back": "Ribs joined to the breastbone; it moves air in and out of the lungs."
+    },
+    {
+      "id": "bio.zoology.t11.f06",
+      "front": "Reptile breathing",
+      "back": "Only with folded lungs; no skin breathing."
+    },
+    {
+      "id": "bio.zoology.t11.f07",
+      "front": "Autotomy",
+      "back": "Shedding the tail to escape a predator; it regrows."
+    },
+    {
+      "id": "bio.zoology.t11.f08",
+      "front": "Reptile heart",
+      "back": "Three chambers with a partial septum in the ventricle."
+    },
+    {
+      "id": "bio.zoology.t11.f09",
+      "front": "Reptile with a four-chambered heart",
+      "back": "Crocodiles."
+    },
+    {
+      "id": "bio.zoology.t11.f10",
+      "front": "Reptile body temperature",
+      "back": "Cold-blooded: depends on the surroundings."
+    },
+    {
+      "id": "bio.zoology.t11.f11",
+      "front": "Reptile fertilisation",
+      "back": "Internal."
+    },
+    {
+      "id": "bio.zoology.t11.f12",
+      "front": "Reptile egg",
+      "back": "Large yolk, leathery or limy shell, protective membranes."
+    },
+    {
+      "id": "bio.zoology.t11.f13",
+      "front": "Reptile development",
+      "back": "Direct: no larva and no metamorphosis."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t11.q01",
+      "type": "multiple",
+      "prompt": "Which features let reptiles live away from water? Select all that apply.",
+      "options": [
+        {
+          "text": "Dry skin with horny scales",
+          "explanation": "Yes: it stops water loss."
+        },
+        {
+          "text": "Eggs with a shell, laid on land",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Internal fertilisation",
+          "explanation": "Yes: no water is needed for sperm to reach the egg."
+        },
+        {
+          "text": "Skin breathing",
+          "explanation": "No: reptiles breathe only with lungs."
+        },
+        {
+          "text": "A tadpole stage",
+          "explanation": "No: they have no larva."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Waterproof skin, shelled eggs and internal fertilisation free reptiles from water.",
+      "difficulty": 1,
+      "tags": ["adaptations"]
+    },
+    {
+      "id": "bio.zoology.t11.q02",
+      "type": "single",
+      "prompt": "Why do reptiles moult?",
+      "options": [
+        {
+          "text": "Their horny scales don't grow with the body",
+          "explanation": "Right."
+        },
+        {
+          "text": "To breathe through the new skin",
+          "explanation": "Reptiles don't breathe through their skin."
+        },
+        {
+          "text": "To change colour for winter",
+          "explanation": "That is not the reason."
+        },
+        {
+          "text": "To get rid of extra water",
+          "explanation": "Their skin stops water loss."
+        }
+      ],
+      "answer": 0,
+      "explanation": "As the animal grows, it sheds the old horny cover.",
+      "difficulty": 1,
+      "tags": ["skin"]
+    },
+    {
+      "id": "bio.zoology.t11.q03",
+      "type": "true_false",
+      "prompt": "Reptiles breathe both with lungs and through their skin, like frogs.",
+      "answer": false,
+      "explanation": "False. Their dry, scaly skin can't exchange gases; they breathe only with lungs.",
+      "difficulty": 1,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t11.q04",
+      "type": "single",
+      "prompt": "How does a lizard move air into its lungs?",
+      "options": [
+        {
+          "text": "By moving its rib cage",
+          "explanation": "Right."
+        },
+        {
+          "text": "By pumping with the floor of its mouth",
+          "explanation": "That is how frogs do it."
+        },
+        {
+          "text": "Through the skin",
+          "explanation": "Reptiles don't breathe through skin."
+        },
+        {
+          "text": "With air sacs",
+          "explanation": "Air sacs are a feature of birds."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reptiles are the first vertebrates with a rib cage that works in breathing.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t11.q05",
+      "type": "single",
+      "prompt": "How does a lizard's heart differ from a frog's?",
+      "options": [
+        {
+          "text": "Its ventricle has a partial septum, so blood mixes less",
+          "explanation": "Right."
+        },
+        {
+          "text": "It has four separate chambers",
+          "explanation": "Only crocodiles among reptiles have that."
+        },
+        {
+          "text": "It has two chambers",
+          "explanation": "That is a fish heart."
+        },
+        {
+          "text": "There is no difference",
+          "explanation": "The partial septum is the difference."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both have three chambers, but the reptile ventricle is partly divided.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t11.q06",
+      "type": "fill_blank",
+      "prompt": "Among reptiles, ___ have a four-chambered heart.",
+      "answer": ["crocodiles", "crocodilians", "crocodile"],
+      "explanation": "Crocodilians have a fully divided ventricle.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t11.q07",
+      "type": "matching",
+      "prompt": "Match each reptile to its order.",
+      "pairs": [
+        {
+          "left": "Sand lizard",
+          "right": "Scaly reptiles"
+        },
+        {
+          "left": "Adder",
+          "right": "Scaly reptiles"
+        },
+        {
+          "left": "Marsh turtle",
+          "right": "Turtles"
+        },
+        {
+          "left": "Nile crocodile",
+          "right": "Crocodilians"
+        },
+        {
+          "left": "Tuatara",
+          "right": "Beak-heads"
+        }
+      ],
+      "explanation": "Lizards and snakes form one order, the scaly reptiles.",
+      "difficulty": 2,
+      "tags": ["diversity"]
+    },
+    {
+      "id": "bio.zoology.t11.q08",
+      "type": "single",
+      "prompt": "What is autotomy in a lizard?",
+      "options": [
+        {
+          "text": "Shedding its tail to escape a predator",
+          "explanation": "Right: the tail later regrows."
+        },
+        {
+          "text": "Shedding its skin",
+          "explanation": "That is moulting."
+        },
+        {
+          "text": "Changing its colour",
+          "explanation": "That is camouflage."
+        },
+        {
+          "text": "Hibernating",
+          "explanation": "That is winter rest."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The wriggling tail distracts the enemy while the lizard runs.",
+      "difficulty": 1,
+      "tags": ["defence"]
+    },
+    {
+      "id": "bio.zoology.t11.q09",
+      "type": "single",
+      "prompt": "How does a reptile egg differ from a frog's egg?",
+      "options": [
+        {
+          "text": "It has a shell and a large yolk and is laid on land",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is laid in water in jelly",
+          "explanation": "That describes frog spawn."
+        },
+        {
+          "text": "It is fertilised outside the body",
+          "explanation": "Reptiles have internal fertilisation."
+        },
+        {
+          "text": "It hatches into a larva",
+          "explanation": "Reptiles have direct development."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A shelled, yolk-rich egg with protective membranes lets the embryo develop on land.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t11.q10",
+      "type": "true_false",
+      "prompt": "Some reptiles, such as the adder, bear live young.",
+      "answer": true,
+      "explanation": "True. The eggs stay in the mother's body until the young hatch, which helps in cold climates.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t11.q11",
+      "type": "ordering",
+      "prompt": "Put these animals in order from the least to the most separated blood in the heart's ventricle.",
+      "items": [
+        "Frog (one undivided ventricle)",
+        "Lizard (partial septum)",
+        "Crocodile (two separate ventricles)"
+      ],
+      "explanation": "Mixing falls as the ventricle becomes divided.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.zoology.t11.q12",
+      "type": "single",
+      "prompt": "How do reptiles save water when getting rid of nitrogen waste?",
+      "options": [
+        {
+          "text": "They excrete almost dry uric acid",
+          "explanation": "Right."
+        },
+        {
+          "text": "They excrete it through the skin",
+          "explanation": "Their skin is waterproof."
+        },
+        {
+          "text": "They store it in the tail",
+          "explanation": "That doesn't happen."
+        },
+        {
+          "text": "They excrete large amounts of dilute urine",
+          "explanation": "That would waste water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Uric acid needs very little water to be removed.",
+      "difficulty": 2,
+      "tags": ["excretion"]
+    }
+  ],
+  "sources": ["Class Reptiles."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.4, and the Reptile Database species counts)",
+    "reviewedAt": "2026-12-07"
+  }
+}
