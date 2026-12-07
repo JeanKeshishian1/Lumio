@@ -1,0 +1,395 @@
+{
+  "id": "bio.general.t28",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c10",
+  "number": 28,
+  "title": "Spermatogenesis vs oogenesis",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Same plan, different details",
+        "body": "**Spermatogenesis** and **oogenesis** follow the same basic plan. Diploid precursor cells multiply by mitosis, grow, copy their DNA and then go through **meiosis**, so the final gametes are **haploid** (n = 23 in humans). Both are controlled by the pituitary hormones **FSH** and **LH**.\n\nBut the two processes are built for very different products: a **huge number of small, mobile sperm** versus **a few large eggs** full of supplies. Almost every difference between them follows from this."
+      },
+      {
+        "heading": "The main differences",
+        "body": "| Feature | Spermatogenesis | Oogenesis |\n| --- | --- | --- |\n| Where | Seminiferous tubules of the testes | Follicles of the ovaries (meiosis II in the oviduct) |\n| Multiplication period | From puberty, throughout life | Only before birth, in the fetus |\n| Growth period | Small | Large: the oocyte stores yolk and RNA |\n| Formation period | Present (spermiogenesis) | Absent |\n| Meiotic divisions | Equal | Unequal, giving polar bodies |\n| Products of one primary cell | 4 sperm | 1 egg + 2–3 polar bodies |\n| Rhythm | Continuous | Cyclic: usually one egg per cycle (about 28 days) |\n| Number of gametes | Hundreds of millions per ejaculate | About 400–500 eggs ovulated in a lifetime |\n| Pauses in meiosis | None | Prophase I (for years) and metaphase II |\n| Meiosis completed | Inside the testis | Only at fertilisation |\n| End | Continues into old age, slowly declining | Stops at menopause (around 50) |\n| Sex chromosome in gametes | X or Y | Always X |"
+      },
+      {
+        "heading": "Why these differences matter",
+        "body": "**Unequal divisions.** By putting almost all the cytoplasm into one cell, oogenesis gives the egg enough nutrients, organelles and stored mRNA to support the first days of the embryo. Polar bodies are a way to discard the extra chromosome sets.\n\n**Numbers.** Most sperm never reach the egg, so huge numbers are needed. An egg is costly to make, so only a few are produced, and each is protected inside a follicle.\n\n**Temperature.** Sperm develop best at about **2–3 °C below body temperature**, which is why the testes hang outside the body in the scrotum.\n\n**Age effects.** Because oocytes wait in meiosis I for decades, the chance that chromosomes fail to separate (**non-disjunction**) rises with the **mother's age**; this is why the risk of Down syndrome grows after about 35. In men, spermatogonia keep dividing for life, so new **point mutations** slowly build up with the **father's age**."
+      }
+    ],
+    "keyPoints": [
+      "Both use mitosis, growth and meiosis to make haploid gametes, under FSH and LH control.",
+      "Spermatogenesis: testes, from puberty for life, equal divisions, 4 sperm per primary spermatocyte, has a formation period.",
+      "Oogenesis: ovaries, multiplication only before birth, unequal divisions, 1 egg + polar bodies, no formation period.",
+      "Oocytes pause in prophase I and metaphase II; meiosis ends only at fertilisation.",
+      "Sperm production is continuous; ovulation is cyclic, about one egg every 28 days until menopause.",
+      "Older mothers have more non-disjunction; older fathers pass on more new point mutations."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t28.f01",
+      "front": "Where spermatogenesis occurs",
+      "back": "Seminiferous tubules of the testes."
+    },
+    {
+      "id": "bio.general.t28.f02",
+      "front": "Where oogenesis occurs",
+      "back": "Ovarian follicles (meiosis II after ovulation)."
+    },
+    {
+      "id": "bio.general.t28.f03",
+      "front": "When oogonia multiply",
+      "back": "Only before birth."
+    },
+    {
+      "id": "bio.general.t28.f04",
+      "front": "When spermatogonia multiply",
+      "back": "From puberty, throughout life."
+    },
+    {
+      "id": "bio.general.t28.f05",
+      "front": "Period found only in spermatogenesis",
+      "back": "Formation (spermiogenesis)."
+    },
+    {
+      "id": "bio.general.t28.f06",
+      "front": "Divisions in oogenesis",
+      "back": "Unequal, giving polar bodies."
+    },
+    {
+      "id": "bio.general.t28.f07",
+      "front": "Gametes per primary spermatocyte",
+      "back": "Four."
+    },
+    {
+      "id": "bio.general.t28.f08",
+      "front": "Gametes per primary oocyte",
+      "back": "One."
+    },
+    {
+      "id": "bio.general.t28.f09",
+      "front": "Rhythm of oogenesis",
+      "back": "Cyclic, about one egg every 28 days."
+    },
+    {
+      "id": "bio.general.t28.f10",
+      "front": "Eggs ovulated in a lifetime",
+      "back": "About 400–500."
+    },
+    {
+      "id": "bio.general.t28.f11",
+      "front": "Why testes are in the scrotum",
+      "back": "Sperm need 2–3 °C below body temperature."
+    },
+    {
+      "id": "bio.general.t28.f12",
+      "front": "Effect of mother's age",
+      "back": "More non-disjunction (e.g. Down syndrome)."
+    },
+    {
+      "id": "bio.general.t28.f13",
+      "front": "Effect of father's age",
+      "back": "More new point mutations."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t28.q01",
+      "type": "matching",
+      "prompt": "Match each feature to the process it describes.",
+      "pairs": [
+        {
+          "left": "Has a formation period",
+          "right": "Spermatogenesis"
+        },
+        {
+          "left": "Produces polar bodies",
+          "right": "Oogenesis"
+        },
+        {
+          "left": "Multiplication only before birth",
+          "right": "Oogenesis"
+        },
+        {
+          "left": "Continues throughout adult life",
+          "right": "Spermatogenesis"
+        }
+      ],
+      "explanation": "These are the classic exam differences.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t28.q02",
+      "type": "numeric",
+      "prompt": "From 30 primary spermatocytes and 30 primary oocytes, how many gametes form in total?",
+      "answer": 150,
+      "unit": "gametes",
+      "tolerance": 0,
+      "check": "30 * 4 + 30 * 1",
+      "explanation": "120 sperm + 30 eggs = 150.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t28.q03",
+      "type": "single",
+      "prompt": "In which process is the growth period much longer and larger?",
+      "options": [
+        {
+          "text": "Oogenesis",
+          "explanation": "Right: the oocyte stores nutrients."
+        },
+        {
+          "text": "Spermatogenesis",
+          "explanation": "Spermatocytes grow only slightly."
+        },
+        {
+          "text": "Both equally",
+          "explanation": "No."
+        },
+        {
+          "text": "Neither has a growth period",
+          "explanation": "Both do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The egg must supply the early embryo.",
+      "difficulty": 2,
+      "tags": ["growth"]
+    },
+    {
+      "id": "bio.general.t28.q04",
+      "type": "true_false",
+      "prompt": "Both spermatogenesis and oogenesis use meiosis.",
+      "answer": true,
+      "explanation": "True. Both give haploid gametes.",
+      "difficulty": 2,
+      "tags": ["meiosis"]
+    },
+    {
+      "id": "bio.general.t28.q05",
+      "type": "single",
+      "prompt": "What is the result of the unequal divisions in oogenesis?",
+      "options": [
+        {
+          "text": "One large egg and small polar bodies",
+          "explanation": "Right."
+        },
+        {
+          "text": "Four equal eggs",
+          "explanation": "No."
+        },
+        {
+          "text": "Two eggs per oocyte",
+          "explanation": "No."
+        },
+        {
+          "text": "A sperm and an egg",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Nearly all cytoplasm goes to the egg.",
+      "difficulty": 2,
+      "tags": ["divisions"]
+    },
+    {
+      "id": "bio.general.t28.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true of human oogenesis? Select all that apply.",
+      "options": [
+        {
+          "text": "Oocytes pause in prophase I for years",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Meiosis II is finished only after a sperm enters",
+          "explanation": "Yes."
+        },
+        {
+          "text": "New oogonia form throughout adult life",
+          "explanation": "No: only before birth."
+        },
+        {
+          "text": "It stops at menopause",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Oogenesis has long pauses.",
+      "difficulty": 3,
+      "tags": ["oogenesis"]
+    },
+    {
+      "id": "bio.general.t28.q07",
+      "type": "single",
+      "prompt": "Why are the testes located in the scrotum outside the body cavity?",
+      "options": [
+        {
+          "text": "Sperm develop best a few degrees below body temperature",
+          "explanation": "Right."
+        },
+        {
+          "text": "To be closer to the kidneys",
+          "explanation": "No."
+        },
+        {
+          "text": "To make more testosterone",
+          "explanation": "Not the reason."
+        },
+        {
+          "text": "Because sperm need light",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "About 2–3 °C cooler.",
+      "difficulty": 2,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.general.t28.q08",
+      "type": "fill_blank",
+      "prompt": "One primary spermatocyte gives ___ sperm.",
+      "answer": ["4", "four"],
+      "explanation": "Both meiotic divisions are equal.",
+      "difficulty": 2,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "bio.general.t28.q09",
+      "type": "single",
+      "prompt": "Why does the risk of Down syndrome rise with the mother's age?",
+      "options": [
+        {
+          "text": "Oocytes wait in meiosis I for decades, so errors in chromosome separation become more likely",
+          "explanation": "Right."
+        },
+        {
+          "text": "Older women make more polar bodies",
+          "explanation": "No."
+        },
+        {
+          "text": "Sperm from older partners carry extra chromosomes",
+          "explanation": "That isn't the main cause."
+        },
+        {
+          "text": "Older eggs have no X chromosome",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Non-disjunction becomes more frequent with long arrest.",
+      "difficulty": 3,
+      "tags": ["age"]
+    },
+    {
+      "id": "bio.general.t28.q10",
+      "type": "true_false",
+      "prompt": "New point mutations in sperm tend to increase with the father's age.",
+      "answer": true,
+      "explanation": "True. Spermatogonia divide throughout life, and each copy can add errors.",
+      "difficulty": 2,
+      "tags": ["age"]
+    },
+    {
+      "id": "bio.general.t28.q11",
+      "type": "matching",
+      "prompt": "Match each feature to its value in humans.",
+      "pairs": [
+        {
+          "left": "Rhythm of ovulation",
+          "right": "About every 28 days"
+        },
+        {
+          "left": "Sperm per ejaculate",
+          "right": "Hundreds of millions"
+        },
+        {
+          "left": "Eggs ovulated in a lifetime",
+          "right": "About 400–500"
+        }
+      ],
+      "explanation": "Eggs are few; sperm are many.",
+      "difficulty": 2,
+      "tags": ["rhythm"]
+    },
+    {
+      "id": "bio.general.t28.q12",
+      "type": "single",
+      "prompt": "Which pituitary hormones control both spermatogenesis and oogenesis?",
+      "options": [
+        {
+          "text": "FSH and LH",
+          "explanation": "Right."
+        },
+        {
+          "text": "Insulin and glucagon",
+          "explanation": "These control blood sugar."
+        },
+        {
+          "text": "Adrenaline and noradrenaline",
+          "explanation": "No."
+        },
+        {
+          "text": "Thyroxine and calcitonin",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "FSH and LH act on the testes and ovaries.",
+      "difficulty": 2,
+      "tags": ["hormones"]
+    },
+    {
+      "id": "bio.general.t28.q13",
+      "type": "single",
+      "prompt": "Where does the human egg usually complete meiosis II?",
+      "options": [
+        {
+          "text": "In the oviduct, at fertilisation",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the follicle before ovulation",
+          "explanation": "Only meiosis I is completed there."
+        },
+        {
+          "text": "In the uterus after implantation",
+          "explanation": "No."
+        },
+        {
+          "text": "It never starts meiosis II",
+          "explanation": "It starts it and pauses at metaphase II."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fertilisation usually happens in the oviduct.",
+      "difficulty": 2,
+      "tags": ["location"]
+    }
+  ],
+  "sources": ["Differences of spermatogenesis and oogenesis."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 27)",
+    "reviewedAt": "2026-12-07"
+  }
+}
