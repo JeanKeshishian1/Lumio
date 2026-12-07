@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Fishes and their body",
-        "body": "**Fishes** are aquatic vertebrates that breathe with gills and move with fins. There are about 36,000 species, roughly half of all vertebrate species. Their body temperature changes with the water (they are *cold-blooded*).\n\nThe **river perch** is a typical bony fish. Its streamlined body has a **head**, **trunk** and **tail**, with no neck. It is covered with overlapping bony **scales** and slippery **mucus**, which cut friction with the water. Scales grow in yearly rings, so they show the fish's age.\n\nThe fins are:\n\n- **paired**: pectoral and pelvic fins, for steering, braking and balance;\n- **unpaired**: dorsal, anal and **caudal** (tail) fins. The tail and its fin drive the fish forward.\n\nThe **lateral line** runs along each side of the body. It senses movements and pressure changes in the water, so the fish can feel obstacles, prey and enemies even in the dark."
+        "body": "**Fishes** are aquatic vertebrates that breathe with gills and move with fins. There are more than 33,000 species, over half of all vertebrate species. Their body temperature changes with the water (they are *cold-blooded*).\n\nThe **river perch** is a typical bony fish. Its streamlined body has a **head**, **trunk** and **tail**, with no neck. It is covered with overlapping bony **scales** and slippery **mucus**, which cut friction with the water. Scales grow in yearly rings, so they show the fish's age.\n\nThe fins are:\n\n- **paired**: pectoral and pelvic fins, for steering, braking and balance;\n- **unpaired**: dorsal, anal and **caudal** (tail) fins. The tail and its fin drive the fish forward.\n\nThe **lateral line** runs along each side of the body. It senses movements and pressure changes in the water, so the fish can feel obstacles, prey and enemies even in the dark."
       },
       {
         "heading": "Skeleton, swim bladder and breathing",
@@ -407,7 +407,7 @@
   "sources": ["Class Fishes."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.2, and Britannica on fish and the European eel)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Fish article)",
     "reviewedAt": "2026-12-07"
   }
 }

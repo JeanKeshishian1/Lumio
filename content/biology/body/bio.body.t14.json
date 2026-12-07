@@ -386,7 +386,7 @@
   "sources": ["Reproductive system."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 27 and 28)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Menstrual cycle article)",
     "reviewedAt": "2026-12-07"
   }
 }

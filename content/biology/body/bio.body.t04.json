@@ -37,7 +37,7 @@
       },
       {
         "heading": "Vision defects and eye care",
-        "body": "- **Short sight (myopia)**: the eyeball is too long or the lens too strong, so the image forms **in front of** the retina; distant objects look blurred. It is corrected with **concave (diverging)** lenses.\n- **Long sight (hyperopia)**: the eyeball is too short, so the image falls **behind** the retina; near objects look blurred. It is corrected with **convex (converging)** lenses.\n- With age the lens loses elasticity, and near vision fades (age-related long sight). A clouded lens is a **cataract**.\n- **Colour blindness** is an inherited lack of one type of cone, more common in men.\n\nTo protect your eyes: read in good light, at about 30–35 cm, take breaks from screens and look into the distance, and eat foods rich in vitamin A (carrots, liver)."
+        "body": "- **Short sight (myopia)**: the eyeball is too long or the lens too strong, so the image forms **in front of** the retina; distant objects look blurred. It is corrected with **concave (diverging)** lenses.\n- **Long sight (hyperopia)**: the eyeball is too short, so the image falls **behind** the retina; near objects look blurred. It is corrected with **convex (converging)** lenses.\n- With age the lens loses elasticity, and near vision fades (age-related long sight). A clouded lens is a **cataract**.\n- **Colour blindness** is usually an inherited fault in one type of cone, more common in men.\n\nTo protect your eyes: read in good light without holding the page too close, take breaks from screens and look into the distance, and eat foods rich in vitamin A (carrots, liver)."
       }
     ],
     "keyPoints": [
@@ -395,7 +395,7 @@
   "sources": ["Structure and physiology of human eye."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, section 14.1)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Photoreceptor cell article and OpenStax Anatomy and Physiology 2e, section 14.1)",
     "reviewedAt": "2026-12-07"
   }
 }

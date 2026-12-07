@@ -29,7 +29,7 @@
       },
       {
         "heading": "Inner ear and hearing",
-        "body": "The **inner ear** lies deep in the temporal bone, in a fluid-filled bony **labyrinth**. Its hearing part is the **cochlea**, a coiled tube of about two and a half turns. Inside it, on the basilar membrane, lies the **organ of Corti** with sensitive **hair cells**, the receptors of hearing.\n\nHow we hear:\n\nsound waves → pinna → ear canal → eardrum vibrates → hammer, anvil, stirrup → oval window → waves in the cochlear fluid → hair cells bend and fire → **auditory nerve** → **temporal lobe** of the cortex.\n\nThe human ear hears sounds from about **20 to 20,000 Hz**. High-pitched sounds stimulate hair cells near the base of the cochlea, low-pitched ones near its tip. Because we have two ears, the brain can tell the direction a sound comes from."
+        "body": "The **inner ear** lies deep in the temporal bone, in a fluid-filled bony **labyrinth**. Its hearing part is the **cochlea**, a coiled tube of about two and three-quarter turns. Inside it, on the basilar membrane, lies the **organ of Corti** with sensitive **hair cells**, the receptors of hearing.\n\nHow we hear:\n\nsound waves → pinna → ear canal → eardrum vibrates → hammer, anvil, stirrup → oval window → waves in the cochlear fluid → hair cells bend and fire → **auditory nerve** → **temporal lobe** of the cortex.\n\nThe human ear hears sounds from about **20 to 20,000 Hz**. High-pitched sounds stimulate hair cells near the base of the cochlea, low-pitched ones near its tip. Because we have two ears, the brain can tell the direction a sound comes from."
       },
       {
         "heading": "Balance",
@@ -369,7 +369,7 @@
   "sources": ["Structure and physiology of human ear."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, section 14.1, and WHO guidance on safe listening)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Anatomy and Physiology 2e, section 14.1, Wikipedia's Cochlea and Ear canal articles, and the CDC/NIOSH page on noise exposure)",
     "reviewedAt": "2026-12-07"
   }
 }

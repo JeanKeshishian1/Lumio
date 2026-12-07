@@ -24,11 +24,11 @@
       },
       {
         "heading": "Skin and feathers",
-        "body": "The skin is thin and dry. Its only gland is the **preen gland** above the tail, whose oil the bird spreads over its feathers to make them waterproof.\n\n- **Contour feathers** cover the body and form the wings and tail. Each has a shaft and a vane of barbs hooked together.\n- **Down feathers**, soft and fluffy, lie underneath and keep the body warm.\n\nBirds replace their feathers by moulting, usually once or twice a year. Their legs and feet are covered with horny **scales**, a sign of their reptile ancestry."
+        "body": "The skin is thin and dry. Its main gland is the **preen gland** above the tail. The bird spreads its oil over the feathers with its beak, which keeps them flexible and in good order, so they shed water well.\n\n- **Contour feathers** cover the body and form the wings and tail. Each has a shaft and a vane of barbs hooked together.\n- **Down feathers**, soft and fluffy, lie underneath and keep the body warm.\n\nBirds replace their feathers by moulting, usually once or twice a year. Their legs and feet are covered with horny **scales**, a sign of their reptile ancestry."
       },
       {
         "heading": "Breathing, circulation and digestion",
-        "body": "Birds breathe with spongy **lungs** connected to thin-walled **air sacs** that fill much of the body. During flight, air passes through the lungs both when the bird breathes in and when it breathes out, so gas exchange happens twice per breath (**double breathing**).\n\nThe heart has **four chambers**: two atria and two ventricles. Oxygen-rich and oxygen-poor blood **never mix**, so organs receive fully oxygenated blood. Together with a fast metabolism, this keeps body temperature high and constant (about 40–42 °C): birds are **warm-blooded**.\n\nFood goes from the beak to the **crop**, where it is stored and softened, then to the **glandular stomach** and the **muscular stomach** (gizzard), where swallowed pebbles help grind it. The intestine ends in a **cloaca**. The large **cerebellum** coordinates the complex movements of flight, and birds show complex behaviour such as nest building and seasonal **migration**."
+        "body": "Birds breathe with spongy **lungs** connected to thin-walled **air sacs** that fill much of the body. Air sacs act like bellows, so fresh air flows through the lungs both when the bird breathes in and when it breathes out. School books call this **double breathing**: gas exchange goes on during both phases of each breath.\n\nThe heart has **four chambers**: two atria and two ventricles. Oxygen-rich and oxygen-poor blood **never mix**, so organs receive fully oxygenated blood. Together with a fast metabolism, this keeps body temperature high and constant (about 40–42 °C): birds are **warm-blooded**.\n\nFood goes from the beak to the **crop**, where it is stored and softened, then to the **glandular stomach** and the **muscular stomach** (gizzard), where swallowed pebbles help grind it. The intestine ends in a **cloaca**. The large **cerebellum** coordinates the complex movements of flight, and birds show complex behaviour such as nest building and seasonal **migration**."
       },
       {
         "heading": "Reproduction",
@@ -38,7 +38,7 @@
     "keyPoints": [
       "Birds are warm-blooded, feathered vertebrates whose forelimbs are wings.",
       "Flight adaptations: hollow bones, toothless beak, keel for flight muscles, fused bones, no bladder.",
-      "Lungs with air sacs give double breathing during flight.",
+      "Lungs with air sacs give double breathing: fresh air passes through the lungs on both inhaling and exhaling.",
       "Four-chambered heart with no mixing of blood; constant body temperature of about 40–42 °C.",
       "Internal fertilisation; hard-shelled eggs are incubated; chicks are precocial or altricial."
     ]
@@ -52,7 +52,7 @@
     {
       "id": "bio.zoology.t12.f02",
       "front": "Preen gland",
-      "back": "The only skin gland of birds; its oil waterproofs the feathers."
+      "back": "The main skin gland of birds; its oil keeps the feathers flexible and water-repellent."
     },
     {
       "id": "bio.zoology.t12.f03",
@@ -72,7 +72,7 @@
     {
       "id": "bio.zoology.t12.f06",
       "front": "Double breathing",
-      "back": "Air passes through the lungs on both inhaling and exhaling during flight."
+      "back": "Fresh air passes through the lungs both when the bird breathes in and when it breathes out."
     },
     {
       "id": "bio.zoology.t12.f07",
@@ -154,7 +154,7 @@
       "prompt": "What is the job of the preen gland?",
       "options": [
         {
-          "text": "Its oil makes the feathers waterproof",
+          "text": "Its oil keeps the feathers flexible and water-repellent",
           "explanation": "Right."
         },
         {
@@ -190,10 +190,10 @@
         },
         {
           "left": "Preen gland oil",
-          "right": "Makes feathers waterproof"
+          "right": "Keeps feathers flexible and water-repellent"
         }
       ],
-      "explanation": "Contour feathers are for flight and shape; down lies under them as insulation; preen oil keeps them dry.",
+      "explanation": "Contour feathers are for flight and shape; down lies under them as insulation; preen oil keeps them in good order.",
       "difficulty": 1,
       "tags": ["skin"]
     },
@@ -409,7 +409,7 @@
   "sources": ["Class Birds."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.5, and Britannica on the rock dove)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Bird and Uropygial gland articles)",
     "reviewedAt": "2026-12-07"
   }
 }

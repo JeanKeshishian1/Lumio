@@ -24,7 +24,7 @@
       },
       {
         "heading": "Skin, skeleton and breathing",
-        "body": "The **skin** is bare, thin and kept moist by **mucous glands**. Many blood vessels lie under it, so it takes part in breathing; in some species the mucus is poisonous.\n\nThe **skeleton** includes the skull, a short spine with only one neck vertebra (so the head barely turns), the limb girdles and limbs. Frogs have no ribs.\n\nAdult amphibians breathe with simple, sac-like **lungs** and through their **skin**. With no ribs to expand the chest, the frog pumps air in by raising and lowering the floor of its mouth. Under water, and during winter hibernation, it breathes through its skin alone."
+        "body": "The **skin** is bare, thin and kept moist by **mucous glands**. Many blood vessels lie under it, so it takes part in breathing; in some species the mucus is poisonous.\n\nThe **skeleton** includes the skull, a short spine with only one neck vertebra (so the head barely turns), the limb girdles and limbs. Frogs generally have no ribs.\n\nAdult amphibians breathe with simple, sac-like **lungs** and through their **skin**. With no ribs to expand the chest, the frog pumps air in by raising and lowering the floor of its mouth. Under water, and during winter hibernation, it breathes through its skin alone."
       },
       {
         "heading": "Circulation and other systems",
@@ -381,7 +381,7 @@
   "sources": ["Class Amphibians."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.3, and AmphibiaWeb species counts)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Amphibian and Frog articles)",
     "reviewedAt": "2026-12-07"
   }
 }

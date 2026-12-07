@@ -38,7 +38,7 @@
       },
       {
         "heading": "Digestion in the stomach",
-        "body": "The **stomach** is a muscular bag that can hold about 2–3 L. Its glands make about 2 L of **gastric juice** a day, which is strongly **acidic** (pH about 1.5–2) because it contains **hydrochloric acid**. The acid:\n\n- kills most microbes in food;\n- makes proteins swell and unfold;\n- turns inactive **pepsinogen** into the enzyme **pepsin**, which breaks **proteins** into shorter chains (polypeptides).\n\nGastric juice also contains a little **lipase**, which acts on emulsified fat such as milk fat. **Mucus** covers the stomach wall and protects it from its own acid and enzymes. Carbohydrate digestion stops once saliva's amylase is mixed with acid. Food stays in the stomach for a few hours, then passes in small portions into the small intestine.\n\nPavlov showed that the sight and smell of food make gastric juice flow even before food arrives (a **reflex** secretion)."
+        "body": "The **stomach** is a muscular bag that usually holds about 1 L of food and can stretch to 2–4 L. Its glands make about 1.5 L of **gastric juice** a day, which is strongly **acidic** (pH about 1.5–2) because it contains **hydrochloric acid**. The acid:\n\n- kills most microbes in food;\n- makes proteins swell and unfold;\n- turns inactive **pepsinogen** into the enzyme **pepsin**, which breaks **proteins** into shorter chains (polypeptides).\n\nGastric juice also contains a little **lipase**, which acts on emulsified fat such as milk fat. **Mucus** covers the stomach wall and protects it from its own acid and enzymes. Carbohydrate digestion stops once saliva's amylase is mixed with acid. Food stays in the stomach for a few hours, then passes in small portions into the small intestine.\n\nPavlov showed that the sight and smell of food make gastric juice flow even before food arrives (a **reflex** secretion)."
       },
       {
         "heading": "Digestion in the small intestine and the role of the liver",
@@ -431,7 +431,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 23)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Stomach, Gastric acid, Saliva and Ivan Pavlov articles)",
     "reviewedAt": "2026-12-07"
   }
 }

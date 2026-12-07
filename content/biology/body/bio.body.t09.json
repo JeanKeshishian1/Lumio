@@ -37,7 +37,7 @@
       },
       {
         "heading": "Systemic and pulmonary circulation",
-        "body": "Blood moves in two circuits, first described by **William Harvey** (1628).\n\n**Systemic (large) circulation**: **left ventricle** → **aorta** → arteries → capillaries of all organs (blood gives up O₂ and takes up CO₂) → veins → **superior and inferior venae cavae** → **right atrium**. It delivers oxygen and nutrients to the whole body.\n\n**Pulmonary (small) circulation**: **right ventricle** → **pulmonary arteries** → lung capillaries (blood takes up O₂ and gives off CO₂) → **pulmonary veins** → **left atrium**.\n\nNote the exception: **pulmonary arteries carry oxygen-poor blood**, and **pulmonary veins carry oxygen-rich blood**. Vessels are named by direction, not by the blood in them.\n\n**Keeping the heart healthy**: regular exercise, no smoking, little salt, a healthy weight. **First aid for bleeding**: for spurting bright red (arterial) bleeding from a limb, press hard and, if needed, apply a tourniquet above the wound and note the time; for steady dark (venous) bleeding, use a firm pressure bandage on the wound; then get medical help.",
+        "body": "Blood moves round the body in a circuit, as **William Harvey** showed in 1628. It runs through two loops:\n\n**Systemic (large) circulation**: **left ventricle** → **aorta** → arteries → capillaries of all organs (blood gives up O₂ and takes up CO₂) → veins → **superior and inferior venae cavae** → **right atrium**. It delivers oxygen and nutrients to the whole body.\n\n**Pulmonary (small) circulation**: **right ventricle** → **pulmonary arteries** → lung capillaries (blood takes up O₂ and gives off CO₂) → **pulmonary veins** → **left atrium**.\n\nNote the exception: **pulmonary arteries carry oxygen-poor blood**, and **pulmonary veins carry oxygen-rich blood**. Vessels are named by direction, not by the blood in them.\n\n**Keeping the heart healthy**: regular exercise, no smoking, little salt, a healthy weight. **First aid for bleeding**: for spurting bright red (arterial) bleeding from a limb, press hard and, if needed, apply a tourniquet above the wound and note the time; for steady dark (venous) bleeding, use a firm pressure bandage on the wound; then get medical help.",
         "figure": {
           "file": "bio.body.t09.circulation.svg",
           "alt": "Diagram of the two circuits of blood. Top loop: the right ventricle sends oxygen-poor blood through the pulmonary arteries to the lungs, and oxygen-rich blood returns through the pulmonary veins to the left atrium. Bottom loop: the left ventricle sends oxygen-rich blood through the aorta to the body organs, and oxygen-poor blood returns through the venae cavae to the right atrium.",
@@ -395,7 +395,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 19 and 20)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Heart article and OpenStax Anatomy and Physiology 2e, section 19.3)",
     "reviewedAt": "2026-12-07"
   }
 }

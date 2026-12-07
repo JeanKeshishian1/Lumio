@@ -41,7 +41,7 @@
       },
       {
         "heading": "Two nuclei and reproduction",
-        "body": "The paramecium has two nuclei:\n\n- the large **macronucleus** controls the cell's everyday life: feeding, movement and growth;\n- the small **micronucleus** takes part in the sexual process.\n\n**Asexual reproduction** is by **transverse binary fission**: the cell divides across its body into two daughter cells, which happens about once or twice a day when conditions are good.\n\nFrom time to time two paramecia carry out **conjugation**, a sexual process. They lie side by side, and each passes part of its micronuclear material to the other. They then separate. Conjugation doesn't make more individuals, but it mixes hereditary material and renews the cells.\n\nNot all ciliates are harmless: *Balantidium* lives in the human large intestine and can cause disease."
+        "body": "The paramecium has two nuclei:\n\n- the large **macronucleus** controls the cell's everyday life: feeding, movement and growth;\n- the small **micronucleus** takes part in the sexual process.\n\n**Asexual reproduction** is by **transverse binary fission**: the cell divides across its body into two daughter cells, which happens again and again when food is plentiful.\n\nFrom time to time two paramecia carry out **conjugation**, a sexual process. They lie side by side, and each passes part of its micronuclear material to the other. They then separate. Conjugation doesn't make more individuals, but it mixes hereditary material and renews the cells.\n\nNot all ciliates are harmless: *Balantidium* lives in the human large intestine and can cause disease."
       }
     ],
     "keyPoints": [
@@ -418,7 +418,7 @@
   "sources": ["Phylum Protozoa. Class Ciliata: Infusoria."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Paramecium caudatum article)",
+    "reviewedAt": "2026-12-07"
   }
 }

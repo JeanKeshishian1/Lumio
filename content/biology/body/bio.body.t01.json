@@ -371,7 +371,7 @@
   "sources": ["Body tissue and its types."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Anatomy and Physiology 2e, sections 4.1, 4.3 and 4.4)",
     "reviewedAt": "2026-12-07"
   }
 }

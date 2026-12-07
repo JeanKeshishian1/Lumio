@@ -76,7 +76,7 @@
         },
         {
           "text": "Keeping headphone volume moderate",
-          "explanation": "Yes: loud sound above about 85 dB damages hair cells."
+          "explanation": "Yes: long exposure to sound above about 85 dB can damage hearing."
         },
         {
           "text": "Cleaning the ear canal with sharp objects",
@@ -84,7 +84,7 @@
         },
         {
           "text": "Reading in dim light at 10 cm",
-          "explanation": "No: read in good light at about 30–35 cm."
+          "explanation": "No: read in good light, without holding the page too close."
         }
       ],
       "answer": [0, 1],
@@ -131,7 +131,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t04-t05; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Three kinds of muscle tissue",
-        "body": "Muscle tissue is made of cells that can **contract**. Under the microscope it comes in two looks: **smooth** (no stripes) and **striated** (with cross stripes). Striated tissue is of two kinds, so there are three types in all:\n\n| | Smooth | Skeletal (striated) | Cardiac (striated) |\n|---|---|---|---|\n| Cells | spindle-shaped, one central nucleus | long fibres with **many nuclei** | branched cells joined by intercalated discs, 1–2 nuclei |\n| Stripes | no | yes | yes |\n| Control | **involuntary** (autonomic nerves, hormones) | **voluntary** (somatic nerves) | involuntary, with its own rhythm |\n| Speed and fatigue | slow, can stay contracted for a long time without tiring | fast and strong, tires sooner | rhythmic, works for life |\n| Where | walls of internal organs and vessels | attached to the skeleton | heart only |"
+        "body": "Muscle tissue is made of cells that can **contract**. Under the microscope it comes in two looks: **smooth** (no stripes) and **striated** (with cross stripes). Striated tissue is of two kinds, so there are three types in all:\n\n| | Smooth | Skeletal (striated) | Cardiac (striated) |\n|---|---|---|---|\n| Cells | spindle-shaped, one central nucleus | long fibres with **many nuclei** | branched cells joined by intercalated discs, usually one nucleus (sometimes two) |\n| Stripes | no | yes | yes |\n| Control | **involuntary** (autonomic nerves, hormones) | **voluntary** (somatic nerves) | involuntary, with its own rhythm |\n| Speed and fatigue | slow, can stay contracted for a long time without tiring | fast and strong, tires sooner | rhythmic, works for life |\n| Where | walls of internal organs and vessels | attached to the skeleton | heart only |"
       },
       {
         "heading": "Smooth muscle",
@@ -28,7 +28,7 @@
       },
       {
         "heading": "Striated skeletal muscle",
-        "body": "Each **skeletal muscle** is an organ. It is wrapped in connective tissue (**fascia**) and built of **bundles** of muscle **fibres**. A fibre is one huge cell, formed by the fusion of many cells, so it has **many nuclei**; fibres can be several centimetres long. Inside lie **myofibrils**, made of thin **actin** and thick **myosin** filaments arranged in repeating units (**sarcomeres**); their regular pattern makes the stripes.\n\nA muscle has a fleshy **belly** and ends in **tendons** of dense connective tissue that attach it to bones, usually across a joint. Muscles are rich in blood vessels and nerves.\n\n**How a fibre contracts**: a nerve impulse arrives, **calcium ions** are released inside the fibre, and myosin heads grab the actin filaments and pull them inwards, using energy from **ATP**. The filaments slide past each other and the fibre shortens (the sliding filament model).\n\nThe body has **more than 600** skeletal muscles, about 40% of body mass in an adult."
+        "body": "Each **skeletal muscle** is an organ. It is wrapped in connective tissue (**fascia**) and built of **bundles** of muscle **fibres**. A fibre is one huge cell, formed by the fusion of many cells, so it has **many nuclei**; fibres can be several centimetres long. Inside lie **myofibrils**, made of thin **actin** and thick **myosin** filaments arranged in repeating units (**sarcomeres**); their regular pattern makes the stripes.\n\nA muscle has a fleshy **belly** and ends in **tendons** of dense connective tissue that attach it to bones, usually across a joint. Muscles are rich in blood vessels and nerves.\n\n**How a fibre contracts**: a nerve impulse arrives, **calcium ions** are released inside the fibre, and myosin heads grab the actin filaments and pull them inwards, using energy from **ATP**. The filaments slide past each other and the fibre shortens (the sliding filament model).\n\nThe body has **more than 600** skeletal muscles, roughly 35–40% of body mass in an adult."
       },
       {
         "heading": "Muscle groups, work and training",
@@ -397,7 +397,7 @@
   "sources": ["Muscular system:", "Smooth muscles.", "Striated muscles."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 10 and 11)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Skeletal muscle article and OpenStax Anatomy and Physiology 2e, section 4.4)",
     "reviewedAt": "2026-12-07"
   }
 }

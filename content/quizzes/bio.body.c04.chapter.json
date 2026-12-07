@@ -107,22 +107,22 @@
     {
       "id": "bio.body.c04.chapter.q06",
       "type": "matching",
-      "prompt": "Match each liquid to its approximate daily volume.",
+      "prompt": "Match each liquid to its approximate volume.",
       "pairs": [
         {
-          "left": "Primary urine",
+          "left": "Primary urine (per day)",
           "right": "150–180 L"
         },
         {
-          "left": "Final urine",
+          "left": "Final urine (per day)",
           "right": "About 1.5 L"
         },
         {
-          "left": "Gastric juice",
-          "right": "About 2 L"
+          "left": "Blood in an adult body",
+          "right": "About 5 L"
         },
         {
-          "left": "Saliva",
+          "left": "Saliva (per day)",
           "right": "About 1–1.5 L"
         }
       ],
@@ -223,7 +223,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t10-t12; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

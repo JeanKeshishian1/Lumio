@@ -21,7 +21,7 @@
       },
       {
         "heading": "Two classes",
-        "body": "Flowering plants are divided into two classes, named after the number of **cotyledons** (seed leaves) in the embryo: **monocots** have one and **dicots** have two. (Modern classification splits the dicots further, but the two-class system is the one used in school biology.)\n\n| Feature | Monocots | Dicots |\n|---|---|---|\n| Cotyledons | One | Two |\n| Root system | Fibrous: the main root dies early | Taproot: a main root with side roots |\n| Leaf veins | Parallel or arc-shaped | Net-like |\n| Vascular bundles in the stem | Scattered | In a ring |\n| Cambium | Usually absent, so no annual rings | Present, so stems can thicken |\n| Flower parts | In threes | In fours or fives |\n\nThere are exceptions: plantain is a dicot with arc-shaped veins, and herb Paris is a monocot with net veins. Look at several features together.",
+        "body": "Flowering plants are divided into two classes, named after the number of **cotyledons** (seed leaves) in the embryo: **monocots** have one and **dicots** have two. (Modern classification splits the dicots further, but the two-class system is the one used in school biology.)\n\n| Feature | Monocots | Dicots |\n|---|---|---|\n| Cotyledons | One | Two |\n| Root system | Fibrous: the main root dies early | Taproot: a main root with side roots |\n| Leaf veins | Parallel or arc-shaped | Net-like |\n| Vascular bundles in the stem | Scattered | In a ring |\n| Cambium | Usually absent, so no annual rings | Present, so stems can thicken |\n| Flower parts | In threes | In fours or fives |\n\nThere are exceptions: plantain is a dicot whose leaves have long veins running from base to tip, and a few monocots have net-like veins. Look at several features together.",
         "figure": {
           "file": "bio.botany.t02.monocot-dicot.svg",
           "alt": "Monocots and dicots compared in five rows. Seed leaves: a monocot seedling has one, a dicot two. Leaf veins: parallel in a monocot, net-like in a dicot. Stem bundles: scattered in a monocot, in a ring in a dicot. Roots: fibrous in a monocot, a taproot with side roots in a dicot. Flower parts: in threes in a monocot, in fours or fives in a dicot.",
@@ -335,7 +335,7 @@
       "type": "true_false",
       "prompt": "Plantain is a dicot, even though its leaves have arc-shaped veins.",
       "answer": true,
-      "explanation": "True. Plantain has two cotyledons, a cambium and flower parts in fours, so it is a dicot. It shows why you should check several features, not only the veins.",
+      "explanation": "True. Plantain belongs to the dicots despite its veins. It shows why you should check several features, not only the veins.",
       "difficulty": 3,
       "tags": ["classes"]
     },
@@ -427,7 +427,7 @@
   "sources": ["Angiosperms. Monocots and Dicots Plants."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 26.3, and Wikipedia's Double fertilization, Sergei Navashin and Plantago major articles)",
+    "reviewedAt": "2026-12-07"
   }
 }

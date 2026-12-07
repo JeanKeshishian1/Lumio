@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Ringed worms",
-        "body": "**Ringed worms** (annelids) have a long body made of many similar rings, the **segments**. They are more complex than flatworms:\n\n- a **body cavity** (the secondary cavity, or coelom) filled with fluid, divided between segments by thin walls;\n- a **through gut** with a mouth at the front and an anus at the back;\n- a **closed circulatory system**;\n- a **ventral nerve cord** with a ganglion in every segment.\n\nThe **earthworm** is the best-known example. It is 10 to 30 cm long and lives in moist soil rich in rotting plant matter. Its front end is pointed, and in adults a thickened band, the **clitellum** (girdle), is visible about a third of the way along."
+        "body": "**Ringed worms** (annelids) have a long body made of many similar rings, the **segments**. They are more complex than flatworms:\n\n- a **body cavity** (the secondary cavity, or coelom) filled with fluid, divided between segments by thin walls;\n- a **through gut** with a mouth at the front and an anus at the back;\n- a **closed circulatory system**;\n- a **ventral nerve cord** with a ganglion in every segment.\n\nThe **earthworm** is the best-known example. It is usually 10 to 20 cm long and lives in moist soil rich in rotting plant matter. Its front end is pointed, and in adults a thickened band, the **clitellum** (girdle), is visible about a third of the way along."
       },
       {
         "heading": "Body wall and movement",
@@ -32,7 +32,7 @@
       },
       {
         "heading": "Breathing, excretion and nerves",
-        "body": "- **Breathing:** oxygen dissolves in the moist skin and passes into a dense network of capillaries. If the skin dries out, the worm suffocates. After heavy rain, water fills the burrows and air runs short, which is the usual explanation for worms coming to the surface (moving across wet ground more easily probably plays a part too).\n- **Excretion:** most segments have a pair of coiled tubes, the **nephridia**, which collect waste from the body cavity and release it through pores.\n- **Nervous system:** a pair of ganglia above the pharynx (the brain) joins a **nerve ring** around the pharynx and a **ventral nerve cord** with a ganglion in each segment. The earthworm has no eyes, but cells in its skin sense light and touch."
+        "body": "- **Breathing:** oxygen dissolves in the moist skin and passes into a dense network of capillaries. If the skin dries out, the worm suffocates. Many worms come to the surface after heavy rain. Flooded burrows were long blamed, but worms can live for weeks in water that holds oxygen, so the reasons are still debated.\n- **Excretion:** most segments have a pair of coiled tubes, the **nephridia**, which collect waste from the body cavity and release it through pores.\n- **Nervous system:** a pair of ganglia above the pharynx (the brain) joins a **nerve ring** around the pharynx and a **ventral nerve cord** with a ganglion in each segment. The earthworm has no eyes, but cells in its skin sense light and touch."
       },
       {
         "heading": "Reproduction and importance",
@@ -261,27 +261,27 @@
     {
       "id": "bio.zoology.t05.q07",
       "type": "single",
-      "prompt": "Why do earthworms come to the surface after heavy rain?",
+      "prompt": "Why does an earthworm die if its skin dries out?",
       "options": [
         {
-          "text": "Water fills their burrows, so air runs short",
-          "explanation": "Right: this is the usual explanation."
+          "text": "Oxygen can only pass into its blood through moist skin",
+          "explanation": "Right: it has no lungs or gills, so it breathes through its skin."
         },
         {
-          "text": "They come out to drink",
-          "explanation": "They take in water through the skin and food, not by drinking at the surface."
+          "text": "Its setae fall off",
+          "explanation": "The setae grip the soil; drying skin doesn't remove them."
         },
         {
-          "text": "Rain washes their food to the surface",
-          "explanation": "They feed on soil and leaves underground."
+          "text": "Its gizzard can no longer grind food",
+          "explanation": "The gizzard is inside the gut and doesn't depend on the skin."
         },
         {
-          "text": "They come out to lay eggs",
-          "explanation": "Cocoons are left in the soil."
+          "text": "Its blood leaks out through the skin",
+          "explanation": "Its circulatory system is closed: blood stays inside vessels."
         }
       ],
       "answer": 0,
-      "explanation": "Flooded soil holds little air, so the worms crawl out. Scientists think wet ground also makes it easier for them to travel to new places.",
+      "explanation": "Oxygen first dissolves in the film of moisture on the skin, then passes into the capillaries below. Dry skin stops this, and the worm suffocates.",
       "difficulty": 1,
       "tags": ["breathing"]
     },
@@ -415,7 +415,7 @@
   "sources": ["Phylum Ringed worms: Rainworm."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Earthworm and Lumbricus terrestris articles)",
+    "reviewedAt": "2026-12-07"
   }
 }

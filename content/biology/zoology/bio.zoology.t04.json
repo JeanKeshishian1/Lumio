@@ -24,7 +24,7 @@
       },
       {
         "heading": "Feeding and digestion",
-        "body": "The planaria is a predator that hunts small crustaceans, worms and snails. Its **mouth** is on the underside, near the middle of the body. Through it the worm pushes out a muscular **pharynx**, which grips the prey and sucks it in.\n\nFood passes into a **branched gut** that reaches every part of the flat body, so nutrients don't have far to travel. The gut is blind: there is **no anus**, and undigested remains leave through the mouth."
+        "body": "The planaria is a predator that hunts small crustaceans and worms. Its **mouth** is on the underside, near the middle of the body. Through it the worm pushes out a muscular **pharynx**, which grips the prey and sucks it in.\n\nFood passes into a **branched gut** that reaches every part of the flat body, so nutrients don't have far to travel. The gut is blind: there is **no anus**, and undigested remains leave through the mouth."
       },
       {
         "heading": "Excretion, breathing and the nervous system",
@@ -398,7 +398,7 @@
   "sources": ["Phylum Platyhelminthes. Class Turbellaria: Planaria."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e and Britannica)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 28.3, and Wikipedia's Dendrocoelum lacteum article)",
+    "reviewedAt": "2026-12-07"
   }
 }

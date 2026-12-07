@@ -24,7 +24,7 @@
       },
       {
         "heading": "The airways",
-        "body": "Air passes through:\n\n1. **Nasal cavity**: divided by a septum, lined with mucous membrane rich in blood vessels and **ciliated epithelium**. Here air is **warmed, moistened and cleaned**: mucus traps dust and microbes, and cilia sweep them to the throat. Smell receptors lie in its upper part. Breathing through the nose is healthier than through the mouth.\n2. **Pharynx**, shared with the digestive tract.\n3. **Larynx**, built of cartilages, the largest being the **thyroid cartilage** (the Adam's apple). The **epiglottis** closes the larynx when we swallow, so food doesn't enter the airways. The **vocal cords** stretched across the larynx vibrate to make voice.\n4. **Trachea** (windpipe), about 10–12 cm long, held open by **C-shaped rings of cartilage**. The open part of each ring faces the oesophagus behind, so swallowed food can pass.\n5. Two main **bronchi**, which branch again and again inside the lungs (the **bronchial tree**) into fine **bronchioles**, which have no cartilage but have smooth muscle.\n\nAll the airways are lined with ciliated epithelium and mucus. Irritation triggers protective reflexes: **coughing** (airways) and **sneezing** (nose).",
+        "body": "Air passes through:\n\n1. **Nasal cavity**: divided by a septum, lined with mucous membrane rich in blood vessels and **ciliated epithelium**. Here air is **warmed, moistened and cleaned**: mucus traps dust and microbes, and cilia sweep them to the throat. Smell receptors lie in its upper part. Breathing through the nose is healthier than through the mouth.\n2. **Pharynx**, shared with the digestive tract.\n3. **Larynx**, built of cartilages, the largest being the **thyroid cartilage** (the Adam's apple). The **epiglottis** closes the larynx when we swallow, so food doesn't enter the airways. The **vocal cords** stretched across the larynx vibrate to make voice.\n4. **Trachea** (windpipe), about 10–11 cm long, held open by **C-shaped rings of cartilage**. The open part of each ring faces the oesophagus behind, so swallowed food can pass.\n5. Two main **bronchi**, which branch again and again inside the lungs (the **bronchial tree**) into fine **bronchioles**, which have no cartilage but have smooth muscle.\n\nAll the airways are lined with ciliated epithelium and mucus. Irritation triggers protective reflexes: **coughing** (airways) and **sneezing** (nose).",
         "figure": {
           "file": "bio.body.t10.lungs.svg",
           "alt": "The lower airways and lungs from the front. Below the larynx, the trachea with its cartilage rings splits into two bronchi, which branch again and again into bronchioles inside the lungs. The right lung has three lobes and the left lung two, with a notch for the heart.",
@@ -409,7 +409,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 22)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Anatomy and Physiology 2e, section 22.3, and Wikipedia's Lung and Trachea articles)",
     "reviewedAt": "2026-12-07"
   }
 }

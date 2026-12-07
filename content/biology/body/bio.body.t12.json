@@ -42,7 +42,7 @@
       },
       {
         "heading": "Removing urine and keeping kidneys healthy",
-        "body": "Urine flows from each renal pelvis down a **ureter** to the **urinary bladder**, a muscular bag that holds up to about 0.5 L. When it fills, stretch receptors send signals to the spinal cord and brain, and the bladder empties through the **urethra** (a reflex that we learn to control in childhood).\n\nTo protect the kidneys: drink enough water, limit salt, keep warm, treat sore throats and infections fully (their complications can reach the kidneys), and avoid alcohol and needless medicines."
+        "body": "Urine flows from each renal pelvis down a **ureter** to the **urinary bladder**, a muscular bag that usually holds about 300–500 mL before we feel the urge to empty it, and can stretch to hold more. When it fills, stretch receptors send signals to the spinal cord and brain, and the bladder empties through the **urethra** (a reflex that we learn to control in childhood).\n\nTo protect the kidneys: drink enough water, limit salt, treat sore throats and infections fully (their complications can reach the kidneys), and avoid alcohol and needless medicines."
       }
     ],
     "keyPoints": [
@@ -128,7 +128,7 @@
     {
       "id": "bio.body.t12.f15",
       "front": "Bladder capacity",
-      "back": "Up to about 0.5 L."
+      "back": "About 300–500 mL before the urge to urinate; it can stretch to hold more."
     }
   ],
   "exercises": [],
@@ -403,7 +403,7 @@
   "sources": ["Excretory system organs and their functions."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 25)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Kidney and Urinary bladder articles)",
     "reviewedAt": "2026-12-07"
   }
 }
