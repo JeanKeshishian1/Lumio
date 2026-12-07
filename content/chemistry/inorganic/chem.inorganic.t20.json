@@ -1,0 +1,431 @@
+{
+  "id": "chem.inorganic.t20",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c03",
+  "number": 20,
+  "title": "Silicon",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Silicon: occurrence and properties",
+        "body": "**Silicon** is the second most abundant element in the Earth's crust after oxygen (about a quarter of its mass). It never occurs free, only as **silica**, SiO₂ (quartz, sand), and as **silicates** and aluminosilicates (clay, feldspar, mica), which make up most rocks.\n\nCrystalline silicon is grey, shiny, hard and brittle. Its atoms are joined in a network like diamond. It is a **semiconductor**: it conducts electricity weakly, better when heated or lit, so it is the basis of computer chips and solar cells.\n\nSilicon is obtained by reducing silica: in the lab with magnesium, SiO₂ + 2Mg → Si + 2MgO; in industry with coke in an electric furnace, SiO₂ + 2C → Si + 2CO."
+      },
+      {
+        "heading": "Chemical properties and silicides",
+        "body": "At room temperature silicon is fairly inert (it reacts only with fluorine). When heated:\n\n- it is a **reducing agent** with oxygen and other non-metals: Si + O₂ → SiO₂; Si + 2Cl₂ → SiCl₄; with carbon it gives very hard silicon carbide (carborundum), Si + C → SiC;\n- it is an **oxidising agent** with active metals, giving **silicides** in which silicon is −4: 2Mg + Si → Mg₂Si.\n\nSilicon dissolves in **alkali** solutions, releasing hydrogen: Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂↑. It does not react with ordinary acids.\n\nSilicides react with acids to give **silane**, SiH₄: Mg₂Si + 4HCl → 2MgCl₂ + SiH₄↑. Unlike methane, silane catches fire by itself in air: SiH₄ + 2O₂ → SiO₂ + 2H₂O."
+      },
+      {
+        "heading": "Silicon dioxide and silicic acid",
+        "body": "**Silicon dioxide**, SiO₂, forms a giant **atomic lattice**, so it is hard, melts at a very high temperature (about 1700 °C) and does not dissolve in water. It is an **acidic oxide**, but it does **not react with water**. It reacts:\n\n- with alkalis and basic oxides when fused: SiO₂ + 2NaOH → Na₂SiO₃ + H₂O; SiO₂ + CaO → CaSiO₃;\n- with carbonates when fused, driving out CO₂: SiO₂ + Na₂CO₃ → Na₂SiO₃ + CO₂↑;\n- with only one acid, **hydrofluoric acid**: SiO₂ + 4HF → SiF₄ + 2H₂O, which is used to etch glass.\n\n**Silicic acid**, H₂SiO₃, is very weak and insoluble; it forms a jelly-like precipitate. It cannot be made from SiO₂ and water, only from silicates and a stronger acid: Na₂SiO₃ + 2HCl → 2NaCl + H₂SiO₃↓. Even carbonic acid is stronger: Na₂SiO₃ + CO₂ + H₂O → Na₂CO₃ + H₂SiO₃↓."
+      },
+      {
+        "heading": "Silicates and their uses",
+        "body": "Only sodium and potassium silicates dissolve in water. Their concentrated solution, **water glass** (liquid glass), is used as a glue and to fireproof wood and fabric.\n\nThe **silicate industry** makes:\n\n- **glass**, by melting sand, soda and limestone together; ordinary window glass is roughly Na₂O·CaO·6SiO₂;\n- **ceramics** (bricks, porcelain, pottery), by firing clay;\n- **cement**, by roasting limestone with clay; mixed with water, sand and gravel it makes concrete.\n\nSilica gel, dried silicic acid, absorbs moisture and is used as a drying agent in packets."
+      }
+    ],
+    "keyPoints": [
+      "Silicon is the second most abundant element in the crust, found as SiO₂ and silicates.",
+      "Crystalline silicon is a hard semiconductor used in chips and solar cells; it is made by reducing SiO₂ with Mg or C.",
+      "Silicon reduces non-metals, oxidises active metals to silicides, and dissolves in alkali giving H₂.",
+      "SiO₂ is an acidic oxide that doesn't react with water; it reacts with fused alkalis and carbonates, and with HF.",
+      "Silicic acid is very weak and insoluble; even CO₂ displaces it from silicates."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t20.f01",
+      "front": "Silicon's rank in the Earth's crust",
+      "back": "Second most abundant element, after oxygen."
+    },
+    {
+      "id": "chem.inorganic.t20.f02",
+      "front": "Natural forms of silicon",
+      "back": "Silica SiO₂ (quartz, sand) and silicates (clay, feldspar, mica)."
+    },
+    {
+      "id": "chem.inorganic.t20.f03",
+      "front": "Why silicon is used in chips",
+      "back": "It is a semiconductor."
+    },
+    {
+      "id": "chem.inorganic.t20.f04",
+      "front": "Lab preparation of silicon",
+      "back": "SiO₂ + 2Mg → Si + 2MgO"
+    },
+    {
+      "id": "chem.inorganic.t20.f05",
+      "front": "Silicide",
+      "back": "A compound of silicon (−4) with a metal, e.g. Mg₂Si."
+    },
+    {
+      "id": "chem.inorganic.t20.f06",
+      "front": "Silicon with alkali",
+      "back": "Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂"
+    },
+    {
+      "id": "chem.inorganic.t20.f07",
+      "front": "Silane",
+      "back": "SiH₄; catches fire by itself in air."
+    },
+    {
+      "id": "chem.inorganic.t20.f08",
+      "front": "Carborundum",
+      "back": "Silicon carbide, SiC: very hard."
+    },
+    {
+      "id": "chem.inorganic.t20.f09",
+      "front": "Structure of SiO₂",
+      "back": "Giant atomic lattice: hard, high melting point, insoluble."
+    },
+    {
+      "id": "chem.inorganic.t20.f10",
+      "front": "Only acid that attacks SiO₂",
+      "back": "Hydrofluoric acid: SiO₂ + 4HF → SiF₄ + 2H₂O."
+    },
+    {
+      "id": "chem.inorganic.t20.f11",
+      "front": "Making silicic acid",
+      "back": "Na₂SiO₃ + 2HCl → 2NaCl + H₂SiO₃↓"
+    },
+    {
+      "id": "chem.inorganic.t20.f12",
+      "front": "Water glass",
+      "back": "Concentrated solution of sodium or potassium silicate."
+    },
+    {
+      "id": "chem.inorganic.t20.f13",
+      "front": "Raw materials of glass",
+      "back": "Sand, soda and limestone."
+    },
+    {
+      "id": "chem.inorganic.t20.f14",
+      "front": "Silica gel",
+      "back": "Dried silicic acid, used as a drying agent."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t20.e01",
+      "prompt": "What mass of silicon is obtained from 6 g of silicon dioxide reduced by excess magnesium? (M(SiO₂) = 60 g/mol, Ar(Si) = 28)",
+      "answer": 2.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "6 / 60 * 28",
+      "hints": ["SiO₂ + 2Mg → Si + 2MgO."],
+      "solution": "n(SiO₂) = 0.1 mol = n(Si); m = 0.1 × 28 = **2.8 g**."
+    },
+    {
+      "id": "chem.inorganic.t20.e02",
+      "prompt": "What volume of hydrogen (STP) forms when 2.8 g of silicon dissolves in sodium hydroxide solution? (Ar(Si) = 28)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.8 / 28 * 2 * 22.4",
+      "hints": ["Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂: 1 mol Si gives 2 mol H₂."],
+      "solution": "n(Si) = 0.1 mol; n(H₂) = 0.2 mol; V = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t20.e03",
+      "prompt": "What is the mass fraction of silicon in silicon dioxide? (Ar: Si 28, O 16)",
+      "answer": 46.7,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "28 / 60 * 100",
+      "hints": ["M(SiO₂) = 60 g/mol."],
+      "solution": "ω(Si) = 28 / 60 × 100% ≈ **46.7%**."
+    },
+    {
+      "id": "chem.inorganic.t20.e04",
+      "prompt": "Excess hydrochloric acid is added to a solution of 12.2 g of sodium silicate, Na₂SiO₃. What mass of silicic acid, H₂SiO₃, precipitates? (M: Na₂SiO₃ 122, H₂SiO₃ 78 g/mol)",
+      "answer": 7.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "12.2 / 122 * 78",
+      "hints": ["Na₂SiO₃ + 2HCl → 2NaCl + H₂SiO₃↓."],
+      "solution": "n = 12.2 / 122 = 0.1 mol; m(H₂SiO₃) = 0.1 × 78 = **7.8 g**."
+    },
+    {
+      "id": "chem.inorganic.t20.e05",
+      "prompt": "30 g of silicon dioxide is fused with excess sodium carbonate. What volume of CO₂ (STP) is released? (M(SiO₂) = 60 g/mol)",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "30 / 60 * 22.4",
+      "hints": ["SiO₂ + Na₂CO₃ → Na₂SiO₃ + CO₂."],
+      "solution": "n(SiO₂) = 0.5 mol = n(CO₂); V = **11.2 L**."
+    },
+    {
+      "id": "chem.inorganic.t20.e06",
+      "prompt": "What volume of silane (STP) forms when 7.6 g of magnesium silicide reacts with excess hydrochloric acid? (M(Mg₂Si) = 76 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "7.6 / 76 * 22.4",
+      "hints": ["Mg₂Si + 4HCl → 2MgCl₂ + SiH₄."],
+      "solution": "n(Mg₂Si) = 0.1 mol = n(SiH₄); V = **2.24 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t20.q01",
+      "type": "single",
+      "prompt": "In what form is silicon found in nature?",
+      "options": [
+        {
+          "text": "As silica and silicates",
+          "explanation": "Right: it never occurs free."
+        },
+        {
+          "text": "As the free element",
+          "explanation": "Silicon is too reactive with oxygen to occur free."
+        },
+        {
+          "text": "As silane gas",
+          "explanation": "Silane burns by itself in air."
+        },
+        {
+          "text": "As silicon carbide",
+          "explanation": "SiC is mostly made artificially."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Quartz, sand, clay and most rocks contain silicon.",
+      "difficulty": 1,
+      "tags": ["occurrence"]
+    },
+    {
+      "id": "chem.inorganic.t20.q02",
+      "type": "true_false",
+      "prompt": "Silicon is a semiconductor, which is why it is used in computer chips and solar cells.",
+      "answer": true,
+      "explanation": "True. Its conductivity rises with heat and light and can be tuned with tiny additives.",
+      "difficulty": 1,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.inorganic.t20.q03",
+      "type": "single",
+      "prompt": "In which reaction is silicon an oxidising agent?",
+      "options": [
+        {
+          "text": "2Mg + Si → Mg₂Si",
+          "explanation": "Right: Si goes from 0 to −4."
+        },
+        {
+          "text": "Si + O₂ → SiO₂",
+          "explanation": "Si is oxidised to +4."
+        },
+        {
+          "text": "Si + 2Cl₂ → SiCl₄",
+          "explanation": "Si is oxidised to +4."
+        },
+        {
+          "text": "Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂",
+          "explanation": "Si is oxidised to +4."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Like carbon, silicon gains electrons only from active metals.",
+      "difficulty": 2,
+      "tags": ["redox"]
+    },
+    {
+      "id": "chem.inorganic.t20.q04",
+      "type": "fill_blank",
+      "prompt": "Magnesium silicide reacts with hydrochloric acid to give the gas ___, which catches fire in air.",
+      "answer": ["silane", "SiH4", "SiH₄"],
+      "explanation": "Mg₂Si + 4HCl → 2MgCl₂ + SiH₄↑.",
+      "difficulty": 1,
+      "tags": ["silane"]
+    },
+    {
+      "id": "chem.inorganic.t20.q05",
+      "type": "multiple",
+      "prompt": "Which substances react with silicon dioxide? Select all that apply.",
+      "options": [
+        {
+          "text": "Hydrofluoric acid",
+          "explanation": "Yes: SiO₂ + 4HF → SiF₄ + 2H₂O."
+        },
+        {
+          "text": "Fused sodium hydroxide",
+          "explanation": "Yes: gives Na₂SiO₃."
+        },
+        {
+          "text": "Calcium oxide (fused)",
+          "explanation": "Yes: gives CaSiO₃."
+        },
+        {
+          "text": "Water",
+          "explanation": "No: SiO₂ doesn't react with water."
+        },
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "No: of acids, only HF attacks it."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "SiO₂ is acidic: it reacts with bases and basic oxides, and uniquely with HF.",
+      "difficulty": 2,
+      "tags": ["SiO2"]
+    },
+    {
+      "id": "chem.inorganic.t20.q06",
+      "type": "true_false",
+      "prompt": "Silicic acid can be made by dissolving silicon dioxide in water.",
+      "answer": false,
+      "explanation": "False. SiO₂ doesn't react with water; silicic acid is made from a silicate and a stronger acid.",
+      "difficulty": 2,
+      "tags": ["SiO2"]
+    },
+    {
+      "id": "chem.inorganic.t20.q07",
+      "type": "single",
+      "prompt": "CO₂ is bubbled through sodium silicate solution. What happens?",
+      "options": [
+        {
+          "text": "A jelly-like precipitate of silicic acid forms",
+          "explanation": "Right: carbonic acid is stronger than silicic acid."
+        },
+        {
+          "text": "Nothing",
+          "explanation": "A precipitate forms."
+        },
+        {
+          "text": "Silicon is deposited",
+          "explanation": "No redox reaction happens."
+        },
+        {
+          "text": "Hydrogen is released",
+          "explanation": "No hydrogen forms."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Na₂SiO₃ + CO₂ + H₂O → Na₂CO₃ + H₂SiO₃↓.",
+      "difficulty": 2,
+      "tags": ["silicic acid"]
+    },
+    {
+      "id": "chem.inorganic.t20.q08",
+      "type": "matching",
+      "prompt": "Match each product to what it is made from.",
+      "pairs": [
+        {
+          "left": "Glass",
+          "right": "Sand, soda and limestone"
+        },
+        {
+          "left": "Ceramics",
+          "right": "Fired clay"
+        },
+        {
+          "left": "Cement",
+          "right": "Limestone roasted with clay"
+        },
+        {
+          "left": "Silica gel",
+          "right": "Dried silicic acid"
+        }
+      ],
+      "explanation": "The silicate industry turns cheap minerals into building materials.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.inorganic.t20.q09",
+      "type": "single",
+      "prompt": "Why is silicon dioxide hard with a very high melting point, while carbon dioxide is a gas?",
+      "options": [
+        {
+          "text": "SiO₂ is a giant atomic lattice; CO₂ is made of small separate molecules",
+          "explanation": "Right."
+        },
+        {
+          "text": "Silicon is heavier than carbon",
+          "explanation": "Mass alone can't explain such a big difference."
+        },
+        {
+          "text": "SiO₂ contains ionic bonds",
+          "explanation": "It has covalent bonds in a giant network."
+        },
+        {
+          "text": "CO₂ has no bonds",
+          "explanation": "CO₂ has strong double bonds within each molecule."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Melting SiO₂ means breaking covalent bonds throughout the crystal.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.inorganic.t20.q10",
+      "type": "ordering",
+      "prompt": "Order these acids from strongest to weakest.",
+      "items": ["HCl", "H₂CO₃", "H₂SiO₃"],
+      "explanation": "Each stronger acid displaces the weaker one from its salts.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.t20.q11",
+      "type": "single",
+      "prompt": "What is water glass used for?",
+      "options": [
+        {
+          "text": "As a glue and to fireproof wood and fabric",
+          "explanation": "Right."
+        },
+        {
+          "text": "As drinking water",
+          "explanation": "It is a concentrated silicate solution."
+        },
+        {
+          "text": "To make window glass",
+          "explanation": "Window glass is made by melting sand, soda and limestone."
+        },
+        {
+          "text": "As a fuel",
+          "explanation": "It doesn't burn."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water glass is a solution of sodium or potassium silicate.",
+      "difficulty": 1,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.inorganic.t20.q12",
+      "type": "numeric",
+      "prompt": "What mass of silicon dioxide forms when 5.6 g of silicon burns in oxygen? (Ar(Si) = 28, M(SiO₂) = 60 g/mol)",
+      "answer": 12,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 28 * 60",
+      "explanation": "Si + O₂ → SiO₂: n = 0.2 mol, m = 0.2 × 60 = 12 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Silicon. Physical and chemical properties, oxygen compounds, silicides."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
