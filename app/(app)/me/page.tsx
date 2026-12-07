@@ -6,9 +6,11 @@ import { AchievementCelebration } from "@/components/fun/AchievementCelebration"
 import { BadgeGrid } from "@/components/fun/BadgeGrid";
 import { LevelCard } from "@/components/fun/LevelCard";
 import { InstallCard } from "@/components/pwa/InstallCard";
+import { NotificationsCard } from "@/components/pwa/NotificationsCard";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { signOut } from "@/app/sign-in/actions";
 import { getAchievements } from "@/lib/learn/achievements";
+import { getVapidKeys } from "@/lib/push/config";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Me · Lumio" };
@@ -21,6 +23,7 @@ export default async function MePage() {
   const { data } = supabase ? await supabase.auth.getClaims() : { data: null };
   const email = data?.claims?.email;
   const achievements = await getAchievements();
+  const vapid = getVapidKeys();
 
   return (
     <>
@@ -38,6 +41,9 @@ export default async function MePage() {
       ) : null}
 
       <InstallCard />
+      {vapid && email ? (
+        <NotificationsCard vapidPublicKey={vapid.publicKey} />
+      ) : null}
 
       <section aria-labelledby="settings" className="flex flex-col gap-3">
         <h2 id="settings" className="text-lg font-bold">

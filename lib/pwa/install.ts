@@ -25,7 +25,7 @@ export function installOption(context: InstallContext): InstallOption {
   return "unavailable";
 }
 
-function isIos(userAgent: string, maxTouchPoints: number): boolean {
+export function isIos(userAgent: string, maxTouchPoints: number): boolean {
   if (/iPhone|iPad|iPod/.test(userAgent)) return true;
   return /Macintosh/.test(userAgent) && maxTouchPoints > 1;
 }
