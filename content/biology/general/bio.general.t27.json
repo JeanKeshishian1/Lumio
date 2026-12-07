@@ -1,0 +1,393 @@
+{
+  "id": "bio.general.t27",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c09",
+  "number": 27,
+  "title": "Meiosis",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What meiosis is",
+        "body": "**Meiosis** is a special cell division that **halves the chromosome number**: a diploid cell (2n) gives **four haploid cells** (n). In animals it forms the **gametes**; in plants and fungi it forms **spores**.\n\nIt consists of **two divisions in a row**, meiosis I and meiosis II, with **only one DNA replication** before them (in the S phase of interphase). The cell enters meiosis with the formula **2n4c**.\n\n- **Meiosis I** is the **reduction division**: homologous chromosomes are separated, so the number of chromosomes is halved (2n4c → n2c).\n- **Meiosis II** is the **equational division**, like mitosis: sister chromatids are separated (n2c → nc).\n\nThe short pause between them is **interkinesis**; no DNA is copied in it."
+      },
+      {
+        "heading": "Meiosis I",
+        "body": "**Prophase I** is long and complex, and the key events of meiosis happen here.\n\n- Chromosomes condense.\n- Homologous chromosomes pair up closely along their length (**synapsis** or **conjugation**). Each pair is a **bivalent** (or **tetrad**, as it has four chromatids). Humans form **23 bivalents**.\n- Non-sister chromatids of homologues exchange segments: **crossing over**. The points of exchange are visible later as **chiasmata**.\n- The nuclear envelope and nucleolus disappear, and the spindle forms.\n\n**Metaphase I**: the **bivalents** line up at the equator. Each pair's orientation (which homologue faces which pole) is **random**.\n\n**Anaphase I**: **homologous chromosomes** separate and move to opposite poles. Each chromosome still has **two chromatids**, and centromeres don't split. Which homologue goes to which pole is independent for each pair (**independent assortment**).\n\n**Telophase I**: two cells form, each with a **haploid** set of two-chromatid chromosomes (**n2c**)."
+      },
+      {
+        "heading": "Meiosis II",
+        "body": "Meiosis II runs like mitosis in each of the two cells:\n\n- **Prophase II**: chromosomes condense again and a new spindle forms.\n- **Metaphase II**: chromosomes line up at the equator.\n- **Anaphase II**: centromeres split and **sister chromatids** move to opposite poles.\n- **Telophase II**: nuclei re-form and the cells divide.\n\nThe result is **four haploid cells (nc)**, each **genetically different** from the others and from the parent cell.\n\n| | Mitosis | Meiosis |\n| --- | --- | --- |\n| Divisions | One | Two |\n| Pairing and crossing over | No | Yes, in prophase I |\n| Separated in anaphase | Sister chromatids | Homologues (I), then chromatids (II) |\n| Result | 2 cells, 2n, identical | 4 cells, n, different |\n| Where | Body cells | Gamete or spore formation |"
+      },
+      {
+        "heading": "Biological significance of meiosis",
+        "body": "**Constant chromosome number.** Halving in meiosis and restoring at fertilisation (n + n = 2n) keeps the number the same across generations. Without meiosis it would double each time.\n\n**Genetic variation.** It comes from three sources:\n\n- **crossing over**, which makes new combinations of alleles on one chromosome;\n- **independent assortment** of homologues in anaphase I: in humans, 2²³, about **8.4 million**, chromosome combinations in gametes from one person;\n- the random meeting of gametes at fertilisation (not part of meiosis itself, but it adds to the variety).\n\nVariation is the raw material for natural selection and evolution.\n\nErrors also happen: if homologues or chromatids fail to separate (**non-disjunction**), gametes get an extra or a missing chromosome. Fertilisation of such a gamete gives conditions such as **Down syndrome** (trisomy 21)."
+      }
+    ],
+    "keyPoints": [
+      "Meiosis: two divisions after one DNA replication; 2n → four haploid (n) cells.",
+      "Meiosis I (reduction): homologues pair, cross over and separate (2n4c → n2c).",
+      "Meiosis II (equational): sister chromatids separate, like mitosis (n2c → nc).",
+      "Prophase I: synapsis forms bivalents (23 in humans); crossing over at chiasmata.",
+      "Variation comes from crossing over and independent assortment (2²³ combinations in humans).",
+      "Meiosis keeps the chromosome number constant across generations; non-disjunction causes trisomies."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t27.f01",
+      "front": "Meiosis",
+      "back": "Two divisions giving four haploid cells from one diploid cell."
+    },
+    {
+      "id": "bio.general.t27.f02",
+      "front": "Reduction division",
+      "back": "Meiosis I: homologues separate."
+    },
+    {
+      "id": "bio.general.t27.f03",
+      "front": "Equational division",
+      "back": "Meiosis II: sister chromatids separate."
+    },
+    {
+      "id": "bio.general.t27.f04",
+      "front": "Interkinesis",
+      "back": "Pause between meiosis I and II, with no DNA replication."
+    },
+    {
+      "id": "bio.general.t27.f05",
+      "front": "Synapsis (conjugation)",
+      "back": "Close pairing of homologous chromosomes in prophase I."
+    },
+    {
+      "id": "bio.general.t27.f06",
+      "front": "Bivalent (tetrad)",
+      "back": "A pair of homologues: 2 chromosomes, 4 chromatids."
+    },
+    {
+      "id": "bio.general.t27.f07",
+      "front": "Number of bivalents in humans",
+      "back": "23."
+    },
+    {
+      "id": "bio.general.t27.f08",
+      "front": "Crossing over",
+      "back": "Exchange of segments between non-sister chromatids of homologues."
+    },
+    {
+      "id": "bio.general.t27.f09",
+      "front": "Chiasma",
+      "back": "Visible point where crossing over happened."
+    },
+    {
+      "id": "bio.general.t27.f10",
+      "front": "Anaphase I",
+      "back": "Homologous chromosomes move to opposite poles."
+    },
+    {
+      "id": "bio.general.t27.f11",
+      "front": "Formula after meiosis I",
+      "back": "n2c."
+    },
+    {
+      "id": "bio.general.t27.f12",
+      "front": "Formula after meiosis II",
+      "back": "nc."
+    },
+    {
+      "id": "bio.general.t27.f13",
+      "front": "Independent assortment",
+      "back": "Random sharing of homologue pairs; 2²³ combos in humans."
+    },
+    {
+      "id": "bio.general.t27.f14",
+      "front": "Non-disjunction",
+      "back": "Failure of chromosomes to separate; causes e.g. Down syndrome."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t27.q01",
+      "type": "single",
+      "prompt": "What does one diploid cell give after meiosis?",
+      "options": [
+        {
+          "text": "Four haploid cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "Two diploid cells",
+          "explanation": "That is mitosis."
+        },
+        {
+          "text": "Two haploid cells",
+          "explanation": "That is only after meiosis I."
+        },
+        {
+          "text": "Four diploid cells",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Two divisions, one replication.",
+      "difficulty": 1,
+      "tags": ["result"]
+    },
+    {
+      "id": "bio.general.t27.q02",
+      "type": "single",
+      "prompt": "What separates in anaphase I?",
+      "options": [
+        {
+          "text": "Homologous chromosomes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Sister chromatids",
+          "explanation": "That is anaphase II."
+        },
+        {
+          "text": "Single DNA strands",
+          "explanation": "No."
+        },
+        {
+          "text": "Centrioles from chromosomes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each chromosome still has two chromatids.",
+      "difficulty": 2,
+      "tags": ["meiosis I"]
+    },
+    {
+      "id": "bio.general.t27.q03",
+      "type": "matching",
+      "prompt": "Match each stage to its genetic formula.",
+      "pairs": [
+        {
+          "left": "Cell entering meiosis",
+          "right": "2n4c"
+        },
+        {
+          "left": "Each cell after telophase I",
+          "right": "n2c"
+        },
+        {
+          "left": "Each cell after telophase II",
+          "right": "nc"
+        }
+      ],
+      "explanation": "Meiosis I halves n, meiosis II halves c again.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.t27.q04",
+      "type": "multiple",
+      "prompt": "Which events happen in prophase I? Select all that apply.",
+      "options": [
+        {
+          "text": "Homologous chromosomes pair up",
+          "explanation": "Yes: synapsis."
+        },
+        {
+          "text": "Crossing over",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sister chromatids separate",
+          "explanation": "No: that is anaphase II."
+        },
+        {
+          "text": "Bivalents form",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Prophase I is the longest and most important phase.",
+      "difficulty": 2,
+      "tags": ["prophase I"]
+    },
+    {
+      "id": "bio.general.t27.q05",
+      "type": "fill_blank",
+      "prompt": "In human prophase I, ___ bivalents are formed.",
+      "answer": ["23"],
+      "explanation": "46 chromosomes form 23 homologous pairs.",
+      "difficulty": 2,
+      "tags": ["bivalents"]
+    },
+    {
+      "id": "bio.general.t27.q06",
+      "type": "single",
+      "prompt": "What is crossing over?",
+      "options": [
+        {
+          "text": "Exchange of segments between non-sister chromatids of homologues",
+          "explanation": "Right."
+        },
+        {
+          "text": "Exchange between sister chromatids",
+          "explanation": "That gives no new combinations."
+        },
+        {
+          "text": "Movement of chromosomes to the poles",
+          "explanation": "No."
+        },
+        {
+          "text": "Copying of DNA",
+          "explanation": "That is replication."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It creates new allele combinations on a chromosome.",
+      "difficulty": 2,
+      "tags": ["crossing over"]
+    },
+    {
+      "id": "bio.general.t27.q07",
+      "type": "true_false",
+      "prompt": "DNA is replicated again between meiosis I and meiosis II.",
+      "answer": false,
+      "explanation": "False. There is no S phase in interkinesis.",
+      "difficulty": 2,
+      "tags": ["interkinesis"]
+    },
+    {
+      "id": "bio.general.t27.q08",
+      "type": "numeric",
+      "prompt": "A fruit fly has 2n = 8. Ignoring crossing over, how many different chromosome combinations can its gametes have?",
+      "answer": 16,
+      "unit": "combinations",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2",
+      "explanation": "n = 4 pairs, so 2⁴ = 16.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t27.q09",
+      "type": "ordering",
+      "prompt": "Put these events of meiosis in order.",
+      "items": [
+        "Homologues pair and cross over",
+        "Bivalents line up at the equator",
+        "Homologues separate",
+        "Sister chromatids separate",
+        "Four haploid nuclei form"
+      ],
+      "explanation": "Prophase I, metaphase I, anaphase I, anaphase II, telophase II.",
+      "difficulty": 2,
+      "tags": ["stages"]
+    },
+    {
+      "id": "bio.general.t27.q10",
+      "type": "matching",
+      "prompt": "Match each feature to the division it belongs to.",
+      "pairs": [
+        {
+          "left": "Crossing over",
+          "right": "Meiosis"
+        },
+        {
+          "left": "Two identical daughter cells",
+          "right": "Mitosis"
+        },
+        {
+          "left": "Reduction of chromosome number",
+          "right": "Meiosis"
+        },
+        {
+          "left": "Growth and repair of the body",
+          "right": "Mitosis"
+        }
+      ],
+      "explanation": "Meiosis is for gametes; mitosis for body cells.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t27.q11",
+      "type": "multiple",
+      "prompt": "Why is meiosis biologically important? Select all that apply.",
+      "options": [
+        {
+          "text": "It keeps the chromosome number constant across generations",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It creates genetic variation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It produces identical copies of the parent",
+          "explanation": "No."
+        },
+        {
+          "text": "It repairs damaged tissue",
+          "explanation": "That is mitosis."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Variation fuels natural selection.",
+      "difficulty": 3,
+      "tags": ["significance"]
+    },
+    {
+      "id": "bio.general.t27.q12",
+      "type": "single",
+      "prompt": "What can non-disjunction in meiosis lead to?",
+      "options": [
+        {
+          "text": "Gametes with an extra or missing chromosome, e.g. causing Down syndrome",
+          "explanation": "Right."
+        },
+        {
+          "text": "More crossing over",
+          "explanation": "No."
+        },
+        {
+          "text": "Polar body formation",
+          "explanation": "That is normal oogenesis."
+        },
+        {
+          "text": "Faster cell division",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fertilisation of such a gamete gives a trisomy or monosomy.",
+      "difficulty": 3,
+      "tags": ["errors"]
+    },
+    {
+      "id": "bio.general.t27.q13",
+      "type": "true_false",
+      "prompt": "Meiosis II resembles mitosis.",
+      "answer": true,
+      "explanation": "True. Sister chromatids separate, as in mitosis.",
+      "difficulty": 2,
+      "tags": ["meiosis II"]
+    }
+  ],
+  "sources": ["Meiosis, biological significance."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 11, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 21)",
+    "reviewedAt": "2026-12-07"
+  }
+}
