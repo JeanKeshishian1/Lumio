@@ -67,7 +67,14 @@ async function main() {
       topics: await resolveRegistry(topicFiles),
       quizBanks: await resolveRegistry(quizBankFiles),
     },
-    figures: existsSync(figuresDir) ? readdirSync(figuresDir) : [],
+    figures: Object.fromEntries(
+      (existsSync(figuresDir) ? readdirSync(figuresDir) : [])
+        .sort()
+        .map((name) => [
+          name,
+          readFileSync(path.join(figuresDir, name), "utf8"),
+        ]),
+    ),
     requireAllTopics: process.argv.includes("--require-all"),
   });
 

@@ -67,6 +67,11 @@ progress depends on them.
 Each topic page has, in order, with a checkbox next to each step:
 1. **Explanation**: short sections (300 to 900 words total), headings, key-term
    highlights, diagrams as simple SVG/line art where useful, a "Key points" summary.
+   Pictures are few (at most 3 per topic, one per section) and only where
+   seeing the thing helps (organs, cells, structures, cycles). They are our
+   own line art in `content/figures/`, inlined into the page and colored only
+   through the `--fig-*` tokens. They always sit on a light panel, also in
+   dark mode, so a heart still looks like a heart; `content:check` rejects scripts, links, ids and hard-coded colors.
    Marked done when the learner scrolls to the end and taps "I've read this".
 2. **Flashcards** for the topic (key terms, formulas, structures): 6 to 15 per topic.
 3. **Practice exercises** (only for calculation topics, see 3.3).
@@ -437,7 +442,7 @@ Topic {
   hasCalculations: boolean,              // true → 5 to 8 exercises, false → none
   effort: 'light' | 'medium' | 'heavy',  // drives the study schedule
   quizFormat: QuestionType[],            // the formats this topic's quizzes use
-  explanation: { sections: { heading, body /* markdown */, figure? }[], keyPoints: string[] },
+  explanation: { sections: { heading, body /* markdown */, figure?: { file, alt, caption? } }[], keyPoints: string[] },
   flashcards: { id, front, back }[],     // 6 to 15
   exercises: { id, prompt, answer, unit, tolerance, check, hints: string[] /* ≤ 2 */, solution }[],
   questions: Question[],                 // topic quiz bank, 10 to 15 active questions

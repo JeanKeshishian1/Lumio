@@ -23,8 +23,19 @@ const TOKEN = new RegExp(
   "g",
 );
 
+/** A token with one value for both modes, such as the figure colors. */
+const PLAIN = new RegExp(String.raw`--([\w-]+): ${OKLCH};`, "g");
+
 function parseTokens(): Map<string, Token> {
   const tokens = new Map<string, Token>();
+  for (const m of css.matchAll(PLAIN)) {
+    const side = {
+      l: Number(m[2]),
+      c: Number(m[3]),
+      h: m[4].startsWith("var") ? ("accent" as const) : Number(m[4]),
+    };
+    tokens.set(m[1], { light: side, dark: side });
+  }
   for (const m of css.matchAll(TOKEN)) {
     const side = (l: string, c: string, h: string) => ({
       l: Number(l),
@@ -72,6 +83,19 @@ const TEXT_PAIRS: [string, string][] = [
   ["danger", "danger-soft"],
 ];
 
+const FIG_FILLS = ["rose", "peach", "butter", "mint", "sky", "lilac"];
+const FIG_INKS = ["rose-ink", "sky-ink", "mint-ink", "lilac-ink"];
+
+/**
+ * Figures always sit on a light panel (globals.css .figure-art), so they are
+ * checked against light-mode text and surface only. Labels may sit on a
+ * pastel fill (4.5:1); colored lines are graphics, WCAG 1.4.11 asks for 3:1.
+ */
+const FIGURE_PAIRS: [string, string, number][] = [
+  ...FIG_FILLS.map((f): [string, string, number] => ["text", `fig-${f}`, 4.5]),
+  ...FIG_INKS.map((i): [string, string, number] => [`fig-${i}`, "surface", 3]),
+];
+
 const MODES: Mode[] = ["light", "dark"];
 const HUES = Array.from({ length: 360 }, (_, h) => h);
 
@@ -91,6 +115,15 @@ describe("theme tokens", () => {
         if (ratio < 4.5)
           failures.push(`${fg} on ${bg} at hue ${hue}: ${ratio.toFixed(2)}`);
       }
+    }
+    expect(failures).toEqual([]);
+  });
+
+  it("keeps figure labels and lines readable on the light panel", () => {
+    const failures: string[] = [];
+    for (const [fg, bg, min] of FIGURE_PAIRS) {
+      const ratio = contrastRatio(color(fg, "light", 0), color(bg, "light", 0));
+      if (ratio < min) failures.push(`${fg} on ${bg}: ${ratio.toFixed(2)}`);
     }
     expect(failures).toEqual([]);
   });

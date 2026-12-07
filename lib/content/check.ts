@@ -23,6 +23,7 @@ import {
   type SyllabusTopic,
   type Topic,
 } from "./schema";
+import { MAX_FIGURES_PER_TOPIC, lintFigureSvg } from "./svg";
 
 /** A JSON file under content/, with its path relative to content/. */
 export type ContentFile = { path: string; data: unknown };
@@ -35,8 +36,8 @@ export type CheckInput = {
   /** Every JSON file under content/ except syllabus.json. */
   files: ContentFile[];
   registry: { topics: RegistryEntry[]; quizBanks: RegistryEntry[] };
-  /** File names under content/figures/. */
-  figures: string[];
+  /** Files under content/figures/: file name to its SVG source. */
+  figures: Record<string, string>;
   /** Fail when a syllabus topic has no file yet (for the end of the rollout). */
   requireAllTopics?: boolean;
 };
@@ -99,7 +100,16 @@ export function checkContent(input: CheckInput): CheckResult {
   const syllabus = parsedSyllabus.data;
   const index = checkSyllabus(syllabus, errors);
 
-  const figures = new Set(input.figures);
+  const figures = new Set(Object.keys(input.figures));
+  for (const [name, svg] of Object.entries(input.figures)) {
+    if (!name.endsWith(".svg")) {
+      errors.push(`figures/${name}: figures are .svg files`);
+      continue;
+    }
+    for (const problem of lintFigureSvg(svg)) {
+      errors.push(`figures/${name}: ${problem}`);
+    }
+  }
   const seenIds = new Map<string, string>();
   const claimId = (id: string, file: string) => {
     const owner = seenIds.get(id);
@@ -173,6 +183,21 @@ export function checkContent(input: CheckInput): CheckResult {
         `quizzes/${bank.id}.json: topics without a file yet: ${missing.join(", ")}`,
       );
     }
+  }
+
+  const used = new Set<string>();
+  for (const topic of topicsById.values()) {
+    topic.explanation.sections.forEach(
+      (s) => s.figure && used.add(s.figure.file),
+    );
+  }
+  for (const q of [...topicsById.values(), ...banksById.values()].flatMap(
+    (item) => item.questions,
+  )) {
+    if (q.type === "diagram_label") used.add(q.figure);
+  }
+  for (const name of figures) {
+    if (!used.has(name)) warnings.push(`figures/${name}: not used by any file`);
   }
 
   checkRegistry("topic", input.registry.topics, fileIds.topics, errors);
@@ -316,13 +341,21 @@ function checkTopicBody(
       `${file}: explanation has ${words} words, expected ${EXPLANATION_WORDS.min} to ${EXPLANATION_WORDS.max}`,
     );
   }
+  let figureCount = 0;
   topic.explanation.sections.forEach((section, i) => {
-    if (section.figure && !figures.has(section.figure)) {
+    if (!section.figure) return;
+    figureCount++;
+    if (!figures.has(section.figure.file)) {
       errors.push(
-        `${file}: explanation.sections.${i}.figure "${section.figure}" is not in content/figures/`,
+        `${file}: explanation.sections.${i}.figure "${section.figure.file}" is not in content/figures/`,
       );
     }
   });
+  if (figureCount > MAX_FIGURES_PER_TOPIC) {
+    errors.push(
+      `${file}: has ${figureCount} figures, at most ${MAX_FIGURES_PER_TOPIC} (keep pictures to where they help most)`,
+    );
+  }
   topic.exercises.forEach((exercise) => {
     checkNumeric(exercise, `${file}: ${exercise.id}`, errors);
   });

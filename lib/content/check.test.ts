@@ -27,6 +27,9 @@ function validBank() {
   return bank;
 }
 
+const SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><circle class="rose" cx="5" cy="5" r="4"/></svg>';
+
 function input(overrides: Partial<CheckInput> = {}): CheckInput {
   return {
     syllabus: rawSyllabus,
@@ -40,7 +43,7 @@ function input(overrides: Partial<CheckInput> = {}): CheckInput {
         { key: "chem.general.c01.pair1", id: "chem.general.c01.pair1" },
       ],
     },
-    figures: [],
+    figures: {},
     ...overrides,
   };
 }
@@ -160,12 +163,56 @@ describe("checkContent", () => {
       ]);
     });
 
+    const figure = (file: string) => ({ file, alt: "A mole of particles." });
+
     it("needs figures to exist", () => {
       expect(
-        withTopic((t) => (t.explanation.sections[0].figure = "mole.svg")),
+        withTopic(
+          (t) => (t.explanation.sections[0].figure = figure("mole.svg")),
+        ),
       ).toEqual([
         `${TOPIC_PATH}: explanation.sections.0.figure "mole.svg" is not in content/figures/`,
       ]);
+    });
+
+    it("keeps figures to a few per topic", () => {
+      const topic = validTopic();
+      const [section] = topic.explanation.sections;
+      topic.explanation.sections = [1, 2, 3, 4].map((n) => ({
+        ...section,
+        heading: `Part ${n}`,
+        body: n === 1 ? section.body : "A short extra part.",
+        figure: figure("mole.svg"),
+      }));
+      const count = 4;
+      const result = run({
+        files: [
+          { path: TOPIC_PATH, data: topic },
+          { path: BANK_PATH, data: validBank() },
+        ],
+        figures: { "mole.svg": SVG },
+      });
+      expect(result.errors).toEqual([
+        `${TOPIC_PATH}: has ${count} figures, at most 3 (keep pictures to where they help most)`,
+      ]);
+    });
+
+    it("lints figure files and warns about unused ones", () => {
+      const result = run({
+        figures: {
+          "a.svg": SVG,
+          "b.svg": '<svg viewBox="0 0 1 1" fill="red"/>',
+        },
+      });
+      expect(result.errors).toEqual([
+        'figures/b.svg: must not set its own colors; use classes (fill="none" is fine)',
+      ]);
+      expect(result.warnings).toEqual(
+        expect.arrayContaining([
+          "figures/a.svg: not used by any file",
+          "figures/b.svg: not used by any file",
+        ]),
+      );
     });
 
     it("rejects IDs used twice", () => {
