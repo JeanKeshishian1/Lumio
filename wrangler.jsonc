@@ -17,5 +17,5 @@
   ],
   "observability": { "enabled": true },
   // Scheduled jobs (docs/PLAN.md 7), handled in worker.ts.
-  "triggers": { "crons": ["0 * * * *"] },
+  "triggers": { "crons": ["*/5 * * * *"] },
 }
