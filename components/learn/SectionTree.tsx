@@ -85,6 +85,9 @@ export function SectionTree({
             </ul>
           </li>
         ))}
+        <li>
+          <ExamRow section={section} />
+        </li>
       </ol>
     </details>
   );
@@ -92,6 +95,59 @@ export function SectionTree({
 
 function hrefFor(topic: TopicNode): string {
   return `/learn/${topic.id.split(".")[0]}/${topic.id}`;
+}
+
+/** The section exam, last in the section. */
+function ExamRow({ section }: { section: SectionNode }) {
+  const { unlocked, passed } = section.exam;
+  const badge = passed ? "Passed" : unlocked ? "Open" : "Locked";
+  return (
+    <Link
+      href={`/learn/${section.id.split(".")[0]}/exam/${section.id}`}
+      className="bg-surface-sunken flex min-h-11 items-center gap-3 rounded-2xl px-3 py-2"
+    >
+      <span
+        aria-hidden="true"
+        className={`flex size-7 shrink-0 items-center justify-center rounded-full ${
+          passed
+            ? "bg-accent text-accent-contrast"
+            : "bg-accent-soft text-accent-strong"
+        }`}
+      >
+        <svg viewBox="0 0 24 24" width="16" height="16">
+          <path
+            d="m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9L12 3Z"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth={2}
+            strokeLinejoin="round"
+          />
+        </svg>
+      </span>
+      <span
+        className={`flex flex-1 flex-col ${unlocked || passed ? "" : "text-muted"}`}
+      >
+        <span className="font-semibold">Section exam</span>
+        <span className="text-muted text-xs">
+          {passed
+            ? "Passed. Retake it any time."
+            : unlocked
+              ? "Every chapter is done: ready when you are."
+              : "Opens when every chapter is complete."}
+        </span>
+      </span>
+      <span
+        aria-hidden="true"
+        className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+          badge === "Open"
+            ? "bg-accent-soft text-accent-strong"
+            : "bg-surface text-muted"
+        }`}
+      >
+        {badge}
+      </span>
+    </Link>
+  );
 }
 
 /** A topic, then any ladder quiz that its topic quiz completes. */
