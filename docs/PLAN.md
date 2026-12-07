@@ -202,8 +202,9 @@ example, and RFC 8292 VAPID), so it runs on Workers with no dependency. Keys com
 from `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` and `VAPID_SUBJECT` (generate with
 `npm run vapid:keys`). Each device that allows notifications is a row in
 `push_subscriptions`; devices the push service reports gone are deleted. The
-Reminders card on Me turns them on, sends a test and turns them off; on iPhone
-in Safari it explains installing first.
+"On this device" card under Me, Reminders (`/me/reminders`) turns them on,
+sends a test and turns them off; on iPhone in Safari it explains installing
+first.
 
 How reminders run (row 23, rules in `lib/domain/reminders.ts`): one Cron Trigger
 every 5 minutes runs `jobs/reminders.ts` for every profile with a push device.

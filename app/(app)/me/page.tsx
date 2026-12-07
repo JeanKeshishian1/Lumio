@@ -6,11 +6,9 @@ import { AchievementCelebration } from "@/components/fun/AchievementCelebration"
 import { BadgeGrid } from "@/components/fun/BadgeGrid";
 import { LevelCard } from "@/components/fun/LevelCard";
 import { InstallCard } from "@/components/pwa/InstallCard";
-import { NotificationsCard } from "@/components/pwa/NotificationsCard";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { signOut } from "@/app/sign-in/actions";
 import { getAchievements } from "@/lib/learn/achievements";
-import { getVapidKeys } from "@/lib/push/config";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Me · Lumio" };
@@ -23,11 +21,10 @@ export default async function MePage() {
   const { data } = supabase ? await supabase.auth.getClaims() : { data: null };
   const email = data?.claims?.email;
   const achievements = await getAchievements();
-  const vapid = getVapidKeys();
 
   return (
     <>
-      <PageHeader title="Me">Your badges, level and settings.</PageHeader>
+      <PageHeader title="Me">Your settings, level and badges.</PageHeader>
 
       {achievements ? (
         <AchievementCelebration
@@ -37,19 +34,7 @@ export default async function MePage() {
       ) : null}
 
       <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start">
-        {achievements ? (
-          <div className="flex flex-col gap-6">
-            <LevelCard xp={achievements.xp} level={achievements.level} />
-            <BadgeGrid badges={achievements.badges} />
-          </div>
-        ) : null}
-
         <div className="flex flex-col gap-6">
-          <InstallCard />
-          {vapid && email ? (
-            <NotificationsCard vapidPublicKey={vapid.publicKey} />
-          ) : null}
-
           <section aria-labelledby="settings" className="flex flex-col gap-3">
             <h2 id="settings" className="text-lg font-bold">
               Settings
@@ -79,7 +64,7 @@ export default async function MePage() {
                   <span className="flex flex-col">
                     <span className="font-semibold">Reminders</span>
                     <span className="text-muted text-sm">
-                      When Lumi may nudge you, and how often
+                      Turn them on, and when Lumi may nudge you
                     </span>
                   </span>
                   <span aria-hidden="true" className="text-muted">
@@ -122,6 +107,8 @@ export default async function MePage() {
             </ul>
           </section>
 
+          <InstallCard />
+
           {email ? (
             <section className="rounded-card bg-surface shadow-card flex flex-col gap-3 p-6">
               <p>
@@ -138,6 +125,12 @@ export default async function MePage() {
             </section>
           ) : null}
         </div>
+        {achievements ? (
+          <div className="flex flex-col gap-6">
+            <LevelCard xp={achievements.xp} level={achievements.level} />
+            <BadgeGrid badges={achievements.badges} />
+          </div>
+        ) : null}
       </div>
     </>
   );
