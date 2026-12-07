@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "What fats are",
-        "body": "**Fats** are **esters of glycerol and higher fatty acids**, also called **triglycerides**: each of glycerol's three –OH groups is esterified by a fatty acid. The French chemist **Chevreul** showed (1813) that fats split into glycerol and acids, and **Berthelot** made a fat from them (1854).\n\nThe commonest acids in fats are **palmitic** C₁₅H₃₁COOH and **stearic** C₁₇H₃₅COOH (saturated) and **oleic** C₁₇H₃₃COOH (one double bond) and linoleic (two double bonds). For example, **tristearin** is glycerol + 3 stearic acid: (C₁₇H₃₅COO)₃C₃H₅.\n\n- **Solid fats** (beef and mutton fat, butter) contain mostly **saturated** acids; most are of animal origin.\n- **Liquid fats, or oils** (sunflower, olive, linseed) contain mostly **unsaturated** acids; most come from plants. Exceptions: fish oil is liquid, palm and coconut oil are solid.\n\nFats are **lighter than water** (density about 0.9 g/cm³), **don't dissolve in water** but dissolve in organic solvents (petrol, ether, chloroform). As mixtures, they melt over a range rather than at one temperature."
+        "body": "**Fats** are **esters of glycerol and higher fatty acids**, also called **triglycerides**: each of glycerol's three –OH groups is esterified by a fatty acid. The French chemist **Chevreul** worked out what fats are made of (his book on fats appeared in 1823), and **Berthelot** made fats from glycerol and fatty acids (1854).\n\nThe commonest acids in fats are **palmitic** C₁₅H₃₁COOH and **stearic** C₁₇H₃₅COOH (saturated) and **oleic** C₁₇H₃₃COOH (one double bond) and linoleic (two double bonds). For example, **tristearin** is glycerol + 3 stearic acid: (C₁₇H₃₅COO)₃C₃H₅.\n\n- **Solid fats** (beef and mutton fat, butter) contain mostly **saturated** acids; most are of animal origin.\n- **Liquid fats, or oils** (sunflower, olive, linseed) contain mostly **unsaturated** acids; most come from plants. Exceptions: fish oil is liquid, palm and coconut oil are solid.\n\nFats are **lighter than water** (density about 0.9 g/cm³), **don't dissolve in water** but dissolve in organic solvents (petrol, ether, chloroform). As mixtures, they melt over a range rather than at one temperature."
       },
       {
         "heading": "Chemical properties",
@@ -29,11 +29,11 @@
       },
       {
         "heading": "Soaps and detergents",
-        "body": "**Sodium** salts of fatty acids are **solid** soaps; **potassium** salts are **liquid** soaps. A soap particle has a long hydrophobic hydrocarbon **tail**, which dissolves in grease, and a hydrophilic –COO⁻ **head**, which faces the water. So soap surrounds drops of grease and carries them away in water.\n\nIn **hard water**, soap forms insoluble calcium and magnesium salts (scum) and lathers poorly: 2C₁₇H₃₅COONa + Ca²⁺ → (C₁₇H₃₅COO)₂Ca↓ + 2Na⁺. **Synthetic detergents** (for example, salts of alkyl sulfonic acids) don't form such precipitates, so they work in hard water too."
+        "body": "**Sodium** salts of fatty acids are **hard** (solid) soaps; **potassium** salts are **soft** or liquid soaps. A soap particle has a long hydrophobic hydrocarbon **tail**, which dissolves in grease, and a hydrophilic –COO⁻ **head**, which faces the water. So soap surrounds drops of grease and carries them away in water.\n\nIn **hard water**, soap forms insoluble calcium and magnesium salts (scum) and lathers poorly: 2C₁₇H₃₅COONa + Ca²⁺ → (C₁₇H₃₅COO)₂Ca↓ + 2Na⁺. **Synthetic detergents** (for example, salts of alkyl sulfonic acids) don't form such precipitates, so they work in hard water too."
       },
       {
         "heading": "Role and uses",
-        "body": "In living things fats are the richest **energy** store (about 39 kJ per gram), a **heat insulator**, and **protect** organs. Food fats are digested in the small intestine: bile **emulsifies** them and lipase hydrolyses them.\n\nFats are used as **food**, to make **soap**, **glycerol**, **margarine**, cosmetics and medicines. **Drying oils** such as linseed oil harden in air and are used in oil paints and varnishes."
+        "body": "In living things fats are the richest **energy** store (about 37 kJ per gram), a **heat insulator**, and **protect** organs. Food fats are digested in the small intestine: bile **emulsifies** them and lipase hydrolyses them.\n\nFats are used as **food**, to make **soap**, **glycerol**, **margarine**, cosmetics and medicines. **Drying oils** such as linseed oil harden in air and are used in oil paints and varnishes."
       }
     ],
     "keyPoints": [
@@ -68,7 +68,7 @@
     {
       "id": "chem.organic.t37.f05",
       "front": "Who first split and synthesised fats",
-      "back": "Chevreul (1813) and Berthelot (1854)."
+      "back": "Chevreul (studies of fats, 1823) and Berthelot (synthesis, 1854)."
     },
     {
       "id": "chem.organic.t37.f06",
@@ -93,7 +93,7 @@
     {
       "id": "chem.organic.t37.f10",
       "front": "Solid vs liquid soap",
-      "back": "Sodium salts vs potassium salts of fatty acids."
+      "back": "Sodium salts (hard soaps) vs potassium salts (soft or liquid soaps)."
     },
     {
       "id": "chem.organic.t37.f11",
@@ -346,11 +346,11 @@
     {
       "id": "chem.organic.t37.q08",
       "type": "single",
-      "prompt": "Which is a liquid soap?",
+      "prompt": "Which is a soft (liquid) soap?",
       "options": [
         {
           "text": "Potassium stearate",
-          "explanation": "Right: potassium soaps are liquid."
+          "explanation": "Right: potassium soaps are soft."
         },
         {
           "text": "Sodium stearate",
@@ -366,7 +366,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "Na salts are solid, K salts liquid.",
+      "explanation": "Sodium salts give hard soaps, potassium salts soft ones.",
       "difficulty": 2,
       "tags": ["soap"]
     },
@@ -457,7 +457,7 @@
   "sources": ["Fats, properties, uses."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 27, and OpenStax Chemistry 2e, section 20.3; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Fat, Saponification, Michel Eugène Chevreul and Marcellin Berthelot articles)",
     "reviewedAt": "2026-12-07"
   }
 }

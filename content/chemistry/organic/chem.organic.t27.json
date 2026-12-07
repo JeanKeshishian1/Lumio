@@ -21,11 +21,11 @@
     "sections": [
       {
         "heading": "Structure and homologous series",
-        "body": "**Alkanes** are **saturated** hydrocarbons with only single bonds and the general formula **CₙH₂ₙ₊₂**. Every carbon atom is **sp³**-hybridised: its four bonds point to the corners of a tetrahedron at **109.5°**, so carbon chains are zig-zag, not straight. Groups can rotate freely around C–C single bonds.\n\n| n | Alkane | Formula | n | Alkane | Formula |\n|---|---|---|---|---|---|\n| 1 | methane | CH₄ | 6 | hexane | C₆H₁₄ |\n| 2 | ethane | C₂H₆ | 7 | heptane | C₇H₁₆ |\n| 3 | propane | C₃H₈ | 8 | octane | C₈H₁₈ |\n| 4 | butane | C₄H₁₀ | 9 | nonane | C₉H₂₀ |\n| 5 | pentane | C₅H₁₂ | 10 | decane | C₁₀H₂₂ |\n\nRemoving one H gives an **alkyl** group: methyl CH₃–, ethyl C₂H₅–, propyl C₃H₇–.\n\nAlkanes C₁–C₄ are **gases**, C₅–C₁₅ **liquids**, and higher ones **solids** (paraffin wax). Boiling points rise with chain length; branching lowers them. Alkanes are insoluble in water and lighter than it. Natural gas (mostly methane) and oil are their main sources."
+        "body": "**Alkanes** are **saturated** hydrocarbons with only single bonds and the general formula **CₙH₂ₙ₊₂**. Every carbon atom is **sp³**-hybridised: its four bonds point to the corners of a tetrahedron at **109.5°**, so carbon chains are zig-zag, not straight. Groups can rotate freely around C–C single bonds.\n\n| n | Alkane | Formula | n | Alkane | Formula |\n|---|---|---|---|---|---|\n| 1 | methane | CH₄ | 6 | hexane | C₆H₁₄ |\n| 2 | ethane | C₂H₆ | 7 | heptane | C₇H₁₆ |\n| 3 | propane | C₃H₈ | 8 | octane | C₈H₁₈ |\n| 4 | butane | C₄H₁₀ | 9 | nonane | C₉H₂₀ |\n| 5 | pentane | C₅H₁₂ | 10 | decane | C₁₀H₂₂ |\n\nRemoving one H gives an **alkyl** group: methyl CH₃–, ethyl C₂H₅–, propyl C₃H₇–.\n\nAlkanes C₁–C₄ are **gases**, C₅–C₁₇ **liquids**, and higher ones **solids** (paraffin wax). Boiling points rise with chain length; branching lowers them. Alkanes are insoluble in water and lighter than it. Natural gas (mostly methane) and oil are their main sources."
       },
       {
         "heading": "Isomerism and naming",
-        "body": "Alkanes show only **chain (skeletal) isomerism**, starting from butane. C₄H₁₀ has 2 isomers, C₅H₁₂ has 3, and C₆H₁₄ has 5.\n\n**IUPAC naming** of a branched alkane:\n\n1. Find the **longest chain**; it gives the parent name.\n2. Number it from the end **nearest a branch**.\n3. Name the branches (alkyl groups) with their numbers; use di-, tri- for repeats and list different groups alphabetically.\n4. Write it as one word, numbers separated from letters by hyphens.\n\nExamples: CH₃–CH(CH₃)–CH₃ is **2-methylpropane**; CH₃–CH(CH₃)–CH₂–CH₃ is **2-methylbutane**; CH₃–C(CH₃)₂–CH₃ is **2,2-dimethylpropane**.\n\nA carbon bonded to one other carbon is **primary**, to two **secondary**, to three **tertiary**, and to four **quaternary**."
+        "body": "Alkanes show **chain (skeletal) isomerism**, starting from butane. C₄H₁₀ has 2 isomers, C₅H₁₂ has 3, and C₆H₁₄ has 5.\n\n**IUPAC naming** of a branched alkane:\n\n1. Find the **longest chain**; it gives the parent name.\n2. Number it from the end **nearest a branch**.\n3. Name the branches (alkyl groups) with their numbers; use di-, tri- for repeats and list different groups alphabetically.\n4. Write it as one word, numbers separated from letters by hyphens.\n\nExamples: CH₃–CH(CH₃)–CH₃ is **2-methylpropane**; CH₃–CH(CH₃)–CH₂–CH₃ is **2-methylbutane**; CH₃–C(CH₃)₂–CH₃ is **2,2-dimethylpropane**.\n\nA carbon bonded to one other carbon is **primary**, to two **secondary**, to three **tertiary**, and to four **quaternary**."
       },
       {
         "heading": "How alkanes are made",
@@ -446,7 +446,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 20, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Alkane, Wurtz reaction and Sodium acetate articles)",
     "reviewedAt": "2026-12-07"
   }
 }

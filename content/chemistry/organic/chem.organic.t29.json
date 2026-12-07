@@ -24,7 +24,7 @@
       },
       {
         "heading": "How alkenes are made",
-        "body": "- **Cracking** and **dehydrogenation** of alkanes (industry): C₂H₆ → CH₂=CH₂ + H₂.\n- **Dehydration of alcohols**, heating with concentrated H₂SO₄ above 140 °C: C₂H₅OH → CH₂=CH₂ + H₂O.\n- **Dehydrohalogenation**, heating a haloalkane with an **alcoholic** solution of KOH: CH₃–CH₂Br + KOH → CH₂=CH₂ + KBr + H₂O.\n- **Dehalogenation** of a 1,2-dihaloalkane with zinc: CH₂Br–CH₂Br + Zn → CH₂=CH₂ + ZnBr₂.\n\nWhen there is a choice, hydrogen is removed mainly from the neighbouring carbon that has **fewer** hydrogens (**Zaitsev's rule**), so butan-2-ol gives mostly but-2-ene."
+        "body": "- **Cracking** and **dehydrogenation** of alkanes (industry): C₂H₆ → CH₂=CH₂ + H₂.\n- **Dehydration of alcohols**, heating with concentrated H₂SO₄ above 150 °C: C₂H₅OH → CH₂=CH₂ + H₂O.\n- **Dehydrohalogenation**, heating a haloalkane with an **alcoholic** solution of KOH: CH₃–CH₂Br + KOH → CH₂=CH₂ + KBr + H₂O.\n- **Dehalogenation** of a 1,2-dihaloalkane with zinc: CH₂Br–CH₂Br + Zn → CH₂=CH₂ + ZnBr₂.\n\nWhen there is a choice, hydrogen is removed mainly from the neighbouring carbon that has **fewer** hydrogens (**Zaitsev's rule**), so butan-2-ol gives mostly but-2-ene."
       },
       {
         "heading": "Addition reactions",
@@ -38,7 +38,7 @@
     "keyPoints": [
       "Alkenes CₙH₂ₙ have one C=C (σ + π); the double-bond carbons are sp², planar, 120°.",
       "Isomerism: chain, double-bond position, with cycloalkanes, and cis–trans; names end in -ene with the lowest number for the double bond.",
-      "Made by cracking/dehydrogenation, dehydrating alcohols (H₂SO₄, >140 °C), haloalkanes + alcoholic KOH, or dihaloalkanes + Zn.",
+      "Made by cracking/dehydrogenation, dehydrating alcohols (H₂SO₄, >150 °C), haloalkanes + alcoholic KOH, or dihaloalkanes + Zn.",
       "Typical reactions are additions (H₂, Br₂, HX, H₂O); Markovnikov: H goes to the carbon with more H.",
       "Bromine water and KMnO₄ solution are decolourised: tests for a double bond.",
       "Alkenes polymerise: ethene → polyethylene, propene → polypropylene."
@@ -73,7 +73,7 @@
     {
       "id": "chem.organic.t29.f06",
       "front": "Ethene from ethanol",
-      "back": "C₂H₅OH → C₂H₄ + H₂O (conc. H₂SO₄, >140 °C)."
+      "back": "C₂H₅OH → C₂H₄ + H₂O (conc. H₂SO₄, >150 °C)."
     },
     {
       "id": "chem.organic.t29.f07",
@@ -485,7 +485,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 7 and 8, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Organic Chemistry, section 7.8, and Wikipedia's Ethylene article, plus LibreTexts' Dehydration of Alcohols to Make Ethers)",
     "reviewedAt": "2026-12-07"
   }
 }

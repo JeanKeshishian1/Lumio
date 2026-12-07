@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "Structure and naming",
-        "body": "**Carboxylic acids** contain the **carboxyl group –COOH** (a carbonyl C=O and a hydroxyl –OH on the same carbon). Saturated **monobasic** acids (one –COOH) have the general formula **CₙH₂ₙ₊₁COOH** (or CₙH₂ₙO₂).\n\n| Formula | Systematic name | Common name |\n|---|---|---|\n| HCOOH | methanoic acid | **formic acid** |\n| CH₃COOH | ethanoic acid | **acetic acid** |\n| C₂H₅COOH | propanoic acid | propionic acid |\n| C₃H₇COOH | butanoic acid | butyric acid |\n| C₁₅H₃₁COOH | hexadecanoic acid | **palmitic acid** |\n| C₁₇H₃₅COOH | octadecanoic acid | **stearic acid** |\n\n**Oleic acid**, C₁₇H₃₃COOH, has one C=C double bond (unsaturated). **Benzoic acid** C₆H₅COOH is aromatic, and **oxalic acid** HOOC–COOH is **dibasic** (two –COOH groups). Palmitic, stearic and oleic acids are **higher fatty acids**, found in fats.\n\n**Isomerism**: of the carbon chain, and **interclass** isomerism with **esters**: acetic acid CH₃COOH and methyl formate HCOOCH₃ are both C₂H₄O₂.\n\nCarboxylic acid molecules form strong **hydrogen bonds** (even pairs, called dimers), so they boil high: acetic acid at **118 °C**. The lower acids are liquids with a sharp smell that mix with water; the higher ones are odourless solids, insoluble in water. Pure acetic acid freezes at about 17 °C into ice-like crystals (**glacial acetic acid**); **table vinegar** is a 3–9% solution."
+        "body": "**Carboxylic acids** contain the **carboxyl group –COOH** (a carbonyl C=O and a hydroxyl –OH on the same carbon). Saturated **monobasic** acids (one –COOH) have the general formula **CₙH₂ₙ₊₁COOH** (or CₙH₂ₙO₂).\n\n| Formula | Systematic name | Common name |\n|---|---|---|\n| HCOOH | methanoic acid | **formic acid** |\n| CH₃COOH | ethanoic acid | **acetic acid** |\n| C₂H₅COOH | propanoic acid | propionic acid |\n| C₃H₇COOH | butanoic acid | butyric acid |\n| C₁₅H₃₁COOH | hexadecanoic acid | **palmitic acid** |\n| C₁₇H₃₅COOH | octadecanoic acid | **stearic acid** |\n\n**Oleic acid**, C₁₇H₃₃COOH, has one C=C double bond (unsaturated). **Benzoic acid** C₆H₅COOH is aromatic, and **oxalic acid** HOOC–COOH is **dibasic** (two –COOH groups). Palmitic, stearic and oleic acids are **higher fatty acids**, found in fats.\n\n**Isomerism**: of the carbon chain, and **interclass** isomerism with **esters**: acetic acid CH₃COOH and methyl formate HCOOCH₃ are both C₂H₄O₂.\n\nCarboxylic acid molecules form strong **hydrogen bonds** (even pairs, called dimers), so they boil high: acetic acid at **118 °C**. The lower acids are liquids with a sharp smell that mix with water; the higher ones are odourless solids, insoluble in water. Pure acetic acid freezes at about 17 °C into ice-like crystals (**glacial acetic acid**); **table vinegar** is usually a 4–8% solution."
       },
       {
         "heading": "Acid properties",
@@ -33,12 +33,12 @@
       },
       {
         "heading": "Preparation and uses",
-        "body": "**Preparation**:\n\n- **oxidation of aldehydes**: 2CH₃CHO + O₂ → 2CH₃COOH (catalyst), or of primary alcohols with strong oxidants;\n- in industry, **oxidation of butane**: 2C₄H₁₀ + 5O₂ → 4CH₃COOH + 2H₂O, or from methanol and CO;\n- **acetic fermentation**: bacteria oxidise the ethanol of wine to vinegar;\n- from **salts** with a strong acid (see above).\n\n**Formic acid** occurs in ants and stinging nettles. **Uses**: **acetic acid** for vinegar and food preserving, making esters (solvents, flavours), dyes, medicines (aspirin), acetate fibre and plant-protection chemicals; formic acid in medicine, textile dyeing and as a preservative; sodium and potassium salts of **stearic and palmitic acids are soaps**."
+        "body": "**Preparation**:\n\n- **oxidation of aldehydes**: 2CH₃CHO + O₂ → 2CH₃COOH (catalyst), or of primary alcohols with strong oxidants;\n- in industry, mainly (about 75%) from **methanol and carbon monoxide**, CH₃OH + CO → CH₃COOH (catalyst); also by **oxidation of butane**: 2C₄H₁₀ + 5O₂ → 4CH₃COOH + 2H₂O;\n- **acetic fermentation**: bacteria oxidise the ethanol of wine to vinegar;\n- from **salts** with a strong acid (see above).\n\n**Formic acid** occurs in ants and stinging nettles. **Uses**: **acetic acid** for vinegar and food preserving, making esters (solvents, flavours), dyes, medicines (aspirin), acetate fibre and plant-protection chemicals; formic acid in medicine, textile dyeing and as a preservative; sodium and potassium salts of **stearic and palmitic acids are soaps**."
       }
     ],
     "keyPoints": [
       "Carboxylic acids contain –COOH; saturated monobasic acids are CₙH₂ₙ₊₁COOH. Esters are their interclass isomers.",
-      "Hydrogen bonds give them high boiling points; acetic acid boils at 118 °C; vinegar is a 3–9% solution.",
+      "Hydrogen bonds give them high boiling points; acetic acid boils at 118 °C; vinegar is usually a 4–8% solution.",
       "Weak acids: react with active metals, basic oxides, bases and carbonates (CO₂ fizzing); mineral acids release them from salts.",
       "With alcohols they form esters (–OH from the acid); Cl₂ substitutes in the radical.",
       "Formic acid also has an aldehyde group: it gives a silver mirror.",
@@ -84,7 +84,7 @@
     {
       "id": "chem.organic.t36.f08",
       "front": "Table vinegar",
-      "back": "A 3–9% solution of acetic acid."
+      "back": "Usually a 4–8% solution of acetic acid."
     },
     {
       "id": "chem.organic.t36.f09",
@@ -460,7 +460,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 20 and 21, and OpenStax Chemistry 2e, section 20.3; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Acetic acid article)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "What organic chemistry studies",
-        "body": "**Organic chemistry** is the chemistry of **carbon compounds** (except the simplest ones, such as CO, CO₂, carbonic acid and carbonates, which are treated as inorganic). Besides carbon, organic molecules usually contain **hydrogen**, often oxygen and nitrogen, and sometimes sulfur, phosphorus or halogens. Many millions of organic compounds are known, far more than inorganic ones, because carbon atoms can link to each other in long **chains**, branches and **rings**.\n\nOnce it was thought that organic substances could only be made by living things. In **1828 Friedrich Wöhler** made **urea**, a substance from urine, from an inorganic salt, and many syntheses followed.\n\nTypical features of organic compounds:\n\n- bonds are mainly **covalent**, so many are gases, liquids or low-melting solids;\n- most **burn**, giving CO₂ and H₂O;\n- many dissolve poorly in water but well in organic solvents;\n- their reactions are often slow and need heat or catalysts;\n- **isomerism** is very common."
+        "body": "**Organic chemistry** is the chemistry of **carbon compounds** (except the simplest ones, such as CO, CO₂, carbonic acid and carbonates, which are treated as inorganic). Besides carbon, organic molecules usually contain **hydrogen**, often oxygen and nitrogen, and sometimes sulfur, phosphorus or halogens. Many millions of organic compounds are known, far more than inorganic ones, because carbon atoms can link to each other in long **chains**, branches and **rings**.\n\nOnce it was thought that organic substances could only be made by living things. In **1828 Friedrich Wöhler** made **urea**, a substance from urine, from an inorganic salt (ammonium cyanate), and many syntheses followed.\n\nTypical features of organic compounds:\n\n- bonds are mainly **covalent**, so many are gases, liquids or low-melting solids;\n- most **burn**, giving CO₂ and H₂O;\n- many dissolve poorly in water but well in organic solvents;\n- their reactions are often slow and need heat or catalysts;\n- **isomerism** is very common."
       },
       {
         "heading": "The theory of chemical structure",
@@ -238,7 +238,7 @@
       "type": "fill_blank",
       "prompt": "In 1828 Wöhler synthesised ___ from an inorganic salt.",
       "answer": ["urea"],
-      "explanation": "It showed that organic substances don't need a 'life force' to form.",
+      "explanation": "It was one of the first organic substances made from inorganic ones. Books often say it ended the idea of a \"life force\", though that idea faded more slowly.",
       "difficulty": 1,
       "tags": ["history"]
     },
@@ -458,7 +458,7 @@
   "sources": ["General description of organic compounds. Structural theory."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 8 and 20, and the IUPAC Gold Book)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Wöhler synthesis, Alexander Butlerov and Carbon–carbon bond articles, and Encyclopedia.com on Butlerov)",
     "reviewedAt": "2026-12-07"
   }
 }

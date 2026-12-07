@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "Amino acids",
-        "body": "**Amino acids** contain two functional groups: an **amino group –NH₂** (basic) and a **carboxyl group –COOH** (acidic). In the amino acids of proteins, the –NH₂ is on the carbon next to –COOH (carbon 2, the **α-carbon**), so they are **α-amino acids**.\n\n- **Glycine** (aminoacetic acid): H₂N–CH₂–COOH, the simplest.\n- **Alanine** (2-aminopropanoic acid): CH₃–CH(NH₂)–COOH.\n\nProteins are built from **20** kinds of α-amino acids, which differ in their side chain (radical). Those the human body can't make and must get from food are **essential** amino acids.\n\nAmino acids are colourless **crystalline solids** that melt (with decomposition) at high temperatures, dissolve well in water, and many taste sweet. They are made by **hydrolysis of proteins**, or from chloro-acids and ammonia: ClCH₂COOH + 2NH₃ → H₂N–CH₂–COOH + NH₄Cl."
+        "body": "**Amino acids** contain two functional groups: an **amino group –NH₂** (basic) and a **carboxyl group –COOH** (acidic). In the amino acids of proteins, the –NH₂ is on the carbon next to –COOH (carbon 2, the **α-carbon**), so they are **α-amino acids**.\n\n- **Glycine** (aminoacetic acid): H₂N–CH₂–COOH, the simplest.\n- **Alanine** (2-aminopropanoic acid): CH₃–CH(NH₂)–COOH.\n\nProteins are built from **20** kinds of α-amino acids encoded by the genetic code (two rare extra ones are added in special ways), which differ in their side chain (radical). Those the human body can't make and must get from food are **essential** amino acids (nine for humans).\n\nAmino acids are colourless **crystalline solids** that melt (with decomposition) at high temperatures, dissolve well in water, and some (such as glycine) taste sweet. They are made by **hydrolysis of proteins**, or from chloro-acids and ammonia: ClCH₂COOH + 2NH₃ → H₂N–CH₂–COOH + NH₄Cl."
       },
       {
         "heading": "Amino acids are amphoteric",
@@ -38,7 +38,7 @@
       },
       {
         "heading": "Proteins",
-        "body": "**Proteins** are natural polymers of α-amino acids with very large molar masses (from thousands to millions). Each protein has a fixed **primary structure** (its amino acid sequence; Frederick Sanger first worked out a whole one, insulin's, in the 1950s), which folds into **secondary** (α-helix, β-sheet), **tertiary** and sometimes **quaternary** structures.\n\n**Chemical properties**:\n\n- **Hydrolysis** by acids, alkalis or enzymes (in digestion) breaks the peptide bonds, finally giving **amino acids**.\n- **Denaturation**: heat, strong acids and alkalis, alcohol and **heavy metal salts** destroy the natural shape; the protein coagulates and loses its function (as when an egg is boiled).\n\n**Colour reactions** (tests):\n\n- **biuret reaction**: with CuSO₄ in alkaline solution, a **violet** colour, given by **peptide bonds**;\n- **xanthoproteic reaction**: with **concentrated HNO₃**, a **yellow** colour, from nitration of **benzene rings** in some amino acids (skin turns yellow if splashed);\n- burning proteins smell of **burnt feathers**.\n\nProteins are essential in food as the source of amino acids, and they act as enzymes, hormones, antibodies, carriers and building materials in every organism."
+        "body": "**Proteins** are natural polymers of α-amino acids with very large molar masses (from thousands to millions). Each protein has a fixed **primary structure** (its amino acid sequence; Frederick Sanger first worked out a whole one, insulin's, in the 1950s), which folds into **secondary** (α-helix, β-sheet), **tertiary** and sometimes **quaternary** structures.\n\n**Chemical properties**:\n\n- **Hydrolysis** by acids, alkalis or enzymes (in digestion) breaks the peptide bonds, finally giving **amino acids**.\n- **Denaturation**: heat, strong acids and alkalis, alcohol and **heavy metal salts** destroy the natural shape; the protein coagulates and loses its function (as when an egg is boiled).\n\n**Colour reactions** (tests):\n\n- **biuret reaction**: with CuSO₄ in alkaline solution, a **violet** colour, given by **peptide bonds** (at least two in a molecule, so free amino acids don't give it);\n- **xanthoproteic reaction**: with **concentrated HNO₃**, a **yellow** colour, from nitration of **benzene rings** in some amino acids (skin turns yellow if splashed);\n- burning proteins smell of **burnt feathers**.\n\nProteins are essential in food as the source of amino acids, and they act as enzymes, hormones, antibodies, carriers and building materials in every organism."
       }
     ],
     "keyPoints": [
@@ -74,7 +74,7 @@
     {
       "id": "chem.organic.t41.f05",
       "front": "Number of amino acids in proteins",
-      "back": "20."
+      "back": "20 (encoded by the genetic code)."
     },
     {
       "id": "chem.organic.t41.f06",
@@ -104,7 +104,7 @@
     {
       "id": "chem.organic.t41.f11",
       "front": "Biuret reaction",
-      "back": "CuSO₄ + alkali: violet colour from peptide bonds."
+      "back": "CuSO₄ + alkali: violet colour from peptide bonds (at least two)."
     },
     {
       "id": "chem.organic.t41.f12",
@@ -463,7 +463,7 @@
   "sources": ["Amino acids and proteins."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 26, and OpenStax Biology 2e, chapter 3; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Amino acid, Glycine and Biuret test articles)",
     "reviewedAt": "2026-12-07"
   }
 }

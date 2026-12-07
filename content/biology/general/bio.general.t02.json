@@ -28,7 +28,7 @@
       },
       {
         "heading": "Lipids",
-        "body": "**Lipids** are a varied group that **don't dissolve in water** but dissolve in organic solvents (ether, chloroform, benzene).\n\n- **Fats and oils** (triglycerides) are esters of **glycerol and three fatty acids**. Animal fats are mostly solid; plant oils are liquid because their fatty acids have more double bonds.\n- **Phospholipids**: glycerol, two fatty acids and a **phosphate group**. The phosphate \"head\" is **hydrophilic**, the fatty acid \"tails\" are **hydrophobic**, so in water they form the **lipid bilayer** of every cell membrane.\n- **Steroids**: **cholesterol**, sex hormones, cortisol, vitamin D.\n- **Waxes**: waterproof coatings on leaves, fur and feathers; beeswax.\n\n**Functions**: **energy** (about 39 kJ, or 9 kcal, per gram, more than twice as much as carbohydrates or proteins), **storage** (fat tissue, seeds), **structure** (membranes), **heat insulation** and **protection** of organs (fat under the skin and around the kidneys), **regulation** (steroid hormones) and a source of **metabolic water**: oxidising 1 g of fat yields about 1.1 g of water. (A camel's hump stores fat, not water: in dry air the camel loses more water by breathing while it burns the fat than the fat gives back.)"
+        "body": "**Lipids** are a varied group that **don't dissolve in water** but dissolve in organic solvents (ether, chloroform, benzene).\n\n- **Fats and oils** (triglycerides) are esters of **glycerol and three fatty acids**. Animal fats are mostly solid; plant oils are liquid because their fatty acids have more double bonds.\n- **Phospholipids**: glycerol, two fatty acids and a **phosphate group**. The phosphate \"head\" is **hydrophilic**, the fatty acid \"tails\" are **hydrophobic**, so in water they form the **lipid bilayer** of every cell membrane.\n- **Steroids**: **cholesterol**, sex hormones, cortisol, vitamin D.\n- **Waxes**: waterproof coatings on leaves, fur and feathers; beeswax.\n\n**Functions**: **energy** (about 37 kJ, or 9 kcal, per gram, more than twice as much as carbohydrates or proteins), **storage** (fat tissue, seeds), **structure** (membranes), **heat insulation** and **protection** of organs (fat under the skin and around the kidneys), **regulation** (steroid hormones) and a source of **metabolic water**: oxidising 1 g of fat yields about 1.1 g of water. (A camel's hump stores fat, not water: in dry air the camel loses more water by breathing while it burns the fat than the fat gives back.)"
       },
       {
         "heading": "Proteins: structure",
@@ -43,7 +43,7 @@
       "Polymers are built from monomers by condensation and broken down by hydrolysis.",
       "Carbohydrates: monosaccharides (glucose, ribose), disaccharides (sucrose, lactose, maltose), polysaccharides (starch, glycogen, cellulose, chitin).",
       "Lipids are insoluble in water: fats (glycerol + 3 fatty acids), phospholipids (membrane bilayer), steroids, waxes.",
-      "Fat gives about 39 kJ/g, more than twice carbohydrates or proteins (about 17 kJ/g).",
+      "Fat gives about 37 kJ/g, more than twice carbohydrates or proteins (about 17 kJ/g).",
       "Proteins are chains of 20 kinds of amino acids joined by peptide bonds, with primary to quaternary structure.",
       "Denaturation destroys a protein's shape and function; enzymes, collagen, haemoglobin, actin, antibodies and insulin show protein functions."
     ]
@@ -97,7 +97,7 @@
     {
       "id": "bio.general.t02.f10",
       "front": "Energy per gram: fat vs carbohydrate",
-      "back": "About 39 kJ vs 17 kJ."
+      "back": "About 37 kJ vs 17 kJ."
     },
     {
       "id": "bio.general.t02.f11",
@@ -235,7 +235,7 @@
       "type": "true_false",
       "prompt": "One gram of fat releases more than twice as much energy as one gram of glucose.",
       "answer": true,
-      "explanation": "True: about 39 kJ versus 17 kJ.",
+      "explanation": "True: about 37 kJ versus 17 kJ.",
       "difficulty": 2,
       "tags": ["lipids", "energy"]
     },
@@ -415,7 +415,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 3.2, 3.3 and 3.4, and Wikipedia's Metabolic water article, plus Wikipedia's Camel article)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 3.2, 3.3 and 3.4, and Wikipedia's Metabolic water article, plus Wikipedia's Camel article, plus Wikipedia's Fat article)",
     "reviewedAt": "2026-12-07"
   }
 }

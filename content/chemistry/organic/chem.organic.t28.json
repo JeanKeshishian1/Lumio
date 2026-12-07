@@ -33,7 +33,7 @@
       },
       {
         "heading": "Chemical properties",
-        "body": "**Small rings (C₃, C₄)**, being strained, react by **addition with ring opening**, a little like alkenes:\n\n- with hydrogen over Ni: cyclopropane + H₂ → CH₃–CH₂–CH₃ (propane); cyclobutane needs a higher temperature to give butane;\n- with bromine: cyclopropane + Br₂ → Br–CH₂–CH₂–CH₂–Br (1,3-dibromopropane);\n- with hydrogen bromide: cyclopropane + HBr → CH₃–CH₂–CH₂Br (1-bromopropane).\n\nUnlike alkenes, cyclopropane doesn't decolourise potassium permanganate solution.\n\n**Larger rings (C₅, C₆)** are unstrained and behave like **alkanes**: their typical reaction is **free-radical substitution**, for example C₆H₁₂ + Cl₂ → C₆H₁₁Cl + HCl (in light), giving chlorocyclohexane.\n\nOther reactions:\n\n- **Dehydrogenation** of cyclohexane gives benzene: C₆H₁₂ → C₆H₆ + 3H₂ (Pt or Pd, heat). This is how oil is turned into aromatic compounds.\n- **Combustion**: C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O."
+        "body": "**Small rings (C₃, C₄)**, being strained, react by **addition with ring opening**, a little like alkenes:\n\n- with hydrogen over Ni: cyclopropane + H₂ → CH₃–CH₂–CH₃ (propane); cyclobutane needs a higher temperature to give butane;\n- with bromine: cyclopropane + Br₂ → Br–CH₂–CH₂–CH₂–Br (1,3-dibromopropane), although this addition is slow and goes poorly;\n- with hydrogen bromide: cyclopropane + HBr → CH₃–CH₂–CH₂Br (1-bromopropane).\n\nUnlike alkenes, cyclopropane doesn't decolourise potassium permanganate solution.\n\n**Larger rings (C₅, C₆)** are unstrained and behave like **alkanes**: their typical reaction is **free-radical substitution**, for example C₆H₁₂ + Cl₂ → C₆H₁₁Cl + HCl (in light), giving chlorocyclohexane.\n\nOther reactions:\n\n- **Dehydrogenation** of cyclohexane gives benzene: C₆H₁₂ → C₆H₆ + 3H₂ (Pt or Pd, heat). This is how oil is turned into aromatic compounds.\n- **Combustion**: C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O."
       }
     ],
     "keyPoints": [
@@ -165,13 +165,13 @@
     },
     {
       "id": "chem.organic.t28.e05",
-      "prompt": "What mass of 1,3-dibromopropane forms when 4.2 g of cyclopropane reacts with bromine? (M: C₃H₆ 42, C₃H₆Br₂ 202 g/mol)",
-      "answer": 20.2,
+      "prompt": "What mass of 1-bromopropane forms when 4.2 g of cyclopropane reacts with hydrogen bromide? (M: C₃H₆ 42, C₃H₇Br 123 g/mol)",
+      "answer": 12.3,
       "unit": "g",
       "tolerance": 0.05,
-      "check": "4.2 / 42 * 202",
-      "hints": ["C₃H₆ + Br₂ → BrCH₂CH₂CH₂Br: 1 : 1."],
-      "solution": "n = 0.1 mol; m = 0.1 × 202 = **20.2 g**."
+      "check": "4.2 / 42 * 123",
+      "hints": ["C₃H₆ + HBr → CH₃CH₂CH₂Br: 1 : 1."],
+      "solution": "n = 0.1 mol; m = 0.1 × 123 = **12.3 g**."
     },
     {
       "id": "chem.organic.t28.e06",
@@ -406,7 +406,7 @@
       "type": "true_false",
       "prompt": "Cyclopropane decolourises potassium permanganate solution, just like an alkene.",
       "answer": false,
-      "explanation": "False. Cyclopropane adds bromine, but it doesn't react with KMnO₄; that is one way to tell it from propene.",
+      "explanation": "False. Cyclopropane doesn't react with KMnO₄ solution; that is one way to tell it from propene.",
       "difficulty": 3,
       "tags": ["tests"]
     },
@@ -464,7 +464,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 4, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Organic Chemistry, sections 4.4 and 4.5, and Wikipedia's Cyclopropane article)",
     "reviewedAt": "2026-12-07"
   }
 }

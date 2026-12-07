@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "Diols and triols",
-        "body": "**Polyhydric alcohols** have two or more –OH groups, each on a different carbon.\n\n- **Ethylene glycol** (ethane-1,2-diol), HO–CH₂–CH₂–OH, is a **diol**.\n- **Glycerol** (propane-1,2,3-triol), HO–CH₂–CH(OH)–CH₂–OH, is a **triol**.\n\nBoth are colourless, **viscous**, sweet-tasting liquids that mix with water in any ratio; their many –OH groups give lots of hydrogen bonds and high boiling points. **Ethylene glycol is poisonous**. Glycerol is not, and is **hygroscopic** (it holds water).\n\n**Preparation**:\n\n- ethylene glycol by **mild oxidation of ethene** with aqueous KMnO₄ (Wagner reaction): 3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3HOCH₂CH₂OH + 2MnO₂ + 2KOH;\n- ethylene glycol by **hydrolysis of 1,2-dichloroethane**: ClCH₂CH₂Cl + 2NaOH → HOCH₂CH₂OH + 2NaCl;\n- glycerol by the **hydrolysis of fats** (and in industry from propene)."
+        "body": "**Polyhydric alcohols** have two or more –OH groups, each on a different carbon.\n\n- **Ethylene glycol** (ethane-1,2-diol), HO–CH₂–CH₂–OH, is a **diol**.\n- **Glycerol** (propane-1,2,3-triol), HO–CH₂–CH(OH)–CH₂–OH, is a **triol**.\n\nBoth are colourless, **viscous**, sweet-tasting liquids that mix with water in any ratio; their many –OH groups give lots of hydrogen bonds and high boiling points. **Ethylene glycol is poisonous**. Glycerol has very low toxicity and is **hygroscopic** (it holds water).\n\n**Preparation**:\n\n- ethylene glycol by **mild oxidation of ethene** with aqueous KMnO₄ (Wagner reaction): 3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3HOCH₂CH₂OH + 2MnO₂ + 2KOH;\n- ethylene glycol by **hydrolysis of 1,2-dichloroethane**: ClCH₂CH₂Cl + 2NaOH → HOCH₂CH₂OH + 2NaCl;\n- glycerol by the **hydrolysis of fats** (today largely as a by-product of biodiesel), or from propene, a dearer route."
       },
       {
         "heading": "Properties and uses of diols and triols",
@@ -29,7 +29,7 @@
       },
       {
         "heading": "Phenol",
-        "body": "**Phenols** have an –OH group bonded **directly to a benzene ring**. The simplest is **phenol**, C₆H₅OH (old name **carbolic acid**).\n\nPhenol forms colourless crystals (melting at about 41 °C) with a typical smell, which turn **pink** in air as they oxidise. It dissolves a little in cold water and well in hot. It is **toxic** and burns the skin, and was one of the first antiseptics.\n\n**Preparation**: from **coal tar**; from chlorobenzene and NaOH at high temperature and pressure (C₆H₅Cl + NaOH → C₆H₅OH + NaCl); and by the **cumene process**, oxidising isopropylbenzene to phenol and acetone."
+        "body": "**Phenols** have an –OH group bonded **directly to a benzene ring**. The simplest is **phenol**, C₆H₅OH (old name **carbolic acid**).\n\nPhenol forms colourless crystals (melting at about 41 °C) with a typical smell, which turn **pink** in air as they oxidise. It dissolves a little in cold water and well in hot. It is **toxic** and burns the skin, and was one of the first antiseptics.\n\n**Preparation**: today mostly by the **cumene process**, oxidising isopropylbenzene to phenol and acetone; also from chlorobenzene and NaOH at high temperature and pressure (C₆H₅Cl + NaOH → C₆H₅OH + NaCl); and, originally, from **coal tar**."
       },
       {
         "heading": "Properties of phenol: the ring and –OH affect each other",
@@ -54,7 +54,7 @@
     {
       "id": "chem.organic.t34.f02",
       "front": "Glycerol",
-      "back": "Propane-1,2,3-triol, HOCH₂CH(OH)CH₂OH; non-toxic, hygroscopic."
+      "back": "Propane-1,2,3-triol, HOCH₂CH(OH)CH₂OH; very low toxicity, hygroscopic."
     },
     {
       "id": "chem.organic.t34.f03",
@@ -464,7 +464,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 17, and OpenStax Chemistry 2e, section 20.2; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Glycerol and Phenol articles)",
     "reviewedAt": "2026-12-07"
   }
 }

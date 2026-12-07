@@ -33,7 +33,7 @@
       },
       {
         "heading": "Chemical properties",
-        "body": "**With active metals** the H of –OH is replaced: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑ (sodium ethoxide). Alcohols are even weaker acids than water: they don't change indicators or react with alkalis.\n\n**With hydrogen halides** the –OH is replaced: C₂H₅OH + HBr → C₂H₅Br + H₂O.\n\n**Dehydration** with concentrated H₂SO₄ depends on temperature:\n\n- above 140 °C, **intramolecular**: C₂H₅OH → CH₂=CH₂ + H₂O (ethene);\n- below 140 °C, **intermolecular**: 2C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O (diethyl ether).\n\n**Esterification** with carboxylic acids (H₂SO₄ catalyst): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (ethyl acetate).\n\n**Oxidation**:\n\n- **primary** alcohols give **aldehydes**: C₂H₅OH + CuO → CH₃CHO + Cu + H₂O (a hot black copper wire turns red: a test for ethanol); stronger oxidants go on to carboxylic acids;\n- **secondary** alcohols give **ketones**: propan-2-ol → acetone;\n- **tertiary** alcohols resist mild oxidation.\n\n**Combustion**: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O, with a pale blue, almost smokeless flame."
+        "body": "**With active metals** the H of –OH is replaced: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑ (sodium ethoxide). Alcohols are even weaker acids than water: they don't change indicators or react with alkalis.\n\n**With hydrogen halides** the –OH is replaced: C₂H₅OH + HBr → C₂H₅Br + H₂O.\n\n**Dehydration** with concentrated H₂SO₄ depends on temperature:\n\n- above 150 °C, **intramolecular**: C₂H₅OH → CH₂=CH₂ + H₂O (ethene);\n- at about 130 °C, **intermolecular**: 2C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O (diethyl ether).\n\nSchool books often put the dividing line at 140 °C.\n\n**Esterification** with carboxylic acids (H₂SO₄ catalyst): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (ethyl acetate).\n\n**Oxidation**:\n\n- **primary** alcohols give **aldehydes**: C₂H₅OH + CuO → CH₃CHO + Cu + H₂O (a hot black copper wire turns red: a test for ethanol); stronger oxidants go on to carboxylic acids;\n- **secondary** alcohols give **ketones**: propan-2-ol → acetone;\n- **tertiary** alcohols resist mild oxidation.\n\n**Combustion**: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O, with a pale blue, almost smokeless flame."
       },
       {
         "heading": "Uses",
@@ -44,7 +44,7 @@
       "Saturated monohydric alcohols: CₙH₂ₙ₊₁OH; primary, secondary or tertiary by the carbon carrying –OH.",
       "Hydrogen bonds give alcohols high boiling points; lower alcohols mix with water. Methanol is a poison.",
       "Made by hydrating alkenes, fermenting glucose, hydrolysing haloalkanes, or (methanol) from CO + 2H₂.",
-      "React with Na (H₂ + alkoxide) and HX; dehydrate to alkenes (>140 °C) or ethers (<140 °C).",
+      "React with Na (H₂ + alkoxide) and HX; dehydrate to alkenes (>150 °C) or ethers (about 130 °C).",
       "Esterification with acids gives esters; oxidation gives aldehydes (primary) or ketones (secondary)."
     ]
   },
@@ -97,12 +97,12 @@
     {
       "id": "chem.organic.t33.f10",
       "front": "Intramolecular dehydration of ethanol",
-      "back": "Above 140 °C with conc. H₂SO₄ → ethene."
+      "back": "Above 150 °C with conc. H₂SO₄ → ethene."
     },
     {
       "id": "chem.organic.t33.f11",
       "front": "Intermolecular dehydration of ethanol",
-      "back": "Below 140 °C with conc. H₂SO₄ → diethyl ether."
+      "back": "At about 130 °C with conc. H₂SO₄ → diethyl ether."
     },
     {
       "id": "chem.organic.t33.f12",
@@ -292,11 +292,11 @@
       "prompt": "Match each reagent or condition to the main organic product from ethanol.",
       "pairs": [
         {
-          "left": "Conc. H₂SO₄, above 140 °C",
+          "left": "Conc. H₂SO₄, above 150 °C",
           "right": "Ethene"
         },
         {
-          "left": "Conc. H₂SO₄, below 140 °C",
+          "left": "Conc. H₂SO₄, at about 130 °C",
           "right": "Diethyl ether"
         },
         {
@@ -465,7 +465,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 17, and OpenStax Chemistry 2e, section 20.2; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Ethanol and Methanol articles, plus LibreTexts' Dehydration of Alcohols to Make Ethers)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -102,7 +102,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "Ring strain lets cyclopropane add; propane can only substitute.",
+      "explanation": "Ring strain lets cyclopropane add (slowly, in the case of bromine); propane can only substitute.",
       "difficulty": 3,
       "tags": ["reactions"]
     },
@@ -204,7 +204,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 20, and OpenStax Organic Chemistry, chapters 3 and 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t26-t28; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }
