@@ -1,0 +1,140 @@
+{
+  "id": "bio.zoology.c03.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.zoology.t07", "bio.zoology.t08"],
+  "questions": [
+    {
+      "id": "bio.zoology.c03.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each feature to the crayfish or the lancelet.",
+      "pairs": [
+        {
+          "left": "Ventral nerve cord",
+          "right": "Crayfish"
+        },
+        {
+          "left": "Dorsal nerve tube",
+          "right": "Lancelet"
+        },
+        {
+          "left": "Chitin exoskeleton",
+          "right": "Crayfish"
+        },
+        {
+          "left": "Notochord",
+          "right": "Lancelet"
+        },
+        {
+          "left": "Open circulatory system",
+          "right": "Crayfish"
+        },
+        {
+          "left": "Closed circulation without a heart",
+          "right": "Lancelet"
+        }
+      ],
+      "explanation": "Arthropods and chordates differ in where the nerve cord lies, what supports the body and how blood flows.",
+      "difficulty": 2,
+      "tags": ["arthropods", "chordates"]
+    },
+    {
+      "id": "bio.zoology.c03.pair1.q02",
+      "type": "single",
+      "prompt": "Where does the main nerve cord lie in an insect compared with a lancelet?",
+      "options": [
+        {
+          "text": "Insect: on the belly side; lancelet: on the back",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both on the back",
+          "explanation": "Arthropods have a ventral nerve cord."
+        },
+        {
+          "text": "Both on the belly side",
+          "explanation": "Chordates have a dorsal nerve tube."
+        },
+        {
+          "text": "Insect: on the back; lancelet: on the belly side",
+          "explanation": "It's the other way round."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A dorsal hollow nerve tube is one of the defining chordate features.",
+      "difficulty": 2,
+      "tags": ["arthropods", "chordates"]
+    },
+    {
+      "id": "bio.zoology.c03.pair1.q03",
+      "type": "multiple",
+      "prompt": "Which statements are true of both the crayfish and the lancelet? Select all that apply.",
+      "options": [
+        {
+          "text": "They live in water",
+          "explanation": "Yes: fresh water for the crayfish, the sea for the lancelet."
+        },
+        {
+          "text": "Their body muscles or body are segmented",
+          "explanation": "Yes: crayfish segments and lancelet myomeres."
+        },
+        {
+          "text": "They have a chitin exoskeleton",
+          "explanation": "No: only the crayfish."
+        },
+        {
+          "text": "They have a notochord",
+          "explanation": "No: only the lancelet."
+        },
+        {
+          "text": "They breathe with tracheae",
+          "explanation": "No: tracheae belong to insects."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Both are aquatic and show segmentation, but their body plans are otherwise very different.",
+      "difficulty": 2,
+      "tags": ["arthropods", "chordates"]
+    },
+    {
+      "id": "bio.zoology.c03.pair1.q04",
+      "type": "true_false",
+      "prompt": "Both the lancelet and the earthworm excrete with nephridia.",
+      "answer": true,
+      "explanation": "True. Nephridia work in ringed worms and in the lancelet; insects use Malpighian tubules and crayfish green glands.",
+      "difficulty": 1,
+      "tags": ["chordates", "excretion"]
+    },
+    {
+      "id": "bio.zoology.c03.pair1.q05",
+      "type": "single",
+      "prompt": "How does the lancelet's way of feeding differ from the cockchafer's?",
+      "options": [
+        {
+          "text": "The lancelet filters tiny particles from water; the beetle chews plant parts",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both filter water",
+          "explanation": "The cockchafer has chewing mouthparts."
+        },
+        {
+          "text": "Both chew leaves",
+          "explanation": "The lancelet has no jaws."
+        },
+        {
+          "text": "The lancelet hunts with claws",
+          "explanation": "The lancelet has no claws; the crayfish does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The lancelet is a filter feeder; the cockchafer eats leaves, and its larvae eat roots.",
+      "difficulty": 1,
+      "tags": ["arthropods", "chordates", "feeding"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 28 and 29)",
+    "reviewedAt": "2026-12-07"
+  }
+}
