@@ -1,0 +1,413 @@
+{
+  "id": "bio.zoology.t09",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c03",
+  "number": 9,
+  "title": "Fishes",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Fishes and their body",
+        "body": "**Fishes** are aquatic vertebrates that breathe with gills and move with fins. There are about 36,000 species, roughly half of all vertebrate species. Their body temperature changes with the water (they are *cold-blooded*).\n\nThe **river perch** is a typical bony fish. Its streamlined body has a **head**, **trunk** and **tail**, with no neck. It is covered with overlapping bony **scales** and slippery **mucus**, which cut friction with the water. Scales grow in yearly rings, so they show the fish's age.\n\nThe fins are:\n\n- **paired**: pectoral and pelvic fins, for steering, braking and balance;\n- **unpaired**: dorsal, anal and **caudal** (tail) fins. The tail and its fin drive the fish forward.\n\nThe **lateral line** runs along each side of the body. It senses movements and pressure changes in the water, so the fish can feel obstacles, prey and enemies even in the dark."
+      },
+      {
+        "heading": "Skeleton, swim bladder and breathing",
+        "body": "The skeleton of a bony fish is made of bone: a **skull**, a **spine** of trunk and tail vertebrae, **ribs** attached to the trunk vertebrae, and the bones of the fins.\n\nMost bony fishes have a **swim bladder**, a gas-filled outgrowth of the gut. By changing the amount of gas in it, the fish rises, sinks or hovers without effort.\n\nThe fish breathes with **gills**. On each side, under a bony **gill cover** (operculum), lie four **gill arches**. Each carries red **gill filaments** full of capillaries, where oxygen dissolved in the water passes into the blood. **Gill rakers** on the inner side of the arches keep food out of the gills. Water enters the mouth and leaves under the gill covers."
+      },
+      {
+        "heading": "Internal organs",
+        "body": "- **Digestion:** mouth with teeth, pharynx, oesophagus, stomach and intestine, with a liver and gall bladder.\n- **Circulation:** closed, with **one circulation** and a **two-chambered heart** (one atrium and one ventricle). Only **deoxygenated blood** passes through the heart; it is pumped to the gills, picks up oxygen and flows on to the body.\n- **Excretion:** two ribbon-like **kidneys** along the spine, ureters and a bladder.\n- **Nervous system:** the brain has five parts. The **midbrain** (vision) and the **cerebellum** (coordination of movement) are well developed. Fish also smell, taste and hear well, and can form simple conditioned reflexes, for example coming to the place where they are fed."
+      },
+      {
+        "heading": "Reproduction and diversity",
+        "body": "Fishes have **separate sexes**. In most bony fishes, the female lays many eggs (**roe**) in the water, and the male covers them with **milt**, so **fertilisation is external**. The young that hatch are called **fry**. Few survive, which is why fishes lay so many eggs. Some species make long journeys to spawn: salmon swim from the sea up rivers, and European eels go from rivers to the Sargasso Sea.\n\n**Cartilaginous fishes** (sharks and rays) differ from bony fishes:\n\n- the skeleton is made of **cartilage**;\n- there is **no swim bladder** and **no gill cover**: 5 to 7 gill slits open on each side;\n- the mouth lies on the underside of the head;\n- fertilisation is **internal**, and they lay few large eggs or bear live young.\n\nFishes are an important human food, and fisheries must be managed so that stocks can recover."
+      }
+    ],
+    "keyPoints": [
+      "Fishes are cold-blooded aquatic vertebrates with gills, fins, scales and a lateral line.",
+      "Paired fins (pectoral, pelvic) steer and balance; the tail fin drives the fish forward.",
+      "The swim bladder lets bony fishes change depth without effort.",
+      "Two-chambered heart, one circulation; only deoxygenated blood passes through the heart.",
+      "Most bony fishes have external fertilisation; cartilaginous fishes have internal fertilisation, no swim bladder and no gill cover."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t09.f01",
+      "front": "Paired fins of fish",
+      "back": "Pectoral and pelvic: steering, braking, balance."
+    },
+    {
+      "id": "bio.zoology.t09.f02",
+      "front": "Unpaired fins of fish",
+      "back": "Dorsal, anal and caudal (tail)."
+    },
+    {
+      "id": "bio.zoology.t09.f03",
+      "front": "Lateral line",
+      "back": "Senses water movement and pressure changes."
+    },
+    {
+      "id": "bio.zoology.t09.f04",
+      "front": "How to tell a fish's age",
+      "back": "Count the yearly growth rings on its scales."
+    },
+    {
+      "id": "bio.zoology.t09.f05",
+      "front": "Swim bladder",
+      "back": "A gas-filled outgrowth of the gut that lets the fish change depth."
+    },
+    {
+      "id": "bio.zoology.t09.f06",
+      "front": "Gill cover",
+      "back": "The bony operculum protecting the gills of bony fishes."
+    },
+    {
+      "id": "bio.zoology.t09.f07",
+      "front": "Gill arches per side (perch)",
+      "back": "Four."
+    },
+    {
+      "id": "bio.zoology.t09.f08",
+      "front": "Gill rakers",
+      "back": "Projections on the gill arches that keep food out of the gills."
+    },
+    {
+      "id": "bio.zoology.t09.f09",
+      "front": "Fish heart",
+      "back": "Two chambers: one atrium and one ventricle."
+    },
+    {
+      "id": "bio.zoology.t09.f10",
+      "front": "Blood in the fish heart",
+      "back": "Only deoxygenated blood."
+    },
+    {
+      "id": "bio.zoology.t09.f11",
+      "front": "Well-developed parts of the fish brain",
+      "back": "Midbrain (vision) and cerebellum (coordination)."
+    },
+    {
+      "id": "bio.zoology.t09.f12",
+      "front": "Roe, milt, fry",
+      "back": "Fish eggs, fish sperm, young fish."
+    },
+    {
+      "id": "bio.zoology.t09.f13",
+      "front": "Fertilisation in bony fishes",
+      "back": "Mostly external, in the water."
+    },
+    {
+      "id": "bio.zoology.t09.f14",
+      "front": "Cartilaginous fishes",
+      "back": "Sharks and rays: cartilage skeleton, no swim bladder, no gill cover, internal fertilisation."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t09.q01",
+      "type": "matching",
+      "prompt": "Match each part of a fish to its job.",
+      "pairs": [
+        {
+          "left": "Tail fin",
+          "right": "Drives the fish forward"
+        },
+        {
+          "left": "Pectoral fins",
+          "right": "Steering and braking"
+        },
+        {
+          "left": "Lateral line",
+          "right": "Senses water movement"
+        },
+        {
+          "left": "Swim bladder",
+          "right": "Changes depth"
+        }
+      ],
+      "explanation": "Fins move and steer, the lateral line senses, and the swim bladder keeps the fish at the right depth.",
+      "difficulty": 1,
+      "tags": ["body"]
+    },
+    {
+      "id": "bio.zoology.t09.q02",
+      "type": "multiple",
+      "prompt": "Which fins of a perch are paired? Select all that apply.",
+      "options": [
+        {
+          "text": "Pectoral",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pelvic",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Dorsal",
+          "explanation": "No: unpaired."
+        },
+        {
+          "text": "Anal",
+          "explanation": "No: unpaired."
+        },
+        {
+          "text": "Caudal",
+          "explanation": "No: unpaired."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Pectoral and pelvic fins are paired; dorsal, anal and caudal fins are unpaired.",
+      "difficulty": 1,
+      "tags": ["body"]
+    },
+    {
+      "id": "bio.zoology.t09.q03",
+      "type": "true_false",
+      "prompt": "The age of a fish can be read from the yearly rings on its scales.",
+      "answer": true,
+      "explanation": "True. Scales grow faster in summer than in winter, leaving yearly rings.",
+      "difficulty": 1,
+      "tags": ["body"]
+    },
+    {
+      "id": "bio.zoology.t09.q04",
+      "type": "single",
+      "prompt": "Where does oxygen pass into the blood of a fish?",
+      "options": [
+        {
+          "text": "In the gill filaments",
+          "explanation": "Right: they are full of capillaries."
+        },
+        {
+          "text": "In the gill rakers",
+          "explanation": "Rakers keep food out of the gills."
+        },
+        {
+          "text": "In the swim bladder",
+          "explanation": "The swim bladder controls depth."
+        },
+        {
+          "text": "In the lateral line",
+          "explanation": "That is a sense organ."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water flows over the red gill filaments, and dissolved oxygen diffuses into the blood.",
+      "difficulty": 1,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t09.q05",
+      "type": "single",
+      "prompt": "What kind of blood passes through a fish's heart?",
+      "options": [
+        {
+          "text": "Only deoxygenated blood",
+          "explanation": "Right: the heart pumps it to the gills."
+        },
+        {
+          "text": "Only oxygenated blood",
+          "explanation": "Oxygen is picked up after the heart, in the gills."
+        },
+        {
+          "text": "Mixed blood",
+          "explanation": "Mixing happens in amphibians' hearts."
+        },
+        {
+          "text": "No blood: fish have no heart",
+          "explanation": "Fish have a two-chambered heart."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The single circulation goes heart → gills → body → heart.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t09.q06",
+      "type": "ordering",
+      "prompt": "Put the path of blood in a fish in order, starting from the heart.",
+      "items": [
+        "Heart (atrium, then ventricle)",
+        "Gill capillaries",
+        "Body organs",
+        "Back to the heart"
+      ],
+      "explanation": "One circulation: the heart pumps blood to the gills, where it takes up oxygen, then on to the body.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t09.q07",
+      "type": "fill_blank",
+      "prompt": "The heart of a fish has ___ chambers.",
+      "answer": ["two", "2"],
+      "explanation": "One atrium and one ventricle.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t09.q08",
+      "type": "single",
+      "prompt": "Which parts of the fish brain are especially well developed?",
+      "options": [
+        {
+          "text": "Midbrain and cerebellum",
+          "explanation": "Right: vision and coordination of swimming."
+        },
+        {
+          "text": "Forebrain hemispheres",
+          "explanation": "They are small in fish."
+        },
+        {
+          "text": "Only the medulla",
+          "explanation": "The midbrain and cerebellum stand out."
+        },
+        {
+          "text": "Fish have no brain",
+          "explanation": "That is the lancelet."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Good vision and precise swimming need a large midbrain and cerebellum.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.zoology.t09.q09",
+      "type": "single",
+      "prompt": "Why do most fishes lay so many eggs?",
+      "options": [
+        {
+          "text": "Most eggs and fry die, so many are needed for a few to survive",
+          "explanation": "Right."
+        },
+        {
+          "text": "Each egg hatches into several fish",
+          "explanation": "Each egg gives one fry."
+        },
+        {
+          "text": "The parents feed on the eggs",
+          "explanation": "That isn't the reason."
+        },
+        {
+          "text": "Eggs are needed to fill the swim bladder",
+          "explanation": "The swim bladder holds gas."
+        }
+      ],
+      "answer": 0,
+      "explanation": "With external fertilisation and no care, losses are huge, so fishes compensate with numbers.",
+      "difficulty": 1,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t09.q10",
+      "type": "matching",
+      "prompt": "Match each feature to bony or cartilaginous fishes.",
+      "pairs": [
+        {
+          "left": "Swim bladder",
+          "right": "Bony fishes"
+        },
+        {
+          "left": "Gill cover",
+          "right": "Bony fishes"
+        },
+        {
+          "left": "Separate gill slits on each side",
+          "right": "Cartilaginous fishes"
+        },
+        {
+          "left": "Internal fertilisation",
+          "right": "Cartilaginous fishes"
+        }
+      ],
+      "explanation": "Sharks and rays have cartilage skeletons, no swim bladder, no gill cover and internal fertilisation.",
+      "difficulty": 2,
+      "tags": ["diversity"]
+    },
+    {
+      "id": "bio.zoology.t09.q11",
+      "type": "true_false",
+      "prompt": "Sharks keep their depth with a swim bladder.",
+      "answer": false,
+      "explanation": "False. Sharks have no swim bladder; an oily liver and their fins help them stay up while swimming.",
+      "difficulty": 2,
+      "tags": ["diversity"]
+    },
+    {
+      "id": "bio.zoology.t09.q12",
+      "type": "single",
+      "prompt": "Where do European eels go to spawn?",
+      "options": [
+        {
+          "text": "The Sargasso Sea",
+          "explanation": "Right: they leave European rivers and cross the Atlantic."
+        },
+        {
+          "text": "Mountain streams",
+          "explanation": "That is closer to what salmon do."
+        },
+        {
+          "text": "The Black Sea",
+          "explanation": "They spawn in the western Atlantic."
+        },
+        {
+          "text": "They spawn in the same pond they live in",
+          "explanation": "Eels migrate thousands of kilometres."
+        }
+      ],
+      "answer": 0,
+      "explanation": "European eels migrate from rivers to the Sargasso Sea; salmon do the reverse, from the sea up rivers.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t09.q13",
+      "type": "single",
+      "prompt": "What do the scales and mucus of a fish help with?",
+      "options": [
+        {
+          "text": "They protect the body and reduce friction with water",
+          "explanation": "Right."
+        },
+        {
+          "text": "They absorb oxygen from the water",
+          "explanation": "Gills do that."
+        },
+        {
+          "text": "They sense water movement",
+          "explanation": "That is the lateral line."
+        },
+        {
+          "text": "They keep the body warm",
+          "explanation": "Fish are cold-blooded."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Overlapping scales protect the body, and mucus makes it slippery and streamlined.",
+      "difficulty": 1,
+      "tags": ["body"]
+    }
+  ],
+  "sources": ["Class Fishes."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.2, and Britannica on fish and the European eel)",
+    "reviewedAt": "2026-12-07"
+  }
+}
