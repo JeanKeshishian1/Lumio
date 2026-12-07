@@ -1,0 +1,144 @@
+{
+  "id": "chem.inorganic.c04.pair2",
+  "kind": "pair",
+  "topicIds": ["chem.inorganic.t24", "chem.inorganic.t25"],
+  "questions": [
+    {
+      "id": "chem.inorganic.c04.pair2.q01",
+      "type": "matching",
+      "prompt": "Match each hydroxide to its character.",
+      "pairs": [
+        {
+          "left": "Ba(OH)₂",
+          "right": "Alkali (strong, soluble base)"
+        },
+        {
+          "left": "Mg(OH)₂",
+          "right": "Weak, insoluble base"
+        },
+        {
+          "left": "Al(OH)₃",
+          "right": "Amphoteric"
+        },
+        {
+          "left": "Fe(OH)₂",
+          "right": "Insoluble base that darkens in air"
+        }
+      ],
+      "explanation": "Basicity falls from Ba(OH)₂ to the amphoteric Al(OH)₃.",
+      "difficulty": 2,
+      "tags": ["hydroxides"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair2.q02",
+      "type": "multiple",
+      "prompt": "Which substances dissolve in sodium hydroxide solution? Select all that apply.",
+      "options": [
+        {
+          "text": "Al",
+          "explanation": "Yes, with release of H₂."
+        },
+        {
+          "text": "Al(OH)₃",
+          "explanation": "Yes: amphoteric."
+        },
+        {
+          "text": "Be(OH)₂",
+          "explanation": "Yes: amphoteric."
+        },
+        {
+          "text": "Mg(OH)₂",
+          "explanation": "No: a basic hydroxide."
+        },
+        {
+          "text": "Fe",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Beryllium and aluminium, diagonal neighbours, are both amphoteric.",
+      "difficulty": 2,
+      "tags": ["amphoteric"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair2.q03",
+      "type": "single",
+      "prompt": "What do 3BaO + 2Al → 3Ba + Al₂O₃ and 2Al + Fe₂O₃ → Al₂O₃ + 2Fe have in common?",
+      "options": [
+        {
+          "text": "Aluminium reduces a metal oxide (aluminothermy)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both are electrolysis",
+          "explanation": "They are chemical reductions."
+        },
+        {
+          "text": "Both are neutralisations",
+          "explanation": "No acid or base reacts."
+        },
+        {
+          "text": "Aluminium is oxidised to Al³⁺ in one and reduced in the other",
+          "explanation": "It is oxidised in both."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Aluminium is a strong reducer that forms very stable Al₂O₃.",
+      "difficulty": 2,
+      "tags": ["metallothermy"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair2.q04",
+      "type": "true_false",
+      "prompt": "Calcium, magnesium and aluminium are all made industrially by electrolysis of melts.",
+      "answer": true,
+      "explanation": "True. Molten CaCl₂ and MgCl₂, and Al₂O₃ in molten cryolite.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair2.q05",
+      "type": "single",
+      "prompt": "Adding NaOH to a solution gives a red-brown precipitate. Which ion is present?",
+      "options": [
+        {
+          "text": "Fe³⁺",
+          "explanation": "Right: Fe(OH)₃ is red-brown."
+        },
+        {
+          "text": "Al³⁺",
+          "explanation": "Al(OH)₃ is white."
+        },
+        {
+          "text": "Ca²⁺",
+          "explanation": "Ca(OH)₂ is white and slightly soluble."
+        },
+        {
+          "text": "Fe²⁺",
+          "explanation": "Fe(OH)₂ is greenish-white at first."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Colours of hydroxide precipitates help identify metal ions.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair2.q06",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is released when 2.4 g of magnesium dissolves in excess hydrochloric acid? (Ar(Mg) = 24)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.4 / 24 * 22.4",
+      "explanation": "Mg + 2HCl → MgCl₂ + H₂: n = 0.1 mol, V = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19)",
+    "reviewedAt": "2026-12-07"
+  }
+}

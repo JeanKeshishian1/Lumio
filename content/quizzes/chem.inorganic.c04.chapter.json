@@ -1,0 +1,205 @@
+{
+  "id": "chem.inorganic.c04.chapter",
+  "kind": "chapter",
+  "topicIds": [
+    "chem.inorganic.t22",
+    "chem.inorganic.t23",
+    "chem.inorganic.t24",
+    "chem.inorganic.t25"
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.c04.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each metal to its oxidation state in compounds.",
+      "pairs": [
+        {
+          "left": "Sodium",
+          "right": "+1 only"
+        },
+        {
+          "left": "Calcium",
+          "right": "+2 only"
+        },
+        {
+          "left": "Aluminium",
+          "right": "+3 only"
+        },
+        {
+          "left": "Iron",
+          "right": "+2 and +3"
+        }
+      ],
+      "explanation": "Main-group metals follow their group number; iron, a d-element, has two common states.",
+      "difficulty": 2,
+      "tags": ["groups"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q02",
+      "type": "ordering",
+      "prompt": "Order these metals in period 3 from the most to the least metallic.",
+      "items": ["Sodium", "Magnesium", "Aluminium"],
+      "explanation": "Metallic character falls across a period: Na is an alkali metal, Al is amphoteric.",
+      "difficulty": 2,
+      "tags": ["trends"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which metals are passivated by cold concentrated nitric acid? Select all that apply.",
+      "options": [
+        {
+          "text": "Iron",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Aluminium",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chromium",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Copper",
+          "explanation": "No: it dissolves, releasing NO₂."
+        },
+        {
+          "text": "Sodium",
+          "explanation": "No: it reacts violently."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "A thin oxide film stops Fe, Al and Cr from dissolving.",
+      "difficulty": 2,
+      "tags": ["passivation"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q04",
+      "type": "single",
+      "prompt": "Which metal reacts with cold water most violently?",
+      "options": [
+        {
+          "text": "Potassium",
+          "explanation": "Right: it catches fire."
+        },
+        {
+          "text": "Calcium",
+          "explanation": "It reacts steadily."
+        },
+        {
+          "text": "Magnesium",
+          "explanation": "Only with hot water."
+        },
+        {
+          "text": "Aluminium",
+          "explanation": "Its oxide film prevents it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Group IA metals are more active than group IIA in the same period, and activity grows down a group.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q05",
+      "type": "matching",
+      "prompt": "Match each substance to its use.",
+      "pairs": [
+        {
+          "left": "Na₂O₂",
+          "right": "Renewing air in submarines"
+        },
+        {
+          "left": "Ca(OH)₂",
+          "right": "Lime water test for CO₂"
+        },
+        {
+          "left": "Al + Fe₂O₃",
+          "right": "Welding rails (thermite)"
+        },
+        {
+          "left": "Zinc coating",
+          "right": "Protecting iron (galvanising)"
+        }
+      ],
+      "explanation": "Each use follows from a reaction studied in this chapter.",
+      "difficulty": 2,
+      "tags": ["compounds"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q06",
+      "type": "true_false",
+      "prompt": "A magnesium block fixed to an iron pipe corrodes instead of the pipe.",
+      "answer": true,
+      "explanation": "True. Magnesium is more active than iron and is sacrificed to protect it.",
+      "difficulty": 2,
+      "tags": ["corrosion"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q07",
+      "type": "single",
+      "prompt": "How can you tell AlCl₃ and MgCl₂ solutions apart?",
+      "options": [
+        {
+          "text": "Add NaOH in excess: only the Al(OH)₃ precipitate dissolves",
+          "explanation": "Right: Al(OH)₃ is amphoteric, Mg(OH)₂ is not."
+        },
+        {
+          "text": "Add AgNO₃: only one gives a precipitate",
+          "explanation": "Both contain chloride and both give AgCl."
+        },
+        {
+          "text": "Look at the colour of the solutions",
+          "explanation": "Both are colourless."
+        },
+        {
+          "text": "Add HCl",
+          "explanation": "Neither reacts visibly."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both give white precipitates with a little NaOH; only Al(OH)₃ dissolves in excess.",
+      "difficulty": 3,
+      "tags": ["amphoteric"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q08",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is released when 4 g of calcium reacts with water? (Ar(Ca) = 40)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4 / 40 * 22.4",
+      "explanation": "Ca + 2H₂O → Ca(OH)₂ + H₂: n = 0.1 mol, V = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q09",
+      "type": "numeric",
+      "prompt": "A 7.8 g mixture of magnesium and aluminium gives 8.96 L of hydrogen (STP) with excess hydrochloric acid. What is the mass of aluminium in it? (Ar: Mg 24, Al 27)",
+      "answer": 5.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "27 * (8.96 / 22.4 - 7.8 / 24) / (1.5 - 27 / 24)",
+      "explanation": "Let x = n(Mg), y = n(Al): 24x + 27y = 7.8 and x + 1.5y = 0.4. Then y = 0.2 mol and x = 0.1 mol, so m(Al) = 0.2 × 27 = 5.4 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.inorganic.c04.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "The bond between metal ions held together by shared delocalised electrons is called the ___ bond.",
+      "answer": ["metallic"],
+      "explanation": "Metallic bonding explains conductivity, lustre and malleability.",
+      "difficulty": 1,
+      "tags": ["bonding"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19)",
+    "reviewedAt": "2026-12-07"
+  }
+}
