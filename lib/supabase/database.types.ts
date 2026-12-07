@@ -152,6 +152,46 @@ export type Database = {
         };
         Relationships: [];
       };
+      review_items: {
+        Row: {
+          created_at: string;
+          due_on: string | null;
+          item_id: string;
+          kind: string;
+          last_result: boolean;
+          last_wrong_given: Json | null;
+          mastered_at: string | null;
+          step: number;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          created_at?: string;
+          due_on?: string | null;
+          item_id: string;
+          kind: string;
+          last_result: boolean;
+          last_wrong_given?: Json | null;
+          mastered_at?: string | null;
+          step: number;
+          updated_at?: string;
+          user_id: string;
+        };
+        Update: {
+          created_at?: string;
+          due_on?: string | null;
+          item_id?: string;
+          kind?: string;
+          last_result?: boolean;
+          last_wrong_given?: Json | null;
+          mastered_at?: string | null;
+          step?: number;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       step_progress: {
         Row: {
           done_at: string;
