@@ -1,0 +1,372 @@
+{
+  "id": "bio.general.t20",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c07",
+  "number": 20,
+  "title": "Cell division",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Why cells divide",
+        "body": "\"Every cell comes from a cell\" (Virchow, 1855). **Cell division** is how organisms **grow**, **replace** worn-out cells, **heal** wounds and **reproduce**. A human begins as one cell, the zygote, and reaches trillions of cells by repeated division.\n\nBefore a cell divides it must **copy its DNA** and then **share it out** between two daughter cells. How exactly this is done gives two main kinds of division of the nucleus in eukaryotes:\n\n- **direct division** (**amitosis**);\n- **indirect division**: **mitosis** and **meiosis**.\n\nBacteria, which have no nucleus, divide by **binary fission**: the circular DNA is copied, the two copies move apart and the cell splits in two."
+      },
+      {
+        "heading": "Direct division: amitosis",
+        "body": "In **amitosis** the nucleus simply **pinches in two** by constriction, without the stages of mitosis:\n\n- the chromosomes **don't condense** and are not visible;\n- **no spindle** is formed;\n- the nuclear envelope stays intact;\n- the genetic material is shared out **unequally** and at random.\n\nThe nucleus may divide without the cytoplasm following, which gives **binucleate** cells. Amitosis is rare. It is seen in highly specialised, ageing or damaged cells, for example some cells of the liver, cartilage, placenta (fetal membranes) and in tumour cells, and in the large nucleus (macronucleus) of ciliates such as *Paramecium*. Cells that divide by amitosis usually can't go on to divide by mitosis."
+      },
+      {
+        "heading": "Indirect division: mitosis and meiosis",
+        "body": "Indirect division goes through ordered stages, with **condensed chromosomes** and a **spindle** of microtubules that pulls them apart. The DNA is shared out **exactly**.\n\n| | Mitosis | Meiosis |\n| --- | --- | --- |\n| Cells | Somatic (body) cells | Cells that make gametes (or spores) |\n| Divisions | One | Two in a row |\n| Daughter cells | 2 | 4 |\n| Chromosomes | Same as parent (2n → 2n) | Halved (2n → n) |\n| Genetics | Identical to parent | Different, new combinations |\n\nMitosis is covered in the next topic; meiosis comes later in the section."
+      },
+      {
+        "heading": "The cell cycle",
+        "body": "The **cell cycle** (mitotic cycle) is the life of a cell from one division to the next. It has two main parts: **interphase** and the **M phase**.\n\n**Interphase** is the long part, about **90%** of the cycle:\n\n- **G1** (first gap): the cell grows and makes proteins and organelles. Chromosomes have one chromatid each (**2n2c**).\n- **S** (synthesis): **DNA replication**. Each chromosome now has **two sister chromatids** (**2n4c**). Centrioles are also copied.\n- **G2** (second gap): the cell prepares for division and stores energy.\n\nThe **M phase** is **mitosis** (division of the nucleus) followed by **cytokinesis** (division of the cytoplasm).\n\nCells that stop dividing leave the cycle and enter **G0**, a resting state. Mature nerve and muscle cells stay in G0 for life. In some cells DNA is copied without division (**endoreduplication**), giving polyploid cells or the giant polytene chromosomes of fly salivary glands.\n\nHere **n** is the number of chromosome sets and **c** the amount of DNA in one set. A typical human cell in culture completes the cycle in about **24 hours**. Checkpoints in G1, G2 and mitosis stop the cycle if something is wrong; failure of this control can lead to **cancer**."
+      }
+    ],
+    "keyPoints": [
+      "Cell division serves growth, repair, renewal and reproduction.",
+      "Direct division (amitosis): the nucleus pinches in two with no spindle or visible chromosomes; DNA is shared unequally.",
+      "Indirect division: mitosis (2n → 2n, two identical cells) and meiosis (2n → n, four different cells).",
+      "Bacteria divide by binary fission.",
+      "Cell cycle = interphase (G1, S, G2) + M phase (mitosis + cytokinesis); interphase is about 90% of it.",
+      "DNA is copied in S: 2n2c in G1 becomes 2n4c. Non-dividing cells are in G0."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t20.f01",
+      "front": "Amitosis",
+      "back": "Direct division: the nucleus pinches in two, no spindle."
+    },
+    {
+      "id": "bio.general.t20.f02",
+      "front": "Features of amitosis",
+      "back": "No condensed chromosomes, no spindle, unequal DNA sharing."
+    },
+    {
+      "id": "bio.general.t20.f03",
+      "front": "Where amitosis occurs",
+      "back": "Ageing, specialised or tumour cells; ciliate macronucleus."
+    },
+    {
+      "id": "bio.general.t20.f04",
+      "front": "Indirect division",
+      "back": "Mitosis and meiosis: chromosomes condense and a spindle forms."
+    },
+    {
+      "id": "bio.general.t20.f05",
+      "front": "Mitosis result",
+      "back": "2 daughter cells, 2n, identical to the parent."
+    },
+    {
+      "id": "bio.general.t20.f06",
+      "front": "Meiosis result",
+      "back": "4 daughter cells, n, genetically different."
+    },
+    {
+      "id": "bio.general.t20.f07",
+      "front": "Binary fission",
+      "back": "Division of bacteria."
+    },
+    {
+      "id": "bio.general.t20.f08",
+      "front": "Cell cycle",
+      "back": "Interphase plus M phase, from one division to the next."
+    },
+    {
+      "id": "bio.general.t20.f09",
+      "front": "G1 phase",
+      "back": "Growth; chromosomes have one chromatid (2n2c)."
+    },
+    {
+      "id": "bio.general.t20.f10",
+      "front": "S phase",
+      "back": "DNA replication (2n2c → 2n4c)."
+    },
+    {
+      "id": "bio.general.t20.f11",
+      "front": "G2 phase",
+      "back": "Preparation for division (2n4c)."
+    },
+    {
+      "id": "bio.general.t20.f12",
+      "front": "G0",
+      "back": "Resting state of cells that stopped dividing."
+    },
+    {
+      "id": "bio.general.t20.f13",
+      "front": "Cytokinesis",
+      "back": "Division of the cytoplasm."
+    },
+    {
+      "id": "bio.general.t20.f14",
+      "front": "Endoreduplication",
+      "back": "DNA copied without division; gives polytene chromosomes."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t20.q01",
+      "type": "single",
+      "prompt": "What is direct cell division called?",
+      "options": [
+        {
+          "text": "Amitosis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mitosis",
+          "explanation": "That is indirect division."
+        },
+        {
+          "text": "Meiosis",
+          "explanation": "That is indirect division too."
+        },
+        {
+          "text": "Cytokinesis",
+          "explanation": "That is division of the cytoplasm."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The nucleus pinches in two without a spindle.",
+      "difficulty": 1,
+      "tags": ["amitosis"]
+    },
+    {
+      "id": "bio.general.t20.q02",
+      "type": "multiple",
+      "prompt": "Which are features of amitosis? Select all that apply.",
+      "options": [
+        {
+          "text": "No spindle is formed",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chromosomes don't condense",
+          "explanation": "Yes."
+        },
+        {
+          "text": "DNA is shared out unequally",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Two genetically identical cells always form",
+          "explanation": "No: sharing is unequal."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Amitosis is quick but imprecise.",
+      "difficulty": 2,
+      "tags": ["amitosis"]
+    },
+    {
+      "id": "bio.general.t20.q03",
+      "type": "true_false",
+      "prompt": "Amitosis is the main way that skin cells divide.",
+      "answer": false,
+      "explanation": "False. Skin cells divide by mitosis; amitosis is rare.",
+      "difficulty": 2,
+      "tags": ["amitosis"]
+    },
+    {
+      "id": "bio.general.t20.q04",
+      "type": "matching",
+      "prompt": "Match each type of division to its result.",
+      "pairs": [
+        {
+          "left": "Mitosis",
+          "right": "Two identical diploid cells"
+        },
+        {
+          "left": "Meiosis",
+          "right": "Four different haploid cells"
+        },
+        {
+          "left": "Amitosis",
+          "right": "Unequal sharing of DNA"
+        },
+        {
+          "left": "Binary fission",
+          "right": "Division of a bacterium"
+        }
+      ],
+      "explanation": "Only mitosis and meiosis share DNA exactly.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t20.q05",
+      "type": "ordering",
+      "prompt": "Put the phases of the cell cycle in order, starting after a division.",
+      "items": ["G1", "S", "G2", "Mitosis", "Cytokinesis"],
+      "explanation": "Interphase (G1, S, G2), then M phase.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.general.t20.q06",
+      "type": "single",
+      "prompt": "In which phase is DNA replicated?",
+      "options": [
+        {
+          "text": "S phase",
+          "explanation": "Right."
+        },
+        {
+          "text": "G1",
+          "explanation": "The cell grows here."
+        },
+        {
+          "text": "G2",
+          "explanation": "The cell prepares for division here."
+        },
+        {
+          "text": "Mitosis",
+          "explanation": "DNA is shared out, not copied."
+        }
+      ],
+      "answer": 0,
+      "explanation": "S stands for synthesis.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.general.t20.q07",
+      "type": "fill_blank",
+      "prompt": "After the S phase, a human cell's genetic formula is 2n___c.",
+      "answer": ["4"],
+      "explanation": "Each chromosome now has two chromatids: 2n4c.",
+      "difficulty": 2,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.t20.q08",
+      "type": "numeric",
+      "prompt": "How many chromatids are in a human cell in G2?",
+      "answer": 92,
+      "unit": "",
+      "tolerance": 0,
+      "check": "46 * 2",
+      "explanation": "46 chromosomes, each with 2 sister chromatids.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t20.q09",
+      "type": "single",
+      "prompt": "Mature nerve cells no longer divide. Which phase are they in?",
+      "options": [
+        {
+          "text": "G0",
+          "explanation": "Right."
+        },
+        {
+          "text": "S",
+          "explanation": "They aren't copying DNA for division."
+        },
+        {
+          "text": "G2",
+          "explanation": "They aren't preparing to divide."
+        },
+        {
+          "text": "Mitosis",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "G0 is the resting state outside the cycle.",
+      "difficulty": 2,
+      "tags": ["G0"]
+    },
+    {
+      "id": "bio.general.t20.q10",
+      "type": "true_false",
+      "prompt": "Interphase takes up most of the cell cycle.",
+      "answer": true,
+      "explanation": "True: about 90% of the time.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.general.t20.q11",
+      "type": "numeric",
+      "prompt": "A single cell divides by mitosis 5 times in a row, and every daughter cell divides each time. How many cells are there at the end?",
+      "answer": 32,
+      "unit": "cells",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2 * 2",
+      "explanation": "The number doubles each time: 2⁵ = 32.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t20.q12",
+      "type": "single",
+      "prompt": "What can happen when the checkpoints of the cell cycle fail?",
+      "options": [
+        {
+          "text": "Uncontrolled division, which can lead to cancer",
+          "explanation": "Right."
+        },
+        {
+          "text": "The cell becomes haploid",
+          "explanation": "No."
+        },
+        {
+          "text": "The cell switches to photosynthesis",
+          "explanation": "No."
+        },
+        {
+          "text": "DNA stops being copied forever",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Checkpoints stop damaged cells from dividing.",
+      "difficulty": 3,
+      "tags": ["checkpoints"]
+    },
+    {
+      "id": "bio.general.t20.q13",
+      "type": "matching",
+      "prompt": "Match each phase to the genetic formula of a human cell.",
+      "pairs": [
+        {
+          "left": "G1",
+          "right": "2n2c"
+        },
+        {
+          "left": "G2",
+          "right": "2n4c"
+        },
+        {
+          "left": "Gamete",
+          "right": "1n1c"
+        }
+      ],
+      "explanation": "n counts chromosome sets, c the DNA amount per set.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    }
+  ],
+  "sources": ["Cell division. Direct and indirect divisions."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 10, and NCBI Bookshelf: Cooper, The Cell, chapter 16)",
+    "reviewedAt": "2026-12-07"
+  }
+}
