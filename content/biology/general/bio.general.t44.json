@@ -1,0 +1,411 @@
+{
+  "id": "bio.general.t44",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c15",
+  "number": 44,
+  "title": "Interactions of allelic genes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "How alleles of one gene interact",
+        "body": "In a heterozygote (Aa) two different alleles of the **same gene** meet. How the phenotype comes out depends on how these **allelic genes** interact. There are four main types:\n\n- **complete dominance**;\n- **incomplete dominance**;\n- **codominance**;\n- **overdominance** (superdominance).\n\nThe type of interaction changes the ratios seen in crosses, so it is important for solving genetics problems."
+      },
+      {
+        "heading": "Complete and incomplete dominance",
+        "body": "**Complete dominance**: the dominant allele fully masks the recessive one, so **AA and Aa look the same**. Examples: yellow over green seeds in peas, brown over blue eyes in the simple school model. The F2 of a monohybrid cross is **3 : 1** by phenotype.\n\n**Incomplete dominance**: the dominant allele doesn't fully mask the recessive one, and the heterozygote has an **intermediate** phenotype. Example: in the **night beauty** (*Mirabilis jalapa*) and in **snapdragons**, red-flowered (AA) × white-flowered (aa) plants give **pink** F1 (Aa).\n\nIn F2 (Aa × Aa):\n\n- 1 AA red : 2 Aa pink : 1 aa white;\n- the **phenotype ratio equals the genotype ratio**, **1 : 2 : 1**, so every genotype can be recognised by its looks.\n\nOther examples: wavy hair in humans (between curly and straight in a simple model), and the blue Andalusian chicken from black × white parents."
+      },
+      {
+        "heading": "Codominance",
+        "body": "**Codominance**: **both alleles** of a heterozygote are **fully expressed**, side by side, with no blending.\n\n- **ABO blood groups**: a person with **IᴬIᴮ** carries both A and B antigens on the red cells: group **AB**.\n- **MN blood groups**: alleles **Lᴹ** and **Lᴺ** give antigens M and N; LᴹLᴺ people have both (group MN). Lᴹ Lᴺ × Lᴹ Lᴺ gives 1 M : 2 MN : 1 N.\n- **Roan cattle**: red × white parents give calves with a mix of separate red and white hairs.\n\nThe difference from incomplete dominance: with incomplete dominance the heterozygote shows something **in between** (pink); with codominance it shows **both** parental traits at once (red and white hairs; A and B antigens)."
+      },
+      {
+        "heading": "Overdominance",
+        "body": "**Overdominance** (superdominance): the **heterozygote** shows the trait **more strongly** or is **fitter** than either homozygote: **Aa > AA** and **Aa > aa**.\n\n- **Sickle cell allele** in malaria regions: HbA HbS heterozygotes are **protected against malaria** and are mostly healthy, so they survive better than both HbA HbA (vulnerable to malaria) and HbS HbS (sickle cell anaemia).\n- In fruit flies, some heterozygotes for certain lethal alleles live longer than normal homozygotes.\n\nOverdominance is thought to be one cause of **heterosis** (hybrid vigour): first-generation hybrids of different lines, such as hybrid maize, are often larger and more productive than both parents. Heterosis fades in later generations as homozygotes appear again."
+      }
+    ],
+    "keyPoints": [
+      "Allelic interactions: complete dominance, incomplete dominance, codominance and overdominance.",
+      "Complete dominance: AA and Aa look the same; F2 is 3 : 1.",
+      "Incomplete dominance: Aa is intermediate (red × white → pink); F2 phenotypes = genotypes = 1 : 2 : 1.",
+      "Codominance: both alleles show fully (blood groups AB and MN, roan cattle).",
+      "Overdominance: the heterozygote outperforms both homozygotes (sickle cell carriers in malaria areas).",
+      "Overdominance helps explain heterosis (hybrid vigour), which fades in later generations."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t44.f01",
+      "front": "Complete dominance",
+      "back": "Dominant allele fully masks the recessive; AA = Aa in looks."
+    },
+    {
+      "id": "bio.general.t44.f02",
+      "front": "Incomplete dominance",
+      "back": "Heterozygote is intermediate."
+    },
+    {
+      "id": "bio.general.t44.f03",
+      "front": "Classic incomplete dominance example",
+      "back": "Night beauty or snapdragon: red × white → pink."
+    },
+    {
+      "id": "bio.general.t44.f04",
+      "front": "F2 ratio with incomplete dominance",
+      "back": "1 : 2 : 1 for both phenotype and genotype."
+    },
+    {
+      "id": "bio.general.t44.f05",
+      "front": "Codominance",
+      "back": "Both alleles fully expressed in the heterozygote."
+    },
+    {
+      "id": "bio.general.t44.f06",
+      "front": "Codominance examples",
+      "back": "AB blood group, MN blood group, roan cattle."
+    },
+    {
+      "id": "bio.general.t44.f07",
+      "front": "MN blood group alleles",
+      "back": "Lᴹ and Lᴺ."
+    },
+    {
+      "id": "bio.general.t44.f08",
+      "front": "Overdominance",
+      "back": "Heterozygote exceeds both homozygotes."
+    },
+    {
+      "id": "bio.general.t44.f09",
+      "front": "Overdominance example",
+      "back": "Sickle cell carriers resist malaria."
+    },
+    {
+      "id": "bio.general.t44.f10",
+      "front": "Heterosis",
+      "back": "Hybrid vigour of first-generation hybrids."
+    },
+    {
+      "id": "bio.general.t44.f11",
+      "front": "Incomplete dominance vs codominance",
+      "back": "In-between trait vs both traits at once."
+    },
+    {
+      "id": "bio.general.t44.f12",
+      "front": "Ratio of complete dominance F2",
+      "back": "3 : 1."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t44.e01",
+      "prompt": "Pink snapdragons (Aa) are crossed with each other and give 400 seedlings. How many are expected to be pink?",
+      "answer": 200,
+      "unit": "seedlings",
+      "tolerance": 0,
+      "check": "400 / 2",
+      "hints": [
+        "With incomplete dominance, Aa is pink.",
+        "Aa × Aa gives 1 AA : 2 Aa : 1 aa."
+      ],
+      "solution": "1. Pink = Aa = 2/4.\n2. 400 × 1/2 = **200**."
+    },
+    {
+      "id": "bio.general.t44.e02",
+      "prompt": "A red snapdragon (AA) is crossed with a pink one (Aa). What percentage of the offspring are pink?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["AA × Aa gives AA and Aa equally."],
+      "solution": "1. Offspring: 1 AA (red) : 1 Aa (pink).\n2. **50%** pink."
+    },
+    {
+      "id": "bio.general.t44.e03",
+      "prompt": "Two people with blood group MN (LᴹLᴺ) have 8 children. How many are expected to have group N?",
+      "answer": 2,
+      "unit": "children",
+      "tolerance": 0,
+      "check": "8 / 4",
+      "hints": ["Group N = LᴺLᴺ.", "Codominance gives 1 M : 2 MN : 1 N."],
+      "solution": "1. P(LᴺLᴺ) = 1/4.\n2. 8 / 4 = **2**."
+    },
+    {
+      "id": "bio.general.t44.e04",
+      "prompt": "With complete dominance, Aa × Aa gives 300 offspring. How many show the dominant phenotype?",
+      "answer": 225,
+      "unit": "offspring",
+      "tolerance": 0,
+      "check": "300 * 3 / 4",
+      "hints": ["AA and Aa both look dominant."],
+      "solution": "1. Dominant = 3/4.\n2. 300 × 3/4 = **225**."
+    },
+    {
+      "id": "bio.general.t44.e05",
+      "prompt": "In the night beauty, a white (aa) plant is crossed with a pink (Aa) plant. Of 60 offspring, how many are expected to be red?",
+      "answer": 0,
+      "unit": "plants",
+      "tolerance": 0,
+      "check": "60 * 0",
+      "hints": ["Red needs AA. Can the white parent give A?"],
+      "solution": "1. aa × Aa gives Aa (pink) and aa (white).\n2. **0** red plants."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t44.q01",
+      "type": "matching",
+      "prompt": "Match each type of allelic interaction to its example.",
+      "pairs": [
+        {
+          "left": "Complete dominance",
+          "right": "Yellow over green pea seeds"
+        },
+        {
+          "left": "Incomplete dominance",
+          "right": "Pink snapdragons from red × white"
+        },
+        {
+          "left": "Codominance",
+          "right": "Blood group AB"
+        },
+        {
+          "left": "Overdominance",
+          "right": "Sickle cell carriers resisting malaria"
+        }
+      ],
+      "explanation": "Four types, four classic examples.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t44.q02",
+      "type": "single",
+      "prompt": "Pink × pink snapdragons give which phenotype ratio?",
+      "options": [
+        {
+          "text": "1 red : 2 pink : 1 white",
+          "explanation": "Right."
+        },
+        {
+          "text": "3 red : 1 white",
+          "explanation": "That is complete dominance."
+        },
+        {
+          "text": "All pink",
+          "explanation": "Red and white reappear."
+        },
+        {
+          "text": "9 : 3 : 3 : 1",
+          "explanation": "That is dihybrid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phenotype ratio = genotype ratio.",
+      "difficulty": 2,
+      "tags": ["incomplete"]
+    },
+    {
+      "id": "bio.general.t44.q03",
+      "type": "true_false",
+      "prompt": "With incomplete dominance, every genotype can be recognised by its phenotype.",
+      "answer": true,
+      "explanation": "True. AA, Aa and aa all look different.",
+      "difficulty": 2,
+      "tags": ["incomplete"]
+    },
+    {
+      "id": "bio.general.t44.q04",
+      "type": "single",
+      "prompt": "How does codominance differ from incomplete dominance?",
+      "options": [
+        {
+          "text": "Both traits show fully, not an in-between",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only the dominant trait shows",
+          "explanation": "That is complete dominance."
+        },
+        {
+          "text": "The heterozygote is fitter",
+          "explanation": "That is overdominance."
+        },
+        {
+          "text": "There is no difference",
+          "explanation": "There is."
+        }
+      ],
+      "answer": 0,
+      "explanation": "AB blood has both A and B antigens; pink is in-between.",
+      "difficulty": 3,
+      "tags": ["codominance"]
+    },
+    {
+      "id": "bio.general.t44.q05",
+      "type": "numeric",
+      "prompt": "LᴹLᴺ × LᴹLᴺ gives 100 children in a large study. How many are expected to have group MN?",
+      "answer": 50,
+      "unit": "",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "explanation": "MN = 2/4 = 1/2.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t44.q06",
+      "type": "single",
+      "prompt": "What is overdominance?",
+      "options": [
+        {
+          "text": "The heterozygote outperforms both homozygotes",
+          "explanation": "Right."
+        },
+        {
+          "text": "The dominant allele is lethal",
+          "explanation": "No."
+        },
+        {
+          "text": "Two genes affect one trait",
+          "explanation": "That is non-allelic interaction."
+        },
+        {
+          "text": "The recessive allele is masked",
+          "explanation": "That is complete dominance."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Aa > AA and Aa > aa.",
+      "difficulty": 2,
+      "tags": ["overdominance"]
+    },
+    {
+      "id": "bio.general.t44.q07",
+      "type": "fill_blank",
+      "prompt": "The extra vigour of first-generation hybrids is called ___.",
+      "answer": ["heterosis", "hybrid vigour", "hybrid vigor"],
+      "explanation": "It fades in later generations.",
+      "difficulty": 2,
+      "tags": ["heterosis"]
+    },
+    {
+      "id": "bio.general.t44.q08",
+      "type": "multiple",
+      "prompt": "Which are examples of codominance? Select all that apply.",
+      "options": [
+        {
+          "text": "Blood group AB",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Blood group MN",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Roan cattle",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pink snapdragons",
+          "explanation": "No: incomplete dominance."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Both alleles show side by side.",
+      "difficulty": 2,
+      "tags": ["codominance"]
+    },
+    {
+      "id": "bio.general.t44.q09",
+      "type": "single",
+      "prompt": "Why are sickle cell carriers (HbA HbS) fitter in malaria regions?",
+      "options": [
+        {
+          "text": "They resist malaria without severe anaemia",
+          "explanation": "Right."
+        },
+        {
+          "text": "They have two normal alleles",
+          "explanation": "They have one of each."
+        },
+        {
+          "text": "They have severe anaemia",
+          "explanation": "That is HbS HbS."
+        },
+        {
+          "text": "They lack red blood cells",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An example of overdominance.",
+      "difficulty": 3,
+      "tags": ["overdominance"]
+    },
+    {
+      "id": "bio.general.t44.q10",
+      "type": "true_false",
+      "prompt": "With complete dominance, AA and Aa have the same phenotype.",
+      "answer": true,
+      "explanation": "True. That is why test crosses are needed.",
+      "difficulty": 2,
+      "tags": ["complete"]
+    },
+    {
+      "id": "bio.general.t44.q11",
+      "type": "single",
+      "prompt": "Why does hybrid vigour fade in later generations of hybrid maize?",
+      "options": [
+        {
+          "text": "Homozygotes appear again by segregation",
+          "explanation": "Right."
+        },
+        {
+          "text": "The plants run out of genes",
+          "explanation": "No."
+        },
+        {
+          "text": "Hybrids become sterile",
+          "explanation": "Hybrid maize is fertile."
+        },
+        {
+          "text": "The environment changes",
+          "explanation": "Not the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Farmers buy new hybrid seed each year.",
+      "difficulty": 2,
+      "tags": ["heterosis"]
+    },
+    {
+      "id": "bio.general.t44.q12",
+      "type": "ordering",
+      "prompt": "Order the snapdragon genotypes from most to least red pigment.",
+      "items": ["AA (red)", "Aa (pink)", "aa (white)"],
+      "explanation": "Each A allele adds pigment.",
+      "difficulty": 2,
+      "tags": ["incomplete"]
+    }
+  ],
+  "sources": [
+    "Interactions between allelic genes (complete and incomplete dominance, codominance, superdominance)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Griffiths, Introduction to Genetic Analysis, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
