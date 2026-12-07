@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 260">
+  <!-- Crossing over between homologous chromosomes carrying genes B/b and V/v. -->
+  <path class="tube" d="M34 48V196"/>
+  <path class="tube-rose" d="M34 48V196"/>
+  <text class="small" x="34" y="110" text-anchor="middle">B</text>
+  <text class="small" x="34" y="170" text-anchor="middle">V</text>
+  <path class="tube" d="M50 48V196"/>
+  <path class="tube-rose" d="M50 48V196"/>
+  <text class="small" x="50" y="110" text-anchor="middle">B</text>
+  <text class="small" x="50" y="170" text-anchor="middle">V</text>
+  <path class="tube" d="M70 48V196"/>
+  <path class="tube-sky" d="M70 48V196"/>
+  <text class="small" x="70" y="110" text-anchor="middle">b</text>
+  <text class="small" x="70" y="170" text-anchor="middle">v</text>
+  <path class="tube" d="M86 48V196"/>
+  <path class="tube-sky" d="M86 48V196"/>
+  <text class="small" x="86" y="110" text-anchor="middle">b</text>
+  <text class="small" x="86" y="170" text-anchor="middle">v</text>
+  <circle class="ink no-line" cx="42" cy="70" r="3"/>
+  <circle class="ink no-line" cx="78" cy="70" r="3"/>
+  <path class="tube" d="M149 48V196"/>
+  <path class="tube-rose" d="M149 48V196"/>
+  <path class="tube" d="M201 48V196"/>
+  <path class="tube-sky" d="M201 48V196"/>
+  <path class="tube" d="M165 48V128L185 150V196"/>
+  <path class="tube-rose" d="M165 48V128L185 150V196"/>
+  <path class="tube" d="M185 48V128L165 150V196"/>
+  <path class="tube-sky" d="M185 48V128L165 150V196"/>
+  <text class="small" x="149" y="110" text-anchor="middle">B</text>
+  <text class="small" x="149" y="170" text-anchor="middle">V</text>
+  <text class="small" x="201" y="110" text-anchor="middle">b</text>
+  <text class="small" x="201" y="170" text-anchor="middle">v</text>
+  <text class="small" x="165" y="110" text-anchor="middle">B</text>
+  <text class="small" x="185" y="110" text-anchor="middle">b</text>
+  <text class="small" x="165" y="176" text-anchor="middle">v</text>
+  <text class="small" x="185" y="176" text-anchor="middle">V</text>
+  <circle class="ink no-line" cx="157" cy="70" r="3"/>
+  <circle class="ink no-line" cx="193" cy="70" r="3"/>
+  <path class="lead" d="M175 139L215 24"/>
+  <text class="small" x="219" y="24">Chiasma</text>
+  <path class="tube" d="M260 48V196"/>
+  <path class="tube-rose" d="M260 48V139"/>
+  <path class="tube-rose" d="M260 139V196"/>
+  <text class="small" x="260" y="110" text-anchor="middle">B</text>
+  <text class="small" x="260" y="170" text-anchor="middle">V</text>
+  <path class="tube" d="M280 48V196"/>
+  <path class="tube-rose" d="M280 48V139"/>
+  <path class="tube-sky" d="M280 139V196"/>
+  <text class="small" x="280" y="110" text-anchor="middle">B</text>
+  <text class="small" x="280" y="170" text-anchor="middle">v</text>
+  <path class="tube" d="M300 48V196"/>
+  <path class="tube-sky" d="M300 48V139"/>
+  <path class="tube-rose" d="M300 139V196"/>
+  <text class="small" x="300" y="110" text-anchor="middle">b</text>
+  <text class="small" x="300" y="170" text-anchor="middle">V</text>
+  <path class="tube" d="M320 48V196"/>
+  <path class="tube-sky" d="M320 48V139"/>
+  <path class="tube-sky" d="M320 139V196"/>
+  <text class="small" x="320" y="110" text-anchor="middle">b</text>
+  <text class="small" x="320" y="170" text-anchor="middle">v</text>
+  <path class="thin" d="M104 122H130M222 122H248"/>
+  <path class="thin" d="M124 116L130 122L124 128M242 116L248 122L242 128"/>
+  <text class="small" x="60" y="232" text-anchor="middle">Homologues</text>
+  <text class="small" x="60" y="248" text-anchor="middle">pair</text>
+  <text class="small" x="175" y="232" text-anchor="middle">Crossing</text>
+  <text class="small" x="175" y="248" text-anchor="middle">over</text>
+  <text class="small" x="290" y="232" text-anchor="middle">Bv and bV are</text>
+  <text class="small" x="290" y="248" text-anchor="middle">recombinants</text>
+</svg>
