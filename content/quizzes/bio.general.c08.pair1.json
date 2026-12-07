@@ -1,0 +1,155 @@
+{
+  "id": "bio.general.c08.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t22", "bio.general.t23"],
+  "questions": [
+    {
+      "id": "bio.general.c08.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each example to the type of reproduction.",
+      "pairs": [
+        {
+          "left": "Yeast budding",
+          "right": "Asexual"
+        },
+        {
+          "left": "Strawberry runners",
+          "right": "Asexual"
+        },
+        {
+          "left": "Fusion of egg and sperm",
+          "right": "Sexual"
+        },
+        {
+          "left": "Potato tubers",
+          "right": "Asexual"
+        }
+      ],
+      "explanation": "Only gamete fusion is sexual here.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c08.pair1.q02",
+      "type": "single",
+      "prompt": "Hydra buds and planarian fragments have one thing in common. What is it?",
+      "options": [
+        {
+          "text": "The offspring are genetically identical to the parent",
+          "explanation": "Right."
+        },
+        {
+          "text": "They need two parents",
+          "explanation": "One parent is enough."
+        },
+        {
+          "text": "They involve meiosis",
+          "explanation": "Mitosis only."
+        },
+        {
+          "text": "They form a zygote",
+          "explanation": "No fertilisation occurs."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both are asexual, so the offspring are clones.",
+      "difficulty": 2,
+      "tags": ["clones"]
+    },
+    {
+      "id": "bio.general.c08.pair1.q03",
+      "type": "true_false",
+      "prompt": "Vegetative propagation increases genetic variety in a crop.",
+      "answer": false,
+      "explanation": "False. It produces clones; variety comes from sexual reproduction.",
+      "difficulty": 2,
+      "tags": ["variation"]
+    },
+    {
+      "id": "bio.general.c08.pair1.q04",
+      "type": "single",
+      "prompt": "Which feature of the malaria parasite's schizogony makes it dangerous?",
+      "options": [
+        {
+          "text": "One cell gives many new parasites at once",
+          "explanation": "Right."
+        },
+        {
+          "text": "It needs a partner",
+          "explanation": "Schizogony is asexual."
+        },
+        {
+          "text": "It forms seeds",
+          "explanation": "No."
+        },
+        {
+          "text": "It produces identical twins",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Many parasites are released when red blood cells burst.",
+      "difficulty": 3,
+      "tags": ["schizogony"]
+    },
+    {
+      "id": "bio.general.c08.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which statements about asexual reproduction are true? Select all that apply.",
+      "options": [
+        {
+          "text": "It is based on mitosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It needs no mate",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It forms a zygote",
+          "explanation": "No."
+        },
+        {
+          "text": "It can be very fast",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Its drawback is the lack of variation.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.c08.pair1.q06",
+      "type": "single",
+      "prompt": "Which plant organ is a bulb?",
+      "options": [
+        {
+          "text": "A short stem with fleshy leaves",
+          "explanation": "Right."
+        },
+        {
+          "text": "A swollen root",
+          "explanation": "No."
+        },
+        {
+          "text": "A creeping stem above ground",
+          "explanation": "That is a runner."
+        },
+        {
+          "text": "A flower bud",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Onions and tulips form bulbs.",
+      "difficulty": 2,
+      "tags": ["plants"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 32 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}

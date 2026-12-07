@@ -1,0 +1,227 @@
+{
+  "id": "bio.general.c08.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t22", "bio.general.t23", "bio.general.t24"],
+  "questions": [
+    {
+      "id": "bio.general.c08.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each single-celled process to its type.",
+      "pairs": [
+        {
+          "left": "Binary fission of amoeba",
+          "right": "Asexual reproduction"
+        },
+        {
+          "left": "Conjugation of paramecium",
+          "right": "Sexual process without reproduction"
+        },
+        {
+          "left": "Fusion of Chlamydomonas gametes",
+          "right": "Copulation (sexual)"
+        }
+      ],
+      "explanation": "Conjugation exchanges genes but doesn't add individuals.",
+      "difficulty": 2,
+      "tags": ["unicellular"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q02",
+      "type": "single",
+      "prompt": "Aphids produce many female generations from unfertilised eggs in summer. What is this called?",
+      "options": [
+        {
+          "text": "Parthenogenesis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Budding",
+          "explanation": "No bud forms."
+        },
+        {
+          "text": "Fragmentation",
+          "explanation": "No."
+        },
+        {
+          "text": "Polyembryony",
+          "explanation": "That is splitting of one embryo."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It lets the population grow fast while food is plentiful.",
+      "difficulty": 2,
+      "tags": ["parthenogenesis"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q03",
+      "type": "true_false",
+      "prompt": "Parthenogenesis counts as a form of sexual reproduction because it develops from a gamete.",
+      "answer": true,
+      "explanation": "True. The egg is a gamete, even though it isn't fertilised.",
+      "difficulty": 2,
+      "tags": ["parthenogenesis"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q04",
+      "type": "single",
+      "prompt": "Why do even hermaphrodites usually cross-fertilise?",
+      "options": [
+        {
+          "text": "It keeps genetic variation high",
+          "explanation": "Right."
+        },
+        {
+          "text": "They can't make eggs",
+          "explanation": "They make both gametes."
+        },
+        {
+          "text": "Self-fertilisation is faster",
+          "explanation": "That isn't the reason."
+        },
+        {
+          "text": "It avoids making a zygote",
+          "explanation": "A zygote still forms."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mixing genes from two individuals gives more varied offspring.",
+      "difficulty": 3,
+      "tags": ["variation"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q05",
+      "type": "ordering",
+      "prompt": "Put the steps of sexual reproduction in a human in order.",
+      "items": [
+        "Meiosis forms haploid gametes",
+        "Fertilisation joins egg and sperm",
+        "A diploid zygote forms",
+        "The zygote divides by mitosis"
+      ],
+      "explanation": "Meiosis halves, fertilisation restores, mitosis builds the body.",
+      "difficulty": 2,
+      "tags": ["sexual"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q06",
+      "type": "multiple",
+      "prompt": "Which give genetically identical offspring? Select all that apply.",
+      "options": [
+        {
+          "text": "Grafting",
+          "explanation": "Yes: a clone."
+        },
+        {
+          "text": "Polyembryony",
+          "explanation": "Yes: twins from one zygote."
+        },
+        {
+          "text": "Cross-fertilisation",
+          "explanation": "No."
+        },
+        {
+          "text": "Budding in hydra",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Anything without a new fertilisation copies the same genes.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q07",
+      "type": "single",
+      "prompt": "Which group uses internal fertilisation?",
+      "options": [
+        {
+          "text": "Reptiles",
+          "explanation": "Right."
+        },
+        {
+          "text": "Most frogs",
+          "explanation": "They use external fertilisation."
+        },
+        {
+          "text": "Most bony fish",
+          "explanation": "They use external fertilisation."
+        },
+        {
+          "text": "Sea urchins",
+          "explanation": "They release gametes into water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reptiles, birds, mammals and insects fertilise internally.",
+      "difficulty": 2,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "In double fertilisation, one sperm fuses with the egg and the other with the ___ cell.",
+      "answer": ["central"],
+      "explanation": "This forms the triploid endosperm.",
+      "difficulty": 2,
+      "tags": ["double fertilisation"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q09",
+      "type": "matching",
+      "prompt": "Match each organism to its way of reproducing.",
+      "pairs": [
+        {
+          "left": "Armadillo",
+          "right": "Polyembryony"
+        },
+        {
+          "left": "Honeybee drone",
+          "right": "Parthenogenesis"
+        },
+        {
+          "left": "Spirogyra",
+          "right": "Fragmentation"
+        },
+        {
+          "left": "Mucor (mould)",
+          "right": "Spores"
+        }
+      ],
+      "explanation": "Each is a classic exam example.",
+      "difficulty": 3,
+      "tags": ["examples"]
+    },
+    {
+      "id": "bio.general.c08.chapter.q10",
+      "type": "single",
+      "prompt": "Which statement describes oogamy?",
+      "options": [
+        {
+          "text": "A large immobile egg meets a small mobile sperm",
+          "explanation": "Right."
+        },
+        {
+          "text": "Two identical gametes fuse",
+          "explanation": "That is isogamy."
+        },
+        {
+          "text": "Two cells swap nuclei",
+          "explanation": "That is conjugation."
+        },
+        {
+          "text": "An egg develops without sperm",
+          "explanation": "That is parthenogenesis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Oogamy is typical of most animals and plants.",
+      "difficulty": 2,
+      "tags": ["gametes"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 32 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
