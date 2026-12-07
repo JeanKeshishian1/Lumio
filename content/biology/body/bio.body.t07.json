@@ -1,0 +1,403 @@
+{
+  "id": "bio.body.t07",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c03",
+  "number": 7,
+  "title": "Muscular system",
+  "subtopics": ["Smooth muscles.", "Striated muscles."],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Three kinds of muscle tissue",
+        "body": "Muscle tissue is made of cells that can **contract**. Under the microscope it comes in two looks: **smooth** (no stripes) and **striated** (with cross stripes). Striated tissue is of two kinds, so there are three types in all:\n\n| | Smooth | Skeletal (striated) | Cardiac (striated) |\n|---|---|---|---|\n| Cells | spindle-shaped, one central nucleus | long fibres with **many nuclei** | branched cells joined by intercalated discs, 1–2 nuclei |\n| Stripes | no | yes | yes |\n| Control | **involuntary** (autonomic nerves, hormones) | **voluntary** (somatic nerves) | involuntary, with its own rhythm |\n| Speed and fatigue | slow, can stay contracted for a long time without tiring | fast and strong, tires sooner | rhythmic, works for life |\n| Where | walls of internal organs and vessels | attached to the skeleton | heart only |"
+      },
+      {
+        "heading": "Smooth muscle",
+        "body": "**Smooth muscle** cells are small and spindle-shaped, a fraction of a millimetre long, each with one nucleus in the middle. They have the same contractile proteins as other muscle, but arranged irregularly, so there are no stripes.\n\nSmooth muscle forms layers in the walls of hollow organs: the **stomach and intestines** (moving food along by waves called peristalsis), **blood vessels** (narrowing or widening them), the **airways**, the **bladder** and the **uterus**. It also makes the pupil narrow and wide and raises the hairs of the skin.\n\nIt is not under our will: the autonomic nervous system and hormones (for example adrenaline and oxytocin) control it. It contracts slowly but can hold a contraction for a long time, using little energy."
+      },
+      {
+        "heading": "Striated skeletal muscle",
+        "body": "Each **skeletal muscle** is an organ. It is wrapped in connective tissue (**fascia**) and built of **bundles** of muscle **fibres**. A fibre is one huge cell, formed by the fusion of many cells, so it has **many nuclei**; fibres can be several centimetres long. Inside lie **myofibrils**, made of thin **actin** and thick **myosin** filaments arranged in repeating units (**sarcomeres**); their regular pattern makes the stripes.\n\nA muscle has a fleshy **belly** and ends in **tendons** of dense connective tissue that attach it to bones, usually across a joint. Muscles are rich in blood vessels and nerves.\n\n**How a fibre contracts**: a nerve impulse arrives, **calcium ions** are released inside the fibre, and myosin heads grab the actin filaments and pull them inwards, using energy from **ATP**. The filaments slide past each other and the fibre shortens (the sliding filament model).\n\nThe body has **more than 600** skeletal muscles, about 40% of body mass in an adult."
+      },
+      {
+        "heading": "Muscle groups, work and training",
+        "body": "Muscles can only **pull**, never push. So they work in pairs: **antagonists** act in opposite directions, and **synergists** act together. For example, the **biceps** bends (flexes) the elbow and the **triceps** straightens (extends) it.\n\nMain groups:\n\n- **Head**: chewing muscles move the lower jaw; **facial (mimic) muscles** attach to the skin and give expressions.\n- **Trunk**: chest (pectoral and intercostal muscles), back (trapezius, latissimus dorsi), abdominal muscles, and the **diaphragm**, the main breathing muscle.\n- **Limbs**: deltoid, biceps, triceps; gluteus maximus, quadriceps (straightens the knee), calf muscle (lifts the heel).\n\nMuscles do **dynamic** work (moving a load) and **static** work (holding a posture or load), which tires them faster. **Fatigue** comes as energy stores run down and by-products build up. Even at rest, muscles keep slight **tone**, which holds posture. Regular exercise makes fibres thicker and stronger, improves posture and helps prevent flat feet and a curved spine."
+      }
+    ],
+    "keyPoints": [
+      "Muscle tissue is smooth or striated; striated tissue is skeletal or cardiac.",
+      "Smooth muscle: spindle cells, one nucleus, involuntary, slow and untiring; in walls of the gut, vessels, airways, bladder and uterus.",
+      "Skeletal muscle: long multinucleate fibres with actin and myosin in sarcomeres; voluntary, fast, tires sooner. Tendons attach it to bones.",
+      "Contraction: nerve impulse → Ca²⁺ released → myosin pulls actin, using ATP.",
+      "Muscles only pull and work in antagonist pairs (biceps flexes, triceps extends the elbow). Training strengthens them and posture."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t07.f01",
+      "front": "Three types of muscle tissue",
+      "back": "Smooth, skeletal (striated) and cardiac (striated)."
+    },
+    {
+      "id": "bio.body.t07.f02",
+      "front": "Smooth muscle cells",
+      "back": "Spindle-shaped, one central nucleus, no stripes."
+    },
+    {
+      "id": "bio.body.t07.f03",
+      "front": "Where smooth muscle is found",
+      "back": "Walls of the gut, blood vessels, airways, bladder, uterus; iris."
+    },
+    {
+      "id": "bio.body.t07.f04",
+      "front": "Control of smooth muscle",
+      "back": "Involuntary: autonomic nerves and hormones."
+    },
+    {
+      "id": "bio.body.t07.f05",
+      "front": "Skeletal muscle fibre",
+      "back": "One long cell with many nuclei, formed by fused cells."
+    },
+    {
+      "id": "bio.body.t07.f06",
+      "front": "What makes the stripes",
+      "back": "Regularly arranged actin and myosin filaments in sarcomeres."
+    },
+    {
+      "id": "bio.body.t07.f07",
+      "front": "Thin and thick filaments",
+      "back": "Actin (thin) and myosin (thick)."
+    },
+    {
+      "id": "bio.body.t07.f08",
+      "front": "Trigger for contraction inside a fibre",
+      "back": "Release of calcium ions after a nerve impulse."
+    },
+    {
+      "id": "bio.body.t07.f09",
+      "front": "Energy for contraction",
+      "back": "ATP."
+    },
+    {
+      "id": "bio.body.t07.f10",
+      "front": "Tendon",
+      "back": "Dense connective tissue that attaches a muscle to a bone."
+    },
+    {
+      "id": "bio.body.t07.f11",
+      "front": "Antagonist muscles",
+      "back": "Muscles acting in opposite directions, e.g. biceps and triceps."
+    },
+    {
+      "id": "bio.body.t07.f12",
+      "front": "Biceps and triceps",
+      "back": "Biceps flexes the elbow; triceps extends it."
+    },
+    {
+      "id": "bio.body.t07.f13",
+      "front": "Main breathing muscle",
+      "back": "The diaphragm."
+    },
+    {
+      "id": "bio.body.t07.f14",
+      "front": "Facial (mimic) muscles",
+      "back": "Attach to the skin and give facial expressions."
+    },
+    {
+      "id": "bio.body.t07.f15",
+      "front": "Muscle tone",
+      "back": "Slight constant tension that holds posture."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t07.q01",
+      "type": "matching",
+      "prompt": "Match each muscle tissue to where it is found.",
+      "pairs": [
+        {
+          "left": "Smooth",
+          "right": "Wall of the stomach"
+        },
+        {
+          "left": "Skeletal",
+          "right": "Biceps of the arm"
+        },
+        {
+          "left": "Cardiac",
+          "right": "Wall of the heart"
+        }
+      ],
+      "explanation": "Smooth muscle lines internal organs, skeletal muscle moves bones, cardiac muscle is only in the heart.",
+      "difficulty": 1,
+      "tags": ["tissue types"]
+    },
+    {
+      "id": "bio.body.t07.q02",
+      "type": "multiple",
+      "prompt": "Which are features of smooth muscle? Select all that apply.",
+      "options": [
+        {
+          "text": "Spindle-shaped cells with one nucleus",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Involuntary control",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Can stay contracted a long time without tiring",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cross stripes",
+          "explanation": "No: that is striated muscle."
+        },
+        {
+          "text": "Fibres with many nuclei",
+          "explanation": "No: that is skeletal muscle."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Smooth muscle is slow, untiring and not under our will.",
+      "difficulty": 2,
+      "tags": ["smooth muscle"]
+    },
+    {
+      "id": "bio.body.t07.q03",
+      "type": "single",
+      "prompt": "Which movement is done by smooth muscle?",
+      "options": [
+        {
+          "text": "Pushing food along the intestine",
+          "explanation": "Right: peristalsis."
+        },
+        {
+          "text": "Bending the knee",
+          "explanation": "That is skeletal muscle."
+        },
+        {
+          "text": "Smiling",
+          "explanation": "Facial muscles are skeletal."
+        },
+        {
+          "text": "The heartbeat",
+          "explanation": "That is cardiac muscle."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Waves of smooth muscle contraction move food through the gut.",
+      "difficulty": 2,
+      "tags": ["smooth muscle"]
+    },
+    {
+      "id": "bio.body.t07.q04",
+      "type": "true_false",
+      "prompt": "A skeletal muscle fibre is a single cell with many nuclei.",
+      "answer": true,
+      "explanation": "True. It forms when many cells fuse during development.",
+      "difficulty": 2,
+      "tags": ["skeletal muscle"]
+    },
+    {
+      "id": "bio.body.t07.q05",
+      "type": "single",
+      "prompt": "What causes the stripes of skeletal muscle?",
+      "options": [
+        {
+          "text": "The regular arrangement of actin and myosin filaments",
+          "explanation": "Right."
+        },
+        {
+          "text": "Layers of fat between fibres",
+          "explanation": "Fat doesn't make cross stripes."
+        },
+        {
+          "text": "Many nuclei lined up",
+          "explanation": "The nuclei sit at the edge of the fibre."
+        },
+        {
+          "text": "Blood vessels crossing the fibre",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Repeating sarcomeres of thin and thick filaments give the striped look.",
+      "difficulty": 2,
+      "tags": ["skeletal muscle"]
+    },
+    {
+      "id": "bio.body.t07.q06",
+      "type": "ordering",
+      "prompt": "Order these from the largest to the smallest.",
+      "items": [
+        "Muscle",
+        "Bundle of fibres",
+        "Muscle fibre",
+        "Myofibril",
+        "Actin and myosin filaments"
+      ],
+      "explanation": "A muscle is built of bundles of fibres; each fibre holds myofibrils made of filaments.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t07.q07",
+      "type": "ordering",
+      "prompt": "Put the steps of skeletal muscle contraction in order.",
+      "items": [
+        "A nerve impulse reaches the fibre",
+        "Calcium ions are released inside the fibre",
+        "Myosin heads attach to actin",
+        "Myosin pulls actin, using ATP",
+        "The fibre shortens"
+      ],
+      "explanation": "This is the sliding filament model of contraction.",
+      "difficulty": 3,
+      "tags": ["contraction"]
+    },
+    {
+      "id": "bio.body.t07.q08",
+      "type": "single",
+      "prompt": "Which muscle straightens the arm at the elbow?",
+      "options": [
+        {
+          "text": "Triceps",
+          "explanation": "Right: it is the extensor."
+        },
+        {
+          "text": "Biceps",
+          "explanation": "It bends the elbow."
+        },
+        {
+          "text": "Deltoid",
+          "explanation": "It lifts the arm at the shoulder."
+        },
+        {
+          "text": "Diaphragm",
+          "explanation": "It is a breathing muscle."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Biceps and triceps are antagonists.",
+      "difficulty": 2,
+      "tags": ["muscle groups"]
+    },
+    {
+      "id": "bio.body.t07.q09",
+      "type": "true_false",
+      "prompt": "Muscles can both pull and push on bones.",
+      "answer": false,
+      "explanation": "False. Muscles can only pull by shortening, so they work in opposing pairs.",
+      "difficulty": 1,
+      "tags": ["muscle groups"]
+    },
+    {
+      "id": "bio.body.t07.q10",
+      "type": "matching",
+      "prompt": "Match each muscle to its job.",
+      "pairs": [
+        {
+          "left": "Diaphragm",
+          "right": "Breathing in"
+        },
+        {
+          "left": "Facial muscles",
+          "right": "Expressions"
+        },
+        {
+          "left": "Chewing muscles",
+          "right": "Moving the lower jaw"
+        },
+        {
+          "left": "Quadriceps",
+          "right": "Straightening the knee"
+        }
+      ],
+      "explanation": "Each muscle group fits its place and task.",
+      "difficulty": 2,
+      "tags": ["muscle groups"]
+    },
+    {
+      "id": "bio.body.t07.q11",
+      "type": "single",
+      "prompt": "Which kind of work tires muscles fastest?",
+      "options": [
+        {
+          "text": "Static work, such as holding a heavy bag still",
+          "explanation": "Right: muscles stay tense without rest."
+        },
+        {
+          "text": "Walking at a normal pace",
+          "explanation": "Rhythmic dynamic work lets muscles relax between contractions."
+        },
+        {
+          "text": "Lying down",
+          "explanation": "Muscles only keep tone."
+        },
+        {
+          "text": "Breathing quietly",
+          "explanation": "The diaphragm works rhythmically."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In static work contraction never pauses, so fatigue comes quickly.",
+      "difficulty": 2,
+      "tags": ["work"]
+    },
+    {
+      "id": "bio.body.t07.q12",
+      "type": "fill_blank",
+      "prompt": "Muscles are attached to bones by ___.",
+      "answer": ["tendons", "tendon"],
+      "explanation": "Tendons are strong cords of dense connective tissue.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t07.q13",
+      "type": "multiple",
+      "prompt": "What does regular exercise do for the muscular system? Select all that apply.",
+      "options": [
+        {
+          "text": "Makes muscle fibres thicker and stronger",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Improves posture",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Helps prevent flat feet",
+          "explanation": "Yes: strong foot muscles hold the arch."
+        },
+        {
+          "text": "Turns skeletal muscle into smooth muscle",
+          "explanation": "No: tissue types don't change."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Training strengthens muscles and the posture they hold.",
+      "difficulty": 2,
+      "tags": ["training"]
+    }
+  ],
+  "sources": ["Muscular system:", "Smooth muscles.", "Striated muscles."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 10 and 11)",
+    "reviewedAt": "2026-12-07"
+  }
+}
