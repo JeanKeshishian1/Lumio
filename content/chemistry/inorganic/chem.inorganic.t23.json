@@ -1,0 +1,468 @@
+{
+  "id": "chem.inorganic.t23",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c04",
+  "number": 23,
+  "title": "Alkali metals",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The alkali metals",
+        "body": "The **alkali metals** are the elements of group IA: **lithium Li, sodium Na, potassium K, rubidium Rb, caesium Cs** and radioactive francium Fr. Their atoms have **one outer electron** (ns¹), the largest radii in their periods and the lowest ionisation energies, so they are the **strongest reducing agents** among metals. In compounds they are always **+1**. Activity grows from Li to Cs.\n\nThey are silvery, **soft** (cut with a knife) and **light**: Li, Na and K float on water. Melting points are low and fall down the group, from 181 °C for lithium to 28 °C for caesium. Because they react with air and water, they are stored under **kerosene** (lithium, which floats on it, in petroleum jelly or under argon).\n\nTheir compounds colour a flame: **lithium crimson red, sodium yellow, potassium violet**.\n\nIn nature they occur only as compounds: rock salt **NaCl**, sylvite **KCl**, Glauber's salt Na₂SO₄·10H₂O, Chile saltpetre NaNO₃. They are obtained by **electrolysis of molten** chlorides or hydroxides: 2NaCl → 2Na + Cl₂."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "- **Water**: 2M + 2H₂O → 2MOH + H₂↑. Lithium reacts calmly, sodium melts into a running ball, potassium catches fire, and caesium explodes.\n- **Oxygen**: only lithium forms a normal oxide, 4Li + O₂ → 2Li₂O. Sodium burns to the **peroxide**, 2Na + O₂ → Na₂O₂, and potassium to the **superoxide**, K + O₂ → KO₂.\n- **Halogens and sulfur**: 2Na + Cl₂ → 2NaCl; 2Na + S → Na₂S.\n- **Hydrogen**, when heated: 2Na + H₂ → 2NaH (a hydride, where hydrogen is −1).\n- **Nitrogen**: only lithium, at room temperature: 6Li + N₂ → 2Li₃N.\n- **Acids**: very violent, so it is never done in practice."
+      },
+      {
+        "heading": "Oxides and peroxides",
+        "body": "The oxides M₂O are typical **basic oxides**. They react:\n\n- with water to form alkalis: Na₂O + H₂O → 2NaOH;\n- with acidic oxides: Na₂O + CO₂ → Na₂CO₃;\n- with acids: Na₂O + 2HCl → 2NaCl + H₂O.\n\nBecause sodium burns to the peroxide, Na₂O is made indirectly, for example Na₂O₂ + 2Na → 2Na₂O.\n\n**Sodium peroxide** Na₂O₂ (oxygen −1) is a strong oxidiser. It absorbs carbon dioxide and gives off oxygen, 2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂, so it (and KO₂) is used to renew air in submarines and breathing apparatus."
+      },
+      {
+        "heading": "Hydroxides: the alkalis",
+        "body": "The hydroxides MOH are white, **hygroscopic** solids that dissolve well in water, giving **strong bases (alkalis)**. They are **caustic**: NaOH is called caustic soda and KOH caustic potash. Basic strength grows from LiOH to CsOH. LiOH is the only one that loses water on heating: 2LiOH → Li₂O + H₂O.\n\nIndustrially, NaOH is made by **electrolysis of sodium chloride solution**: 2NaCl + 2H₂O → 2NaOH + H₂↑ + Cl₂↑.\n\nAlkalis react with:\n\n- **acids** (neutralisation): NaOH + HCl → NaCl + H₂O;\n- **acidic oxides**: 2NaOH + CO₂ → Na₂CO₃ + H₂O; with **excess** CO₂ the acid salt forms, NaOH + CO₂ → NaHCO₃. That is why alkalis are kept tightly closed;\n- **salts**, when a precipitate forms: CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄;\n- **amphoteric** oxides and hydroxides: Al(OH)₃ + NaOH → Na[Al(OH)₄].\n\nUseful sodium and potassium salts include washing soda Na₂CO₃, baking soda NaHCO₃ and potash K₂CO₃. Na⁺ and K⁺ ions are also essential in the body, for example in nerve impulses."
+      }
+    ],
+    "keyPoints": [
+      "Group IA metals (Li to Cs) have one outer electron, are always +1, and are the strongest metallic reducers; activity grows down the group.",
+      "They are soft, light and low melting, kept under kerosene, and colour flames (Li red, Na yellow, K violet).",
+      "With water they give alkali and hydrogen; with oxygen Li forms Li₂O, Na the peroxide Na₂O₂, K the superoxide KO₂.",
+      "They are made by electrolysis of molten salts; NaOH by electrolysis of NaCl solution.",
+      "M₂O are basic oxides; MOH are strong, soluble, caustic bases that react with acids, acidic oxides, salts and amphoteric compounds."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t23.f01",
+      "front": "Alkali metals",
+      "back": "Group IA: Li, Na, K, Rb, Cs, Fr."
+    },
+    {
+      "id": "chem.inorganic.t23.f02",
+      "front": "Outer electron configuration of alkali metals",
+      "back": "ns¹; oxidation state +1."
+    },
+    {
+      "id": "chem.inorganic.t23.f03",
+      "front": "How alkali metals are stored",
+      "back": "Under kerosene (Li in petroleum jelly or argon)."
+    },
+    {
+      "id": "chem.inorganic.t23.f04",
+      "front": "Flame colours",
+      "back": "Li crimson red, Na yellow, K violet."
+    },
+    {
+      "id": "chem.inorganic.t23.f05",
+      "front": "Sodium with water",
+      "back": "2Na + 2H₂O → 2NaOH + H₂."
+    },
+    {
+      "id": "chem.inorganic.t23.f06",
+      "front": "What sodium forms when it burns",
+      "back": "Sodium peroxide, Na₂O₂."
+    },
+    {
+      "id": "chem.inorganic.t23.f07",
+      "front": "What potassium forms when it burns",
+      "back": "Potassium superoxide, KO₂."
+    },
+    {
+      "id": "chem.inorganic.t23.f08",
+      "front": "Alkali metal reacting with nitrogen at room temperature",
+      "back": "Lithium: 6Li + N₂ → 2Li₃N."
+    },
+    {
+      "id": "chem.inorganic.t23.f09",
+      "front": "Sodium hydride",
+      "back": "NaH, from 2Na + H₂; hydrogen is −1."
+    },
+    {
+      "id": "chem.inorganic.t23.f10",
+      "front": "How sodium metal is obtained",
+      "back": "Electrolysis of molten NaCl: 2NaCl → 2Na + Cl₂."
+    },
+    {
+      "id": "chem.inorganic.t23.f11",
+      "front": "Peroxide in submarines",
+      "back": "2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂."
+    },
+    {
+      "id": "chem.inorganic.t23.f12",
+      "front": "Caustic soda and caustic potash",
+      "back": "NaOH and KOH."
+    },
+    {
+      "id": "chem.inorganic.t23.f13",
+      "front": "Industrial NaOH",
+      "back": "2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂ (electrolysis of solution)."
+    },
+    {
+      "id": "chem.inorganic.t23.f14",
+      "front": "NaOH with excess CO₂",
+      "back": "NaOH + CO₂ → NaHCO₃."
+    },
+    {
+      "id": "chem.inorganic.t23.f15",
+      "front": "Hydroxide that decomposes on heating",
+      "back": "LiOH: 2LiOH → Li₂O + H₂O."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t23.e01",
+      "prompt": "What volume of hydrogen (STP) is released when 4.6 g of sodium reacts with water? (Ar(Na) = 23)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.6 / 23 / 2 * 22.4",
+      "hints": ["2Na + 2H₂O → 2NaOH + H₂: n(H₂) = n(Na) / 2."],
+      "solution": "n(Na) = 0.2 mol; n(H₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t23.e02",
+      "prompt": "2.3 g of sodium was dropped into 97.8 g of water. What is the mass fraction of NaOH in the solution formed? (Ar: Na 23, M(NaOH) = 40 g/mol)",
+      "answer": 4,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "2.3 / 23 * 40 / (2.3 + 97.8 - 2.3 / 23 / 2 * 2) * 100",
+      "hints": [
+        "Hydrogen escapes, so subtract its mass from the solution.",
+        "2Na + 2H₂O → 2NaOH + H₂."
+      ],
+      "solution": "1. n(Na) = 0.1 mol → 0.1 mol NaOH = 4 g, and 0.05 mol H₂ = 0.1 g.\n2. m(solution) = 2.3 + 97.8 − 0.1 = 100 g.\n3. ω = 4 / 100 × 100% = **4%**."
+    },
+    {
+      "id": "chem.inorganic.t23.e03",
+      "prompt": "What mass of NaOH is needed to neutralise 9.8 g of sulfuric acid completely? (M: H₂SO₄ 98, NaOH 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "9.8 / 98 * 2 * 40",
+      "hints": ["H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O."],
+      "solution": "n(H₂SO₄) = 0.1 mol; n(NaOH) = 0.2 mol; m = **8 g**."
+    },
+    {
+      "id": "chem.inorganic.t23.e04",
+      "prompt": "What volume of oxygen (STP) is released when 15.6 g of sodium peroxide reacts with excess carbon dioxide? (M(Na₂O₂) = 78 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "15.6 / 78 / 2 * 22.4",
+      "hints": ["2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂."],
+      "solution": "n(Na₂O₂) = 0.2 mol; n(O₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t23.e05",
+      "prompt": "What mass of KOH forms when 9.4 g of potassium oxide dissolves in water? (M: K₂O 94, KOH 56 g/mol)",
+      "answer": 11.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "9.4 / 94 * 2 * 56",
+      "hints": ["K₂O + H₂O → 2KOH."],
+      "solution": "n(K₂O) = 0.1 mol; n(KOH) = 0.2 mol; m = **11.2 g**."
+    },
+    {
+      "id": "chem.inorganic.t23.e06",
+      "prompt": "4.48 L of CO₂ (STP) was passed through a solution containing 8 g of NaOH. What mass of salt formed? (M: NaOH 40, NaHCO₃ 84 g/mol)",
+      "answer": 16.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.48 / 22.4 * 84",
+      "hints": [
+        "Compare the moles: n(CO₂) : n(NaOH) = 1 : 1.",
+        "At 1 : 1 the acid salt forms: NaOH + CO₂ → NaHCO₃."
+      ],
+      "solution": "1. n(CO₂) = 0.2 mol, n(NaOH) = 0.2 mol: ratio 1 : 1.\n2. NaOH + CO₂ → NaHCO₃, 0.2 mol.\n3. m = 0.2 × 84 = **16.8 g** of sodium hydrogencarbonate."
+    },
+    {
+      "id": "chem.inorganic.t23.e07",
+      "prompt": "What mass of sodium is obtained by electrolysis of 117 g of molten sodium chloride? (M(NaCl) = 58.5 g/mol, Ar(Na) = 23)",
+      "answer": 46,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "117 / 58.5 * 23",
+      "hints": ["2NaCl → 2Na + Cl₂: n(Na) = n(NaCl)."],
+      "solution": "n(NaCl) = 2 mol = n(Na); m = 2 × 23 = **46 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t23.q01",
+      "type": "single",
+      "prompt": "How many electrons does an alkali metal atom have in its outer shell?",
+      "options": [
+        {
+          "text": "One",
+          "explanation": "Right: ns¹."
+        },
+        {
+          "text": "Two",
+          "explanation": "That is group IIA."
+        },
+        {
+          "text": "Seven",
+          "explanation": "That is the halogens."
+        },
+        {
+          "text": "Eight",
+          "explanation": "That is the noble gases."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One loosely held electron makes them very strong reducers with oxidation state +1.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.inorganic.t23.q02",
+      "type": "ordering",
+      "prompt": "Order these metals by how violently they react with water, from calmest to most violent.",
+      "items": ["Lithium", "Sodium", "Potassium", "Caesium"],
+      "explanation": "Activity grows down the group as the outer electron is further from the nucleus.",
+      "difficulty": 2,
+      "tags": ["trends"]
+    },
+    {
+      "id": "chem.inorganic.t23.q03",
+      "type": "true_false",
+      "prompt": "Sodium and potassium are stored under kerosene because they react with air and water.",
+      "answer": true,
+      "explanation": "True. Kerosene keeps oxygen and moisture away.",
+      "difficulty": 1,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.inorganic.t23.q04",
+      "type": "matching",
+      "prompt": "Match each metal to the colour it gives a flame.",
+      "pairs": [
+        {
+          "left": "Lithium",
+          "right": "Crimson red"
+        },
+        {
+          "left": "Sodium",
+          "right": "Yellow"
+        },
+        {
+          "left": "Potassium",
+          "right": "Violet"
+        }
+      ],
+      "explanation": "Flame tests identify alkali metal ions.",
+      "difficulty": 1,
+      "tags": ["flame tests"]
+    },
+    {
+      "id": "chem.inorganic.t23.q05",
+      "type": "matching",
+      "prompt": "Match each metal to the main product when it burns in oxygen.",
+      "pairs": [
+        {
+          "left": "Lithium",
+          "right": "Li₂O, an oxide"
+        },
+        {
+          "left": "Sodium",
+          "right": "Na₂O₂, a peroxide"
+        },
+        {
+          "left": "Potassium",
+          "right": "KO₂, a superoxide"
+        }
+      ],
+      "explanation": "Only lithium forms a normal oxide on burning.",
+      "difficulty": 2,
+      "tags": ["oxygen"]
+    },
+    {
+      "id": "chem.inorganic.t23.q06",
+      "type": "single",
+      "prompt": "Which alkali metal reacts with nitrogen at room temperature?",
+      "options": [
+        {
+          "text": "Lithium",
+          "explanation": "Right: 6Li + N₂ → 2Li₃N."
+        },
+        {
+          "text": "Sodium",
+          "explanation": "It doesn't react with nitrogen under normal conditions."
+        },
+        {
+          "text": "Potassium",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "Caesium",
+          "explanation": "It doesn't, despite being the most active."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Lithium resembles magnesium here; both form nitrides.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.inorganic.t23.q07",
+      "type": "single",
+      "prompt": "How is sodium metal obtained?",
+      "options": [
+        {
+          "text": "Electrolysis of molten sodium chloride",
+          "explanation": "Right: 2NaCl → 2Na + Cl₂."
+        },
+        {
+          "text": "Electrolysis of sodium chloride solution",
+          "explanation": "That gives NaOH, H₂ and Cl₂: water is reduced instead of Na⁺."
+        },
+        {
+          "text": "Reduction of Na₂O with carbon",
+          "explanation": "No common reducer is strong enough."
+        },
+        {
+          "text": "Displacement by iron from NaCl solution",
+          "explanation": "Iron is far less active than sodium."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only electrolysis of a melt can reduce Na⁺ ions.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.t23.q08",
+      "type": "multiple",
+      "prompt": "Which substances react with sodium oxide? Select all that apply.",
+      "options": [
+        {
+          "text": "Water",
+          "explanation": "Yes: gives NaOH."
+        },
+        {
+          "text": "Carbon dioxide",
+          "explanation": "Yes: gives Na₂CO₃."
+        },
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "Yes: gives NaCl and water."
+        },
+        {
+          "text": "Calcium oxide",
+          "explanation": "No: two basic oxides don't react."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Na₂O is a basic oxide: it reacts with water, acidic oxides and acids.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.t23.q09",
+      "type": "single",
+      "prompt": "Why is sodium peroxide used in submarines?",
+      "options": [
+        {
+          "text": "It absorbs CO₂ and releases O₂",
+          "explanation": "Right: 2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂."
+        },
+        {
+          "text": "It absorbs oxygen",
+          "explanation": "It releases oxygen."
+        },
+        {
+          "text": "It produces hydrogen fuel",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "It cools the air",
+          "explanation": "That isn't its purpose."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It removes exhaled carbon dioxide and renews the oxygen.",
+      "difficulty": 2,
+      "tags": ["peroxides"]
+    },
+    {
+      "id": "chem.inorganic.t23.q10",
+      "type": "multiple",
+      "prompt": "Which substances react with sodium hydroxide solution? Select all that apply.",
+      "options": [
+        {
+          "text": "CO₂",
+          "explanation": "Yes: an acidic oxide."
+        },
+        {
+          "text": "CuSO₄",
+          "explanation": "Yes: Cu(OH)₂ precipitates."
+        },
+        {
+          "text": "Al(OH)₃",
+          "explanation": "Yes: it is amphoteric."
+        },
+        {
+          "text": "KOH",
+          "explanation": "No: two bases don't react."
+        },
+        {
+          "text": "BaO",
+          "explanation": "No: a basic oxide."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Alkalis react with acids, acidic oxides, salts that give precipitates, and amphoteric compounds.",
+      "difficulty": 2,
+      "tags": ["hydroxides"]
+    },
+    {
+      "id": "chem.inorganic.t23.q11",
+      "type": "fill_blank",
+      "prompt": "NaOH is commonly called caustic ___.",
+      "answer": ["soda"],
+      "explanation": "NaOH is caustic soda; KOH is caustic potash.",
+      "difficulty": 1,
+      "tags": ["hydroxides"]
+    },
+    {
+      "id": "chem.inorganic.t23.q12",
+      "type": "true_false",
+      "prompt": "Sodium hydroxide decomposes into the oxide and water when heated.",
+      "answer": false,
+      "explanation": "False. Only LiOH does; NaOH melts and boils without decomposing.",
+      "difficulty": 2,
+      "tags": ["hydroxides"]
+    },
+    {
+      "id": "chem.inorganic.t23.q13",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is released when 7.8 g of potassium reacts with water? (Ar(K) = 39)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "7.8 / 39 / 2 * 22.4",
+      "explanation": "2K + 2H₂O → 2KOH + H₂: n(K) = 0.2 mol, n(H₂) = 0.1 mol, V = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Alkaline metals. Oxides and hydroxides."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18, and Greenwood and Earnshaw, Chemistry of the Elements, chapter 4; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
