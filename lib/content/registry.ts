@@ -103,6 +103,10 @@ export const quizBankFiles: Record<string, Loader> = {
   "bio.zoology.c04.chapter": () =>
     import("@/content/quizzes/bio.zoology.c04.chapter.json"),
   "bio.zoology.exam": () => import("@/content/quizzes/bio.zoology.exam.json"),
+  "bio.body.c01.pair1": () =>
+    import("@/content/quizzes/bio.body.c01.pair1.json"),
+  "bio.body.c01.chapter": () =>
+    import("@/content/quizzes/bio.body.c01.chapter.json"),
   "chem.general.c01.pair1": () =>
     import("@/content/quizzes/chem.general.c01.pair1.json"),
   "chem.general.c01.chapter": () =>
