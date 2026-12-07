@@ -1,0 +1,435 @@
+{
+  "id": "bio.general.t48",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c16",
+  "number": 48,
+  "title": "Mutation variation",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What a mutation is",
+        "body": "A **mutation** is a sudden, **hereditary** change in the genetic material. Unlike a modification, it changes the genotype itself, so it can be passed on. The term was introduced by **Hugo de Vries** (1901), whose **mutation theory** states that:\n\n- mutations appear **suddenly**, without transitions;\n- they are **inherited** and stable;\n- they are **undirected**: any gene can mutate, in any direction;\n- they can be **harmful**, **neutral** or, rarely, **beneficial**;\n- the same mutation can **arise again** independently.\n\nMutations are the only source of truly **new alleles**. Recombination then mixes them into new combinations."
+      },
+      {
+        "heading": "Genome mutations",
+        "body": "**Genome mutations** change the **number of chromosomes**.\n\n**Polyploidy** is a multiplication of the whole haploid set: 3n (triploid), 4n (tetraploid) and so on. It usually happens when the spindle fails and chromosomes don't separate. It is common in plants and often gives bigger, hardier plants: cultivated wheat is hexaploid (6n), potato is tetraploid, and the seedless banana is triploid. Breeders induce it with **colchicine**, which blocks the spindle.\n\n**Aneuploidy** (heteroploidy) is the gain or loss of **single** chromosomes, caused by **nondisjunction** in meiosis:\n\n- **trisomy** (2n + 1): Down syndrome, three copies of chromosome 21, 47 chromosomes;\n- **monosomy** (2n − 1): Turner syndrome, 45,X0.\n\nKlinefelter syndrome (47,XXY) is another sex-chromosome aneuploidy."
+      },
+      {
+        "heading": "Chromosomal mutations",
+        "body": "**Chromosomal** (structural) **mutations** change the **structure** of chromosomes, usually after breaks:\n\n| Type | What happens |\n| --- | --- |\n| Deletion | A segment is lost |\n| Duplication | A segment is doubled |\n| Inversion | A segment is turned around by 180° |\n| Translocation | A segment moves to a non-homologous chromosome |\n\nA deletion in the short arm of chromosome 5 causes **cri-du-chat** syndrome. Duplications give genes extra copies that can later evolve new functions."
+      },
+      {
+        "heading": "Gene mutations",
+        "body": "**Gene** (point) **mutations** change the **nucleotide sequence** of one gene. They are the most common type:\n\n- **substitution** of one nucleotide for another: it may change one amino acid (missense), create a stop codon (nonsense) or change nothing (silent, thanks to the degenerate code);\n- **insertion** or **deletion** of nucleotides: if the number is not a multiple of three, the reading frame shifts (**frameshift**) and every codon after it is misread.\n\n**Sickle-cell anaemia** comes from one substitution in the β-globin gene: glutamic acid at position 6 is replaced by valine. Phenylketonuria and albinism are also caused by gene mutations."
+      },
+      {
+        "heading": "Other classifications and mutagens",
+        "body": "By the cells affected, mutations are **somatic** (in body cells; passed only to daughter cells, as in many cancers) or **generative** (in germ cells; passed to offspring). By origin they are **spontaneous** or **induced**.\n\n**Mutagens** raise the mutation rate:\n\n- **physical**: ionising radiation (X-rays, gamma rays), ultraviolet light, high temperature;\n- **chemical**: colchicine, nitrous acid, benzopyrene in tobacco smoke, some pesticides;\n- **biological**: viruses and some toxins.\n\nN. I. **Vavilov**'s **law of homologous series**: related species and genera show similar series of hereditary variation, so a mutation found in one species can be expected in its relatives.\n\nMost mutations are harmful or neutral, and many are recessive, so they hide in heterozygotes. Still, they supply the raw material of evolution, and breeders use induced mutations and polyploidy to create new varieties."
+      }
+    ],
+    "keyPoints": [
+      "A mutation is a sudden hereditary change in genetic material (de Vries' mutation theory).",
+      "Genome mutations change chromosome number: polyploidy (3n, 4n) and aneuploidy (2n + 1, 2n − 1).",
+      "Chromosomal mutations: deletion, duplication, inversion, translocation.",
+      "Gene mutations: substitution, insertion, deletion; frameshift when not a multiple of three.",
+      "Somatic mutations aren't passed to offspring; generative ones are.",
+      "Mutagens are physical, chemical or biological; colchicine induces polyploidy."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t48.f01",
+      "front": "Mutation",
+      "back": "A sudden hereditary change in the genetic material."
+    },
+    {
+      "id": "bio.general.t48.f02",
+      "front": "Author of mutation theory",
+      "back": "Hugo de Vries (1901)."
+    },
+    {
+      "id": "bio.general.t48.f03",
+      "front": "Genome mutation",
+      "back": "A change in chromosome number."
+    },
+    {
+      "id": "bio.general.t48.f04",
+      "front": "Polyploidy",
+      "back": "Multiplication of the whole haploid set (3n, 4n...)."
+    },
+    {
+      "id": "bio.general.t48.f05",
+      "front": "Aneuploidy",
+      "back": "Gain or loss of single chromosomes (2n ± 1)."
+    },
+    {
+      "id": "bio.general.t48.f06",
+      "front": "Down syndrome karyotype",
+      "back": "Trisomy 21, 47 chromosomes."
+    },
+    {
+      "id": "bio.general.t48.f07",
+      "front": "Turner syndrome karyotype",
+      "back": "45,X0 (monosomy X)."
+    },
+    {
+      "id": "bio.general.t48.f08",
+      "front": "Four chromosomal mutations",
+      "back": "Deletion, duplication, inversion, translocation."
+    },
+    {
+      "id": "bio.general.t48.f09",
+      "front": "Frameshift",
+      "back": "Insertion or deletion not a multiple of 3 shifts the reading frame."
+    },
+    {
+      "id": "bio.general.t48.f10",
+      "front": "Sickle-cell anaemia",
+      "back": "Substitution: Glu → Val at position 6 of β-globin."
+    },
+    {
+      "id": "bio.general.t48.f11",
+      "front": "Colchicine",
+      "back": "Blocks the spindle; induces polyploidy."
+    },
+    {
+      "id": "bio.general.t48.f12",
+      "front": "Somatic vs generative mutation",
+      "back": "Body cells, not inherited by offspring vs germ cells, inherited."
+    },
+    {
+      "id": "bio.general.t48.f13",
+      "front": "Law of homologous series",
+      "back": "Vavilov: related species show similar hereditary variation."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t48.e01",
+      "prompt": "A plant species has 2n = 24. How many chromosomes are in a somatic cell of its tetraploid (4n) form?",
+      "answer": 48,
+      "unit": "chromosomes",
+      "tolerance": 0,
+      "check": "(24 / 2) * 4",
+      "hints": ["First find n.", "n = 12; multiply by 4."],
+      "solution": "1. n = 24 / 2 = 12.\n2. 4n = 4 × 12 = **48**."
+    },
+    {
+      "id": "bio.general.t48.e02",
+      "prompt": "The banana's basic set is x = 11. The common seedless banana is triploid. How many chromosomes are in its somatic cells?",
+      "answer": 33,
+      "unit": "chromosomes",
+      "tolerance": 0,
+      "check": "11 * 3",
+      "hints": ["Triploid means three sets."],
+      "solution": "3 × 11 = **33**."
+    },
+    {
+      "id": "bio.general.t48.e03",
+      "prompt": "Because of nondisjunction, a human egg carries 24 chromosomes. A normal sperm fertilises it. How many chromosomes does the zygote have?",
+      "answer": 47,
+      "unit": "chromosomes",
+      "tolerance": 0,
+      "check": "24 + 23",
+      "hints": ["A normal sperm has 23."],
+      "solution": "24 + 23 = **47** (a trisomy)."
+    },
+    {
+      "id": "bio.general.t48.e04",
+      "prompt": "A nonsense mutation turns codon 120 of a gene into a stop codon. How many amino acids does the shortened protein have?",
+      "answer": 119,
+      "unit": "amino acids",
+      "tolerance": 0,
+      "check": "120 - 1",
+      "hints": [
+        "A stop codon codes for no amino acid.",
+        "Translation stops before codon 120."
+      ],
+      "solution": "Codons 1 to 119 are translated: **119** amino acids."
+    },
+    {
+      "id": "bio.general.t48.e05",
+      "prompt": "A gene loses 7 nucleotides in one place. What is the smallest number of extra nucleotides that would have to be deleted nearby to restore the reading frame?",
+      "answer": 2,
+      "unit": "nucleotides",
+      "tolerance": 0,
+      "check": "9 - 7",
+      "hints": [
+        "The total must be a multiple of 3.",
+        "The next multiple of 3 above 7 is 9."
+      ],
+      "solution": "9 − 7 = **2** more nucleotides."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t48.q01",
+      "type": "single",
+      "prompt": "What is a mutation?",
+      "options": [
+        {
+          "text": "A sudden hereditary change in the genetic material",
+          "explanation": "Right."
+        },
+        {
+          "text": "A non-hereditary change caused by the environment",
+          "explanation": "That is a modification."
+        },
+        {
+          "text": "A new combination of existing genes",
+          "explanation": "That is recombination."
+        },
+        {
+          "text": "Any change in the phenotype",
+          "explanation": "Too broad: modifications change the phenotype too."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mutations change the genotype.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t48.q02",
+      "type": "matching",
+      "prompt": "Match each type of mutation to an example.",
+      "pairs": [
+        {
+          "left": "Genome mutation",
+          "right": "Trisomy 21"
+        },
+        {
+          "left": "Chromosomal mutation",
+          "right": "Loss of part of chromosome 5"
+        },
+        {
+          "left": "Gene mutation",
+          "right": "One nucleotide replaced in β-globin"
+        }
+      ],
+      "explanation": "Number, structure, sequence.",
+      "difficulty": 2,
+      "tags": ["levels"]
+    },
+    {
+      "id": "bio.general.t48.q03",
+      "type": "matching",
+      "prompt": "Match each chromosomal mutation to what happens.",
+      "pairs": [
+        {
+          "left": "Deletion",
+          "right": "A segment is lost"
+        },
+        {
+          "left": "Duplication",
+          "right": "A segment is doubled"
+        },
+        {
+          "left": "Inversion",
+          "right": "A segment is turned 180°"
+        },
+        {
+          "left": "Translocation",
+          "right": "A segment moves to a non-homologous chromosome"
+        }
+      ],
+      "explanation": "All change chromosome structure.",
+      "difficulty": 2,
+      "tags": ["chromosomal"]
+    },
+    {
+      "id": "bio.general.t48.q04",
+      "type": "numeric",
+      "prompt": "How many chromosomes are in the somatic cells of a person with Turner syndrome?",
+      "answer": 45,
+      "unit": "",
+      "tolerance": 0,
+      "check": "46 - 1",
+      "explanation": "Monosomy X: 46 − 1 = 45.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t48.q05",
+      "type": "true_false",
+      "prompt": "A somatic mutation in a skin cell is passed on to a person's children.",
+      "answer": false,
+      "explanation": "False. Only generative (germ-cell) mutations reach offspring.",
+      "difficulty": 2,
+      "tags": ["somatic"]
+    },
+    {
+      "id": "bio.general.t48.q06",
+      "type": "multiple",
+      "prompt": "Which are physical mutagens? Select all that apply.",
+      "options": [
+        {
+          "text": "X-rays",
+          "explanation": "Yes: ionising radiation."
+        },
+        {
+          "text": "Ultraviolet light",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Colchicine",
+          "explanation": "No: it is a chemical mutagen."
+        },
+        {
+          "text": "Viruses",
+          "explanation": "No: they are biological mutagens."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Physical mutagens are radiation and temperature.",
+      "difficulty": 2,
+      "tags": ["mutagens"]
+    },
+    {
+      "id": "bio.general.t48.q07",
+      "type": "single",
+      "prompt": "Why do breeders treat plants with colchicine?",
+      "options": [
+        {
+          "text": "It blocks the spindle and produces polyploids",
+          "explanation": "Right."
+        },
+        {
+          "text": "It causes frameshifts",
+          "explanation": "No."
+        },
+        {
+          "text": "It speeds up photosynthesis",
+          "explanation": "No."
+        },
+        {
+          "text": "It prevents all mutations",
+          "explanation": "It is a mutagen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chromosomes double but the cell doesn't divide.",
+      "difficulty": 2,
+      "tags": ["polyploidy"]
+    },
+    {
+      "id": "bio.general.t48.q08",
+      "type": "single",
+      "prompt": "Sickle-cell anaemia is caused by which kind of mutation?",
+      "options": [
+        {
+          "text": "A nucleotide substitution",
+          "explanation": "Right: Glu → Val."
+        },
+        {
+          "text": "A trisomy",
+          "explanation": "No."
+        },
+        {
+          "text": "A translocation",
+          "explanation": "No."
+        },
+        {
+          "text": "Polyploidy",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One base change gives one amino acid change.",
+      "difficulty": 2,
+      "tags": ["gene"]
+    },
+    {
+      "id": "bio.general.t48.q09",
+      "type": "fill_blank",
+      "prompt": "The mutation theory was put forward by Hugo de ___ in 1901.",
+      "answer": ["Vries"],
+      "explanation": "He studied evening primroses.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t48.q10",
+      "type": "single",
+      "prompt": "Which change in a gene's coding part usually alters the protein most?",
+      "options": [
+        {
+          "text": "Insertion of one nucleotide near the start",
+          "explanation": "Right: it shifts the frame for all later codons."
+        },
+        {
+          "text": "Insertion of three nucleotides",
+          "explanation": "It adds one amino acid but keeps the frame."
+        },
+        {
+          "text": "A silent substitution",
+          "explanation": "It changes nothing."
+        },
+        {
+          "text": "A substitution near the end",
+          "explanation": "At most it changes one amino acid there."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Frameshifts scramble everything after them.",
+      "difficulty": 3,
+      "tags": ["frameshift"]
+    },
+    {
+      "id": "bio.general.t48.q11",
+      "type": "true_false",
+      "prompt": "Polyploidy is common in cultivated plants such as wheat and potato.",
+      "answer": true,
+      "explanation": "True. Wheat is hexaploid and potato tetraploid.",
+      "difficulty": 2,
+      "tags": ["polyploidy"]
+    },
+    {
+      "id": "bio.general.t48.q12",
+      "type": "single",
+      "prompt": "What does Vavilov's law of homologous series state?",
+      "options": [
+        {
+          "text": "Related species show similar series of hereditary variation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Homologous chromosomes always cross over",
+          "explanation": "No."
+        },
+        {
+          "text": "All mutations are harmful",
+          "explanation": "No."
+        },
+        {
+          "text": "Mutations are directed by the environment",
+          "explanation": "Mutations are undirected."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It helps predict mutations in related species.",
+      "difficulty": 3,
+      "tags": ["Vavilov"]
+    }
+  ],
+  "sources": [
+    "Mutation variation, types of mutations (genome, chromosomal, gene)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 13, 14 and 15, and OpenStax Concepts of Biology, chapter 9)",
+    "reviewedAt": "2026-12-07"
+  }
+}
