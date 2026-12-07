@@ -1,0 +1,458 @@
+{
+  "id": "chem.organic.t39",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c05",
+  "number": 39,
+  "title": "Disaccharides and polysaccharides",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Disaccharides",
+        "body": "**Disaccharides**, C₁₂H₂₂O₁₁, are two monosaccharide units joined through an oxygen bridge, with loss of water. **Hydrolysis** splits them back into two monosaccharides.\n\n| Disaccharide | Made of | Found in | Silver mirror? |\n|---|---|---|---|\n| **Sucrose** | glucose + fructose | sugar beet, sugar cane | **No** |\n| **Maltose** | glucose + glucose | malt, starch digestion | Yes |\n| **Lactose** | glucose + galactose | milk | Yes |\n\n**Sucrose** (table sugar) is a sweet, colourless, crystalline solid, very soluble in water. In its molecule the groups that could open into an aldehyde are used up in the link, so sucrose is a **non-reducing sugar**: it **doesn't** give a silver mirror or red Cu₂O. Its many –OH groups still dissolve Cu(OH)₂ to a **blue solution**.\n\n**Hydrolysis of sucrose** (acid, heat, or the enzyme sucrase):\n\nC₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glucose) + C₆H₁₂O₆ (fructose)\n\nThe mixture formed, **invert sugar**, is the main sugar of honey. After hydrolysis the solution does give a silver mirror.\n\n**Sugar from beet**: chopped beet is soaked in hot water; lime (Ca(OH)₂) removes impurities; CO₂ removes the excess lime as CaCO₃; the clear syrup is evaporated and sucrose crystallises."
+      },
+      {
+        "heading": "Starch and glycogen",
+        "body": "**Starch**, (C₆H₁₀O₅)ₙ, is a polymer of **α-glucose**, made by plants in photosynthesis and stored in grains, potato tubers and seeds. It is a mixture of two polymers: **amylose** (unbranched, coiled chains, about 20%) and **amylopectin** (branched, about 80%).\n\nStarch is a white powder, **insoluble in cold water**; in hot water it swells into a paste. It is **not sweet** and gives **no silver mirror**.\n\n**Test**: **iodine turns starch blue** (dark blue-violet); the colour disappears on heating and returns on cooling.\n\n**Hydrolysis** (acid or the enzyme **amylase**, as in saliva) happens step by step:\n\nstarch → dextrins → maltose → glucose; overall (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆\n\n**Glycogen** (\"animal starch\") is like amylopectin but even more branched. It is the glucose store of animals and fungi, in the **liver** and **muscles**."
+      },
+      {
+        "heading": "Cellulose",
+        "body": "**Cellulose**, also (C₆H₁₀O₅)ₙ, is a polymer of **β-glucose**. Its chains are **long and unbranched** and lie side by side, held by many **hydrogen bonds**, forming strong fibres. It builds plant cell walls: cotton is almost pure cellulose, wood about half.\n\nCellulose doesn't dissolve in water or ordinary solvents, gives **no colour with iodine**, and is hydrolysed to glucose only with difficulty (concentrated acids, heating). **Humans can't digest it** (we have no enzyme for β-links), but it is useful dietary fibre; cows and other ruminants digest it with the help of microbes.\n\nEach glucose unit of cellulose keeps **three free –OH groups**, so cellulose forms **esters**:\n\n- with **nitric acid** (conc. H₂SO₄): **cellulose trinitrate**, [C₆H₇O₂(ONO₂)₃]ₙ, which burns fast and is used in **smokeless powder**;\n- with acetic acid (anhydride): **cellulose acetate**, used for **acetate fibre** and film.\n\n**Uses**: paper, cotton fabric, artificial fibres (viscose, acetate), explosives, and ethanol from wood."
+      },
+      {
+        "heading": "Starch and cellulose compared",
+        "body": "| | Starch | Cellulose |\n|---|---|---|\n| Monomer | α-glucose | β-glucose |\n| Chains | Coiled, partly branched | Straight, unbranched fibres |\n| Water | Paste in hot water | Insoluble |\n| Iodine | Blue | No colour |\n| Hydrolysis | Easy (acid, amylase) | Hard |\n| Role | Energy store | Structure (cell walls) |\n| Digested by humans | Yes | No |\n\nBoth have the same formula (C₆H₁₀O₅)ₙ: the different shape of the glucose unit gives two very different materials."
+      }
+    ],
+    "keyPoints": [
+      "Disaccharides C₁₂H₂₂O₁₁: sucrose (glucose + fructose), maltose (2 glucose), lactose (glucose + galactose).",
+      "Sucrose is non-reducing (no silver mirror); hydrolysis gives invert sugar (glucose + fructose).",
+      "Starch (α-glucose; amylose + amylopectin) turns blue with iodine; hydrolysis: starch → dextrins → maltose → glucose.",
+      "Glycogen is the more branched animal store, in liver and muscles.",
+      "Cellulose (β-glucose) forms straight hydrogen-bonded fibres, is insoluble, and is not digested by humans.",
+      "Cellulose forms esters: trinitrate (smokeless powder) and acetate (fibre)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t39.f01",
+      "front": "Formula of disaccharides",
+      "back": "C₁₂H₂₂O₁₁."
+    },
+    {
+      "id": "chem.organic.t39.f02",
+      "front": "Sucrose",
+      "back": "Glucose + fructose; beet or cane sugar; non-reducing."
+    },
+    {
+      "id": "chem.organic.t39.f03",
+      "front": "Maltose",
+      "back": "Glucose + glucose; malt sugar; reducing."
+    },
+    {
+      "id": "chem.organic.t39.f04",
+      "front": "Lactose",
+      "back": "Glucose + galactose; milk sugar."
+    },
+    {
+      "id": "chem.organic.t39.f05",
+      "front": "Hydrolysis of sucrose",
+      "back": "Gives glucose + fructose (invert sugar)."
+    },
+    {
+      "id": "chem.organic.t39.f06",
+      "front": "Formula of starch and cellulose",
+      "back": "(C₆H₁₀O₅)ₙ."
+    },
+    {
+      "id": "chem.organic.t39.f07",
+      "front": "Monomer of starch / cellulose",
+      "back": "α-glucose / β-glucose."
+    },
+    {
+      "id": "chem.organic.t39.f08",
+      "front": "Two parts of starch",
+      "back": "Amylose (unbranched) and amylopectin (branched)."
+    },
+    {
+      "id": "chem.organic.t39.f09",
+      "front": "Test for starch",
+      "back": "Iodine gives a blue colour."
+    },
+    {
+      "id": "chem.organic.t39.f10",
+      "front": "Steps of starch hydrolysis",
+      "back": "Starch → dextrins → maltose → glucose."
+    },
+    {
+      "id": "chem.organic.t39.f11",
+      "front": "Glycogen",
+      "back": "Highly branched animal starch, in liver and muscles."
+    },
+    {
+      "id": "chem.organic.t39.f12",
+      "front": "Why cellulose forms strong fibres",
+      "back": "Straight chains held side by side by hydrogen bonds."
+    },
+    {
+      "id": "chem.organic.t39.f13",
+      "front": "Cellulose trinitrate",
+      "back": "[C₆H₇O₂(ONO₂)₃]ₙ: smokeless powder."
+    },
+    {
+      "id": "chem.organic.t39.f14",
+      "front": "Why humans can't digest cellulose",
+      "back": "No enzyme for the β-links."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t39.e01",
+      "prompt": "What mass of glucose forms when 34.2 g of sucrose is hydrolysed? (M: C₁₂H₂₂O₁₁ 342, C₆H₁₂O₆ 180 g/mol)",
+      "answer": 18,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "34.2 / 342 * 180",
+      "hints": ["1 mol sucrose gives 1 mol glucose (and 1 mol fructose)."],
+      "solution": "n = 0.1 mol; m(glucose) = 0.1 × 180 = **18 g**."
+    },
+    {
+      "id": "chem.organic.t39.e02",
+      "prompt": "What mass of glucose forms by complete hydrolysis of 81 g of starch? (M of one C₆H₁₀O₅ unit = 162 g/mol; M(C₆H₁₂O₆) = 180 g/mol)",
+      "answer": 90,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "81 / 162 * 180",
+      "hints": ["Each C₆H₁₀O₅ unit gives one glucose."],
+      "solution": "n(units) = 0.5 mol; m(glucose) = 0.5 × 180 = **90 g**."
+    },
+    {
+      "id": "chem.organic.t39.e03",
+      "prompt": "Potatoes contain 16.2% starch. What mass of glucose can be made from 1 kg of potatoes? Give the answer in grams. (M: C₆H₁₀O₅ unit 162, C₆H₁₂O₆ 180 g/mol)",
+      "answer": 180,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "1000 * 0.162 / 162 * 180",
+      "hints": ["m(starch) = 1,000 × 0.162 = 162 g."],
+      "solution": "1. 162 g of starch = 1 mol of units.\n2. 1 mol glucose = **180 g**."
+    },
+    {
+      "id": "chem.organic.t39.e04",
+      "prompt": "What mass of ethanol can be made from 324 g of starch (hydrolysis, then alcoholic fermentation)? (M: C₆H₁₀O₅ unit 162, C₂H₅OH 46 g/mol)",
+      "answer": 184,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "324 / 162 * 2 * 46",
+      "hints": ["Each unit → 1 glucose → 2 ethanol."],
+      "solution": "n(units) = 2 mol → 2 mol glucose → 4 mol ethanol; m = 4 × 46 = **184 g**."
+    },
+    {
+      "id": "chem.organic.t39.e05",
+      "prompt": "What mass of cellulose trinitrate forms from 16.2 g of cellulose? (M: C₆H₁₀O₅ unit 162, C₆H₇O₂(ONO₂)₃ unit 297 g/mol)",
+      "answer": 29.7,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "16.2 / 162 * 297",
+      "hints": ["Each unit becomes one trinitrate unit."],
+      "solution": "n = 0.1 mol of units; m = 0.1 × 297 = **29.7 g**."
+    },
+    {
+      "id": "chem.organic.t39.e06",
+      "prompt": "What mass of nitric acid is needed to convert 16.2 kg of cellulose fully to the trinitrate? Give the answer in kg. (M: C₆H₁₀O₅ unit 162, HNO₃ 63 g/mol)",
+      "answer": 18.9,
+      "unit": "kg",
+      "tolerance": 0.05,
+      "check": "16.2 / 162 * 3 * 63",
+      "hints": ["Each unit has 3 –OH groups, so it needs 3 HNO₃."],
+      "solution": "n(units) = 0.1 kmol; n(HNO₃) = 0.3 kmol; m = 0.3 × 63 = **18.9 kg**."
+    },
+    {
+      "id": "chem.organic.t39.e07",
+      "prompt": "Hydrolysis of 68.4 g of sucrose gave 32.4 g of glucose. What was the yield? (M: C₁₂H₂₂O₁₁ 342, C₆H₁₂O₆ 180 g/mol)",
+      "answer": 90,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "32.4 / (68.4 / 342 * 180) * 100",
+      "hints": ["Theoretical glucose: 0.2 mol × 180."],
+      "solution": "1. Theory: 0.2 × 180 = 36 g.\n2. 32.4 / 36 × 100% = **90%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t39.q01",
+      "type": "matching",
+      "prompt": "Match each disaccharide to the monosaccharides it is made of.",
+      "pairs": [
+        {
+          "left": "Sucrose",
+          "right": "Glucose + fructose"
+        },
+        {
+          "left": "Maltose",
+          "right": "Glucose + glucose"
+        },
+        {
+          "left": "Lactose",
+          "right": "Glucose + galactose"
+        }
+      ],
+      "explanation": "Hydrolysis releases these units.",
+      "difficulty": 2,
+      "tags": ["disaccharides"]
+    },
+    {
+      "id": "chem.organic.t39.q02",
+      "type": "true_false",
+      "prompt": "Sucrose gives a silver mirror with an ammonia solution of silver oxide.",
+      "answer": false,
+      "explanation": "False. Sucrose is non-reducing; only after hydrolysis does the solution react.",
+      "difficulty": 2,
+      "tags": ["sucrose"]
+    },
+    {
+      "id": "chem.organic.t39.q03",
+      "type": "single",
+      "prompt": "What forms when sucrose is hydrolysed?",
+      "options": [
+        {
+          "text": "Glucose and fructose",
+          "explanation": "Right: invert sugar."
+        },
+        {
+          "text": "Two glucose molecules",
+          "explanation": "That is maltose's hydrolysis."
+        },
+        {
+          "text": "Starch",
+          "explanation": "Hydrolysis breaks molecules down."
+        },
+        {
+          "text": "Ethanol and CO₂",
+          "explanation": "That is fermentation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆.",
+      "difficulty": 2,
+      "tags": ["sucrose"]
+    },
+    {
+      "id": "chem.organic.t39.q04",
+      "type": "fill_blank",
+      "prompt": "A solution of ___ turns starch blue.",
+      "answer": ["iodine"],
+      "explanation": "This is the standard test for starch.",
+      "difficulty": 1,
+      "tags": ["starch"]
+    },
+    {
+      "id": "chem.organic.t39.q05",
+      "type": "ordering",
+      "prompt": "Put the products of starch hydrolysis in order.",
+      "items": ["Starch", "Dextrins", "Maltose", "Glucose"],
+      "explanation": "The chain is cut into ever smaller pieces.",
+      "difficulty": 2,
+      "tags": ["starch"]
+    },
+    {
+      "id": "chem.organic.t39.q06",
+      "type": "single",
+      "prompt": "Starch and cellulose have the same formula, (C₆H₁₀O₅)ₙ. What makes them so different?",
+      "options": [
+        {
+          "text": "Starch is built from α-glucose, cellulose from β-glucose",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cellulose contains nitrogen",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "Starch is a disaccharide",
+          "explanation": "It is a polysaccharide."
+        },
+        {
+          "text": "Cellulose is made of fructose",
+          "explanation": "It is made of glucose."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The unit's shape decides whether chains coil (starch) or lie straight (cellulose).",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "chem.organic.t39.q07",
+      "type": "multiple",
+      "prompt": "Which statements about cellulose are true? Select all that apply.",
+      "options": [
+        {
+          "text": "It builds plant cell walls",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It doesn't dissolve in water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It forms esters with nitric acid",
+          "explanation": "Yes: cellulose trinitrate."
+        },
+        {
+          "text": "Iodine turns it blue",
+          "explanation": "No: that is starch."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Cotton is almost pure cellulose.",
+      "difficulty": 2,
+      "tags": ["cellulose"]
+    },
+    {
+      "id": "chem.organic.t39.q08",
+      "type": "single",
+      "prompt": "Where is glycogen stored in the human body?",
+      "options": [
+        {
+          "text": "In the liver and muscles",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the bones",
+          "explanation": "No."
+        },
+        {
+          "text": "In fat tissue only",
+          "explanation": "Fat tissue stores fat."
+        },
+        {
+          "text": "In the blood",
+          "explanation": "Blood carries glucose, not glycogen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is the animal store of glucose.",
+      "difficulty": 2,
+      "tags": ["glycogen"]
+    },
+    {
+      "id": "chem.organic.t39.q09",
+      "type": "matching",
+      "prompt": "Match each product to the carbohydrate it comes from.",
+      "pairs": [
+        {
+          "left": "Smokeless powder",
+          "right": "Cellulose trinitrate"
+        },
+        {
+          "left": "Acetate fibre",
+          "right": "Cellulose acetate"
+        },
+        {
+          "left": "Table sugar",
+          "right": "Sucrose from beet or cane"
+        },
+        {
+          "left": "Glucose syrup",
+          "right": "Hydrolysed starch"
+        }
+      ],
+      "explanation": "Carbohydrates are major raw materials.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t39.q10",
+      "type": "true_false",
+      "prompt": "Humans can digest starch but not cellulose.",
+      "answer": true,
+      "explanation": "True. We have amylase but no enzyme for β-links.",
+      "difficulty": 1,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "chem.organic.t39.q11",
+      "type": "single",
+      "prompt": "Which reagent tells a sucrose solution from a glucose solution?",
+      "options": [
+        {
+          "text": "Ammonia solution of Ag₂O on warming",
+          "explanation": "Right: only glucose gives a mirror."
+        },
+        {
+          "text": "Fresh Cu(OH)₂ in the cold",
+          "explanation": "Both give a blue solution."
+        },
+        {
+          "text": "Iodine",
+          "explanation": "Neither reacts."
+        },
+        {
+          "text": "Litmus",
+          "explanation": "Neither is acidic."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Glucose has a free aldehyde group; sucrose doesn't.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t39.q12",
+      "type": "single",
+      "prompt": "In sugar production from beet, why is CO₂ bubbled through the juice after adding lime?",
+      "options": [
+        {
+          "text": "To remove excess lime as CaCO₃",
+          "explanation": "Right."
+        },
+        {
+          "text": "To make the sugar sweeter",
+          "explanation": "No."
+        },
+        {
+          "text": "To hydrolyse sucrose",
+          "explanation": "That would spoil the product."
+        },
+        {
+          "text": "To ferment the juice",
+          "explanation": "No yeast is involved."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O.",
+      "difficulty": 2,
+      "tags": ["sucrose"]
+    },
+    {
+      "id": "chem.organic.t39.q13",
+      "type": "numeric",
+      "prompt": "How many grams of glucose form by hydrolysis of 0.5 mol of maltose? (M(C₆H₁₂O₆) = 180 g/mol)",
+      "answer": 180,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.5 * 2 * 180",
+      "explanation": "Maltose gives 2 glucose: 1 mol × 180 = 180 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Di- and polysaccharides, properties."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 25, and OpenStax Biology 2e, chapter 3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
