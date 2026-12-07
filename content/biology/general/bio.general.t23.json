@@ -1,0 +1,412 @@
+{
+  "id": "bio.general.t23",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c08",
+  "number": 23,
+  "title": "Asexual reproduction",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Asexual reproduction in unicellular organisms",
+        "body": "In single-celled organisms, the division of the cell **is** the reproduction of the organism.\n\n- **Binary fission**: the cell copies its DNA (in eukaryotes, divides its nucleus by mitosis) and splits into **two equal** daughter cells. Bacteria, amoebae, euglena and paramecium reproduce this way. Euglena divides **lengthwise** (longitudinally), paramecium **crosswise** (transversely), and amoeba has no fixed plane.\n- **Multiple fission** (**schizogony**): the nucleus divides several times first, and then the cell splits into **many** daughter cells at once. The malaria parasite *Plasmodium* reproduces this way inside human liver cells and red blood cells, and the bursting of red cells causes the bouts of fever.\n- **Budding**: a small outgrowth (bud) forms on the mother cell, receives a nucleus and separates. The daughter cell is smaller at first. Example: **yeast**.\n- **Spore formation** (sporulation): special cells, **spores**, are released and each grows into a new organism. Example: the green alga *Chlamydomonas*, which forms swimming zoospores."
+      },
+      {
+        "heading": "Asexual reproduction in multicellular organisms",
+        "body": "**Vegetative reproduction** means a new organism grows from a **part of the body** of the parent.\n\n- **Budding**: in **hydra**, a bud grows on the body wall, develops a mouth and tentacles and breaks off. (In corals and sponges the buds stay attached and form colonies.)\n- **Fragmentation**: the body breaks into pieces and each piece grows into a whole organism, thanks to **regeneration**. Examples: the alga *Spirogyra*, flatworms (planarians), some annelid worms, and starfish (an arm with part of the central disc).\n- **Spore formation**: fungi (such as bread mould *Mucor* and *Penicillium*) and many plants, like mosses and ferns, spread by spores. In mosses and ferns the spores are formed by meiosis, as one stage of a life cycle that also includes sexual reproduction.\n- **Polyembryony**: an early embryo splits into several embryos. The nine-banded **armadillo** usually bears four identical young this way, and human **identical twins** arise in the same manner."
+      },
+      {
+        "heading": "Vegetative propagation in plants",
+        "body": "Plants often reproduce from their vegetative organs (root, stem, leaf). Natural forms:\n\n| Organ | Example |\n| --- | --- |\n| Tuber (underground stem) | Potato |\n| Bulb (short stem with fleshy leaves) | Onion, tulip |\n| Rhizome (underground stem) | Couch grass, iris |\n| Runner (stolon) | Strawberry |\n| Root suckers | Raspberry, aspen |\n| Leaf | Begonia, Bryophyllum |\n\nGardeners use artificial methods: **cuttings** (rooting pieces of stem, as in currant or willow), **layering** (bending a branch to the soil until it roots) and **grafting** (joining a shoot, the scion, onto a rooted plant, the stock). **Tissue culture** grows many plants from a few cells in a lab.\n\nAll these give **clones**, so a valuable variety keeps its properties exactly. This is why fruit trees and potatoes are propagated vegetatively rather than from seed."
+      },
+      {
+        "heading": "Cloning",
+        "body": "Asexual reproduction naturally produces clones. Animals can also be cloned artificially: the nucleus of a body cell is put into an egg whose own nucleus has been removed, and the egg develops into an organism genetically identical to the nucleus donor. The first mammal cloned from an adult cell was the sheep **Dolly** (born in 1996, Scotland)."
+      }
+    ],
+    "keyPoints": [
+      "Unicellular organisms reproduce asexually by binary fission, multiple fission (schizogony), budding or spores.",
+      "Euglena divides lengthwise, paramecium crosswise; Plasmodium uses schizogony; yeast buds.",
+      "Multicellular forms: budding (hydra), fragmentation (planarian, Spirogyra, starfish), spores (fungi), polyembryony (armadillo, identical twins).",
+      "Plants propagate vegetatively by tubers, bulbs, rhizomes, runners, suckers and leaves.",
+      "Artificial methods: cuttings, layering, grafting, tissue culture; all give clones that keep a variety's traits.",
+      "Dolly the sheep (1996) was the first mammal cloned from an adult body cell."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t23.f01",
+      "front": "Binary fission",
+      "back": "A cell splits into two equal daughter cells."
+    },
+    {
+      "id": "bio.general.t23.f02",
+      "front": "Plane of division in euglena / paramecium",
+      "back": "Lengthwise / crosswise."
+    },
+    {
+      "id": "bio.general.t23.f03",
+      "front": "Schizogony",
+      "back": "Multiple fission: many nuclear divisions, then many daughter cells."
+    },
+    {
+      "id": "bio.general.t23.f04",
+      "front": "Organism using schizogony",
+      "back": "The malaria parasite Plasmodium."
+    },
+    {
+      "id": "bio.general.t23.f05",
+      "front": "Budding in unicellular organisms",
+      "back": "Yeast."
+    },
+    {
+      "id": "bio.general.t23.f06",
+      "front": "Budding in multicellular animals",
+      "back": "Hydra."
+    },
+    {
+      "id": "bio.general.t23.f07",
+      "front": "Fragmentation",
+      "back": "Body breaks into parts that each regrow (planarian, Spirogyra)."
+    },
+    {
+      "id": "bio.general.t23.f08",
+      "front": "Polyembryony",
+      "back": "One embryo splits into several (armadillo, identical twins)."
+    },
+    {
+      "id": "bio.general.t23.f09",
+      "front": "Tuber",
+      "back": "Swollen underground stem, e.g. potato."
+    },
+    {
+      "id": "bio.general.t23.f10",
+      "front": "Bulb",
+      "back": "Short stem with fleshy leaves, e.g. onion."
+    },
+    {
+      "id": "bio.general.t23.f11",
+      "front": "Runner (stolon)",
+      "back": "Creeping stem that roots, e.g. strawberry."
+    },
+    {
+      "id": "bio.general.t23.f12",
+      "front": "Grafting",
+      "back": "Joining a scion onto a rooted stock."
+    },
+    {
+      "id": "bio.general.t23.f13",
+      "front": "Why propagate fruit trees vegetatively",
+      "back": "Offspring are clones and keep the variety's traits."
+    },
+    {
+      "id": "bio.general.t23.f14",
+      "front": "Dolly",
+      "back": "Sheep cloned from an adult cell, 1996."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t23.q01",
+      "type": "matching",
+      "prompt": "Match each organism to its way of asexual reproduction.",
+      "pairs": [
+        {
+          "left": "Yeast",
+          "right": "Budding"
+        },
+        {
+          "left": "Malaria parasite",
+          "right": "Multiple fission (schizogony)"
+        },
+        {
+          "left": "Paramecium",
+          "right": "Transverse binary fission"
+        },
+        {
+          "left": "Euglena",
+          "right": "Longitudinal binary fission"
+        }
+      ],
+      "explanation": "Each single-celled organism has its typical method.",
+      "difficulty": 2,
+      "tags": ["unicellular"]
+    },
+    {
+      "id": "bio.general.t23.q02",
+      "type": "single",
+      "prompt": "What is special about multiple fission (schizogony)?",
+      "options": [
+        {
+          "text": "The nucleus divides several times before the cell splits into many cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "The cell splits into two equal halves",
+          "explanation": "That is binary fission."
+        },
+        {
+          "text": "A small bud grows on the cell",
+          "explanation": "That is budding."
+        },
+        {
+          "text": "Two cells fuse",
+          "explanation": "That is sexual."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Plasmodium makes many daughter cells at once.",
+      "difficulty": 2,
+      "tags": ["schizogony"]
+    },
+    {
+      "id": "bio.general.t23.q03",
+      "type": "single",
+      "prompt": "Which animal reproduces asexually by budding?",
+      "options": [
+        {
+          "text": "Hydra",
+          "explanation": "Right."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "It reproduces sexually."
+        },
+        {
+          "text": "Frog",
+          "explanation": "It reproduces sexually."
+        },
+        {
+          "text": "Paramecium",
+          "explanation": "It uses fission."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A bud grows tentacles and breaks off.",
+      "difficulty": 1,
+      "tags": ["budding"]
+    },
+    {
+      "id": "bio.general.t23.q04",
+      "type": "single",
+      "prompt": "A planarian cut into pieces gives several whole worms. What is this form of reproduction?",
+      "options": [
+        {
+          "text": "Fragmentation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Budding",
+          "explanation": "No bud forms."
+        },
+        {
+          "text": "Spore formation",
+          "explanation": "No spores."
+        },
+        {
+          "text": "Polyembryony",
+          "explanation": "That involves embryos."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It relies on the worm's strong regeneration.",
+      "difficulty": 2,
+      "tags": ["fragmentation"]
+    },
+    {
+      "id": "bio.general.t23.q05",
+      "type": "matching",
+      "prompt": "Match each plant to its organ of vegetative propagation.",
+      "pairs": [
+        {
+          "left": "Potato",
+          "right": "Tuber"
+        },
+        {
+          "left": "Onion",
+          "right": "Bulb"
+        },
+        {
+          "left": "Strawberry",
+          "right": "Runner"
+        },
+        {
+          "left": "Couch grass",
+          "right": "Rhizome"
+        }
+      ],
+      "explanation": "Tubers, bulbs, runners and rhizomes are all modified stems.",
+      "difficulty": 2,
+      "tags": ["plants"]
+    },
+    {
+      "id": "bio.general.t23.q06",
+      "type": "true_false",
+      "prompt": "A potato tuber is a modified root.",
+      "answer": false,
+      "explanation": "False. It is a modified underground stem; its \"eyes\" are buds.",
+      "difficulty": 2,
+      "tags": ["plants"]
+    },
+    {
+      "id": "bio.general.t23.q07",
+      "type": "multiple",
+      "prompt": "Which are artificial methods of vegetative propagation? Select all that apply.",
+      "options": [
+        {
+          "text": "Cuttings",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Grafting",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Layering",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pollination",
+          "explanation": "No: that leads to sexual reproduction."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Tissue culture is another one.",
+      "difficulty": 2,
+      "tags": ["artificial"]
+    },
+    {
+      "id": "bio.general.t23.q08",
+      "type": "single",
+      "prompt": "Why are apple varieties propagated by grafting rather than from seeds?",
+      "options": [
+        {
+          "text": "Grafted trees are clones and keep the variety's traits",
+          "explanation": "Right."
+        },
+        {
+          "text": "Apple seeds can't germinate",
+          "explanation": "They can."
+        },
+        {
+          "text": "Grafting gives more genetic variety",
+          "explanation": "It gives none."
+        },
+        {
+          "text": "Seeds give identical trees",
+          "explanation": "Seeds give varied offspring."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Seedlings come from sexual reproduction and vary.",
+      "difficulty": 3,
+      "tags": ["clones"]
+    },
+    {
+      "id": "bio.general.t23.q09",
+      "type": "fill_blank",
+      "prompt": "In grafting, the shoot that is joined on is called the scion, and the rooted plant is the ___.",
+      "answer": ["stock", "rootstock"],
+      "explanation": "The scion keeps its variety's traits.",
+      "difficulty": 2,
+      "tags": ["grafting"]
+    },
+    {
+      "id": "bio.general.t23.q10",
+      "type": "single",
+      "prompt": "Human identical twins form by which process?",
+      "options": [
+        {
+          "text": "Polyembryony: one early embryo splits in two",
+          "explanation": "Right."
+        },
+        {
+          "text": "Two eggs fertilised by two sperm",
+          "explanation": "That gives non-identical twins."
+        },
+        {
+          "text": "Budding",
+          "explanation": "No."
+        },
+        {
+          "text": "Parthenogenesis",
+          "explanation": "No: fertilisation took place."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both twins come from one zygote, so they share their genes.",
+      "difficulty": 3,
+      "tags": ["polyembryony"]
+    },
+    {
+      "id": "bio.general.t23.q11",
+      "type": "true_false",
+      "prompt": "In a unicellular organism, cell division and reproduction are the same event.",
+      "answer": true,
+      "explanation": "True. Each division makes new individuals.",
+      "difficulty": 2,
+      "tags": ["unicellular"]
+    },
+    {
+      "id": "bio.general.t23.q12",
+      "type": "ordering",
+      "prompt": "Put the stages of budding in hydra in order.",
+      "items": [
+        "A bulge forms on the body wall",
+        "The bud grows a mouth and tentacles",
+        "The bud separates",
+        "The young hydra lives on its own"
+      ],
+      "explanation": "The bud grows by mitosis of the parent's cells.",
+      "difficulty": 2,
+      "tags": ["budding"]
+    },
+    {
+      "id": "bio.general.t23.q13",
+      "type": "single",
+      "prompt": "What was special about the sheep Dolly?",
+      "options": [
+        {
+          "text": "First mammal cloned from an adult body cell",
+          "explanation": "Right."
+        },
+        {
+          "text": "First sheep born from IVF",
+          "explanation": "No."
+        },
+        {
+          "text": "First animal with a genetic code change",
+          "explanation": "No."
+        },
+        {
+          "text": "First sheep born from two mothers",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "She was born in 1996 in Scotland.",
+      "difficulty": 2,
+      "tags": ["cloning"]
+    }
+  ],
+  "sources": [
+    "Asexual reproduction in unicellular and multicellular organisms."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 23, 32 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
