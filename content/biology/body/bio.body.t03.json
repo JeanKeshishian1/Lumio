@@ -27,7 +27,12 @@
       },
       {
         "heading": "The spinal cord",
-        "body": "The **spinal cord** lies in the canal of the spine, from the base of the skull to about the first or second lumbar vertebra, and is about 45 cm long. In cross-section, the **grey matter** inside is shaped like a butterfly, surrounded by **white matter**.\n\nEach of the 31 pairs of **spinal nerves** joins the cord by two roots: the **dorsal (back) root** brings sensory signals in, and the **ventral (front) root** carries motor commands out. So spinal nerves are mixed.\n\nThe spinal cord has two functions:\n\n- **reflex**: it closes simple reflex arcs, such as the knee jerk and pulling a hand away from something hot;\n- **conduction**: its white matter carries signals up to the brain and down from it. If the cord is injured, the body below the injury loses sensation and voluntary movement."
+        "body": "The **spinal cord** lies in the canal of the spine, from the base of the skull to about the first or second lumbar vertebra, and is about 45 cm long. In cross-section, the **grey matter** inside is shaped like a butterfly, surrounded by **white matter**.\n\nEach of the 31 pairs of **spinal nerves** joins the cord by two roots: the **dorsal (back) root** brings sensory signals in, and the **ventral (front) root** carries motor commands out. So spinal nerves are mixed.\n\nThe spinal cord has two functions:\n\n- **reflex**: it closes simple reflex arcs, such as the knee jerk and pulling a hand away from something hot;\n- **conduction**: its white matter carries signals up to the brain and down from it. If the cord is injured, the body below the injury loses sensation and voluntary movement.",
+        "figure": {
+          "file": "bio.body.t03.reflex-arc.svg",
+          "alt": "Cross-section of the spinal cord, back at the top: butterfly-shaped grey matter inside white matter. A reflex arc runs from a receptor in the skin along a sensory neuron, whose cell body sits in the ganglion of the dorsal root, into the grey matter; an interneuron passes the signal to a motor neuron, which leaves by the ventral root and makes a muscle contract.",
+          "caption": "A reflex arc through the spinal cord: in by the dorsal root, out by the ventral root."
+        }
       },
       {
         "heading": "The brain",
