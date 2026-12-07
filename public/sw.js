@@ -5,7 +5,8 @@
 // - The app's static files (/_next/static, icons) are cached as they load, so
 //   the app opens fast. Their names change on every deploy, so a cached file
 //   never goes stale; old ones are trimmed.
-// - Push notifications are added in the reminders PR.
+// - Push notifications (reminders) show here; tapping one opens or focuses
+//   Lumio at the page it points to.
 //
 // Bump VERSION when this file changes how caching works: it clears old caches.
 
@@ -97,3 +98,46 @@ async function trim(cache) {
     if (new URL(key.url).pathname !== OFFLINE_URL) await cache.delete(key);
   }
 }
+
+// Push (docs/PLAN.md 3.5): the server sends { title, body, url, tag }.
+self.addEventListener("push", (event) => {
+  let message = { title: "Lumio", body: "", url: "/" };
+  try {
+    message = { ...message, ...event.data.json() };
+  } catch {
+    // Not JSON: show the default.
+  }
+  event.waitUntil(
+    self.registration.showNotification(message.title, {
+      body: message.body,
+      tag: message.tag,
+      icon: "/icons/icon-192.png",
+      badge: "/icons/icon-192.png",
+      data: { url: message.url },
+    }),
+  );
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const target = new URL(
+    event.notification.data?.url ?? "/",
+    self.location.origin,
+  );
+  // Only ever open Lumio's own pages.
+  const url = target.origin === self.location.origin ? target.href : "/";
+  event.waitUntil(
+    (async () => {
+      const windows = await self.clients.matchAll({
+        type: "window",
+        includeUncontrolled: true,
+      });
+      const open = windows.find((w) => w.url.startsWith(self.location.origin));
+      if (open) {
+        await open.focus();
+        return open.navigate(url);
+      }
+      return self.clients.openWindow(url);
+    })(),
+  );
+});
