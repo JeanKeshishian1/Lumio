@@ -1,0 +1,189 @@
+{
+  "id": "chem.organic.c04.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.organic.t35", "chem.organic.t36", "chem.organic.t37"],
+  "questions": [
+    {
+      "id": "chem.organic.c04.chapter.q01",
+      "type": "single",
+      "prompt": "Which functional group do fats contain?",
+      "options": [
+        {
+          "text": "Ester groups, –COO–",
+          "explanation": "Right: three per molecule."
+        },
+        {
+          "text": "Carboxyl groups, –COOH",
+          "explanation": "Those are in the acids before esterification."
+        },
+        {
+          "text": "Aldehyde groups, –CHO",
+          "explanation": "No."
+        },
+        {
+          "text": "Free hydroxyl groups",
+          "explanation": "Glycerol's –OH groups are all esterified."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fats are esters of glycerol.",
+      "difficulty": 2,
+      "tags": ["functional groups"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each compound to its class.",
+      "pairs": [
+        {
+          "left": "CH₃CHO",
+          "right": "Aldehyde"
+        },
+        {
+          "left": "CH₃COOH",
+          "right": "Carboxylic acid"
+        },
+        {
+          "left": "CH₃COOC₂H₅",
+          "right": "Ester"
+        },
+        {
+          "left": "C₁₇H₃₅COONa",
+          "right": "Soap (salt of a fatty acid)"
+        }
+      ],
+      "explanation": "The functional group decides the class.",
+      "difficulty": 2,
+      "tags": ["functional groups"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q03",
+      "type": "single",
+      "prompt": "What forms when tristearin is boiled with sodium hydroxide?",
+      "options": [
+        {
+          "text": "Glycerol and sodium stearate",
+          "explanation": "Right: saponification."
+        },
+        {
+          "text": "Glycerol and stearic acid",
+          "explanation": "That is acid hydrolysis."
+        },
+        {
+          "text": "Ethanol and sodium acetate",
+          "explanation": "Those come from ethyl acetate."
+        },
+        {
+          "text": "A solid fat",
+          "explanation": "That is hydrogenation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Alkaline hydrolysis gives the salt of the acid.",
+      "difficulty": 2,
+      "tags": ["saponification"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q04",
+      "type": "true_false",
+      "prompt": "Oleic acid and olive oil both decolourise bromine water.",
+      "answer": true,
+      "explanation": "True. Both contain C=C double bonds.",
+      "difficulty": 2,
+      "tags": ["unsaturation"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q05",
+      "type": "multiple",
+      "prompt": "Which reactions use hydrogen gas over a nickel catalyst? Select all that apply.",
+      "options": [
+        {
+          "text": "Acetaldehyde → ethanol",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Triolein → tristearin",
+          "explanation": "Yes: making margarine."
+        },
+        {
+          "text": "Oleic acid → stearic acid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Acetic acid → sodium acetate",
+          "explanation": "No: that uses NaOH."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Hydrogen adds to C=O in aldehydes and to C=C in unsaturated compounds.",
+      "difficulty": 3,
+      "tags": ["hydrogen"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q06",
+      "type": "ordering",
+      "prompt": "Put the steps in order to make ethyl acetate starting from acetaldehyde.",
+      "items": [
+        "Oxidise part of the acetaldehyde to acetic acid",
+        "Reduce the rest to ethanol",
+        "Heat acid and alcohol with conc. H₂SO₄"
+      ],
+      "explanation": "An ester needs an acid and an alcohol; both can come from the aldehyde.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q07",
+      "type": "single",
+      "prompt": "Which part of a soap particle dissolves in grease?",
+      "options": [
+        {
+          "text": "The long hydrocarbon tail",
+          "explanation": "Right: it is hydrophobic."
+        },
+        {
+          "text": "The –COO⁻ head",
+          "explanation": "That faces the water."
+        },
+        {
+          "text": "The sodium ion",
+          "explanation": "It stays in the water."
+        },
+        {
+          "text": "The glycerol part",
+          "explanation": "Soap has no glycerol."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Tails dissolve in grease, heads in water, so grease is carried off.",
+      "difficulty": 2,
+      "tags": ["soap"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "The only carboxylic acid that gives a silver mirror is ___ acid.",
+      "answer": ["formic", "methanoic"],
+      "explanation": "Its molecule contains an aldehyde group.",
+      "difficulty": 1,
+      "tags": ["formic acid"]
+    },
+    {
+      "id": "chem.organic.c04.chapter.q09",
+      "type": "numeric",
+      "prompt": "What mass of glycerol forms when 0.3 mol of tristearin is saponified? (M(glycerol) = 92 g/mol)",
+      "answer": 27.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.3 * 92",
+      "explanation": "1 mol fat gives 1 mol glycerol: 0.3 × 92 = 27.6 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 19 to 21 and 27)",
+    "reviewedAt": "2026-12-07"
+  }
+}
