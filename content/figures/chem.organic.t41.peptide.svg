@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 236">
+  <!-- Two amino acids join by condensation into a dipeptide. -->
+  <path d="M44 64L60 64"/>
+  <path d="M96 64L112 64"/>
+  <path d="M130 64L140 64"/>
+  <path d="M119 53V38M125 53V38"/>
+  <text x="26" y="69" text-anchor="middle">H₂N</text>
+  <text x="78" y="69" text-anchor="middle">CH₂</text>
+  <text x="122" y="69" text-anchor="middle">C</text>
+  <text x="122" y="33" text-anchor="middle">O</text>
+  <rect class="sky thin" x="140" y="50" width="32" height="24" rx="7"/>
+  <text x="156" y="69" text-anchor="middle">OH</text>
+  <text x="186" y="69" text-anchor="middle">+</text>
+  <path d="M216 64L226 64"/>
+  <path d="M236 75L236 86"/>
+  <path d="M246 64L258 64"/>
+  <path d="M270 75L270 86"/>
+  <path d="M283 64L291 64"/>
+  <rect class="sky thin" x="193" y="50" width="22" height="24" rx="7"/>
+  <text x="204" y="69" text-anchor="middle">H</text>
+  <text x="236" y="69" text-anchor="middle">N</text>
+  <text x="236" y="103" text-anchor="middle">H</text>
+  <text x="270" y="69" text-anchor="middle">CH</text>
+  <text x="270" y="103" text-anchor="middle">CH₃</text>
+  <text x="314" y="69" text-anchor="middle">COOH</text>
+  <text class="small muted" x="78" y="102" text-anchor="middle">glycine</text>
+  <path class="bold" d="M170 118V140"/>
+  <path class="ink no-line" d="M164 138L170 148L176 138Z"/>
+  <text class="small plain" x="182" y="136">H₂O leaves</text>
+  <rect class="rose" x="108" y="168" width="76" height="28" rx="8"/>
+  <path d="M44 184L60 184"/>
+  <path d="M96 184L112 184"/>
+  <path d="M130 184L156 184"/>
+  <path d="M119 173V158M125 173V158"/>
+  <path d="M166 195L166 206"/>
+  <path d="M178 184L196 184"/>
+  <path d="M212 195L212 206"/>
+  <path d="M226 184L248 184"/>
+  <text x="26" y="189" text-anchor="middle">H₂N</text>
+  <text x="78" y="189" text-anchor="middle">CH₂</text>
+  <text x="122" y="189" text-anchor="middle">C</text>
+  <text x="122" y="153" text-anchor="middle">O</text>
+  <text x="166" y="189" text-anchor="middle">N</text>
+  <text x="166" y="223" text-anchor="middle">H</text>
+  <text x="212" y="189" text-anchor="middle">CH</text>
+  <text x="212" y="223" text-anchor="middle">CH₃</text>
+  <text x="272" y="189" text-anchor="middle">COOH</text>
+  <text class="small" x="196" y="158">peptide bond</text>
+  <text class="small muted" x="336" y="230" text-anchor="end">a dipeptide</text>
+</svg>

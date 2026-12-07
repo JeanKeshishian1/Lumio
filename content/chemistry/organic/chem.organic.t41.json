@@ -29,7 +29,12 @@
       },
       {
         "heading": "Peptides",
-        "body": "The –COOH of one amino acid and the –NH₂ of another react by **condensation**, releasing water and forming the **peptide bond**, **–CO–NH–**:\n\nH₂N–CH₂–COOH + H₂N–CH(CH₃)–COOH → H₂N–CH₂–CO–NH–CH(CH₃)–COOH + H₂O\n\nThe product, **glycylalanine**, is a **dipeptide**. Chains of many amino acids are **polypeptides**; a chain of n amino acids has n − 1 peptide bonds and releases n − 1 molecules of water as it forms. Emil Fischer proposed this peptide theory of protein structure in the early 1900s."
+        "body": "The –COOH of one amino acid and the –NH₂ of another react by **condensation**, releasing water and forming the **peptide bond**, **–CO–NH–**:\n\nH₂N–CH₂–COOH + H₂N–CH(CH₃)–COOH → H₂N–CH₂–CO–NH–CH(CH₃)–COOH + H₂O\n\nThe product, **glycylalanine**, is a **dipeptide**. Chains of many amino acids are **polypeptides**; a chain of n amino acids has n − 1 peptide bonds and releases n − 1 molecules of water as it forms. Emil Fischer proposed this peptide theory of protein structure in the early 1900s.",
+        "figure": {
+          "file": "chem.organic.t41.peptide.svg",
+          "alt": "Glycine and alanine joining. The OH of glycine’s carboxyl group and one H of alanine’s amino group leave as a molecule of water. The carbon of the C=O group then bonds to the nitrogen, forming the peptide bond –CO–NH– of the dipeptide glycylalanine.",
+          "caption": "Condensation: –OH from one amino acid and –H from the next leave as water, and –CO–NH– joins them."
+        }
       },
       {
         "heading": "Proteins",
