@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Nunito } from "next/font/google";
 import { RegisterServiceWorker } from "@/components/pwa/RegisterServiceWorker";
 import { APP_COLORS } from "@/lib/theme/app-colors";
-import { THEME_INIT_SCRIPT } from "@/lib/theme/prefs";
+import { DEFAULT_THEME_PREFS, THEME_INIT_SCRIPT } from "@/lib/theme/prefs";
 import "./globals.css";
 
 /** Friendly rounded sans for the UI. */
@@ -45,6 +45,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     // hydrates, so <html> is allowed to differ from the server render.
     <html
       lang="en"
+      data-theme={DEFAULT_THEME_PREFS.mode}
       className={`${nunito.variable} ${fraunces.variable} h-full antialiased`}
       suppressHydrationWarning
     >

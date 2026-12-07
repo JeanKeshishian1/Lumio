@@ -29,8 +29,9 @@ export type ThemePrefs = {
   hue: number;
 };
 
+/** Light until the learner picks Auto or Dark under Me, Appearance. */
 export const DEFAULT_THEME_PREFS: ThemePrefs = {
-  mode: "system",
+  mode: "light",
   accent: "lavender",
   hue: 290,
 };
@@ -83,10 +84,11 @@ export function serializeThemePrefs(prefs: ThemePrefs): string {
 }
 
 /**
- * Runs in <head> before first paint, so a saved dark mode or accent never
- * flashes the default. Kept tiny and defensive: it only trusts values it can
+ * Runs in <head> before first paint, so a saved mode or accent never
+ * flashes the default. <html> is rendered with data-theme="light" (the
+ * default); a saved Auto removes it so CSS follows the device. Kept tiny and defensive: it only trusts values it can
  * check.
  */
 export const THEME_INIT_SCRIPT = `(function(){try{var p=JSON.parse(localStorage.getItem(${JSON.stringify(
   THEME_STORAGE_KEY,
-)})||"null");if(!p)return;var d=document.documentElement;if(p.mode==="light"||p.mode==="dark")d.dataset.theme=p.mode;if(typeof p.hue==="number"&&p.hue>=0&&p.hue<360)d.style.setProperty("--accent-h",String(p.hue))}catch(e){}})()`;
+)})||"null");if(!p)return;var d=document.documentElement;if(p.mode==="system")delete d.dataset.theme;else if(p.mode==="light"||p.mode==="dark")d.dataset.theme=p.mode;if(typeof p.hue==="number"&&p.hue>=0&&p.hue<360)d.style.setProperty("--accent-h",String(p.hue))}catch(e){}})()`;

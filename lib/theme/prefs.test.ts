@@ -26,9 +26,9 @@ describe("parseThemePrefs", () => {
     expect(parseThemePrefs("42")).toEqual(DEFAULT_THEME_PREFS);
   });
 
-  it("defaults to Lavender and following the system", () => {
+  it("defaults to Lavender in light mode", () => {
     expect(DEFAULT_THEME_PREFS).toEqual({
-      mode: "system",
+      mode: "light",
       accent: "lavender",
       hue: 290,
     });
@@ -43,7 +43,7 @@ describe("parseThemePrefs", () => {
 
   it("ignores an unknown mode", () => {
     expect(parseThemePrefs('{"mode":"sepia","accent":"mint"}').mode).toBe(
-      "system",
+      "light",
     );
   });
 
@@ -59,7 +59,7 @@ describe("parseThemePrefs", () => {
 
   it("keeps a custom hue, normalized", () => {
     expect(parseThemePrefs('{"accent":"custom","hue":400}')).toEqual({
-      mode: "system",
+      mode: "light",
       accent: "custom",
       hue: 40,
     });
@@ -87,7 +87,8 @@ describe("THEME_INIT_SCRIPT", () => {
   function run(saved: string | null) {
     const style = new Map<string, string>();
     const root = {
-      dataset: {} as Record<string, string>,
+      // As the server renders it: light by default.
+      dataset: { theme: "light" } as Record<string, string>,
       style: { setProperty: (k: string, v: string) => style.set(k, v) },
     };
     const localStorage = { getItem: () => saved };
@@ -97,8 +98,8 @@ describe("THEME_INIT_SCRIPT", () => {
     return { theme: root.dataset.theme, hue: style.get("--accent-h") };
   }
 
-  it("does nothing when nothing is saved", () => {
-    expect(run(null)).toEqual({ theme: undefined, hue: undefined });
+  it("keeps the light default when nothing is saved", () => {
+    expect(run(null)).toEqual({ theme: "light", hue: undefined });
   });
 
   it("applies a saved mode and hue", () => {
@@ -108,11 +109,11 @@ describe("THEME_INIT_SCRIPT", () => {
     });
   });
 
-  it("leaves the system mode to CSS and skips bad values", () => {
+  it("hands Auto to CSS and skips bad values", () => {
     expect(run('{"mode":"system","hue":999}')).toEqual({
       theme: undefined,
       hue: undefined,
     });
-    expect(run("{oops")).toEqual({ theme: undefined, hue: undefined });
+    expect(run("{oops")).toEqual({ theme: "light", hue: undefined });
   });
 });

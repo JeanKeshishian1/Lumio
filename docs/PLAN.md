@@ -411,8 +411,8 @@ with lots of white space, rounded cards and soft fills; plus a warm cream
   `profile` row once the database exists (PR 6).
 - **Light mode**: warm off-white/cream background, white cards.
   **Dark mode**: deep plum-navy background, slightly lifted cards, accents
-  softened. Follows the device setting by default ("Auto"); the learner can
-  force Light or Dark.
+  softened. Light by default; the learner can pick Dark or "Auto" (follow
+  the device setting) under Me, Appearance.
 - **Shape and type**: 20 to 24px card radius, pill buttons, generous spacing;
   a friendly rounded sans for UI (e.g. Nunito or Plus Jakarta Sans) and a soft
   serif for big headings (e.g. Fraunces), like the summary-card reference.
