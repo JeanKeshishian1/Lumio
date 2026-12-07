@@ -1,0 +1,449 @@
+{
+  "id": "chem.organic.t38",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c05",
+  "number": 38,
+  "title": "Glucose and carbohydrates",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Carbohydrates",
+        "body": "**Carbohydrates** are natural compounds of C, H and O, many of which fit the formula **Cₙ(H₂O)ₘ**, which gave them their name (\"carbon hydrates\"). Plants make them by **photosynthesis**: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll).\n\nThey are grouped by size:\n\n| Group | Examples | Hydrolysis |\n|---|---|---|\n| **Monosaccharides** | glucose, fructose, ribose | not hydrolysed |\n| **Disaccharides** | sucrose, maltose, lactose | give 2 monosaccharides |\n| **Polysaccharides** | starch, cellulose, glycogen | give many monosaccharides |"
+      },
+      {
+        "heading": "Structure of glucose",
+        "body": "**Glucose**, C₆H₁₂O₆ (grape sugar), is a colourless crystalline solid that dissolves well in water and tastes sweet.\n\nIts molecule has **two kinds of functional group**, so glucose is an **aldehyde alcohol**:\n\n- **five hydroxyl groups** (–OH), like a polyhydric alcohol;\n- **one aldehyde group** (–CHO) at carbon 1.\n\nIn the open-chain form: CH₂OH–(CHOH)₄–CHO.\n\nIn solution, most glucose molecules close into a **six-membered ring**: the –OH on carbon 5 adds to the C=O of carbon 1. Depending on where the new –OH on carbon 1 points, the ring is **α-glucose** (–OH below the ring) or **β-glucose** (–OH above). The ring and chain forms constantly turn into each other, so the solution still gives aldehyde reactions.\n\n**Fructose** (fruit sugar) has the same formula C₆H₁₂O₆ but a **keto group** (C=O inside the chain) instead of –CHO, so it is an **isomer** of glucose. It is the sweetest natural sugar."
+      },
+      {
+        "heading": "Chemical properties of glucose",
+        "body": "**As a polyhydric alcohol**: glucose dissolves fresh **Cu(OH)₂** at room temperature into a **bright blue solution**, and forms esters (for example with five acetic acid molecules).\n\n**As an aldehyde**:\n\n- **silver mirror**: CH₂OH(CHOH)₄CHO + Ag₂O → CH₂OH(CHOH)₄COOH + 2Ag↓ (gluconic acid);\n- on **heating with Cu(OH)₂**, the blue solution gives a **red-brick Cu₂O** precipitate;\n- **hydrogenation** gives the six-hydroxyl alcohol **sorbitol**, used as a sweetener.\n\nSo one test tube shows both natures: blue solution in the cold (alcohol), red precipitate on heating (aldehyde).\n\n**Fermentation** by microorganisms:\n\n- **alcoholic** (yeast): C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂;\n- **lactic acid** (bacteria, also in working muscles): C₆H₁₂O₆ → 2CH₃–CH(OH)–COOH (souring of milk, pickling cabbage).\n\n**In cells**, glucose is oxidised to release energy: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (about 2,800 kJ per mole)."
+      },
+      {
+        "heading": "Occurrence and uses",
+        "body": "Glucose occurs in grapes, fruits and honey, and in **blood**, where its level is held at about **0.1%** (roughly 3.3–5.5 mmol/L when fasting). It is the brain's main fuel.\n\nIt is made in industry by **hydrolysis of starch** with acid or enzymes: (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆.\n\n**Uses**: medicine (as a quick energy source, given into a vein), confectionery, making vitamin C, ethanol and lactic acid, and silvering mirrors."
+      }
+    ],
+    "keyPoints": [
+      "Carbohydrates: mono- (glucose, fructose), di- (sucrose, maltose, lactose) and polysaccharides (starch, cellulose, glycogen).",
+      "Glucose C₆H₁₂O₆ is an aldehyde alcohol: five –OH groups and one –CHO.",
+      "In solution glucose forms α- and β-rings that interconvert with the open chain.",
+      "Fructose is an isomer of glucose with a keto group.",
+      "Glucose dissolves Cu(OH)₂ to a blue solution (alcohol) and gives a silver mirror and red Cu₂O on heating (aldehyde).",
+      "Alcoholic fermentation gives ethanol + CO₂; lactic fermentation gives lactic acid."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t38.f01",
+      "front": "Molecular formula of glucose",
+      "back": "C₆H₁₂O₆."
+    },
+    {
+      "id": "chem.organic.t38.f02",
+      "front": "Functional groups of glucose",
+      "back": "Five –OH and one –CHO: an aldehyde alcohol."
+    },
+    {
+      "id": "chem.organic.t38.f03",
+      "front": "Open-chain glucose",
+      "back": "CH₂OH–(CHOH)₄–CHO."
+    },
+    {
+      "id": "chem.organic.t38.f04",
+      "front": "α- vs β-glucose",
+      "back": "–OH on carbon 1 below vs above the ring."
+    },
+    {
+      "id": "chem.organic.t38.f05",
+      "front": "Fructose",
+      "back": "Isomer of glucose with a keto group; the sweetest sugar."
+    },
+    {
+      "id": "chem.organic.t38.f06",
+      "front": "Glucose + Cu(OH)₂, cold",
+      "back": "Bright blue solution (alcohol groups)."
+    },
+    {
+      "id": "chem.organic.t38.f07",
+      "front": "Glucose + Cu(OH)₂, heated",
+      "back": "Red-brick Cu₂O (aldehyde group)."
+    },
+    {
+      "id": "chem.organic.t38.f08",
+      "front": "Glucose + Ag₂O (NH₃)",
+      "back": "Gluconic acid + silver mirror."
+    },
+    {
+      "id": "chem.organic.t38.f09",
+      "front": "Hydrogenation of glucose",
+      "back": "Sorbitol, a six-hydroxyl alcohol."
+    },
+    {
+      "id": "chem.organic.t38.f10",
+      "front": "Alcoholic fermentation",
+      "back": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂."
+    },
+    {
+      "id": "chem.organic.t38.f11",
+      "front": "Lactic fermentation",
+      "back": "C₆H₁₂O₆ → 2CH₃CH(OH)COOH."
+    },
+    {
+      "id": "chem.organic.t38.f12",
+      "front": "Photosynthesis equation",
+      "back": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+    },
+    {
+      "id": "chem.organic.t38.f13",
+      "front": "Blood glucose level",
+      "back": "About 0.1%."
+    },
+    {
+      "id": "chem.organic.t38.f14",
+      "front": "Industrial source of glucose",
+      "back": "Hydrolysis of starch."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t38.e01",
+      "prompt": "What mass of silver forms when 18 g of glucose reacts with excess ammonia solution of silver oxide? (M: C₆H₁₂O₆ 180, Ag 108 g/mol)",
+      "answer": 21.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "18 / 180 * 2 * 108",
+      "hints": ["One –CHO group gives 2 Ag."],
+      "solution": "n(glucose) = 0.1 mol; n(Ag) = 0.2 mol; m = **21.6 g**."
+    },
+    {
+      "id": "chem.organic.t38.e02",
+      "prompt": "What mass of glucose forms in photosynthesis from 13.44 L of CO₂ (STP)? (M(C₆H₁₂O₆) = 180 g/mol)",
+      "answer": 18,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "13.44 / 22.4 / 6 * 180",
+      "hints": ["6CO₂ → 1 C₆H₁₂O₆."],
+      "solution": "n(CO₂) = 0.6 mol; n(glucose) = 0.1 mol; m = **18 g**."
+    },
+    {
+      "id": "chem.organic.t38.e03",
+      "prompt": "What volume of oxygen (STP) is released by a plant that makes 90 g of glucose? (M(C₆H₁₂O₆) = 180 g/mol)",
+      "answer": 67.2,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "90 / 180 * 6 * 22.4",
+      "hints": ["1 mol glucose comes with 6 mol O₂."],
+      "solution": "n(glucose) = 0.5 mol; n(O₂) = 3 mol; V = **67.2 L**."
+    },
+    {
+      "id": "chem.organic.t38.e04",
+      "prompt": "What mass of lactic acid forms by lactic fermentation of 36 g of glucose? (M: C₆H₁₂O₆ 180, C₃H₆O₃ 90 g/mol)",
+      "answer": 36,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "36 / 180 * 2 * 90",
+      "hints": ["C₆H₁₂O₆ → 2C₃H₆O₃."],
+      "solution": "n(glucose) = 0.2 mol; n(acid) = 0.4 mol; m = 0.4 × 90 = **36 g** (no mass is lost)."
+    },
+    {
+      "id": "chem.organic.t38.e05",
+      "prompt": "Alcoholic fermentation of glucose released 4.48 L of CO₂ (STP). What mass of ethanol formed? (M(C₂H₅OH) = 46 g/mol)",
+      "answer": 9.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.48 / 22.4 * 46",
+      "hints": ["CO₂ and ethanol form in equal moles."],
+      "solution": "n(CO₂) = 0.2 mol = n(ethanol); m = 0.2 × 46 = **9.2 g**."
+    },
+    {
+      "id": "chem.organic.t38.e06",
+      "prompt": "How much glucose (g) is needed to make 200 g of a 5% glucose solution for a drip?",
+      "answer": 10,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "200 * 0.05",
+      "hints": ["m(solute) = m(solution) × mass fraction."],
+      "solution": "200 × 0.05 = **10 g**."
+    },
+    {
+      "id": "chem.organic.t38.e07",
+      "prompt": "Fermenting 360 g of glucose gave 147.2 g of ethanol. What was the yield? (M: C₆H₁₂O₆ 180, C₂H₅OH 46 g/mol)",
+      "answer": 80,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "147.2 / (360 / 180 * 2 * 46) * 100",
+      "hints": ["Theoretical: 2 mol glucose → 4 mol ethanol."],
+      "solution": "1. Theory: 4 × 46 = 184 g.\n2. 147.2 / 184 × 100% = **80%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t38.q01",
+      "type": "single",
+      "prompt": "Which functional groups does a glucose molecule contain?",
+      "options": [
+        {
+          "text": "Five hydroxyl groups and one aldehyde group",
+          "explanation": "Right: an aldehyde alcohol."
+        },
+        {
+          "text": "One carboxyl group",
+          "explanation": "That would be an acid."
+        },
+        {
+          "text": "Six hydroxyl groups only",
+          "explanation": "That is sorbitol."
+        },
+        {
+          "text": "A keto group and five hydroxyl groups",
+          "explanation": "That is fructose."
+        }
+      ],
+      "answer": 0,
+      "explanation": "CH₂OH–(CHOH)₄–CHO.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t38.q02",
+      "type": "matching",
+      "prompt": "Match each carbohydrate to its group.",
+      "pairs": [
+        {
+          "left": "Fructose",
+          "right": "Monosaccharide"
+        },
+        {
+          "left": "Maltose",
+          "right": "Disaccharide"
+        },
+        {
+          "left": "Cellulose",
+          "right": "Polysaccharide"
+        }
+      ],
+      "explanation": "Mono- can't be hydrolysed; di- give two units; poly- give many.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "chem.organic.t38.q03",
+      "type": "true_false",
+      "prompt": "Glucose and fructose are isomers.",
+      "answer": true,
+      "explanation": "True. Both are C₆H₁₂O₆, with –CHO and C=O respectively.",
+      "difficulty": 2,
+      "tags": ["isomers"]
+    },
+    {
+      "id": "chem.organic.t38.q04",
+      "type": "single",
+      "prompt": "How do α- and β-glucose differ?",
+      "options": [
+        {
+          "text": "In the position of the –OH group on carbon 1",
+          "explanation": "Right."
+        },
+        {
+          "text": "In their molecular formula",
+          "explanation": "Both are C₆H₁₂O₆."
+        },
+        {
+          "text": "α is a chain, β is a ring",
+          "explanation": "Both are rings."
+        },
+        {
+          "text": "β has no –OH groups",
+          "explanation": "Both have five."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Below the ring in α, above in β.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t38.q05",
+      "type": "matching",
+      "prompt": "Match each observation with glucose to the group responsible.",
+      "pairs": [
+        {
+          "left": "Blue solution with Cu(OH)₂ in the cold",
+          "right": "Several –OH groups"
+        },
+        {
+          "left": "Red-brick precipitate with Cu(OH)₂ on heating",
+          "right": "–CHO group"
+        },
+        {
+          "left": "Silver mirror with Ag₂O in NH₃",
+          "right": "–CHO group"
+        }
+      ],
+      "explanation": "Glucose shows both alcohol and aldehyde reactions.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t38.q06",
+      "type": "fill_blank",
+      "prompt": "Hydrogenating glucose gives the six-hydroxyl alcohol ___, used as a sweetener.",
+      "answer": ["sorbitol"],
+      "explanation": "H₂ adds to the C=O of the aldehyde group.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t38.q07",
+      "type": "matching",
+      "prompt": "Match each fermentation to its products.",
+      "pairs": [
+        {
+          "left": "Alcoholic (yeast)",
+          "right": "Ethanol and CO₂"
+        },
+        {
+          "left": "Lactic acid (bacteria)",
+          "right": "Lactic acid"
+        },
+        {
+          "left": "Full oxidation in cells",
+          "right": "CO₂ and water"
+        }
+      ],
+      "explanation": "Fermentations are incomplete breakdowns; respiration is complete.",
+      "difficulty": 2,
+      "tags": ["fermentation"]
+    },
+    {
+      "id": "chem.organic.t38.q08",
+      "type": "single",
+      "prompt": "About what percentage of blood is glucose?",
+      "options": [
+        {
+          "text": "0.1%",
+          "explanation": "Right."
+        },
+        {
+          "text": "10%",
+          "explanation": "Far too high."
+        },
+        {
+          "text": "1%",
+          "explanation": "Ten times too high."
+        },
+        {
+          "text": "0.001%",
+          "explanation": "Too low."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Insulin and glucagon keep it near this level.",
+      "difficulty": 2,
+      "tags": ["occurrence"]
+    },
+    {
+      "id": "chem.organic.t38.q09",
+      "type": "multiple",
+      "prompt": "Which are uses of glucose? Select all that apply.",
+      "options": [
+        {
+          "text": "Quick energy in medicine",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making vitamin C",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Silvering mirrors",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making soap",
+          "explanation": "No: soap comes from fats."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Its aldehyde group reduces silver.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t38.q10",
+      "type": "single",
+      "prompt": "How is glucose made in industry?",
+      "options": [
+        {
+          "text": "By hydrolysis of starch",
+          "explanation": "Right."
+        },
+        {
+          "text": "By fermentation of ethanol",
+          "explanation": "That goes the other way."
+        },
+        {
+          "text": "By oxidising fructose",
+          "explanation": "No."
+        },
+        {
+          "text": "From coal tar",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t38.q11",
+      "type": "ordering",
+      "prompt": "Put the substances in order along the path from the air to a glass of wine.",
+      "items": ["CO₂", "Glucose (photosynthesis)", "Ethanol (fermentation)"],
+      "explanation": "Plants fix CO₂ into glucose; yeast turns glucose into ethanol and CO₂.",
+      "difficulty": 2,
+      "tags": ["photosynthesis"]
+    },
+    {
+      "id": "chem.organic.t38.q12",
+      "type": "true_false",
+      "prompt": "Even though most glucose in solution is in ring form, the solution still gives a silver mirror.",
+      "answer": true,
+      "explanation": "True. Rings keep opening into the chain form with its –CHO group.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t38.q13",
+      "type": "numeric",
+      "prompt": "How many grams of ethanol form from 0.5 mol of glucose by alcoholic fermentation? (M(C₂H₅OH) = 46 g/mol)",
+      "answer": 46,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.5 * 2 * 46",
+      "explanation": "1 mol glucose → 2 mol ethanol: 1 mol × 46 = 46 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Carbohydrates. Glucose, structure, properties, uses."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 25, and OpenStax Biology 2e, chapter 3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
