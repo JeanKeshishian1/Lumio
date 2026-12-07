@@ -1,0 +1,84 @@
+{
+  "id": "chem.general.c04.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.general.t10", "chem.general.t11"],
+  "questions": [
+    {
+      "id": "chem.general.c04.pair1.q01",
+      "type": "numeric",
+      "prompt": "Sodium sulfate solution is electrolysed with a current of 2 A for 9650 s. What volume of hydrogen (STP) forms at the cathode? (F = 96,500 C/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2 * 9650 / 96500 / 2 * 22.4",
+      "explanation": "Q = 2 × 9650 = 19,300 C = 0.2 mol of electrons. 2H₂O + 2e⁻ → H₂ + 2OH⁻, so 0.1 mol H₂ = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["electrolysis", "faraday"]
+    },
+    {
+      "id": "chem.general.c04.pair1.q02",
+      "type": "multiple",
+      "prompt": "Hydrogen made by electrolysis is used for ammonia synthesis: N₂ + 3H₂ ⇌ 2NH₃, ΔH < 0. Which changes raise the equilibrium yield of ammonia? Select all that apply.",
+      "options": [
+        {
+          "text": "Raising the pressure",
+          "explanation": "Yes: 4 gas molecules become 2."
+        },
+        {
+          "text": "Removing ammonia as it forms",
+          "explanation": "Yes: removing a product pulls the equilibrium right."
+        },
+        {
+          "text": "Adding an iron catalyst",
+          "explanation": "No: a catalyst only makes equilibrium come sooner."
+        },
+        {
+          "text": "Raising the temperature",
+          "explanation": "No: the forward reaction is exothermic, so heating shifts it left."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Pressure and product removal shift the equilibrium right; a catalyst changes only the rate.",
+      "difficulty": 2,
+      "tags": ["equilibrium", "electrolysis"]
+    },
+    {
+      "id": "chem.general.c04.pair1.q03",
+      "type": "numeric",
+      "prompt": "A reaction goes 4 times faster at 40 °C than at 20 °C. What is its temperature coefficient?",
+      "answer": 2,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "4^(10 / 20)",
+      "explanation": "γ^((40 − 20)/10) = γ² = 4, so γ = 2.",
+      "difficulty": 2,
+      "tags": ["rate", "van 't Hoff"]
+    },
+    {
+      "id": "chem.general.c04.pair1.q04",
+      "type": "true_false",
+      "prompt": "Raising the temperature speeds up both the forward and the reverse reaction of an equilibrium.",
+      "answer": true,
+      "explanation": "True. Both rates grow, but the endothermic direction grows more, which is why the equilibrium shifts that way.",
+      "difficulty": 1,
+      "tags": ["equilibrium", "rate"]
+    },
+    {
+      "id": "chem.general.c04.pair1.q05",
+      "type": "numeric",
+      "prompt": "0.6 mol of hydrogen from electrolysis and 0.2 mol of nitrogen are put into a 1 L vessel. At equilibrium, [NH₃] = 0.2 mol/L. What is the equilibrium concentration of hydrogen?",
+      "answer": 0.3,
+      "unit": "mol/L",
+      "tolerance": 0.001,
+      "check": "0.6 - 0.2 * 3 / 2",
+      "explanation": "N₂ + 3H₂ ⇌ 2NH₃: forming 0.2 mol NH₃ used 0.3 mol H₂, so [H₂] = 0.6 − 0.3 = 0.3 mol/L.",
+      "difficulty": 3,
+      "tags": ["equilibrium", "electrolysis"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}

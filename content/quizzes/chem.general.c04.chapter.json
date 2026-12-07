@@ -1,0 +1,183 @@
+{
+  "id": "chem.general.c04.chapter",
+  "kind": "chapter",
+  "topicIds": ["chem.general.t10", "chem.general.t11", "chem.general.t12"],
+  "questions": [
+    {
+      "id": "chem.general.c04.chapter.q01",
+      "type": "single",
+      "prompt": "Phenolphthalein is added to sodium chloride solution, which is then electrolysed. Where does the solution turn crimson?",
+      "options": [
+        {
+          "text": "Near the cathode",
+          "explanation": "Right: 2H₂O + 2e⁻ → H₂ + 2OH⁻ makes it alkaline there."
+        },
+        {
+          "text": "Near the anode",
+          "explanation": "Chlorine forms there; the solution doesn't become alkaline."
+        },
+        {
+          "text": "Nowhere; NaCl solution is neutral",
+          "explanation": "It is neutral before electrolysis, but OH⁻ forms at the cathode."
+        },
+        {
+          "text": "Everywhere at once",
+          "explanation": "OH⁻ forms only at the cathode."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water is reduced at the cathode, giving hydroxide ions, which turn phenolphthalein crimson.",
+      "difficulty": 2,
+      "tags": ["electrolysis", "hydrolysis"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q02",
+      "type": "single",
+      "prompt": "How does the pH of copper(II) sulfate solution change during electrolysis with inert electrodes?",
+      "options": [
+        {
+          "text": "It falls: sulfuric acid builds up",
+          "explanation": "Right: 2CuSO₄ + 2H₂O → 2Cu + O₂ + 2H₂SO₄."
+        },
+        {
+          "text": "It rises: an alkali forms",
+          "explanation": "No alkali forms here."
+        },
+        {
+          "text": "It stays at 7",
+          "explanation": "CuSO₄ solution is acidic to start with, and acid builds up."
+        },
+        {
+          "text": "It rises: copper ions are removed",
+          "explanation": "H⁺ from water oxidation builds up, so pH falls."
+        }
+      ],
+      "answer": 0,
+      "explanation": "O₂ forms at the anode and leaves H⁺ behind, so H₂SO₄ accumulates and pH falls.",
+      "difficulty": 2,
+      "tags": ["electrolysis", "acids"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which salt solutions have pH < 7? Select all that apply.",
+      "options": [
+        {
+          "text": "CuSO₄",
+          "explanation": "Yes: weak base + strong acid."
+        },
+        {
+          "text": "NH₄Cl",
+          "explanation": "Yes: weak base + strong acid."
+        },
+        {
+          "text": "ZnCl₂",
+          "explanation": "Yes: weak base + strong acid."
+        },
+        {
+          "text": "Na₂CO₃",
+          "explanation": "No: alkaline."
+        },
+        {
+          "text": "KNO₃",
+          "explanation": "No: neutral."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Cation hydrolysis (Cu²⁺, NH₄⁺, Zn²⁺) releases H⁺.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q04",
+      "type": "single",
+      "prompt": "Sodium carbonate is hydrolysed: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻. Which addition suppresses this hydrolysis?",
+      "options": [
+        {
+          "text": "A little sodium hydroxide",
+          "explanation": "Right: more OH⁻ shifts the equilibrium left."
+        },
+        {
+          "text": "A little hydrochloric acid",
+          "explanation": "H⁺ removes OH⁻, so hydrolysis goes further."
+        },
+        {
+          "text": "More water",
+          "explanation": "Dilution increases the degree of hydrolysis."
+        },
+        {
+          "text": "Heating",
+          "explanation": "Hydrolysis is endothermic, so heating increases it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "By Le Chatelier's principle, adding a product (OH⁻) shifts the equilibrium back to the left.",
+      "difficulty": 3,
+      "tags": ["hydrolysis", "Le Chatelier"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q05",
+      "type": "true_false",
+      "prompt": "Heating sodium carbonate solution makes it more alkaline, because hydrolysis is endothermic.",
+      "answer": true,
+      "explanation": "True. Hydrolysis is the reverse of neutralisation, which is exothermic, so heating shifts it right and produces more OH⁻.",
+      "difficulty": 3,
+      "tags": ["hydrolysis", "Le Chatelier"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q06",
+      "type": "numeric",
+      "prompt": "Sodium chloride solution is electrolysed at 4 A for 4825 s. What mass of sodium hydroxide forms? (F = 96,500 C/mol, M(NaOH) = 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4 * 4825 / 96500 * 40",
+      "explanation": "Q = 19,300 C = 0.2 mol e⁻. Each electron gives one OH⁻, so 0.2 mol NaOH = 8 g.",
+      "difficulty": 2,
+      "tags": ["electrolysis", "faraday"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q07",
+      "type": "numeric",
+      "prompt": "The 8 g of sodium hydroxide from the electrolysis is neutralised completely with sulfuric acid. What mass of H₂SO₄ is needed? (M(H₂SO₄) = 98 g/mol)",
+      "answer": 9.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "8 / 40 / 2 * 98",
+      "explanation": "2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. 0.2 mol NaOH needs 0.1 mol H₂SO₄ = 9.8 g.",
+      "difficulty": 2,
+      "tags": ["neutralisation"]
+    },
+    {
+      "id": "chem.general.c04.chapter.q08",
+      "type": "matching",
+      "prompt": "Match each term from this chapter to what it means.",
+      "pairs": [
+        {
+          "left": "Cathode",
+          "right": "Where reduction happens"
+        },
+        {
+          "left": "Catalyst",
+          "right": "Lowers the activation energy"
+        },
+        {
+          "left": "Amphoteric oxide",
+          "right": "Reacts with acids and alkalis"
+        },
+        {
+          "left": "Hydrolysis of Na₂CO₃",
+          "right": "Makes the solution alkaline"
+        }
+      ],
+      "explanation": "One key idea from each topic of chapter 4.",
+      "difficulty": 1,
+      "tags": ["review"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
