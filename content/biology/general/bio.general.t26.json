@@ -1,0 +1,371 @@
+{
+  "id": "bio.general.t26",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c09",
+  "number": 26,
+  "title": "Gametogenesis",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What gametogenesis is",
+        "body": "**Gametogenesis** is the formation of gametes in the sex glands (**gonads**). The formation of sperm in the **testes** is **spermatogenesis**; the formation of eggs in the **ovaries** is **oogenesis** (ovogenesis).\n\nBoth start from **primordial germ cells**, which are set aside early in the embryo and move into the developing gonads. Both pass through the same main zones or periods: **multiplication, growth and maturation**. Spermatogenesis has a fourth one, **formation**.\n\nIn the formulas below, **n** is the number of chromosome sets and **c** the amount of DNA per set."
+      },
+      {
+        "heading": "The periods of gametogenesis",
+        "body": "**Multiplication (reproduction).** Diploid precursor cells, **spermatogonia** or **oogonia**, divide many times by **mitosis** (2n2c). Their number grows a lot.\n\n**Growth.** The cells stop dividing and grow, becoming **primary spermatocytes** or **primary oocytes**. Their DNA is copied (**2n4c**). Growth is slight in spermatocytes but huge in oocytes, which store nutrients, yolk, RNA and organelles.\n\n**Maturation.** The cells divide by **meiosis**, two divisions in a row:\n\n- after **meiosis I**: **secondary** spermatocytes or a **secondary** oocyte plus the **first polar body** (n2c);\n- after **meiosis II**: **spermatids**, or a mature egg plus a second polar body (nc).\n\nIn spermatogenesis, both meiotic divisions are **equal**, so one primary spermatocyte gives **four spermatids**. In oogenesis they are **unequal**: nearly all cytoplasm goes to one cell, so one primary oocyte gives **one egg** and small **polar bodies** (two or three), which die.\n\n**Formation (spermiogenesis)**, only in males. Round spermatids change shape into sperm: the Golgi forms the acrosome, the nucleus condenses, mitochondria gather in the midpiece, the tail grows and most of the cytoplasm is shed."
+      },
+      {
+        "heading": "Spermatogenesis in humans",
+        "body": "Sperm form in the walls of the **seminiferous tubules** of the testes. **Sertoli cells** in the tubule wall support and nourish the developing cells, and **Leydig cells** between the tubules make **testosterone**.\n\nSpermatogenesis begins at **puberty** and continues **throughout life**, producing millions of sperm a day. One cycle from spermatogonium to sperm takes about **two months** (roughly 64–74 days). Mature sperm finish maturing and are stored in the **epididymis**."
+      },
+      {
+        "heading": "Oogenesis in humans",
+        "body": "Oogenesis has an unusual timetable.\n\n- **Before birth**: oogonia multiply in the fetal ovary and enter meiosis I as primary oocytes, then **stop in prophase I**. A girl is born with all the oocytes she will ever have, about 1–2 million, most of which die over time.\n- **From puberty**: each month (about every 28 days) one oocyte, inside a growing **follicle**, completes meiosis I and becomes a secondary oocyte plus the first polar body.\n- **Ovulation**: the secondary oocyte is released, **stopped at metaphase II**.\n- **Fertilisation**: meiosis II is completed **only if a sperm enters**, giving the mature egg and the second polar body.\n\nSo oogenesis can last from before birth to up to about 50 years. Only around **400–500** eggs are ovulated in a woman's life, ending at menopause."
+      }
+    ],
+    "keyPoints": [
+      "Gametogenesis = spermatogenesis (testes) + oogenesis (ovaries).",
+      "Periods: multiplication (mitosis, 2n2c), growth (2n4c), maturation (meiosis); males also have formation.",
+      "One primary spermatocyte → four sperm; one primary oocyte → one egg + polar bodies.",
+      "Spermatogenesis happens in seminiferous tubules, from puberty for life, about two months per cycle.",
+      "Human oocytes stop in prophase I before birth and finish meiosis I just before ovulation.",
+      "The ovulated oocyte waits at metaphase II; meiosis II finishes only at fertilisation."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t26.f01",
+      "front": "Gametogenesis",
+      "back": "Formation of gametes in the gonads."
+    },
+    {
+      "id": "bio.general.t26.f02",
+      "front": "Spermatogenesis / oogenesis",
+      "back": "Formation of sperm in testes / eggs in ovaries."
+    },
+    {
+      "id": "bio.general.t26.f03",
+      "front": "Periods of gametogenesis",
+      "back": "Multiplication, growth, maturation (+ formation in males)."
+    },
+    {
+      "id": "bio.general.t26.f04",
+      "front": "Multiplication period",
+      "back": "Spermatogonia or oogonia divide by mitosis."
+    },
+    {
+      "id": "bio.general.t26.f05",
+      "front": "Growth period result",
+      "back": "Primary spermatocytes or oocytes, 2n4c."
+    },
+    {
+      "id": "bio.general.t26.f06",
+      "front": "Maturation period",
+      "back": "Meiosis I and II."
+    },
+    {
+      "id": "bio.general.t26.f07",
+      "front": "Formation period (spermiogenesis)",
+      "back": "Spermatids reshape into sperm."
+    },
+    {
+      "id": "bio.general.t26.f08",
+      "front": "Polar bodies",
+      "back": "Small cells from unequal divisions in oogenesis; they die."
+    },
+    {
+      "id": "bio.general.t26.f09",
+      "front": "Products of one primary spermatocyte",
+      "back": "Four sperm."
+    },
+    {
+      "id": "bio.general.t26.f10",
+      "front": "Products of one primary oocyte",
+      "back": "One egg + polar bodies."
+    },
+    {
+      "id": "bio.general.t26.f11",
+      "front": "Sertoli cells",
+      "back": "Support and nourish developing sperm."
+    },
+    {
+      "id": "bio.general.t26.f12",
+      "front": "Leydig cells",
+      "back": "Make testosterone."
+    },
+    {
+      "id": "bio.general.t26.f13",
+      "front": "Arrest of human oocytes before birth",
+      "back": "Prophase I."
+    },
+    {
+      "id": "bio.general.t26.f14",
+      "front": "When meiosis II finishes in the egg",
+      "back": "Only at fertilisation."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t26.q01",
+      "type": "ordering",
+      "prompt": "Put the periods of spermatogenesis in order.",
+      "items": ["Multiplication", "Growth", "Maturation", "Formation"],
+      "explanation": "Oogenesis has the first three only.",
+      "difficulty": 2,
+      "tags": ["periods"]
+    },
+    {
+      "id": "bio.general.t26.q02",
+      "type": "matching",
+      "prompt": "Match each period to its main event.",
+      "pairs": [
+        {
+          "left": "Multiplication",
+          "right": "Mitosis of spermatogonia or oogonia"
+        },
+        {
+          "left": "Growth",
+          "right": "Cells enlarge and copy their DNA"
+        },
+        {
+          "left": "Maturation",
+          "right": "Meiosis"
+        },
+        {
+          "left": "Formation",
+          "right": "Spermatids become sperm"
+        }
+      ],
+      "explanation": "Only maturation halves the chromosome number.",
+      "difficulty": 2,
+      "tags": ["periods"]
+    },
+    {
+      "id": "bio.general.t26.q03",
+      "type": "numeric",
+      "prompt": "How many sperm can form from 50 primary spermatocytes?",
+      "answer": 200,
+      "unit": "sperm",
+      "tolerance": 0,
+      "check": "50 * 4",
+      "explanation": "Each primary spermatocyte gives four sperm.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t26.q04",
+      "type": "numeric",
+      "prompt": "How many eggs can form from 50 primary oocytes?",
+      "answer": 50,
+      "unit": "eggs",
+      "tolerance": 0,
+      "check": "50 * 1",
+      "explanation": "Each primary oocyte gives one egg; the rest are polar bodies.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t26.q05",
+      "type": "single",
+      "prompt": "Why does oogenesis produce polar bodies?",
+      "options": [
+        {
+          "text": "The divisions are unequal, keeping most cytoplasm in one egg",
+          "explanation": "Right."
+        },
+        {
+          "text": "To make extra eggs for twins",
+          "explanation": "Polar bodies die."
+        },
+        {
+          "text": "To make the acrosome",
+          "explanation": "No."
+        },
+        {
+          "text": "Because the oocyte has no nucleus",
+          "explanation": "It has one."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The egg keeps the nutrients the embryo will need.",
+      "difficulty": 2,
+      "tags": ["polar bodies"]
+    },
+    {
+      "id": "bio.general.t26.q06",
+      "type": "fill_blank",
+      "prompt": "A primary spermatocyte after DNA replication has the formula 2n___c.",
+      "answer": ["4"],
+      "explanation": "It is diploid with doubled DNA.",
+      "difficulty": 2,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.t26.q07",
+      "type": "single",
+      "prompt": "Where does spermatogenesis take place?",
+      "options": [
+        {
+          "text": "In the seminiferous tubules of the testes",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the epididymis",
+          "explanation": "Sperm are stored and mature there."
+        },
+        {
+          "text": "In the prostate",
+          "explanation": "No."
+        },
+        {
+          "text": "In Leydig cells",
+          "explanation": "They make testosterone."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Sertoli cells in the tubule walls support it.",
+      "difficulty": 2,
+      "tags": ["spermatogenesis"]
+    },
+    {
+      "id": "bio.general.t26.q08",
+      "type": "matching",
+      "prompt": "Match each testis cell to its role.",
+      "pairs": [
+        {
+          "left": "Sertoli cell",
+          "right": "Nourishes developing sperm"
+        },
+        {
+          "left": "Leydig cell",
+          "right": "Makes testosterone"
+        },
+        {
+          "left": "Spermatogonium",
+          "right": "Divides by mitosis to supply new cells"
+        }
+      ],
+      "explanation": "Leydig cells lie between the tubules.",
+      "difficulty": 2,
+      "tags": ["cells"]
+    },
+    {
+      "id": "bio.general.t26.q09",
+      "type": "single",
+      "prompt": "At which stage are a newborn girl's oocytes paused?",
+      "options": [
+        {
+          "text": "Prophase I of meiosis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Metaphase II",
+          "explanation": "That is the ovulated oocyte."
+        },
+        {
+          "text": "Interphase before DNA copying",
+          "explanation": "They have entered meiosis."
+        },
+        {
+          "text": "They are already mature eggs",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They stay there until puberty or for decades.",
+      "difficulty": 3,
+      "tags": ["oogenesis"]
+    },
+    {
+      "id": "bio.general.t26.q10",
+      "type": "true_false",
+      "prompt": "The human egg completes meiosis II only if it is fertilised.",
+      "answer": true,
+      "explanation": "True. The ovulated secondary oocyte waits at metaphase II.",
+      "difficulty": 2,
+      "tags": ["oogenesis"]
+    },
+    {
+      "id": "bio.general.t26.q11",
+      "type": "true_false",
+      "prompt": "Men are born with all the sperm they will ever have.",
+      "answer": false,
+      "explanation": "False. Spermatogenesis runs from puberty throughout life; it is women who are born with all their oocytes.",
+      "difficulty": 2,
+      "tags": ["spermatogenesis"]
+    },
+    {
+      "id": "bio.general.t26.q12",
+      "type": "single",
+      "prompt": "Which change happens during spermiogenesis (the formation period)?",
+      "options": [
+        {
+          "text": "The Golgi forms the acrosome and a tail grows",
+          "explanation": "Right."
+        },
+        {
+          "text": "The chromosome number is halved",
+          "explanation": "That happens in meiosis."
+        },
+        {
+          "text": "Spermatogonia divide by mitosis",
+          "explanation": "That is multiplication."
+        },
+        {
+          "text": "The cell stores yolk",
+          "explanation": "Sperm have no yolk."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Spermatids reshape into streamlined sperm.",
+      "difficulty": 2,
+      "tags": ["formation"]
+    },
+    {
+      "id": "bio.general.t26.q13",
+      "type": "single",
+      "prompt": "About how long does one cycle of human spermatogenesis take?",
+      "options": [
+        {
+          "text": "About two months",
+          "explanation": "Right: roughly 64–74 days."
+        },
+        {
+          "text": "One day",
+          "explanation": "Much longer."
+        },
+        {
+          "text": "One year",
+          "explanation": "Much shorter."
+        },
+        {
+          "text": "28 days, like the menstrual cycle",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Many cycles overlap, so sperm are made continuously.",
+      "difficulty": 2,
+      "tags": ["timing"]
+    }
+  ],
+  "sources": ["Gametogenesis."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 27)",
+    "reviewedAt": "2026-12-07"
+  }
+}
