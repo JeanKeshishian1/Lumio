@@ -89,4 +89,5 @@ export const quizBankFiles: Record<string, Loader> = {
     import("@/content/quizzes/chem.general.c04.pair1.json"),
   "chem.general.c04.chapter": () =>
     import("@/content/quizzes/chem.general.c04.chapter.json"),
+  "chem.general.exam": () => import("@/content/quizzes/chem.general.exam.json"),
 };

@@ -1,0 +1,276 @@
+{
+  "id": "chem.general.exam",
+  "kind": "exam",
+  "topicIds": [
+    "chem.general.t01",
+    "chem.general.t02",
+    "chem.general.t03",
+    "chem.general.t04",
+    "chem.general.t05",
+    "chem.general.t06",
+    "chem.general.t07",
+    "chem.general.t08",
+    "chem.general.t09",
+    "chem.general.t10",
+    "chem.general.t11",
+    "chem.general.t12"
+  ],
+  "questions": [
+    {
+      "id": "chem.general.exam.q01",
+      "type": "numeric",
+      "prompt": "How many molecules are in 11.2 L of carbon dioxide at STP? Give the answer in units of 10²³.",
+      "answer": 3.011,
+      "unit": "× 10²³",
+      "tolerance": 0.01,
+      "check": "11.2 / 22.4 * 6.022",
+      "explanation": "n = 11.2 / 22.4 = 0.5 mol; N = 0.5 × 6.022 × 10²³ = 3.011 × 10²³.",
+      "difficulty": 1,
+      "tags": ["mole", "gases"]
+    },
+    {
+      "id": "chem.general.exam.q02",
+      "type": "numeric",
+      "prompt": "What is the mass fraction of oxygen in sulfuric acid, H₂SO₄? (Ar: H 1, S 32, O 16)",
+      "answer": 65.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "4 * 16 / 98 * 100",
+      "explanation": "Mr(H₂SO₄) = 2 + 32 + 64 = 98; ω(O) = 64 / 98 × 100% ≈ 65.3%.",
+      "difficulty": 2,
+      "tags": ["relative masses"]
+    },
+    {
+      "id": "chem.general.exam.q03",
+      "type": "numeric",
+      "prompt": "Chlorine has two isotopes, ³⁵Cl and ³⁷Cl, and a relative atomic mass of 35.5. What percentage of chlorine atoms are ³⁵Cl?",
+      "answer": 75,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(37 - 35.5) / (37 - 35) * 100",
+      "explanation": "Let x be the fraction of ³⁵Cl: 35x + 37(1 − x) = 35.5, so 2x = 1.5 and x = 0.75, i.e. 75%.",
+      "difficulty": 3,
+      "tags": ["isotopes"]
+    },
+    {
+      "id": "chem.general.exam.q04",
+      "type": "numeric",
+      "prompt": "How many neutrons are in an atom of ³⁵Cl? (Chlorine is element 17.)",
+      "answer": 18,
+      "unit": "",
+      "tolerance": 0,
+      "check": "35 - 17",
+      "explanation": "Neutrons = mass number − atomic number = 35 − 17 = 18.",
+      "difficulty": 1,
+      "tags": ["atomic structure"]
+    },
+    {
+      "id": "chem.general.exam.q05",
+      "type": "single",
+      "prompt": "Which substance contains both ionic and covalent bonds?",
+      "options": [
+        {
+          "text": "NaOH",
+          "explanation": "Right: Na⁺ and OH⁻ are held by an ionic bond; O–H inside the ion is covalent."
+        },
+        {
+          "text": "NaCl",
+          "explanation": "Only ionic bonds."
+        },
+        {
+          "text": "HCl",
+          "explanation": "Only a polar covalent bond."
+        },
+        {
+          "text": "O₂",
+          "explanation": "Only a non-polar covalent bond."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Salts and bases with polyatomic ions have covalent bonds inside the ion and ionic bonds between ions.",
+      "difficulty": 2,
+      "tags": ["bonding"]
+    },
+    {
+      "id": "chem.general.exam.q06",
+      "type": "numeric",
+      "prompt": "A gas has a relative density of 22 compared with hydrogen. What is its molar mass?",
+      "answer": 44,
+      "unit": "g/mol",
+      "tolerance": 0.1,
+      "check": "22 * 2",
+      "explanation": "M = 2 × D(H₂) = 2 × 22 = 44 g/mol (for example CO₂).",
+      "difficulty": 1,
+      "tags": ["gases"]
+    },
+    {
+      "id": "chem.general.exam.q07",
+      "type": "multi_step",
+      "prompt": "4 g of sodium hydroxide is dissolved in water to make 500 mL of solution. (M(NaOH) = 40 g/mol)",
+      "steps": [
+        {
+          "prompt": "How many moles of NaOH were dissolved?",
+          "answer": 0.1,
+          "unit": "mol",
+          "tolerance": 0.001,
+          "check": "4 / 40"
+        },
+        {
+          "prompt": "What is the molar concentration of the solution?",
+          "answer": 0.2,
+          "unit": "mol/L",
+          "tolerance": 0.001,
+          "check": "4 / 40 / 0.5"
+        }
+      ],
+      "explanation": "1. n = 4 / 40 = 0.1 mol.\n2. c = 0.1 / 0.5 = 0.2 mol/L.",
+      "difficulty": 2,
+      "tags": ["concentration"]
+    },
+    {
+      "id": "chem.general.exam.q08",
+      "type": "numeric",
+      "prompt": "What mass of sodium hydroxide neutralises 200 g of a 4.9% sulfuric acid solution? (M: H₂SO₄ 98, NaOH 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "200 * 0.049 / 98 * 2 * 40",
+      "explanation": "m(H₂SO₄) = 0.049 × 200 = 9.8 g = 0.1 mol. H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, so 0.2 mol NaOH = 8 g.",
+      "difficulty": 3,
+      "tags": ["concentration", "neutralisation"]
+    },
+    {
+      "id": "chem.general.exam.q09",
+      "type": "single",
+      "prompt": "What is the net ionic equation for the reaction of any strong acid with any alkali?",
+      "options": [
+        {
+          "text": "H⁺ + OH⁻ → H₂O",
+          "explanation": "Right: the other ions are spectators."
+        },
+        {
+          "text": "Na⁺ + Cl⁻ → NaCl",
+          "explanation": "NaCl stays dissolved as ions."
+        },
+        {
+          "text": "2H⁺ + O²⁻ → H₂O",
+          "explanation": "Alkalis give OH⁻, not O²⁻."
+        },
+        {
+          "text": "H₂ + O₂ → H₂O",
+          "explanation": "That isn't neutralisation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Neutralisation is the joining of H⁺ and OH⁻ into water.",
+      "difficulty": 1,
+      "tags": ["dissociation"]
+    },
+    {
+      "id": "chem.general.exam.q10",
+      "type": "single",
+      "prompt": "In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, what is the oxidising agent?",
+      "options": [
+        {
+          "text": "Cu²⁺",
+          "explanation": "Right: it gains electrons and is reduced to Cu."
+        },
+        {
+          "text": "Zn",
+          "explanation": "Zinc is the reducing agent: it loses electrons."
+        },
+        {
+          "text": "SO₄²⁻",
+          "explanation": "Sulfate is a spectator ion here."
+        },
+        {
+          "text": "Cu",
+          "explanation": "Copper metal is the product."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The oxidising agent is the particle that gains electrons.",
+      "difficulty": 2,
+      "tags": ["redox"]
+    },
+    {
+      "id": "chem.general.exam.q11",
+      "type": "numeric",
+      "prompt": "Molten sodium chloride is electrolysed, and 0.2 mol of electrons passes. What volume of chlorine (STP) forms at the anode?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "0.2 / 2 * 22.4",
+      "explanation": "2Cl⁻ − 2e⁻ → Cl₂: 0.2 mol of electrons gives 0.1 mol Cl₂ = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["electrolysis"]
+    },
+    {
+      "id": "chem.general.exam.q12",
+      "type": "single",
+      "prompt": "For 2SO₂ + O₂ ⇌ 2SO₃ (ΔH < 0), which change both speeds up the forward reaction and shifts the equilibrium towards SO₃?",
+      "options": [
+        {
+          "text": "Raising the pressure",
+          "explanation": "Right: concentrations rise and the side with fewer molecules is favoured."
+        },
+        {
+          "text": "Adding a catalyst",
+          "explanation": "It speeds up the reaction but doesn't shift equilibrium."
+        },
+        {
+          "text": "Raising the temperature",
+          "explanation": "It speeds up the reaction but shifts equilibrium left."
+        },
+        {
+          "text": "Lowering the pressure",
+          "explanation": "It slows the reaction and shifts it left."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Higher pressure raises the reactant concentrations and favours 2 gas molecules over 3.",
+      "difficulty": 3,
+      "tags": ["equilibrium", "rate"]
+    },
+    {
+      "id": "chem.general.exam.q13",
+      "type": "matching",
+      "prompt": "Match each substance to its class.",
+      "pairs": [
+        {
+          "left": "CO₂",
+          "right": "Acidic oxide"
+        },
+        {
+          "left": "ZnO",
+          "right": "Amphoteric oxide"
+        },
+        {
+          "left": "Ca(OH)₂",
+          "right": "Base (alkali)"
+        },
+        {
+          "left": "NaHCO₃",
+          "right": "Acid salt"
+        }
+      ],
+      "explanation": "Non-metal oxide → acidic; ZnO → amphoteric; Ca(OH)₂ is a slightly soluble alkali; NaHCO₃ keeps one H of carbonic acid.",
+      "difficulty": 2,
+      "tags": ["inorganic classes"]
+    },
+    {
+      "id": "chem.general.exam.q14",
+      "type": "true_false",
+      "prompt": "Sodium carbonate solution turns litmus blue.",
+      "answer": true,
+      "explanation": "True. Na₂CO₃ is a salt of a strong base and a weak acid; hydrolysis makes the solution alkaline.",
+      "difficulty": 1,
+      "tags": ["hydrolysis"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e; every numeric answer recomputed)",
+    "reviewedAt": "2026-12-07"
+  }
+}
