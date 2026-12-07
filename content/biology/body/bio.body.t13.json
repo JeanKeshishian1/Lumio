@@ -1,0 +1,397 @@
+{
+  "id": "bio.body.t13",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c05",
+  "number": 13,
+  "title": "Skin",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure of the skin",
+        "body": "The **skin** covers the whole body, with an area of about **1.5–2 m²**; it is the body's largest organ. It has three layers:\n\n- **Epidermis**, the outer layer, made of **stratified epithelium** with no blood vessels. Its surface is the **horny layer** of flat, dead cells filled with the tough protein **keratin**, which constantly flake off. They are replaced from the deepest, **basal (germinative) layer**, whose cells keep dividing. Pigment cells here make **melanin**, which colours the skin and absorbs ultraviolet light; sun exposure increases it (a tan).\n- **Dermis** (the skin proper), made of dense **connective tissue** with collagen and elastic fibres, which give strength and stretch. It holds **blood and lymph vessels**, **nerve endings and receptors**, **hair follicles** with **sebaceous glands**, **sweat glands**, and tiny muscles that raise the hairs.\n- **Subcutaneous fat (hypodermis)**, loose connective tissue with fat cells that stores energy, keeps in heat and cushions blows.\n\n**Hair** and **nails** are made of keratin and grow from the epidermis."
+      },
+      {
+        "heading": "Functions of the skin",
+        "body": "- **Protection**: the horny layer guards against injury, water loss and microbes; acidic sweat and sebum hold back bacteria; melanin shields deeper cells from UV.\n- **Temperature control**, described below.\n- **Excretion**: sweat removes water, salts and a little urea.\n- **Sensation**: receptors for **touch, pressure, pain, heat and cold**; fingertips and lips have the most.\n- **Vitamin D** is made in the skin under ultraviolet light; it is needed to absorb calcium.\n- **Storage** of fat, and a small share of gas exchange."
+      },
+      {
+        "heading": "How the skin controls body temperature",
+        "body": "Body temperature stays near **36.6 °C** because heat production and heat loss are balanced, under control of the **hypothalamus**. The skin is the main place where heat is lost.\n\n| When the body is too hot | When the body is too cold |\n|---|---|\n| skin vessels **widen**; more warm blood flows near the surface and gives off heat; skin turns red | skin vessels **narrow**; less blood reaches the surface; skin turns pale |\n| **sweating** increases; evaporating sweat cools the skin | sweating stops |\n| | hairs rise (goosebumps), and shivering muscles make heat |\n\nNormally about 0.5 L of sweat forms a day, but in heat and exercise it can be several litres, so we must drink more. Sweat cools badly in humid air, where it doesn't evaporate."
+      },
+      {
+        "heading": "Skin care and first aid",
+        "body": "Wash regularly to remove sweat, sebum and dirt; protect skin from strong sun to avoid **sunburn** and skin cancer; keep warm in frost.\n\n- **Burns**: cool the burned area under **cool running water** for 10–20 minutes, cover with a clean dressing, and don't burst blisters or apply oil. Large or deep burns need a doctor.\n- **Frostbite**: move into the warm and **warm the area gradually** (warm, not hot, water or body heat). Don't rub it with snow, which damages the skin further.\n- **Heat stroke**: move the person into the shade, loosen clothing, cool them with water and give them something to drink."
+      }
+    ],
+    "keyPoints": [
+      "Skin has three layers: epidermis (with horny and basal layers), dermis (connective tissue) and subcutaneous fat.",
+      "The basal layer divides and contains melanin, which protects against UV.",
+      "The dermis holds vessels, receptors, hair follicles, sebaceous and sweat glands.",
+      "Skin protects, senses, excretes sweat, makes vitamin D and helps control temperature.",
+      "Heat loss: vessels widen and sweat evaporates; heat saving: vessels narrow, hairs rise, shivering.",
+      "Cool burns under running water; warm frostbite gradually and never rub with snow."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t13.f01",
+      "front": "Three layers of skin",
+      "back": "Epidermis, dermis, subcutaneous fat."
+    },
+    {
+      "id": "bio.body.t13.f02",
+      "front": "Horny layer",
+      "back": "Outer layer of dead keratin-filled cells that flake off."
+    },
+    {
+      "id": "bio.body.t13.f03",
+      "front": "Basal (germinative) layer",
+      "back": "Deepest epidermis layer; its cells divide and replace the surface."
+    },
+    {
+      "id": "bio.body.t13.f04",
+      "front": "Melanin",
+      "back": "Skin pigment that absorbs ultraviolet light."
+    },
+    {
+      "id": "bio.body.t13.f05",
+      "front": "What the dermis contains",
+      "back": "Vessels, nerves, receptors, hair follicles, sweat and sebaceous glands."
+    },
+    {
+      "id": "bio.body.t13.f06",
+      "front": "Subcutaneous fat",
+      "back": "Stores energy, insulates and cushions."
+    },
+    {
+      "id": "bio.body.t13.f07",
+      "front": "Keratin",
+      "back": "Tough protein of the horny layer, hair and nails."
+    },
+    {
+      "id": "bio.body.t13.f08",
+      "front": "Vitamin made in the skin",
+      "back": "Vitamin D, under UV light."
+    },
+    {
+      "id": "bio.body.t13.f09",
+      "front": "Skin receptors",
+      "back": "Touch, pressure, pain, heat and cold."
+    },
+    {
+      "id": "bio.body.t13.f10",
+      "front": "Centre of temperature control",
+      "back": "The hypothalamus."
+    },
+    {
+      "id": "bio.body.t13.f11",
+      "front": "Skin response to overheating",
+      "back": "Vessels widen and sweating increases."
+    },
+    {
+      "id": "bio.body.t13.f12",
+      "front": "Skin response to cold",
+      "back": "Vessels narrow, hairs rise, shivering makes heat."
+    },
+    {
+      "id": "bio.body.t13.f13",
+      "front": "How sweat cools",
+      "back": "By evaporating from the skin."
+    },
+    {
+      "id": "bio.body.t13.f14",
+      "front": "First aid for a burn",
+      "back": "Cool running water for 10–20 minutes, clean dressing."
+    },
+    {
+      "id": "bio.body.t13.f15",
+      "front": "First aid for frostbite",
+      "back": "Warm gradually; don't rub with snow."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t13.q01",
+      "type": "ordering",
+      "prompt": "Order the layers of the skin from the surface inwards.",
+      "items": [
+        "Horny layer of the epidermis",
+        "Basal layer of the epidermis",
+        "Dermis",
+        "Subcutaneous fat"
+      ],
+      "explanation": "The epidermis lies on the dermis, which lies on the fat layer.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t13.q02",
+      "type": "single",
+      "prompt": "Where do new skin cells form?",
+      "options": [
+        {
+          "text": "In the basal layer of the epidermis",
+          "explanation": "Right: its cells keep dividing."
+        },
+        {
+          "text": "In the horny layer",
+          "explanation": "Its cells are dead."
+        },
+        {
+          "text": "In the subcutaneous fat",
+          "explanation": "That stores fat."
+        },
+        {
+          "text": "In the sweat glands",
+          "explanation": "They make sweat."
+        }
+      ],
+      "answer": 0,
+      "explanation": "New cells move up, fill with keratin, die and flake off.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t13.q03",
+      "type": "true_false",
+      "prompt": "The epidermis contains many blood vessels.",
+      "answer": false,
+      "explanation": "False. The epidermis has no vessels; it is fed from the dermis below.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t13.q04",
+      "type": "matching",
+      "prompt": "Match each structure to its role.",
+      "pairs": [
+        {
+          "left": "Melanin",
+          "right": "Absorbs ultraviolet light"
+        },
+        {
+          "left": "Sebaceous gland",
+          "right": "Oils the skin and hair"
+        },
+        {
+          "left": "Sweat gland",
+          "right": "Cools the body and excretes salts"
+        },
+        {
+          "left": "Subcutaneous fat",
+          "right": "Stores energy and insulates"
+        }
+      ],
+      "explanation": "Each part of the skin has its own job.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t13.q05",
+      "type": "multiple",
+      "prompt": "What are functions of the skin? Select all that apply.",
+      "options": [
+        {
+          "text": "Protection",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Temperature control",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making vitamin D",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making red blood cells",
+          "explanation": "No: that is red bone marrow."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Skin also senses, excretes and stores fat.",
+      "difficulty": 1,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.body.t13.q06",
+      "type": "fill_blank",
+      "prompt": "Under ultraviolet light the skin makes vitamin ___.",
+      "answer": ["D"],
+      "explanation": "Vitamin D helps the body absorb calcium.",
+      "difficulty": 1,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.body.t13.q07",
+      "type": "single",
+      "prompt": "What happens to skin blood vessels on a hot day?",
+      "options": [
+        {
+          "text": "They widen, so more heat is lost from the skin",
+          "explanation": "Right."
+        },
+        {
+          "text": "They narrow, to keep heat in",
+          "explanation": "That happens in the cold."
+        },
+        {
+          "text": "They close completely",
+          "explanation": "No."
+        },
+        {
+          "text": "Nothing changes",
+          "explanation": "Their width is adjusted all the time."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That's why people go red when hot.",
+      "difficulty": 2,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.body.t13.q08",
+      "type": "multiple",
+      "prompt": "Which responses help keep heat in the body in the cold? Select all that apply.",
+      "options": [
+        {
+          "text": "Skin vessels narrow",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Shivering",
+          "explanation": "Yes: muscles make heat."
+        },
+        {
+          "text": "Hairs rise (goosebumps)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "More sweating",
+          "explanation": "No: that cools the body."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The hypothalamus triggers these to save and make heat.",
+      "difficulty": 2,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.body.t13.q09",
+      "type": "single",
+      "prompt": "Why does sweating cool us less in very humid air?",
+      "options": [
+        {
+          "text": "Sweat evaporates slowly when the air is already full of water vapour",
+          "explanation": "Right."
+        },
+        {
+          "text": "We don't sweat in humid air",
+          "explanation": "We do."
+        },
+        {
+          "text": "Humid air is always hot",
+          "explanation": "Not necessarily."
+        },
+        {
+          "text": "Sweat contains less water then",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is evaporation, not sweat itself, that takes heat away.",
+      "difficulty": 2,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.body.t13.q10",
+      "type": "true_false",
+      "prompt": "The centre that controls body temperature is in the hypothalamus.",
+      "answer": true,
+      "explanation": "True. It adjusts skin vessels, sweating and shivering.",
+      "difficulty": 1,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.body.t13.q11",
+      "type": "single",
+      "prompt": "What is the right first aid for a small burn?",
+      "options": [
+        {
+          "text": "Cool it under running water for 10–20 minutes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cover it with butter or oil",
+          "explanation": "That keeps the heat in and can cause infection."
+        },
+        {
+          "text": "Burst the blisters",
+          "explanation": "That lets in infection."
+        },
+        {
+          "text": "Rub it with snow",
+          "explanation": "That damages the skin."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cooling stops the burn going deeper.",
+      "difficulty": 2,
+      "tags": ["first aid"]
+    },
+    {
+      "id": "bio.body.t13.q12",
+      "type": "true_false",
+      "prompt": "Frostbitten skin should be rubbed with snow.",
+      "answer": false,
+      "explanation": "False. Snow damages the skin further; warm the area gradually.",
+      "difficulty": 2,
+      "tags": ["first aid"]
+    },
+    {
+      "id": "bio.body.t13.q13",
+      "type": "matching",
+      "prompt": "Match each part of the skin to the layer where it is found.",
+      "pairs": [
+        {
+          "left": "Hair follicles and sweat glands",
+          "right": "Dermis"
+        },
+        {
+          "left": "Dividing cells and melanin",
+          "right": "Basal layer of the epidermis"
+        },
+        {
+          "left": "Dead keratin-filled cells",
+          "right": "Horny layer"
+        },
+        {
+          "left": "Fat cells",
+          "right": "Subcutaneous layer"
+        }
+      ],
+      "explanation": "Each layer has its own make-up and job.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    }
+  ],
+  "sources": ["Skin structure and function."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 5, and NHS first-aid guidance on burns and frostbite)",
+    "reviewedAt": "2026-12-07"
+  }
+}
