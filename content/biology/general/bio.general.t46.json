@@ -1,0 +1,426 @@
+{
+  "id": "bio.general.t46",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c16",
+  "number": 46,
+  "title": "Modification variation",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Two kinds of variation",
+        "body": "**Variation** is the ability of organisms to acquire new traits and differ from one another. It comes in two broad kinds:\n\n- **non-hereditary** (phenotypic) variation, which changes only the **phenotype**: this is **modification variation**;\n- **hereditary** (genotypic) variation, which changes the **genotype**: recombinative and mutation variation (next topics).\n\nModifications arise because the phenotype is shaped by the **genotype interacting with the environment**. The same genotype can give different phenotypes under different conditions."
+      },
+      {
+        "heading": "Modification variation",
+        "body": "**Modifications** are changes in the phenotype caused by **environmental factors** (temperature, light, food, water, soil, exercise), **without any change in the genes**.\n\nExamples:\n\n- **Arrowhead** (*Sagittaria*): on one plant, leaves under water are long and ribbon-like, floating leaves are oval, and leaves in the air are arrow-shaped.\n- **Himalayan rabbit**: the fur is white on most of the body but **black** on the ears, nose, paws and tail, where the body is cooler. If white fur is shaved and kept cold, it grows back black. The enzyme for black pigment works only at low temperature.\n- **Dandelions** grown in the mountains are short with a strong root; the same plant in the lowlands grows tall.\n- **Hydrangea** flowers are blue in acid soil and pink in alkaline soil.\n- In humans: **tanning** in sun, **muscle growth** with exercise, body weight with diet.\n\nThe norm of reaction is the range within which a trait can vary under different conditions, and the **genotype** sets it. The norm can be:\n\n- **narrow** for qualitative traits, such as eye colour, blood group, or the number of fingers;\n- **wide** for quantitative traits, such as body weight, height, milk yield or crop yield.\n\nWhat is inherited is not the trait itself but the **norm of reaction**: the ability to respond to conditions in a certain way."
+      },
+      {
+        "heading": "Features of modifications",
+        "body": "- **Not inherited**: the genotype doesn't change, so a tan or trained muscles are not passed on to children.\n- **Group (directed)** character: all individuals of a group in the same conditions change in a **similar** way.\n- **Adaptive**: modifications usually help the organism survive the conditions that caused them (more red blood cells at high altitude, thick fur in cold).\n- **Reversible**: most disappear when the conditions return to normal (a tan fades).\n- **Limited** by the norm of reaction.\n\nModifications let individuals adjust during their own lifetime, which is important for survival."
+      },
+      {
+        "heading": "Studying modifications: the variation series",
+        "body": "Quantitative modifications are studied with statistics. Measure a trait in many individuals with the **same genotype** (for example, the number of spikelets in wheat ears), then arrange the values in order with the number of times each occurs. This is a **variation series**:\n\n- **v** is a value of the trait (a variant);\n- **p** is its frequency;\n- **n** is the total number of individuals.\n\nPlotted as a graph, the series gives the **variation curve**, which is usually bell-shaped: **average values are most common** and extremes are rare, because extreme conditions are rare.\n\nThe **mean** value is calculated as **M = Σ(v × p) / n**."
+      }
+    ],
+    "keyPoints": [
+      "Modification variation is non-hereditary: the phenotype changes under environmental influence, the genotype doesn't.",
+      "Examples: arrowhead leaf shapes, Himalayan rabbit fur, hydrangea colour, tanning and muscle growth.",
+      "The genotype sets the norm of reaction: narrow for qualitative traits, wide for quantitative traits.",
+      "Modifications are group-wide, adaptive, usually reversible, limited by the norm of reaction, and not inherited.",
+      "A variation series lists values (v) with their frequencies (p); the curve is usually bell-shaped.",
+      "Mean M = Σ(v × p) / n."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t46.f01",
+      "front": "Modification variation",
+      "back": "Non-hereditary phenotype changes caused by the environment."
+    },
+    {
+      "id": "bio.general.t46.f02",
+      "front": "Is a modification inherited?",
+      "back": "No: the genotype doesn't change."
+    },
+    {
+      "id": "bio.general.t46.f03",
+      "front": "Norm of reaction",
+      "back": "Range of variation of a trait set by the genotype."
+    },
+    {
+      "id": "bio.general.t46.f04",
+      "front": "Narrow norm of reaction",
+      "back": "Qualitative traits: eye colour, blood group."
+    },
+    {
+      "id": "bio.general.t46.f05",
+      "front": "Wide norm of reaction",
+      "back": "Quantitative traits: weight, milk yield."
+    },
+    {
+      "id": "bio.general.t46.f06",
+      "front": "Arrowhead plant",
+      "back": "Different leaf shapes under water, on the surface and in air."
+    },
+    {
+      "id": "bio.general.t46.f07",
+      "front": "Himalayan rabbit",
+      "back": "Cold body parts grow black fur."
+    },
+    {
+      "id": "bio.general.t46.f08",
+      "front": "Features of modifications",
+      "back": "Group, adaptive, reversible, limited, not inherited."
+    },
+    {
+      "id": "bio.general.t46.f09",
+      "front": "Variation series",
+      "back": "Trait values in order with their frequencies."
+    },
+    {
+      "id": "bio.general.t46.f10",
+      "front": "Variation curve",
+      "back": "Graph of a variation series; usually bell-shaped."
+    },
+    {
+      "id": "bio.general.t46.f11",
+      "front": "Formula for the mean",
+      "back": "M = Σ(v × p) / n."
+    },
+    {
+      "id": "bio.general.t46.f12",
+      "front": "What is inherited, according to this idea",
+      "back": "The norm of reaction, not the trait itself."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t46.e01",
+      "prompt": "Wheat ears have 14, 15, 16, 17, 18, 19 and 20 spikelets with frequencies 2, 7, 22, 32, 24, 8 and 5 (n = 100). What is the mean number of spikelets? Give two decimals.",
+      "answer": 17.13,
+      "unit": "spikelets",
+      "tolerance": 0.01,
+      "check": "(14*2 + 15*7 + 16*22 + 17*32 + 18*24 + 19*8 + 20*5) / 100",
+      "hints": [
+        "Multiply each value by its frequency.",
+        "Add them up and divide by n."
+      ],
+      "solution": "1. Σ(v × p) = 28 + 105 + 352 + 544 + 432 + 152 + 100 = 1,713.\n2. M = 1,713 / 100 = **17.13**."
+    },
+    {
+      "id": "bio.general.t46.e02",
+      "prompt": "Leaves on one plant have 3, 4, 5, 6 and 7 veins with frequencies 1, 3, 5, 3 and 1. What is the mean number of veins?",
+      "answer": 5,
+      "unit": "veins",
+      "tolerance": 0,
+      "check": "(3*1 + 4*3 + 5*5 + 6*3 + 7*1) / 13",
+      "hints": ["n = 1 + 3 + 5 + 3 + 1 = 13."],
+      "solution": "1. Σ(v × p) = 3 + 12 + 25 + 18 + 7 = 65.\n2. M = 65 / 13 = **5**."
+    },
+    {
+      "id": "bio.general.t46.e03",
+      "prompt": "Bean seeds from one pure line have lengths 10, 12 and 14 mm with frequencies 5, 10 and 5. What is their mean length in mm?",
+      "answer": 12,
+      "unit": "mm",
+      "tolerance": 0,
+      "check": "(10*5 + 12*10 + 14*5) / 20",
+      "hints": ["n = 20."],
+      "solution": "1. Σ(v × p) = 50 + 120 + 70 = 240.\n2. M = 240 / 20 = **12 mm**."
+    },
+    {
+      "id": "bio.general.t46.e04",
+      "prompt": "In a variation series of 50 plants, 20 have the mean height. What percentage of plants have the mean height?",
+      "answer": 40,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "20 / 50 * 100",
+      "hints": ["Percentage = frequency / n × 100."],
+      "solution": "20 / 50 × 100 = **40%**: average values are the most common."
+    },
+    {
+      "id": "bio.general.t46.e05",
+      "prompt": "Cows of one breed give 4,000 L of milk per year on poor feed and 6,500 L on good feed. How wide is the observed range of this norm of reaction in litres?",
+      "answer": 2500,
+      "unit": "L",
+      "tolerance": 0,
+      "check": "6500 - 4000",
+      "hints": ["Range = highest − lowest."],
+      "solution": "6,500 − 4,000 = **2,500 L**: a wide norm, typical of quantitative traits."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t46.q01",
+      "type": "single",
+      "prompt": "What is modification variation?",
+      "options": [
+        {
+          "text": "Phenotype changes caused by the environment, with no change in genes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Changes in the DNA sequence",
+          "explanation": "Those are mutations."
+        },
+        {
+          "text": "New gene combinations from crossing",
+          "explanation": "That is recombinative variation."
+        },
+        {
+          "text": "Changes in chromosome number",
+          "explanation": "Those are genome mutations."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is non-hereditary variation.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t46.q02",
+      "type": "true_false",
+      "prompt": "A bodybuilder's large muscles are inherited by their children.",
+      "answer": false,
+      "explanation": "False. Modifications don't change the genotype.",
+      "difficulty": 1,
+      "tags": ["inheritance"]
+    },
+    {
+      "id": "bio.general.t46.q03",
+      "type": "single",
+      "prompt": "A Himalayan rabbit's shaved back is kept cold, and the fur grows back black. Why?",
+      "options": [
+        {
+          "text": "The pigment enzyme works only at low temperature",
+          "explanation": "Right."
+        },
+        {
+          "text": "A mutation occurred in the skin",
+          "explanation": "No: it's reversible."
+        },
+        {
+          "text": "The rabbit inherited new genes",
+          "explanation": "No."
+        },
+        {
+          "text": "Cold kills white hairs",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is a classic modification.",
+      "difficulty": 2,
+      "tags": ["examples"]
+    },
+    {
+      "id": "bio.general.t46.q04",
+      "type": "matching",
+      "prompt": "Match each trait to the width of its norm of reaction.",
+      "pairs": [
+        {
+          "left": "Blood group",
+          "right": "Narrow"
+        },
+        {
+          "left": "Milk yield",
+          "right": "Wide"
+        },
+        {
+          "left": "Eye colour",
+          "right": "Narrow"
+        },
+        {
+          "left": "Body weight",
+          "right": "Wide"
+        }
+      ],
+      "explanation": "Quantitative traits vary more.",
+      "difficulty": 2,
+      "tags": ["norm"]
+    },
+    {
+      "id": "bio.general.t46.q05",
+      "type": "multiple",
+      "prompt": "Which are features of modifications? Select all that apply.",
+      "options": [
+        {
+          "text": "Usually adaptive",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Usually reversible",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Inherited by offspring",
+          "explanation": "No."
+        },
+        {
+          "text": "Similar in all individuals under the same conditions",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "They are group, adaptive, reversible and limited.",
+      "difficulty": 2,
+      "tags": ["features"]
+    },
+    {
+      "id": "bio.general.t46.q06",
+      "type": "single",
+      "prompt": "What is actually inherited, according to the idea of the norm of reaction?",
+      "options": [
+        {
+          "text": "The range of possible responses to conditions",
+          "explanation": "Right."
+        },
+        {
+          "text": "The trait itself in its final form",
+          "explanation": "The final form depends on conditions."
+        },
+        {
+          "text": "The environment",
+          "explanation": "No."
+        },
+        {
+          "text": "Modifications of the parents",
+          "explanation": "They aren't inherited."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The genotype sets the norm.",
+      "difficulty": 2,
+      "tags": ["norm"]
+    },
+    {
+      "id": "bio.general.t46.q07",
+      "type": "fill_blank",
+      "prompt": "A list of trait values in order with their frequencies is called a variation ___.",
+      "answer": ["series"],
+      "explanation": "Its graph is the variation curve.",
+      "difficulty": 2,
+      "tags": ["statistics"]
+    },
+    {
+      "id": "bio.general.t46.q08",
+      "type": "numeric",
+      "prompt": "Values 2, 3 and 4 occur with frequencies 1, 2 and 1. What is the mean?",
+      "answer": 3,
+      "unit": "",
+      "tolerance": 0,
+      "check": "(2*1 + 3*2 + 4*1) / 4",
+      "explanation": "(2 + 6 + 4) / 4 = 3.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t46.q09",
+      "type": "single",
+      "prompt": "What shape does a variation curve usually have?",
+      "options": [
+        {
+          "text": "Bell-shaped, with average values most common",
+          "explanation": "Right."
+        },
+        {
+          "text": "A straight rising line",
+          "explanation": "No."
+        },
+        {
+          "text": "Highest at the extremes",
+          "explanation": "Extremes are rare."
+        },
+        {
+          "text": "Flat",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Extreme conditions are rare.",
+      "difficulty": 2,
+      "tags": ["curve"]
+    },
+    {
+      "id": "bio.general.t46.q10",
+      "type": "single",
+      "prompt": "An arrowhead plant has ribbon-like leaves under water and arrow-shaped leaves in air. Why are they different?",
+      "options": [
+        {
+          "text": "The same genotype responds to different conditions",
+          "explanation": "Right."
+        },
+        {
+          "text": "The leaves have different genes",
+          "explanation": "All cells share one genotype."
+        },
+        {
+          "text": "Mutations in each leaf",
+          "explanation": "No."
+        },
+        {
+          "text": "The plant is a hybrid",
+          "explanation": "Not the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A textbook modification.",
+      "difficulty": 3,
+      "tags": ["arrowhead"]
+    },
+    {
+      "id": "bio.general.t46.q11",
+      "type": "true_false",
+      "prompt": "A summer tan usually fades in winter.",
+      "answer": true,
+      "explanation": "True. Most modifications are reversible.",
+      "difficulty": 2,
+      "tags": ["reversible"]
+    },
+    {
+      "id": "bio.general.t46.q12",
+      "type": "single",
+      "prompt": "Hydrangea flowers are blue in acid soil and pink in alkaline soil. What kind of variation is this?",
+      "options": [
+        {
+          "text": "Modification",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mutation",
+          "explanation": "The genes don't change."
+        },
+        {
+          "text": "Recombination",
+          "explanation": "No crossing is involved."
+        },
+        {
+          "text": "Polyploidy",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Soil chemistry changes the phenotype.",
+      "difficulty": 2,
+      "tags": ["hydrangea"]
+    }
+  ],
+  "sources": ["Modification variation."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12 and 19, and Griffiths, Introduction to Genetic Analysis, chapter 1)",
+    "reviewedAt": "2026-12-07"
+  }
+}
