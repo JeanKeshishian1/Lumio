@@ -1,0 +1,392 @@
+{
+  "id": "bio.body.t14",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c05",
+  "number": 14,
+  "title": "Reproductive system",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The male reproductive system",
+        "body": "The male sex glands are the two **testes**. They hang outside the body in the **scrotum**, where the temperature is a few degrees lower than inside, which **sperm** production needs. Inside each testis, long coiled **seminiferous tubules** make sperm from puberty throughout life, and cells between the tubules make the male hormone **testosterone**.\n\nSperm mature and are stored in the **epididymis**, then travel through the **vas deferens** (sperm duct). The **seminal vesicles** and the **prostate gland** add fluid that feeds and carries the sperm; together they form **semen**, which leaves through the **urethra** in the **penis**. In males the urethra carries both urine and semen.\n\nA **sperm** cell is small and mobile: a **head** with the nucleus (and a cap of enzymes to get through the egg's coat), a **middle piece** packed with mitochondria for energy, and a **tail** for swimming."
+      },
+      {
+        "heading": "The female reproductive system",
+        "body": "The female sex glands are the two **ovaries**, in the lower abdomen. They contain egg cells in **follicles** and make the female hormones **oestrogen** and **progesterone**. From puberty until menopause, usually **one egg** matures each month.\n\nAt **ovulation** the egg is released into the **oviduct** (fallopian tube), where **fertilisation** usually happens. The oviducts lead to the **uterus**, a thick-walled muscular organ whose lining (**endometrium**) receives the embryo. The **vagina** connects the uterus to the outside.\n\nThe **egg** (ovum) is one of the largest human cells (about 0.1 mm), round, does not move, and holds a store of nutrients."
+      },
+      {
+        "heading": "The menstrual cycle",
+        "body": "The **menstrual cycle** lasts about **28 days** (often 21–35), controlled by hormones of the pituitary and ovaries.\n\n1. **Days 1–5**: if no pregnancy began, the old uterine lining is shed with some blood (**menstruation**).\n2. A **follicle** grows in the ovary and makes oestrogen, which rebuilds the uterine lining.\n3. Around **day 14**, **ovulation**: the follicle releases the egg.\n4. The empty follicle becomes the **corpus luteum** (yellow body), which makes **progesterone** to keep the lining ready for an embryo.\n5. If the egg is not fertilised, the corpus luteum fades, progesterone falls, and a new cycle starts with menstruation."
+      },
+      {
+        "heading": "Fertilisation, pregnancy and birth",
+        "body": "**Fertilisation** is the fusion of a sperm and an egg in the oviduct. Each carries **23 chromosomes**, so the **zygote** has **46**. The sperm decides the sex of the child: an egg always carries an **X** chromosome, a sperm an X or a **Y**, so **XX** gives a girl and **XY** a boy.\n\nThe zygote divides as it moves down the oviduct and, about a week later, the young embryo **implants** in the uterine lining. The **placenta** forms, joined to the embryo by the **umbilical cord**. In the placenta the mother's and the baby's blood come very close but **don't mix**: oxygen and nutrients pass to the baby, and CO₂ and wastes pass back. The developing child is called an **embryo** for the first 8 weeks and a **foetus** after that. Pregnancy lasts about **40 weeks** (counted from the last menstrual period), and ends with **birth**, when the uterus muscles contract strongly.\n\nAlcohol, smoking and many drugs cross the placenta and can harm the baby. Sexually transmitted infections can damage fertility; condoms reduce the risk of catching them."
+      }
+    ],
+    "keyPoints": [
+      "Testes in the scrotum make sperm (in seminiferous tubules) and testosterone; sperm pass via epididymis, vas deferens and urethra.",
+      "Ovaries hold eggs in follicles and make oestrogen and progesterone; fertilisation happens in the oviduct; the embryo develops in the uterus.",
+      "The menstrual cycle (about 28 days): menstruation, follicle growth, ovulation around day 14, corpus luteum and progesterone.",
+      "Sperm and egg each have 23 chromosomes; the zygote has 46. XX is female, XY male; the sperm decides the sex.",
+      "The placenta exchanges substances between the blood of mother and baby without mixing them; pregnancy lasts about 40 weeks."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t14.f01",
+      "front": "Male sex glands",
+      "back": "Testes."
+    },
+    {
+      "id": "bio.body.t14.f02",
+      "front": "Why the testes are in the scrotum",
+      "back": "Sperm production needs a slightly lower temperature."
+    },
+    {
+      "id": "bio.body.t14.f03",
+      "front": "Where sperm are made",
+      "back": "Seminiferous tubules of the testes."
+    },
+    {
+      "id": "bio.body.t14.f04",
+      "front": "Male sex hormone",
+      "back": "Testosterone."
+    },
+    {
+      "id": "bio.body.t14.f05",
+      "front": "Path of sperm",
+      "back": "Testis → epididymis → vas deferens → urethra."
+    },
+    {
+      "id": "bio.body.t14.f06",
+      "front": "Parts of a sperm cell",
+      "back": "Head (nucleus), middle piece (mitochondria), tail."
+    },
+    {
+      "id": "bio.body.t14.f07",
+      "front": "Female sex glands",
+      "back": "Ovaries."
+    },
+    {
+      "id": "bio.body.t14.f08",
+      "front": "Female sex hormones",
+      "back": "Oestrogen and progesterone."
+    },
+    {
+      "id": "bio.body.t14.f09",
+      "front": "Where fertilisation usually happens",
+      "back": "In the oviduct (fallopian tube)."
+    },
+    {
+      "id": "bio.body.t14.f10",
+      "front": "Ovulation",
+      "back": "Release of an egg from a follicle, around day 14 of the cycle."
+    },
+    {
+      "id": "bio.body.t14.f11",
+      "front": "Corpus luteum",
+      "back": "Remains of the follicle after ovulation; makes progesterone."
+    },
+    {
+      "id": "bio.body.t14.f12",
+      "front": "Chromosomes in a sperm, an egg and a zygote",
+      "back": "23, 23 and 46."
+    },
+    {
+      "id": "bio.body.t14.f13",
+      "front": "Sex chromosomes of a boy and a girl",
+      "back": "XY and XX."
+    },
+    {
+      "id": "bio.body.t14.f14",
+      "front": "Placenta",
+      "back": "Organ where substances pass between mother's and baby's blood without mixing."
+    },
+    {
+      "id": "bio.body.t14.f15",
+      "front": "Length of pregnancy",
+      "back": "About 40 weeks."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t14.q01",
+      "type": "matching",
+      "prompt": "Match each organ to its job.",
+      "pairs": [
+        {
+          "left": "Testis",
+          "right": "Makes sperm and testosterone"
+        },
+        {
+          "left": "Ovary",
+          "right": "Holds eggs and makes oestrogen"
+        },
+        {
+          "left": "Oviduct",
+          "right": "Place of fertilisation"
+        },
+        {
+          "left": "Uterus",
+          "right": "Place where the embryo develops"
+        }
+      ],
+      "explanation": "Each organ plays its part in reproduction.",
+      "difficulty": 1,
+      "tags": ["organs"]
+    },
+    {
+      "id": "bio.body.t14.q02",
+      "type": "ordering",
+      "prompt": "Put the path of sperm in order.",
+      "items": [
+        "Seminiferous tubules of the testis",
+        "Epididymis",
+        "Vas deferens",
+        "Urethra"
+      ],
+      "explanation": "Glands add fluid to the sperm along the way, forming semen.",
+      "difficulty": 2,
+      "tags": ["male"]
+    },
+    {
+      "id": "bio.body.t14.q03",
+      "type": "single",
+      "prompt": "Why do the testes lie outside the body cavity?",
+      "options": [
+        {
+          "text": "Sperm develop best a few degrees below body temperature",
+          "explanation": "Right."
+        },
+        {
+          "text": "To make room for the bladder",
+          "explanation": "That isn't the reason."
+        },
+        {
+          "text": "To make more testosterone",
+          "explanation": "Hormone production isn't the reason."
+        },
+        {
+          "text": "So urine can pass",
+          "explanation": "Urine doesn't pass through the testes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The scrotum keeps the testes slightly cooler.",
+      "difficulty": 2,
+      "tags": ["male"]
+    },
+    {
+      "id": "bio.body.t14.q04",
+      "type": "matching",
+      "prompt": "Match each part of a sperm cell to its role.",
+      "pairs": [
+        {
+          "left": "Head",
+          "right": "Carries the nucleus"
+        },
+        {
+          "left": "Middle piece",
+          "right": "Mitochondria supply energy"
+        },
+        {
+          "left": "Tail",
+          "right": "Swimming"
+        }
+      ],
+      "explanation": "A sperm is built to reach and enter the egg.",
+      "difficulty": 2,
+      "tags": ["gametes"]
+    },
+    {
+      "id": "bio.body.t14.q05",
+      "type": "true_false",
+      "prompt": "The human egg can swim towards the sperm.",
+      "answer": false,
+      "explanation": "False. The egg doesn't move by itself; it is moved along the oviduct by cilia and muscle.",
+      "difficulty": 1,
+      "tags": ["gametes"]
+    },
+    {
+      "id": "bio.body.t14.q06",
+      "type": "ordering",
+      "prompt": "Put the events of the menstrual cycle in order, starting from day 1.",
+      "items": [
+        "Menstruation",
+        "A follicle grows and makes oestrogen",
+        "Ovulation",
+        "The corpus luteum makes progesterone"
+      ],
+      "explanation": "Without fertilisation, progesterone falls and menstruation starts again.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.body.t14.q07",
+      "type": "single",
+      "prompt": "Around which day of a 28-day cycle does ovulation usually happen?",
+      "options": [
+        {
+          "text": "Day 14",
+          "explanation": "Right."
+        },
+        {
+          "text": "Day 1",
+          "explanation": "That is the first day of menstruation."
+        },
+        {
+          "text": "Day 28",
+          "explanation": "That is the end of the cycle."
+        },
+        {
+          "text": "Day 5",
+          "explanation": "Menstruation is usually ending then."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Real cycles vary, so the day of ovulation varies too.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.body.t14.q08",
+      "type": "fill_blank",
+      "prompt": "Fertilisation usually happens in the ___.",
+      "answer": ["oviduct", "fallopian tube", "oviducts", "fallopian tubes"],
+      "explanation": "The zygote then moves down to the uterus and implants about a week later.",
+      "difficulty": 1,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.body.t14.q09",
+      "type": "single",
+      "prompt": "Which cell decides whether a baby is a boy or a girl?",
+      "options": [
+        {
+          "text": "The sperm, which carries either an X or a Y chromosome",
+          "explanation": "Right."
+        },
+        {
+          "text": "The egg, which carries X or Y",
+          "explanation": "Eggs always carry X."
+        },
+        {
+          "text": "The placenta",
+          "explanation": "It doesn't carry chromosomes for sex."
+        },
+        {
+          "text": "The mother's hormones",
+          "explanation": "Sex is set at fertilisation by chromosomes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "XX gives a girl; XY gives a boy.",
+      "difficulty": 2,
+      "tags": ["genetics"]
+    },
+    {
+      "id": "bio.body.t14.q10",
+      "type": "matching",
+      "prompt": "Match each cell to its number of chromosomes.",
+      "pairs": [
+        {
+          "left": "Sperm",
+          "right": "23"
+        },
+        {
+          "left": "Egg",
+          "right": "23"
+        },
+        {
+          "left": "Zygote",
+          "right": "46"
+        }
+      ],
+      "explanation": "Fertilisation restores the full set of 46.",
+      "difficulty": 2,
+      "tags": ["genetics"]
+    },
+    {
+      "id": "bio.body.t14.q11",
+      "type": "true_false",
+      "prompt": "In the placenta, the mother's blood flows directly into the baby's vessels.",
+      "answer": false,
+      "explanation": "False. The two bloods come very close but don't mix; substances pass across a thin barrier.",
+      "difficulty": 2,
+      "tags": ["pregnancy"]
+    },
+    {
+      "id": "bio.body.t14.q12",
+      "type": "multiple",
+      "prompt": "What passes from mother to baby across the placenta? Select all that apply.",
+      "options": [
+        {
+          "text": "Oxygen",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Glucose and amino acids",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Alcohol and nicotine",
+          "explanation": "Yes, sadly: that is why they harm the baby."
+        },
+        {
+          "text": "The mother's red blood cells",
+          "explanation": "No: the bloods don't mix."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Small molecules cross easily, including harmful ones.",
+      "difficulty": 2,
+      "tags": ["pregnancy"]
+    },
+    {
+      "id": "bio.body.t14.q13",
+      "type": "single",
+      "prompt": "How long does a human pregnancy last, counted from the last menstrual period?",
+      "options": [
+        {
+          "text": "About 40 weeks",
+          "explanation": "Right."
+        },
+        {
+          "text": "About 20 weeks",
+          "explanation": "Too short."
+        },
+        {
+          "text": "About 12 months",
+          "explanation": "Too long."
+        },
+        {
+          "text": "About 8 weeks",
+          "explanation": "That is the embryo stage only."
+        }
+      ],
+      "answer": 0,
+      "explanation": "After 8 weeks the developing child is called a foetus.",
+      "difficulty": 1,
+      "tags": ["pregnancy"]
+    }
+  ],
+  "sources": ["Reproductive system."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 27 and 28)",
+    "reviewedAt": "2026-12-07"
+  }
+}
