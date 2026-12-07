@@ -1,0 +1,140 @@
+{
+  "id": "bio.general.c14.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t40", "bio.general.t41"],
+  "questions": [
+    {
+      "id": "bio.general.c14.pair1.q01",
+      "type": "single",
+      "prompt": "Why are X-linked genes in men never separated by crossing over with another X?",
+      "options": [
+        {
+          "text": "Men have only one X chromosome",
+          "explanation": "Right."
+        },
+        {
+          "text": "The X has no genes",
+          "explanation": "It has hundreds."
+        },
+        {
+          "text": "Men have no meiosis",
+          "explanation": "They do."
+        },
+        {
+          "text": "The Y always copies the X",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Crossing over on X happens in women, between their two X chromosomes.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c14.pair1.q02",
+      "type": "numeric",
+      "prompt": "How many linkage groups does a human man have, counting X and Y separately?",
+      "answer": 24,
+      "unit": "",
+      "tolerance": 0,
+      "check": "22 + 2",
+      "explanation": "22 autosomes plus X and Y.",
+      "difficulty": 2,
+      "tags": ["linkage groups"]
+    },
+    {
+      "id": "bio.general.c14.pair1.q03",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Heterogametic sex",
+          "right": "Forms two types of gametes"
+        },
+        {
+          "left": "Linkage group",
+          "right": "Genes of one chromosome"
+        },
+        {
+          "left": "SRY",
+          "right": "Gene that starts testis development"
+        },
+        {
+          "left": "Centimorgan",
+          "right": "1% recombination"
+        }
+      ],
+      "explanation": "Two terms from each topic.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c14.pair1.q04",
+      "type": "true_false",
+      "prompt": "In chickens, the hen is the heterogametic sex.",
+      "answer": true,
+      "explanation": "True. Hens are ZW, roosters ZZ.",
+      "difficulty": 2,
+      "tags": ["sex"]
+    },
+    {
+      "id": "bio.general.c14.pair1.q05",
+      "type": "single",
+      "prompt": "A test cross gives four classes: 45%, 45%, 5% and 5%. What does this show?",
+      "options": [
+        {
+          "text": "The genes are linked, about 10 cM apart",
+          "explanation": "Right."
+        },
+        {
+          "text": "The genes are on different chromosomes",
+          "explanation": "Then all four would be 25%."
+        },
+        {
+          "text": "Complete linkage",
+          "explanation": "Then only two classes would appear."
+        },
+        {
+          "text": "A lethal allele",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Recombinants = 5 + 5 = 10%.",
+      "difficulty": 3,
+      "tags": ["linkage"]
+    },
+    {
+      "id": "bio.general.c14.pair1.q06",
+      "type": "single",
+      "prompt": "How many Barr bodies are in a normal woman's body cells?",
+      "options": [
+        {
+          "text": "One",
+          "explanation": "Right."
+        },
+        {
+          "text": "None",
+          "explanation": "That is a man or Turner syndrome."
+        },
+        {
+          "text": "Two",
+          "explanation": "That is 47,XXX."
+        },
+        {
+          "text": "Twenty-three",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "X count minus one.",
+      "difficulty": 2,
+      "tags": ["Barr"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and MedlinePlus Genetics)",
+    "reviewedAt": "2026-12-07"
+  }
+}
