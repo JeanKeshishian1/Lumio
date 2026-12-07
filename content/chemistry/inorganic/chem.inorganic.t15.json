@@ -1,0 +1,452 @@
+{
+  "id": "chem.inorganic.t15",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c01",
+  "number": 15,
+  "title": "Oxygen group: oxygen and ozone",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The oxygen group",
+        "body": "Group VIA (16) holds oxygen, sulfur, selenium, tellurium and polonium, also called the **chalcogens**. Their atoms have **six outer electrons** (ns²np⁴), so they gain two electrons to reach a stable octet and show the state **−2** with metals and hydrogen. Sulfur, selenium and tellurium also show **+4** and **+6**. Oxygen, the second most electronegative element, is almost always −2 (−1 in peroxides).\n\nGoing **down the group**, atoms get larger, non-metallic character and oxidising power fall, and polonium is a metal. The hydrogen compounds H₂O, H₂S, H₂Se, H₂Te become **stronger acids** down the group."
+      },
+      {
+        "heading": "Oxygen: occurrence and preparation",
+        "body": "Oxygen is the most abundant element in the Earth's crust (almost half its mass) and makes up **21% of air by volume**. It is a colourless, odourless gas, slightly heavier than air (M = 32 g/mol) and poorly soluble in water, yet enough dissolves for fish to breathe. Liquid oxygen is pale blue.\n\n**In the lab**, oxygen is made by decomposing oxygen-rich compounds:\n\n- 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂↑ (heating);\n- 2KClO₃ → 2KCl + 3O₂↑ (heating, MnO₂ catalyst);\n- 2H₂O₂ → 2H₂O + O₂↑ (MnO₂ catalyst).\n\n**In industry** it is obtained by fractional distillation of liquid air.\n\nOxygen is collected over water or in an upright vessel. A **glowing splint relights** in it, which is the test for oxygen."
+      },
+      {
+        "heading": "Oxygen: chemical properties",
+        "body": "Oxygen is a strong oxidising agent and reacts with almost all elements, forming **oxides**. Reactions that give off heat and light are **combustion**; substances burn much more brightly in pure oxygen than in air.\n\n- **Metals:** 2Mg + O₂ → 2MgO (dazzling white flame); 3Fe + 2O₂ → Fe₃O₄ (iron wire burns in pure oxygen, throwing sparks).\n- **Non-metals:** S + O₂ → SO₂ (blue flame); C + O₂ → CO₂; 4P + 5O₂ → 2P₂O₅.\n- **Compounds:** CH₄ + 2O₂ → CO₂ + 2H₂O; roasting pyrite, 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂.\n\n**Slow oxidation** without flames includes rusting, rotting and cellular respiration, which releases energy from food. Oxygen is used in medicine, for welding and cutting metals, and in steelmaking. Green plants return it to the air through photosynthesis."
+      },
+      {
+        "heading": "Ozone",
+        "body": "**Ozone**, O₃, is an **allotrope** of oxygen: the same element, a different molecule. It is a pale blue gas with a sharp smell (noticeable after a thunderstorm). It forms from oxygen in electric discharges and under ultraviolet light:\n\n3O₂ → 2O₃\n\nOzone is unstable (2O₃ → 3O₂) and a much **stronger oxidising agent** than oxygen. It frees iodine from potassium iodide, which oxygen does not: 2KI + O₃ + H₂O → I₂ + 2KOH + O₂. It kills microbes and is used to disinfect drinking water.\n\nThe **ozone layer** in the stratosphere, mostly 15 to 35 km up, absorbs most of the Sun's harmful **ultraviolet** radiation. Chlorofluorocarbons (CFCs, once used in refrigerators and sprays) destroy it, so they are now banned. Near the ground, ozone is a toxic pollutant in smog."
+      }
+    ],
+    "keyPoints": [
+      "Group VIA atoms have 6 outer electrons and show −2; S, Se, Te also +4 and +6.",
+      "Oxygen is 21% of air by volume; lab methods decompose KMnO₄, KClO₃ or H₂O₂; industry distils liquid air.",
+      "A glowing splint relights in oxygen.",
+      "Oxygen oxidises metals, non-metals and compounds, forming oxides; burning is faster in pure oxygen.",
+      "Ozone, O₃, is an allotrope and a stronger oxidiser than O₂; the ozone layer absorbs UV."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t15.f01",
+      "front": "Chalcogens",
+      "back": "Group VIA: O, S, Se, Te, Po."
+    },
+    {
+      "id": "chem.inorganic.t15.f02",
+      "front": "Outer electrons of group VIA",
+      "back": "Six (ns²np⁴)."
+    },
+    {
+      "id": "chem.inorganic.t15.f03",
+      "front": "Oxygen in air",
+      "back": "21% by volume."
+    },
+    {
+      "id": "chem.inorganic.t15.f04",
+      "front": "Lab oxygen from KMnO₄",
+      "back": "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂"
+    },
+    {
+      "id": "chem.inorganic.t15.f05",
+      "front": "Lab oxygen from KClO₃",
+      "back": "2KClO₃ → 2KCl + 3O₂ (MnO₂ catalyst)"
+    },
+    {
+      "id": "chem.inorganic.t15.f06",
+      "front": "Industrial oxygen",
+      "back": "Fractional distillation of liquid air."
+    },
+    {
+      "id": "chem.inorganic.t15.f07",
+      "front": "Test for oxygen",
+      "back": "A glowing splint relights."
+    },
+    {
+      "id": "chem.inorganic.t15.f08",
+      "front": "Iron burning in oxygen",
+      "back": "3Fe + 2O₂ → Fe₃O₄"
+    },
+    {
+      "id": "chem.inorganic.t15.f09",
+      "front": "Combustion",
+      "back": "Oxidation that gives off heat and light."
+    },
+    {
+      "id": "chem.inorganic.t15.f10",
+      "front": "Slow oxidation examples",
+      "back": "Rusting, rotting, cellular respiration."
+    },
+    {
+      "id": "chem.inorganic.t15.f11",
+      "front": "Allotrope",
+      "back": "A different form of the same element, e.g. O₂ and O₃."
+    },
+    {
+      "id": "chem.inorganic.t15.f12",
+      "front": "How ozone forms",
+      "back": "3O₂ → 2O₃ in electric discharges or UV light."
+    },
+    {
+      "id": "chem.inorganic.t15.f13",
+      "front": "Ozone with KI",
+      "back": "2KI + O₃ + H₂O → I₂ + 2KOH + O₂"
+    },
+    {
+      "id": "chem.inorganic.t15.f14",
+      "front": "Ozone layer",
+      "back": "Stratospheric ozone that absorbs the Sun's UV radiation."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t15.e01",
+      "prompt": "What volume of oxygen (STP) is obtained by heating 31.6 g of potassium permanganate? (M(KMnO₄) = 158 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "31.6 / 158 / 2 * 22.4",
+      "hints": ["2KMnO₄ → K₂MnO₄ + MnO₂ + O₂: 2 mol give 1 mol O₂."],
+      "solution": "n(KMnO₄) = 0.2 mol; n(O₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t15.e02",
+      "prompt": "What volume of oxygen (STP) forms when 24.5 g of potassium chlorate decomposes? (M(KClO₃) = 122.5 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "24.5 / 122.5 * 3 / 2 * 22.4",
+      "hints": ["2KClO₃ → 2KCl + 3O₂: 2 mol give 3 mol O₂."],
+      "solution": "n(KClO₃) = 0.2 mol; n(O₂) = 0.2 × 3 / 2 = 0.3 mol; V = 0.3 × 22.4 = **6.72 L**."
+    },
+    {
+      "id": "chem.inorganic.t15.e03",
+      "prompt": "What volume of oxygen (STP) is needed to burn 6.4 g of sulfur? (Ar(S) = 32)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.4 / 32 * 22.4",
+      "hints": ["S + O₂ → SO₂."],
+      "solution": "n(S) = 0.2 mol = n(O₂); V = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t15.e04",
+      "prompt": "What volume of air is needed to burn 2.24 L of methane completely? Air is 21% oxygen by volume.",
+      "answer": 21.33,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "2.24 * 2 / 0.21",
+      "hints": ["CH₄ + 2O₂ → CO₂ + 2H₂O.", "V(air) = V(O₂) / 0.21."],
+      "solution": "1. V(O₂) = 2 × 2.24 = 4.48 L.\n2. V(air) = 4.48 / 0.21 ≈ **21.3 L**."
+    },
+    {
+      "id": "chem.inorganic.t15.e05",
+      "prompt": "10 L of oxygen is passed through an ozoniser, and 1.5 L of ozone forms. What is the total volume of gas afterwards (same conditions)?",
+      "answer": 9.25,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "10 - 1.5 * 3 / 2 + 1.5",
+      "hints": ["3O₂ → 2O₃: 3 volumes of O₂ give 2 volumes of O₃."],
+      "solution": "1. O₂ used: 1.5 × 3 / 2 = 2.25 L.\n2. Total: 10 − 2.25 + 1.5 = **9.25 L**."
+    },
+    {
+      "id": "chem.inorganic.t15.e06",
+      "prompt": "What is the relative density of ozone compared with oxygen?",
+      "answer": 1.5,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "48 / 32",
+      "hints": ["D = M(O₃) / M(O₂)."],
+      "solution": "D = 48 / 32 = **1.5**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t15.q01",
+      "type": "fill_blank",
+      "prompt": "Atoms of group VIA elements have ___ electrons in their outer shell.",
+      "answer": ["6", "six"],
+      "explanation": "ns²np⁴: they gain 2 electrons to complete the octet.",
+      "difficulty": 1,
+      "tags": ["group"]
+    },
+    {
+      "id": "chem.inorganic.t15.q02",
+      "type": "single",
+      "prompt": "Which hydrogen compound of group VIA is the strongest acid?",
+      "options": [
+        {
+          "text": "H₂Te",
+          "explanation": "Right: acid strength grows down the group."
+        },
+        {
+          "text": "H₂O",
+          "explanation": "Water is the weakest."
+        },
+        {
+          "text": "H₂S",
+          "explanation": "Weaker than H₂Se and H₂Te."
+        },
+        {
+          "text": "H₂Se",
+          "explanation": "Weaker than H₂Te."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Larger atoms hold H less tightly, so H₂O < H₂S < H₂Se < H₂Te.",
+      "difficulty": 2,
+      "tags": ["group"]
+    },
+    {
+      "id": "chem.inorganic.t15.q03",
+      "type": "multiple",
+      "prompt": "Which substances give oxygen when heated (or with a catalyst) in the lab? Select all that apply.",
+      "options": [
+        {
+          "text": "KMnO₄",
+          "explanation": "Yes."
+        },
+        {
+          "text": "KClO₃",
+          "explanation": "Yes, with MnO₂."
+        },
+        {
+          "text": "H₂O₂",
+          "explanation": "Yes, with MnO₂."
+        },
+        {
+          "text": "CaCO₃",
+          "explanation": "No: it gives CO₂."
+        },
+        {
+          "text": "NaCl",
+          "explanation": "No: it doesn't decompose on heating."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Oxygen-rich compounds such as KMnO₄, KClO₃ and H₂O₂ release O₂.",
+      "difficulty": 1,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.t15.q04",
+      "type": "single",
+      "prompt": "How is oxygen tested for?",
+      "options": [
+        {
+          "text": "A glowing splint relights",
+          "explanation": "Right."
+        },
+        {
+          "text": "A burning splint goes out with a pop",
+          "explanation": "That is the test for hydrogen."
+        },
+        {
+          "text": "Limewater turns milky",
+          "explanation": "That is the test for CO₂."
+        },
+        {
+          "text": "Starch turns blue",
+          "explanation": "That is the test for iodine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Oxygen supports burning strongly enough to reignite a glowing splint.",
+      "difficulty": 1,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.t15.q05",
+      "type": "single",
+      "prompt": "How is oxygen obtained in industry?",
+      "options": [
+        {
+          "text": "By fractional distillation of liquid air",
+          "explanation": "Right."
+        },
+        {
+          "text": "By heating potassium permanganate",
+          "explanation": "That is a lab method."
+        },
+        {
+          "text": "By burning hydrogen",
+          "explanation": "That uses oxygen up."
+        },
+        {
+          "text": "From limestone",
+          "explanation": "Limestone gives CO₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Liquid air is warmed; nitrogen boils off first (−196 °C), leaving oxygen (−183 °C).",
+      "difficulty": 1,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.t15.q06",
+      "type": "matching",
+      "prompt": "Match each substance burning in oxygen to its product.",
+      "pairs": [
+        {
+          "left": "Magnesium",
+          "right": "MgO"
+        },
+        {
+          "left": "Iron",
+          "right": "Fe₃O₄"
+        },
+        {
+          "left": "Sulfur",
+          "right": "SO₂"
+        },
+        {
+          "left": "Phosphorus",
+          "right": "P₂O₅"
+        }
+      ],
+      "explanation": "2Mg + O₂ → 2MgO; 3Fe + 2O₂ → Fe₃O₄; S + O₂ → SO₂; 4P + 5O₂ → 2P₂O₅.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.inorganic.t15.q07",
+      "type": "true_false",
+      "prompt": "Rusting and cellular respiration are examples of slow oxidation.",
+      "answer": true,
+      "explanation": "True. They are oxidations by oxygen without flame.",
+      "difficulty": 1,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.inorganic.t15.q08",
+      "type": "numeric",
+      "prompt": "What volume of oxygen (STP) is needed to burn 4.48 L of methane completely?",
+      "answer": 8.96,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.48 * 2",
+      "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O: gas volumes follow coefficients, so 2 × 4.48 = 8.96 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.inorganic.t15.q09",
+      "type": "single",
+      "prompt": "What are O₂ and O₃ called in relation to each other?",
+      "options": [
+        {
+          "text": "Allotropes of oxygen",
+          "explanation": "Right: same element, different molecules."
+        },
+        {
+          "text": "Isotopes of oxygen",
+          "explanation": "Isotopes differ in neutrons, not in molecule size."
+        },
+        {
+          "text": "Isomers",
+          "explanation": "Isomers are compounds with the same formula."
+        },
+        {
+          "text": "Homologues",
+          "explanation": "That term is used in organic chemistry."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Allotropy is when one element forms different simple substances.",
+      "difficulty": 1,
+      "tags": ["ozone"]
+    },
+    {
+      "id": "chem.inorganic.t15.q10",
+      "type": "single",
+      "prompt": "How can you tell ozone from oxygen with a chemical test?",
+      "options": [
+        {
+          "text": "Ozone frees iodine from KI solution with starch, turning it blue",
+          "explanation": "Right: oxygen doesn't do this."
+        },
+        {
+          "text": "Ozone relights a glowing splint",
+          "explanation": "Oxygen does that too."
+        },
+        {
+          "text": "Ozone turns limewater milky",
+          "explanation": "Neither does."
+        },
+        {
+          "text": "Ozone burns with a blue flame",
+          "explanation": "Ozone doesn't burn."
+        }
+      ],
+      "answer": 0,
+      "explanation": "2KI + O₃ + H₂O → I₂ + 2KOH + O₂; the iodine turns starch blue.",
+      "difficulty": 2,
+      "tags": ["ozone"]
+    },
+    {
+      "id": "chem.inorganic.t15.q11",
+      "type": "true_false",
+      "prompt": "Ozone is useful high in the atmosphere but harmful when breathed in at ground level.",
+      "answer": true,
+      "explanation": "True. The stratospheric ozone layer blocks UV, but ground-level ozone is a toxic part of smog.",
+      "difficulty": 2,
+      "tags": ["ozone"]
+    },
+    {
+      "id": "chem.inorganic.t15.q12",
+      "type": "multiple",
+      "prompt": "Which statements about ozone are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "It forms from oxygen in lightning",
+          "explanation": "Yes: 3O₂ → 2O₃."
+        },
+        {
+          "text": "It is a stronger oxidising agent than oxygen",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It is used to disinfect water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It is more stable than oxygen",
+          "explanation": "No: it slowly decomposes back to O₂."
+        },
+        {
+          "text": "It is lighter than oxygen",
+          "explanation": "No: M = 48 vs 32."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Ozone is a heavier, less stable and more reactive form of oxygen.",
+      "difficulty": 2,
+      "tags": ["ozone"]
+    }
+  ],
+  "sources": [
+    "Subgroup of oxygen, general description. Oxygen, preparing methods, chemical properties. Ozone."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, sections 18.9 and 18.10, and NOAA on the ozone layer)",
+    "reviewedAt": "2026-12-07"
+  }
+}
