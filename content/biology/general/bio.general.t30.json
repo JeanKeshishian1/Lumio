@@ -1,0 +1,372 @@
+{
+  "id": "bio.general.t30",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c10",
+  "number": 30,
+  "title": "Parthenogenesis",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What parthenogenesis is",
+        "body": "**Parthenogenesis** (Greek: \"virgin birth\") is the development of an embryo from an **unfertilised egg**. No sperm nucleus joins the egg. Because it starts from a **gamete**, it counts as a special form of **sexual reproduction**, even though only one parent takes part.\n\nIt is common among **invertebrates** (aphids, water fleas, rotifers, bees, ants, wasps) and occurs in some **vertebrates** (certain fish, lizards and snakes, and occasionally in turkeys, sharks and Komodo dragons). It has **not** been found to occur naturally in **mammals**, because some genes are active only when inherited from the father (**genomic imprinting**), so an embryo needs both a maternal and a paternal genome."
+      },
+      {
+        "heading": "Types of parthenogenesis",
+        "body": "**By its place in the life cycle:**\n\n- **Obligate**: the species reproduces **only** this way and consists of females. Examples: some whiptail lizards and bdelloid rotifers.\n- **Cyclic** (facultative): parthenogenetic generations **alternate** with sexual ones. **Aphids** and **water fleas** (*Daphnia*) produce many female generations in summer, then males appear and sexual reproduction gives winter eggs.\n\n**By the chromosome set of the offspring:**\n\n- **Haploid** parthenogenesis: the egg has gone through meiosis and develops as a haploid organism. In **honeybees**, ants and wasps, unfertilised eggs give **males** (drones, n = 16 in bees), and fertilised eggs give **females** (workers and queens, 2n = 32). This way the queen controls the sex of her offspring.\n- **Diploid** parthenogenesis: the egg keeps or restores the diploid set, either by **skipping** the reduction division or by fusing with its own **polar body**. The offspring are usually females."
+      },
+      {
+        "heading": "Natural and artificial",
+        "body": "**Natural** parthenogenesis happens on its own in the species listed above.\n\n**Artificial** parthenogenesis is triggered by scientists using chemicals, heat, cold, electric shocks or pricking the egg with a needle. The Russian zoologist **A. A. Tikhomirov** activated **silkworm** eggs this way in **1886**, and J. Loeb later did the same with sea urchin eggs. B. L. Astaurov used the method to breed all-female (or all-male) lines of silkworms, valued because females give more silk.\n\nRelated forms:\n\n- **Gynogenesis**: a sperm enters and activates the egg, but its nucleus **doesn't fuse** and breaks down, so the embryo has only maternal genes. Found in some fish, such as the silver crucian carp.\n- **Androgenesis**: the egg's own nucleus is lost or destroyed, and the embryo develops from the **sperm nucleus** in the egg's cytoplasm; it is mainly produced artificially.\n\nIn plants, **apomixis** is the formation of seeds without fertilisation (for example, in dandelions). Don't confuse it with **parthenocarpy**, the formation of **seedless fruit** without fertilisation (seedless bananas, some cucumbers)."
+      },
+      {
+        "heading": "Biological significance",
+        "body": "- **Fast population growth** when conditions are good, since every individual is a female that can lay eggs.\n- **No mate is needed**, which helps animals that live at low density or colonise new places.\n- In bees and ants it **controls the sex ratio** of the colony.\n\nThe drawback is **less genetic variation**, which makes obligate parthenogenetic species vulnerable to changes in the environment. This is why many species use it only for part of the year."
+      }
+    ],
+    "keyPoints": [
+      "Parthenogenesis: an embryo develops from an unfertilised egg; it is a form of sexual reproduction.",
+      "Found in aphids, Daphnia, rotifers, bees, ants, some fish and lizards; not natural in mammals (genomic imprinting).",
+      "Obligate (only females, e.g. whiptail lizards) vs cyclic (alternates with sexual, e.g. aphids, Daphnia).",
+      "Haploid: bee drones (n) from unfertilised eggs; diploid: egg keeps or restores 2n.",
+      "Artificial parthenogenesis: Tikhomirov, silkworm eggs, 1886. Gynogenesis: sperm activates but doesn't contribute genes.",
+      "Benefits: fast growth, no mate needed; drawback: little genetic variation."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t30.f01",
+      "front": "Parthenogenesis",
+      "back": "Development of an embryo from an unfertilised egg."
+    },
+    {
+      "id": "bio.general.t30.f02",
+      "front": "Obligate parthenogenesis",
+      "back": "The only way of reproducing; all-female species (whiptail lizards)."
+    },
+    {
+      "id": "bio.general.t30.f03",
+      "front": "Cyclic parthenogenesis",
+      "back": "Alternates with sexual generations (aphids, Daphnia)."
+    },
+    {
+      "id": "bio.general.t30.f04",
+      "front": "Haploid parthenogenesis",
+      "back": "Offspring are haploid, e.g. honeybee drones."
+    },
+    {
+      "id": "bio.general.t30.f05",
+      "front": "Diploid parthenogenesis",
+      "back": "Egg keeps or restores 2n; usually gives females."
+    },
+    {
+      "id": "bio.general.t30.f06",
+      "front": "Honeybee chromosome numbers",
+      "back": "Drones n = 16; females 2n = 32."
+    },
+    {
+      "id": "bio.general.t30.f07",
+      "front": "Why mammals lack natural parthenogenesis",
+      "back": "Genomic imprinting: both parental genomes are needed."
+    },
+    {
+      "id": "bio.general.t30.f08",
+      "front": "Artificial parthenogenesis",
+      "back": "Egg activated by chemicals, heat, shocks or pricking."
+    },
+    {
+      "id": "bio.general.t30.f09",
+      "front": "Tikhomirov (1886)",
+      "back": "First artificial parthenogenesis, in silkworm eggs."
+    },
+    {
+      "id": "bio.general.t30.f10",
+      "front": "Gynogenesis",
+      "back": "Sperm activates the egg; its nucleus doesn't fuse."
+    },
+    {
+      "id": "bio.general.t30.f11",
+      "front": "Androgenesis",
+      "back": "Embryo develops from the sperm nucleus in the egg's cytoplasm."
+    },
+    {
+      "id": "bio.general.t30.f12",
+      "front": "Apomixis",
+      "back": "Seeds formed without fertilisation (dandelion)."
+    },
+    {
+      "id": "bio.general.t30.f13",
+      "front": "Parthenocarpy",
+      "back": "Seedless fruit formed without fertilisation."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t30.q01",
+      "type": "single",
+      "prompt": "What is parthenogenesis?",
+      "options": [
+        {
+          "text": "Development of an embryo from an unfertilised egg",
+          "explanation": "Right."
+        },
+        {
+          "text": "Fusion of two eggs",
+          "explanation": "No."
+        },
+        {
+          "text": "Budding off a new individual",
+          "explanation": "That is asexual."
+        },
+        {
+          "text": "Fusion of two sperm",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only the egg contributes.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t30.q02",
+      "type": "true_false",
+      "prompt": "Parthenogenesis is considered a form of sexual reproduction.",
+      "answer": true,
+      "explanation": "True. It develops from a gamete, the egg.",
+      "difficulty": 2,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t30.q03",
+      "type": "matching",
+      "prompt": "Match each organism to its type of parthenogenesis.",
+      "pairs": [
+        {
+          "left": "Whiptail lizard",
+          "right": "Obligate (all females)"
+        },
+        {
+          "left": "Aphid",
+          "right": "Cyclic, alternating with sexual"
+        },
+        {
+          "left": "Honeybee drone",
+          "right": "Haploid"
+        }
+      ],
+      "explanation": "These are classic examples.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t30.q04",
+      "type": "numeric",
+      "prompt": "Honeybee females have 2n = 32. How many chromosomes does a drone have?",
+      "answer": 16,
+      "unit": "",
+      "tolerance": 0,
+      "check": "32 / 2",
+      "explanation": "Drones develop from unfertilised haploid eggs: n = 16.",
+      "difficulty": 2,
+      "tags": ["calculation", "bees"]
+    },
+    {
+      "id": "bio.general.t30.q05",
+      "type": "single",
+      "prompt": "In a honeybee colony, what develops from fertilised eggs?",
+      "options": [
+        {
+          "text": "Females (workers and queens)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Drones",
+          "explanation": "They come from unfertilised eggs."
+        },
+        {
+          "text": "Only queens",
+          "explanation": "Workers too."
+        },
+        {
+          "text": "Nothing: bees only use parthenogenesis",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "So the queen controls the sex of her offspring.",
+      "difficulty": 2,
+      "tags": ["bees"]
+    },
+    {
+      "id": "bio.general.t30.q06",
+      "type": "single",
+      "prompt": "Why doesn't natural parthenogenesis occur in mammals?",
+      "options": [
+        {
+          "text": "Some genes work only when inherited from the father (genomic imprinting)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mammal eggs have no nucleus",
+          "explanation": "They do."
+        },
+        {
+          "text": "Mammals have no meiosis",
+          "explanation": "They do."
+        },
+        {
+          "text": "Mammal eggs are too small",
+          "explanation": "Size isn't the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An embryo needs both a maternal and a paternal genome.",
+      "difficulty": 3,
+      "tags": ["mammals"]
+    },
+    {
+      "id": "bio.general.t30.q07",
+      "type": "fill_blank",
+      "prompt": "Artificial parthenogenesis was first obtained by A. A. Tikhomirov in 1886 using the eggs of the ___.",
+      "answer": ["silkworm", "silk moth"],
+      "explanation": "He activated them with chemicals and friction.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t30.q08",
+      "type": "single",
+      "prompt": "In gynogenesis, what role does the sperm play?",
+      "options": [
+        {
+          "text": "It activates the egg, but its nucleus doesn't fuse",
+          "explanation": "Right."
+        },
+        {
+          "text": "It provides all the chromosomes",
+          "explanation": "That is androgenesis."
+        },
+        {
+          "text": "It fuses normally with the egg nucleus",
+          "explanation": "That is ordinary fertilisation."
+        },
+        {
+          "text": "None: no sperm is involved",
+          "explanation": "That is parthenogenesis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The embryo gets only maternal genes.",
+      "difficulty": 3,
+      "tags": ["gynogenesis"]
+    },
+    {
+      "id": "bio.general.t30.q09",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Gynogenesis",
+          "right": "Only maternal genes; sperm just activates"
+        },
+        {
+          "left": "Androgenesis",
+          "right": "Only paternal genes, in the egg's cytoplasm"
+        },
+        {
+          "left": "Apomixis",
+          "right": "Seeds without fertilisation"
+        },
+        {
+          "left": "Parthenocarpy",
+          "right": "Seedless fruit without fertilisation"
+        }
+      ],
+      "explanation": "Don't confuse apomixis (seeds) with parthenocarpy (fruit).",
+      "difficulty": 3,
+      "tags": ["related"]
+    },
+    {
+      "id": "bio.general.t30.q10",
+      "type": "multiple",
+      "prompt": "What are the advantages of parthenogenesis? Select all that apply.",
+      "options": [
+        {
+          "text": "Rapid population growth",
+          "explanation": "Yes."
+        },
+        {
+          "text": "No mate is needed",
+          "explanation": "Yes."
+        },
+        {
+          "text": "High genetic variation",
+          "explanation": "No: variation is low."
+        },
+        {
+          "text": "Control of sex ratio in bees",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Its main drawback is low variation.",
+      "difficulty": 2,
+      "tags": ["significance"]
+    },
+    {
+      "id": "bio.general.t30.q11",
+      "type": "true_false",
+      "prompt": "Water fleas (Daphnia) reproduce only by parthenogenesis all year round.",
+      "answer": false,
+      "explanation": "False. They switch to sexual reproduction when conditions worsen.",
+      "difficulty": 2,
+      "tags": ["cyclic"]
+    },
+    {
+      "id": "bio.general.t30.q12",
+      "type": "single",
+      "prompt": "How can an unfertilised egg become diploid?",
+      "options": [
+        {
+          "text": "By skipping the reduction division or fusing with its own polar body",
+          "explanation": "Right."
+        },
+        {
+          "text": "By taking chromosomes from a neighbouring cell",
+          "explanation": "No."
+        },
+        {
+          "text": "By copying a sperm's chromosomes",
+          "explanation": "No sperm is involved."
+        },
+        {
+          "text": "It can't; parthenogenesis is always haploid",
+          "explanation": "Diploid parthenogenesis exists."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This gives diploid, usually female, offspring.",
+      "difficulty": 2,
+      "tags": ["diploid"]
+    }
+  ],
+  "sources": ["Parthenogenesis."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and Encyclopaedia Britannica: parthenogenesis)",
+    "reviewedAt": "2026-12-07"
+  }
+}
