@@ -55,7 +55,7 @@ export function FocusPicker({
             setOpen(false);
             onStart(minutes);
           }}
-          className="rounded-card bg-surface shadow-card flex w-64 flex-col gap-3 p-4"
+          className="rounded-card bg-surface shadow-card border-accent-strong/40 flex w-64 flex-col gap-3 border p-4"
         >
           <label htmlFor={inputId} className="font-semibold">
             How many minutes?
@@ -114,7 +114,7 @@ export function FocusPicker({
           if (!open) setText(String(defaultMinutes));
           setOpen(!open);
         }}
-        className="bg-accent-soft shadow-card text-text border-border inline-flex size-12 items-center justify-center rounded-full border text-2xl"
+        className="bg-accent-soft shadow-card text-text border-accent-strong/40 inline-flex size-12 items-center justify-center rounded-full border text-2xl"
       >
         <span aria-hidden="true">{open ? "✕" : "⏱"}</span>
       </button>
