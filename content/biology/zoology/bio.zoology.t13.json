@@ -136,8 +136,8 @@
           "explanation": "Yes."
         },
         {
-          "text": "A diaphragm",
-          "explanation": "Yes."
+          "text": "Three tiny bones in the middle ear",
+          "explanation": "Yes: hammer, anvil and stirrup."
         },
         {
           "text": "A four-chambered heart",
@@ -149,7 +149,7 @@
         }
       ],
       "answer": [0, 1, 2],
-      "explanation": "Milk, hair and a diaphragm are unique to mammals.",
+      "explanation": "Milk, hair and three middle-ear bones are unique to mammals. (Crocodiles also have a muscle that works like a diaphragm.)",
       "difficulty": 1,
       "tags": ["features"]
     },
@@ -410,7 +410,7 @@
   "sources": ["Class Mammals."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Mammal article)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Mammal article, plus Wikipedia's Reptile article)",
     "reviewedAt": "2026-12-07"
   }
 }

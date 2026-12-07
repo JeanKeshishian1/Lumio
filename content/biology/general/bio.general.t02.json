@@ -28,7 +28,7 @@
       },
       {
         "heading": "Lipids",
-        "body": "**Lipids** are a varied group that **don't dissolve in water** but dissolve in organic solvents (ether, chloroform, benzene).\n\n- **Fats and oils** (triglycerides) are esters of **glycerol and three fatty acids**. Animal fats are mostly solid; plant oils are liquid because their fatty acids have more double bonds.\n- **Phospholipids**: glycerol, two fatty acids and a **phosphate group**. The phosphate \"head\" is **hydrophilic**, the fatty acid \"tails\" are **hydrophobic**, so in water they form the **lipid bilayer** of every cell membrane.\n- **Steroids**: **cholesterol**, sex hormones, cortisol, vitamin D.\n- **Waxes**: waterproof coatings on leaves, fur and feathers; beeswax.\n\n**Functions**: **energy** (about 39 kJ, or 9 kcal, per gram, more than twice as much as carbohydrates or proteins), **storage** (fat tissue, seeds), **structure** (membranes), **heat insulation** and **protection** of organs (fat under the skin and around the kidneys), **regulation** (steroid hormones) and a source of **metabolic water**: oxidising 1 g of fat yields about 1.1 g of water, which helps camels in the desert."
+        "body": "**Lipids** are a varied group that **don't dissolve in water** but dissolve in organic solvents (ether, chloroform, benzene).\n\n- **Fats and oils** (triglycerides) are esters of **glycerol and three fatty acids**. Animal fats are mostly solid; plant oils are liquid because their fatty acids have more double bonds.\n- **Phospholipids**: glycerol, two fatty acids and a **phosphate group**. The phosphate \"head\" is **hydrophilic**, the fatty acid \"tails\" are **hydrophobic**, so in water they form the **lipid bilayer** of every cell membrane.\n- **Steroids**: **cholesterol**, sex hormones, cortisol, vitamin D.\n- **Waxes**: waterproof coatings on leaves, fur and feathers; beeswax.\n\n**Functions**: **energy** (about 39 kJ, or 9 kcal, per gram, more than twice as much as carbohydrates or proteins), **storage** (fat tissue, seeds), **structure** (membranes), **heat insulation** and **protection** of organs (fat under the skin and around the kidneys), **regulation** (steroid hormones) and a source of **metabolic water**: oxidising 1 g of fat yields about 1.1 g of water. (A camel's hump stores fat, not water: in dry air the camel loses more water by breathing while it burns the fat than the fat gives back.)"
       },
       {
         "heading": "Proteins: structure",
@@ -385,27 +385,27 @@
     {
       "id": "bio.general.t02.q13",
       "type": "single",
-      "prompt": "How does fat help a camel survive in the desert, besides providing energy?",
+      "prompt": "What does a camel's hump mainly store?",
       "options": [
         {
-          "text": "Oxidising fat releases water",
-          "explanation": "Right: about 1.1 g of water per gram of fat."
+          "text": "Fat, a reserve of energy",
+          "explanation": "Right: it is fatty tissue the camel can live on when food is short."
         },
         {
-          "text": "Fat dissolves water and stores it",
-          "explanation": "Fat is hydrophobic."
+          "text": "Water",
+          "explanation": "Burning fat makes some water, but in dry air breathing loses more, so the hump is not a water store."
         },
         {
-          "text": "Fat is turned directly into glycogen for storage",
-          "explanation": "Not its role here."
+          "text": "Glycogen",
+          "explanation": "Glycogen is stored in the liver and muscles, and in small amounts."
         },
         {
-          "text": "Fat absorbs heat from the air",
-          "explanation": "It insulates, it doesn't absorb heat."
+          "text": "Protein",
+          "explanation": "Protein is not stored as a reserve in the hump."
         }
       ],
       "answer": 0,
-      "explanation": "Metabolic water is an important function of lipids.",
+      "explanation": "Fat stores more than twice as much energy per gram as carbohydrate, which makes it a compact reserve for long trips without food.",
       "difficulty": 3,
       "tags": ["lipids"]
     }
@@ -415,7 +415,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 3.2, 3.3 and 3.4, and Wikipedia's Metabolic water article)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 3.2, 3.3 and 3.4, and Wikipedia's Metabolic water article, plus Wikipedia's Camel article)",
     "reviewedAt": "2026-12-07"
   }
 }
