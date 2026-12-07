@@ -1,0 +1,213 @@
+{
+  "id": "bio.general.c19.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t55", "bio.general.t56", "bio.general.t57"],
+  "questions": [
+    {
+      "id": "bio.general.c19.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each group to its role.",
+      "pairs": [
+        {
+          "left": "Producers",
+          "right": "Make organic matter"
+        },
+        {
+          "left": "Consumers",
+          "right": "Eat ready-made organic matter"
+        },
+        {
+          "left": "Decomposers",
+          "right": "Return minerals to the soil"
+        }
+      ],
+      "explanation": "Together they cycle matter.",
+      "difficulty": 2,
+      "tags": ["roles"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q02",
+      "type": "numeric",
+      "prompt": "Plants → mice → owl. How many kilograms of plants are needed for an owl to gain 2 kg?",
+      "answer": 200,
+      "unit": "kg",
+      "tolerance": 0,
+      "check": "2 * 10 * 10",
+      "explanation": "2 × 10 × 10 = 200 kg.",
+      "difficulty": 2,
+      "tags": ["10%"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q03",
+      "type": "single",
+      "prompt": "In a desert, plants have plenty of light and warmth but grow slowly. What is the likely limiting factor?",
+      "options": [
+        {
+          "text": "Water",
+          "explanation": "Right."
+        },
+        {
+          "text": "Light",
+          "explanation": "It is plentiful."
+        },
+        {
+          "text": "Temperature",
+          "explanation": "It is plentiful."
+        },
+        {
+          "text": "Carbon dioxide",
+          "explanation": "Not the main limit there."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The factor in shortest supply limits growth.",
+      "difficulty": 2,
+      "tags": ["Liebig"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q04",
+      "type": "single",
+      "prompt": "Tapeworms lost their gut but produce huge numbers of eggs. Which path of evolution is this?",
+      "options": [
+        {
+          "text": "General degeneration",
+          "explanation": "Right."
+        },
+        {
+          "text": "Aromorphosis",
+          "explanation": "No."
+        },
+        {
+          "text": "Idioadaptation",
+          "explanation": "Simplification is degeneration."
+        },
+        {
+          "text": "Biological regress",
+          "explanation": "They are numerous and widespread."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Simplification with a parasitic life.",
+      "difficulty": 2,
+      "tags": ["paths"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q05",
+      "type": "true_false",
+      "prompt": "The pyramid of energy can be upside down in the ocean.",
+      "answer": false,
+      "explanation": "False. Only biomass and numbers pyramids can be inverted.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q06",
+      "type": "single",
+      "prompt": "Why does a forest regulate itself better than a wheat field?",
+      "options": [
+        {
+          "text": "It has many species and food links",
+          "explanation": "Right."
+        },
+        {
+          "text": "It has no consumers",
+          "explanation": "It has many."
+        },
+        {
+          "text": "It gets more fertiliser",
+          "explanation": "Fields get more."
+        },
+        {
+          "text": "It has no decomposers",
+          "explanation": "It has many."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Rich webs buffer change.",
+      "difficulty": 3,
+      "tags": ["stability"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q07",
+      "type": "multiple",
+      "prompt": "Which are aromorphoses? Select all that apply.",
+      "options": [
+        {
+          "text": "The flower",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The four-chambered heart",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Lungs",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The flounder's flat body",
+          "explanation": "No: idioadaptation."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "They raised the level of organisation.",
+      "difficulty": 2,
+      "tags": ["aromorphosis"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q08",
+      "type": "ordering",
+      "prompt": "Order these zones from the minimum of a factor to the optimum.",
+      "items": [
+        "Death below the minimum",
+        "Lower limit of tolerance",
+        "Zone of oppression",
+        "Optimum"
+      ],
+      "explanation": "Conditions improve towards the optimum.",
+      "difficulty": 2,
+      "tags": ["tolerance"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q09",
+      "type": "single",
+      "prompt": "Where does most of the energy that enters a trophic level go?",
+      "options": [
+        {
+          "text": "It is lost as heat from life processes",
+          "explanation": "Right."
+        },
+        {
+          "text": "It passes to the next level",
+          "explanation": "Only about 10%."
+        },
+        {
+          "text": "It goes back to producers",
+          "explanation": "Energy doesn't cycle."
+        },
+        {
+          "text": "It is stored forever",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Respiration releases it as heat.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.c19.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "The gradual replacement of one community by another is called ___.",
+      "answer": ["succession"],
+      "explanation": "Primary on bare ground, secondary after disturbance.",
+      "difficulty": 2,
+      "tags": ["succession"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 29, 44, 45 and 46, and Odum, Fundamentals of Ecology)",
+    "reviewedAt": "2026-12-07"
+  }
+}
