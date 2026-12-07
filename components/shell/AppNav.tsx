@@ -17,7 +17,7 @@ export function AppNav() {
   return (
     <nav
       aria-label="Main"
-      className="border-border bg-surface fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] md:sticky md:top-0 md:order-first md:flex md:h-dvh md:w-56 md:shrink-0 md:flex-col md:gap-6 md:border-t-0 md:border-r md:px-3 md:pt-6 md:pb-6"
+      className="border-border bg-surface fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] md:sticky md:top-0 md:order-first md:flex md:h-dvh md:w-56 md:shrink-0 md:flex-col md:gap-6 md:border-t-0 md:border-r md:px-3 md:pt-6 md:pb-6 lg:w-64"
     >
       <Link
         href="/"

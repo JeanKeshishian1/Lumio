@@ -1,5 +1,6 @@
 import { OfflineBanner } from "@/components/pwa/OfflineBanner";
 import { AppNav } from "@/components/shell/AppNav";
+import { Main } from "@/components/shell/Main";
 
 /**
  * The app shell around every signed-in screen: the page in the middle and
@@ -15,13 +16,7 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
       >
         Skip to content
       </a>
-      <main
-        id="main"
-        tabIndex={-1}
-        className="mx-auto flex w-full max-w-md flex-1 flex-col gap-6 px-5 pt-[calc(2rem+env(safe-area-inset-top))] pb-[calc(6rem+env(safe-area-inset-bottom))] focus:outline-none md:max-w-2xl md:px-8 md:pt-10 md:pb-10"
-      >
-        {children}
-      </main>
+      <Main>{children}</Main>
       <AppNav />
       <OfflineBanner />
     </div>
