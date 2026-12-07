@@ -282,6 +282,13 @@ Inspired by the warm "summary card" reference:
 - **Exam countdown and study plan**: see section 3.10. Shown on Today and Progress.
 - **Progress screen**: bars for each subject, section, chapter and topic; a checklist
   view of the whole syllabus; weekly activity chart; mistakes by section.
+  How it runs (row 26): a card per subject (percent, topics done, exam countdown,
+  pace from the study plan, mock exam); a bar chart of things done on each of the
+  last 14 local days (explanation sections, flashcard rounds, exercise sets,
+  quizzes and reviews, focus sessions; with a table view); open and mastered
+  mistakes per section, each opening the notebook; and the syllabus checklist,
+  one fold-out per section down to each topic's tick (`lib/domain/activity.ts`,
+  `lib/learn/progress.ts`).
 - **Settings**: accent color, light/dark/system, time zone, reminder window and count,
   exam deadlines, weekly study hours, pomodoro lengths, sound on/off.
 
