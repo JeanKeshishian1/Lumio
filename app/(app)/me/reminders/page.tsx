@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { connection } from "next/server";
 
 import { PageHeader } from "@/components/shell/PageHeader";
@@ -7,6 +6,7 @@ import { clockMinutes } from "@/lib/domain/reminders";
 import { createClient } from "@/lib/supabase/server";
 
 import { saveReminderSettings } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Reminders · Lumio" };
 
@@ -41,12 +41,7 @@ export default async function ReminderSettingsPage({
 
   return (
     <>
-      <Link
-        href="/me"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Me
-      </Link>
+      <BackLink href="/me">Me</BackLink>
       <PageHeader title="Reminders">
         Lumi nudges you at random times inside your window, at least 90 minutes
         apart. Changes apply from tomorrow.

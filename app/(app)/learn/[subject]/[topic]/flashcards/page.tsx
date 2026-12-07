@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { FlashcardDeck } from "@/components/flashcards/FlashcardDeck";
@@ -7,6 +6,7 @@ import { PageHeader } from "@/components/shell/PageHeader";
 import { getTopicEntry, loadTopic } from "@/lib/content";
 
 import { finishFlashcards } from "../actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 type Props = PageProps<"/learn/[subject]/[topic]/flashcards">;
 
@@ -29,12 +29,7 @@ export default async function FlashcardsPage({ params }: Props) {
 
   return (
     <>
-      <Link
-        href={topicHref}
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← {topic.title}
-      </Link>
+      <BackLink href={topicHref}>{topic.title}</BackLink>
       <PageHeader title="Flashcards">
         Say the answer in your head, then turn the card over.
       </PageHeader>

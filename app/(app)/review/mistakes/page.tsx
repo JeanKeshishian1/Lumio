@@ -7,6 +7,7 @@ import { getSyllabus } from "@/lib/content";
 import { getMistakes } from "@/lib/learn/review";
 import { readScope } from "@/lib/learn/scope";
 import { givenAnswer, rightAnswer } from "@/lib/quiz/describe";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Mistakes notebook · Lumio" };
 
@@ -27,12 +28,7 @@ export default async function MistakesPage({
 
   return (
     <>
-      <Link
-        href="/review"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Review
-      </Link>
+      <BackLink href="/review">Review</BackLink>
       <PageHeader title="Mistakes notebook">
         Every miss is a step toward getting it right.
       </PageHeader>

@@ -1,19 +1,14 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { ThemePicker } from "@/components/theme/ThemePicker";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Appearance · Lumio" };
 
 export default function AppearancePage() {
   return (
     <>
-      <Link
-        href="/me"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Me
-      </Link>
+      <BackLink href="/me">Me</BackLink>
       <PageHeader title="Appearance">
         Make Lumio feel like yours. Changes save right away.
       </PageHeader>

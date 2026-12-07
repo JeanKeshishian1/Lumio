@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { PageHeader } from "@/components/shell/PageHeader";
@@ -7,6 +6,7 @@ import { FOCUS_XP } from "@/lib/domain/pomodoro";
 import { getPomodoroSettings } from "@/lib/learn/pomodoro";
 
 import { saveFocusSettings } from "./actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 export const metadata: Metadata = { title: "Focus timer · Lumio" };
 
@@ -32,12 +32,7 @@ export default async function FocusSettingsPage({
 
   return (
     <>
-      <Link
-        href="/me"
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← Me
-      </Link>
+      <BackLink href="/me">Me</BackLink>
       <PageHeader title="Focus timer">
         The timer floats on topic pages. Each finished focus session is worth{" "}
         {FOCUS_XP} XP.

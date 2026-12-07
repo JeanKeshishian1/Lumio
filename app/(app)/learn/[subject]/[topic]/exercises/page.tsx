@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ExerciseSet } from "@/components/exercises/ExerciseSet";
@@ -7,6 +6,7 @@ import { PageHeader } from "@/components/shell/PageHeader";
 import { getTopicEntry, loadTopic } from "@/lib/content";
 
 import { finishExercises } from "../actions";
+import { BackLink } from "@/components/ui/BackLink";
 
 type Props = PageProps<"/learn/[subject]/[topic]/exercises">;
 
@@ -29,12 +29,7 @@ export default async function ExercisesPage({ params }: Props) {
 
   return (
     <>
-      <Link
-        href={topicHref}
-        className="text-accent-strong -ml-2 inline-flex min-h-11 w-fit items-center rounded-full px-2 font-semibold"
-      >
-        ← {topic.title}
-      </Link>
+      <BackLink href={topicHref}>{topic.title}</BackLink>
       <PageHeader title="Practice">
         Work each one out on paper, then type your answer.
       </PageHeader>
