@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 400">
+  <!-- The digestive tract seen from the front: the body's right side is on the left of the picture. -->
+  <g transform="translate(-10 0)">
+  <!-- Oesophagus -->
+  <path class="tube" d="M168 18V132"/>
+  <path class="tube-peach" d="M168 18V132"/>
+  <!-- Small intestine, coiled -->
+  <path class="tube" d="M196 196Q212 214 196 228Q170 240 132 252Q112 262 132 270H226Q246 280 226 290H124Q104 300 124 310H226Q246 320 226 330H140Q118 330 112 318"/>
+  <path class="tube-rose" d="M196 196Q212 214 196 228Q170 240 132 252Q112 262 132 270H226Q246 280 226 290H124Q104 300 124 310H226Q246 320 226 330H140Q118 330 112 318"/>
+  <!-- Large intestine: up, across, down, to the rectum -->
+  <path class="tube" d="M96 336V236Q96 226 106 226H262Q272 226 272 236V334Q272 352 240 356H186V388"/>
+  <path class="tube-mint" d="M96 336V236Q96 226 106 226H262Q272 226 272 236V334Q272 352 240 356H186V388"/>
+  <!-- Pancreas -->
+  <path class="lilac" d="M186 206Q214 196 250 200Q272 202 268 212Q252 218 222 216Q200 218 186 214Z"/>
+  <!-- Stomach -->
+  <path class="peach" d="M160 128Q176 118 196 122Q262 120 268 160Q272 196 232 202Q206 206 192 198Q182 194 186 184Q216 186 226 168Q232 150 190 146Q172 146 164 140Z"/>
+  <!-- Liver and gallbladder -->
+  <path class="rose" d="M52 132Q60 106 104 104Q156 102 182 116Q178 136 150 150Q112 170 82 176Q54 176 52 150Z"/>
+  <ellipse class="butter" cx="138" cy="170" rx="11" ry="8"/>
+  <!-- Mouth -->
+  <path class="peach" d="M146 8H190Q194 22 168 24Q142 22 146 8Z"/>
+  </g>
+  <!-- Labels: left side -->
+  <path class="lead" d="M140 14L110 14"/>
+  <text class="small" x="106" y="18" text-anchor="end">Mouth</text>
+  <path class="lead" d="M154 70L110 70"/>
+  <text class="small" x="106" y="74" text-anchor="end">Oesophagus</text>
+  <text x="96" y="142" text-anchor="middle">Liver</text>
+  <path class="lead" d="M120 176L60 206"/>
+  <text class="small" x="8" y="212">Gallbladder</text>
+  <path class="lead" d="M80 262L60 262"/>
+  <text class="small" x="8" y="244">Large</text>
+  <text class="small" x="8" y="258">intestine</text>
+  <path class="lead" d="M170 376L130 376"/>
+  <text class="small" x="126" y="374" text-anchor="end">Rectum</text>
+  <text class="small" x="126" y="390" text-anchor="end">and anus</text>
+  <!-- Labels: right side -->
+  <path class="lead" d="M240 150L272 132"/>
+  <text class="small" x="276" y="128">Stomach</text>
+  <path class="lead" d="M252 208L276 194"/>
+  <text class="small" x="276" y="188">Pancreas</text>
+  <path class="lead" d="M222 300L274 300"/>
+  <text class="small" x="278" y="296">Small</text>
+  <text class="small" x="278" y="310">intestine</text>
+</svg>
