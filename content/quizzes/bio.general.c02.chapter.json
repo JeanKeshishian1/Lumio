@@ -1,0 +1,185 @@
+{
+  "id": "bio.general.c02.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t04", "bio.general.t05", "bio.general.t06"],
+  "questions": [
+    {
+      "id": "bio.general.c02.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each organism to its form of life.",
+      "pairs": [
+        {
+          "left": "Tobacco mosaic virus",
+          "right": "Non-cellular"
+        },
+        {
+          "left": "Cyanobacterium",
+          "right": "Prokaryote"
+        },
+        {
+          "left": "Yeast",
+          "right": "Eukaryote (fungus)"
+        },
+        {
+          "left": "Amoeba",
+          "right": "Eukaryote (protist)"
+        }
+      ],
+      "explanation": "Viruses, prokaryotes and eukaryotes are the three big forms of life.",
+      "difficulty": 2,
+      "tags": ["forms of life"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q02",
+      "type": "single",
+      "prompt": "A bacteriophage infects which kind of cell?",
+      "options": [
+        {
+          "text": "A prokaryotic cell",
+          "explanation": "Right: bacteria."
+        },
+        {
+          "text": "A plant cell",
+          "explanation": "Plant viruses are different."
+        },
+        {
+          "text": "A human cell",
+          "explanation": "Phages don't infect human cells."
+        },
+        {
+          "text": "Another virus",
+          "explanation": "Viruses infect cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This is why phages can be used to treat bacterial infections.",
+      "difficulty": 2,
+      "tags": ["phage", "bacteria"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q03",
+      "type": "multiple",
+      "prompt": "Where is circular DNA found? Select all that apply.",
+      "options": [
+        {
+          "text": "Bacterial nucleoid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Plasmids",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "Yes: a sign of their bacterial origin."
+        },
+        {
+          "text": "Chromosomes in a human nucleus",
+          "explanation": "No: they are linear."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Circular DNA is a prokaryotic feature kept by mitochondria and chloroplasts.",
+      "difficulty": 3,
+      "tags": ["DNA"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q04",
+      "type": "true_false",
+      "prompt": "Antibiotics act on bacteria but not on viruses.",
+      "answer": true,
+      "explanation": "True. They target bacterial structures such as the murein wall and 70S ribosomes.",
+      "difficulty": 2,
+      "tags": ["antibiotics"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q05",
+      "type": "single",
+      "prompt": "Bacteria divide by binary fission and human cells by mitosis. Which idea of the cell theory do both illustrate?",
+      "options": [
+        {
+          "text": "Cells arise only from existing cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "All cells have a nucleus",
+          "explanation": "Bacteria don't."
+        },
+        {
+          "text": "All cells are the same size",
+          "explanation": "They differ a lot."
+        },
+        {
+          "text": "Cells form from non-living matter",
+          "explanation": "The opposite is true."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Omnis cellula e cellula.",
+      "difficulty": 2,
+      "tags": ["cell theory"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q06",
+      "type": "fill_blank",
+      "prompt": "The theory that mitochondria and chloroplasts came from engulfed bacteria is the ___ theory.",
+      "answer": ["endosymbiotic", "endosymbiosis"],
+      "explanation": "Their own DNA and ribosomes support it.",
+      "difficulty": 2,
+      "tags": ["endosymbiosis"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q07",
+      "type": "single",
+      "prompt": "HIV's DNA copy is built into the chromosome of a host cell. Which phage cycle is this most like?",
+      "options": [
+        {
+          "text": "The lysogenic cycle",
+          "explanation": "Right: the viral genome hides in the host's DNA."
+        },
+        {
+          "text": "The lytic cycle",
+          "explanation": "That bursts the cell quickly."
+        },
+        {
+          "text": "Binary fission",
+          "explanation": "That is bacterial reproduction."
+        },
+        {
+          "text": "Spore formation",
+          "explanation": "That is a bacterial survival form."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In both, viral genes are copied along with the host's own.",
+      "difficulty": 3,
+      "tags": ["HIV"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q08",
+      "type": "ordering",
+      "prompt": "Put these in order from smallest to largest.",
+      "items": ["Virus", "Bacterium", "Human cell", "Bird's egg yolk"],
+      "explanation": "About 100 nm, 1–10 µm, 10–100 µm, centimetres.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.c02.chapter.q09",
+      "type": "numeric",
+      "prompt": "A bacterium divides every 30 minutes. How many cells come from one bacterium after 4 hours, if all survive?",
+      "answer": 256,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2 * 2 * 2 * 2 * 2",
+      "explanation": "4 hours = 8 divisions; 2⁸ = 256.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 1, 4, 21 and 22)",
+    "reviewedAt": "2026-12-07"
+  }
+}
