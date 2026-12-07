@@ -1,0 +1,399 @@
+{
+  "id": "bio.body.t12",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c04",
+  "number": 12,
+  "title": "Excretory system",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What excretion is",
+        "body": "**Excretion** removes the waste products of metabolism, extra water and salts, and foreign substances from the body. Several organs share the work:\n\n| Organ | What it removes |\n|---|---|\n| **Kidneys** | urea, uric acid, extra water and salts, drugs |\n| **Lungs** | carbon dioxide and some water vapour |\n| **Skin** (sweat glands) | water, salts, a little urea |\n| **Intestine** (and liver, via bile) | bile pigments, some salts |\n\nThe main excretory organs are the **kidneys**. Together with the **ureters**, **urinary bladder** and **urethra** they form the **urinary system**. Besides removing wastes, the kidneys keep the body's **water–salt balance** and **pH** steady and help control **blood pressure**."
+      },
+      {
+        "heading": "Structure of the kidney",
+        "body": "The two **kidneys** are bean-shaped, each about 150 g, lying against the back wall of the abdomen at waist level, one on each side of the spine. Blood enters through the **renal artery** and leaves through the **renal vein**; about a fifth of the blood pumped by the heart passes through them.\n\nA cut kidney shows:\n\n- the outer **cortex**;\n- the inner **medulla**, made of cone-shaped **pyramids**;\n- the **renal pelvis**, a funnel that collects urine and leads into the **ureter**.\n\nThe working unit is the **nephron**; each kidney has about **a million**. A nephron begins with a cup-shaped **capsule** (Bowman's capsule) wrapped round a ball of capillaries, the **glomerulus**. From the capsule runs a long **tubule**, with a hairpin **loop of Henle**, which empties into a **collecting duct**."
+      },
+      {
+        "heading": "How urine forms",
+        "body": "**1. Filtration.** In the glomerulus, blood pressure pushes water and small dissolved substances out of the blood into the capsule. Blood cells and large proteins stay behind. The filtered liquid, **primary urine**, is like plasma without proteins: it contains water, glucose, amino acids, salts and urea. About **150–180 L** of it forms each day.\n\n**2. Reabsorption.** As primary urine flows along the tubule, the cells of the tubule take back into the blood almost all the **water**, all the **glucose** and **amino acids**, and most of the **salts** the body needs. Much of this is active and uses energy.\n\n**3. Secretion.** Tubule cells also add some substances (such as certain drugs and extra H⁺ and K⁺ ions) from the blood into the urine.\n\nWhat is left is **final (secondary) urine**, about **1.5 L** a day. It holds water, **urea**, uric acid, creatinine and salts, but normally **no glucose and no protein**. Glucose in urine is a sign of **diabetes**; protein or blood cells suggest kidney damage.\n\nHormones adjust the result: **antidiuretic hormone** (vasopressin) from the pituitary increases water reabsorption when the body is short of water, making urine more concentrated."
+      },
+      {
+        "heading": "Removing urine and keeping kidneys healthy",
+        "body": "Urine flows from each renal pelvis down a **ureter** to the **urinary bladder**, a muscular bag that holds up to about 0.5 L. When it fills, stretch receptors send signals to the spinal cord and brain, and the bladder empties through the **urethra** (a reflex that we learn to control in childhood).\n\nTo protect the kidneys: drink enough water, limit salt, keep warm, treat sore throats and infections fully (their complications can reach the kidneys), and avoid alcohol and needless medicines."
+      }
+    ],
+    "keyPoints": [
+      "Excretory organs: kidneys (main), lungs (CO₂), skin (sweat) and intestine.",
+      "Kidneys also keep water–salt balance and pH steady and help control blood pressure.",
+      "The kidney has cortex, medulla with pyramids and a renal pelvis; its unit is the nephron (about a million per kidney).",
+      "Urine forms by filtration in the glomerulus (150–180 L primary urine a day), reabsorption and secretion in the tubule.",
+      "Final urine (about 1.5 L a day) has urea, uric acid and salts, but normally no glucose or protein.",
+      "Antidiuretic hormone increases water reabsorption; urine leaves via ureters, bladder and urethra."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t12.f01",
+      "front": "Excretory organs",
+      "back": "Kidneys, lungs, skin and intestine."
+    },
+    {
+      "id": "bio.body.t12.f02",
+      "front": "What the lungs excrete",
+      "back": "Carbon dioxide and some water vapour."
+    },
+    {
+      "id": "bio.body.t12.f03",
+      "front": "Organs of the urinary system",
+      "back": "Kidneys, ureters, urinary bladder, urethra."
+    },
+    {
+      "id": "bio.body.t12.f04",
+      "front": "Layers of the kidney",
+      "back": "Cortex, medulla (pyramids), renal pelvis."
+    },
+    {
+      "id": "bio.body.t12.f05",
+      "front": "Nephron",
+      "back": "Working unit of the kidney: capsule, glomerulus, tubule."
+    },
+    {
+      "id": "bio.body.t12.f06",
+      "front": "Number of nephrons per kidney",
+      "back": "About one million."
+    },
+    {
+      "id": "bio.body.t12.f07",
+      "front": "Glomerulus",
+      "back": "Ball of capillaries inside the capsule, where filtration happens."
+    },
+    {
+      "id": "bio.body.t12.f08",
+      "front": "Primary urine",
+      "back": "Plasma filtrate without proteins: about 150–180 L a day."
+    },
+    {
+      "id": "bio.body.t12.f09",
+      "front": "Reabsorption",
+      "back": "Return of water, glucose, amino acids and salts from the tubule to the blood."
+    },
+    {
+      "id": "bio.body.t12.f10",
+      "front": "Final urine volume",
+      "back": "About 1.5 L a day."
+    },
+    {
+      "id": "bio.body.t12.f11",
+      "front": "Main nitrogen waste in urine",
+      "back": "Urea."
+    },
+    {
+      "id": "bio.body.t12.f12",
+      "front": "Glucose in urine",
+      "back": "A sign of diabetes."
+    },
+    {
+      "id": "bio.body.t12.f13",
+      "front": "Antidiuretic hormone (vasopressin)",
+      "back": "Increases water reabsorption, concentrating urine."
+    },
+    {
+      "id": "bio.body.t12.f14",
+      "front": "Ureter",
+      "back": "Tube carrying urine from the kidney to the bladder."
+    },
+    {
+      "id": "bio.body.t12.f15",
+      "front": "Bladder capacity",
+      "back": "Up to about 0.5 L."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t12.q01",
+      "type": "matching",
+      "prompt": "Match each organ to what it mainly excretes.",
+      "pairs": [
+        {
+          "left": "Kidneys",
+          "right": "Urea, extra water and salts"
+        },
+        {
+          "left": "Lungs",
+          "right": "Carbon dioxide"
+        },
+        {
+          "left": "Skin",
+          "right": "Sweat: water and salts"
+        }
+      ],
+      "explanation": "Excretion is shared by several organs.",
+      "difficulty": 1,
+      "tags": ["excretory organs"]
+    },
+    {
+      "id": "bio.body.t12.q02",
+      "type": "ordering",
+      "prompt": "Put the path of urine in order.",
+      "items": [
+        "Nephron",
+        "Renal pelvis",
+        "Ureter",
+        "Urinary bladder",
+        "Urethra"
+      ],
+      "explanation": "Urine forms in nephrons, collects in the pelvis and leaves through the ureter, bladder and urethra.",
+      "difficulty": 1,
+      "tags": ["urinary system"]
+    },
+    {
+      "id": "bio.body.t12.q03",
+      "type": "single",
+      "prompt": "What is the working unit of the kidney?",
+      "options": [
+        {
+          "text": "The nephron",
+          "explanation": "Right."
+        },
+        {
+          "text": "The alveolus",
+          "explanation": "That is in the lungs."
+        },
+        {
+          "text": "The neuron",
+          "explanation": "That is in the nervous system."
+        },
+        {
+          "text": "The villus",
+          "explanation": "That is in the small intestine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each kidney has about a million nephrons.",
+      "difficulty": 2,
+      "tags": ["kidney structure"]
+    },
+    {
+      "id": "bio.body.t12.q04",
+      "type": "ordering",
+      "prompt": "Put the parts of a nephron in the order the filtrate passes them.",
+      "items": [
+        "Glomerulus and capsule",
+        "Tubule",
+        "Loop of Henle",
+        "Collecting duct"
+      ],
+      "explanation": "Filtration happens at the start; the tubule then reabsorbs what the body needs.",
+      "difficulty": 2,
+      "tags": ["nephron"]
+    },
+    {
+      "id": "bio.body.t12.q05",
+      "type": "single",
+      "prompt": "What does primary urine lack compared with blood plasma?",
+      "options": [
+        {
+          "text": "Large proteins",
+          "explanation": "Right: they are too big to be filtered."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "Glucose is filtered and later reabsorbed."
+        },
+        {
+          "text": "Salts",
+          "explanation": "Salts are filtered."
+        },
+        {
+          "text": "Urea",
+          "explanation": "Urea is filtered."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Blood cells and large proteins stay in the glomerulus.",
+      "difficulty": 2,
+      "tags": ["urine formation"]
+    },
+    {
+      "id": "bio.body.t12.q06",
+      "type": "matching",
+      "prompt": "Match each step of urine formation to where it happens and what it does.",
+      "pairs": [
+        {
+          "left": "Filtration",
+          "right": "Glomerulus: water and small molecules leave the blood"
+        },
+        {
+          "left": "Reabsorption",
+          "right": "Tubule: useful substances return to the blood"
+        },
+        {
+          "left": "Secretion",
+          "right": "Tubule: some substances are added to the urine"
+        }
+      ],
+      "explanation": "Three steps turn 150–180 L of filtrate into about 1.5 L of urine.",
+      "difficulty": 2,
+      "tags": ["urine formation"]
+    },
+    {
+      "id": "bio.body.t12.q07",
+      "type": "true_false",
+      "prompt": "About 150–180 L of primary urine forms each day, but only about 1.5 L of final urine.",
+      "answer": true,
+      "explanation": "True. Over 99% of the filtered water is reabsorbed.",
+      "difficulty": 2,
+      "tags": ["urine formation"]
+    },
+    {
+      "id": "bio.body.t12.q08",
+      "type": "multiple",
+      "prompt": "What does normal final urine contain? Select all that apply.",
+      "options": [
+        {
+          "text": "Urea",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Salts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "No: it is fully reabsorbed."
+        },
+        {
+          "text": "Proteins",
+          "explanation": "No: they aren't filtered."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Glucose or protein in urine points to illness.",
+      "difficulty": 2,
+      "tags": ["urine"]
+    },
+    {
+      "id": "bio.body.t12.q09",
+      "type": "single",
+      "prompt": "Glucose found in a urine test most likely points to...",
+      "options": [
+        {
+          "text": "Diabetes",
+          "explanation": "Right: blood glucose is too high for the tubules to take it all back."
+        },
+        {
+          "text": "A cold",
+          "explanation": "No."
+        },
+        {
+          "text": "Drinking a lot of water",
+          "explanation": "That makes urine more dilute, not sugary."
+        },
+        {
+          "text": "Normal health",
+          "explanation": "Normal urine has no glucose."
+        }
+      ],
+      "answer": 0,
+      "explanation": "When blood glucose is very high, some escapes into the urine.",
+      "difficulty": 2,
+      "tags": ["urine"]
+    },
+    {
+      "id": "bio.body.t12.q10",
+      "type": "single",
+      "prompt": "What does antidiuretic hormone do?",
+      "options": [
+        {
+          "text": "Increases water reabsorption, so less, more concentrated urine forms",
+          "explanation": "Right."
+        },
+        {
+          "text": "Increases urine volume",
+          "explanation": "It does the opposite."
+        },
+        {
+          "text": "Lowers blood glucose",
+          "explanation": "That is insulin."
+        },
+        {
+          "text": "Speeds up the heart",
+          "explanation": "That is adrenaline."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is released when the body is short of water.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.t12.q11",
+      "type": "fill_blank",
+      "prompt": "The ball of capillaries inside the nephron capsule is called the ___.",
+      "answer": ["glomerulus"],
+      "explanation": "Filtration of blood happens here.",
+      "difficulty": 1,
+      "tags": ["nephron"]
+    },
+    {
+      "id": "bio.body.t12.q12",
+      "type": "multiple",
+      "prompt": "Which are jobs of the kidneys? Select all that apply.",
+      "options": [
+        {
+          "text": "Removing urea",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Keeping the water–salt balance",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Helping control blood pressure",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making bile",
+          "explanation": "No: that is the liver."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The kidneys do much more than make urine.",
+      "difficulty": 2,
+      "tags": ["kidney functions"]
+    },
+    {
+      "id": "bio.body.t12.q13",
+      "type": "true_false",
+      "prompt": "The lungs are excretory organs.",
+      "answer": true,
+      "explanation": "True. They remove carbon dioxide, a waste product of respiration.",
+      "difficulty": 1,
+      "tags": ["excretory organs"]
+    }
+  ],
+  "sources": ["Excretory system organs and their functions."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 25)",
+    "reviewedAt": "2026-12-07"
+  }
+}
