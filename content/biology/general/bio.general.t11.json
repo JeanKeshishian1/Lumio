@@ -1,0 +1,409 @@
+{
+  "id": "bio.general.t11",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c04",
+  "number": 11,
+  "title": "Membranous organelles",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Endoplasmic reticulum",
+        "body": "The **endoplasmic reticulum** (ER), seen with the electron microscope by Keith Porter and colleagues in 1945, is a network of **single-membrane channels, tubes and flattened sacs** running through the cytoplasm and joined to the outer membrane of the nucleus. It divides the cytoplasm into compartments and acts as the cell's internal transport network.\n\n- **Rough (granular) ER** is studded with **ribosomes**. It **makes proteins** that are exported or built into membranes, folds them and carries them on, in vesicles, to the Golgi apparatus. It is well developed in cells that secrete proteins (pancreas, antibody-making cells).\n- **Smooth (agranular) ER** has no ribosomes. It **makes lipids and steroid hormones**, takes part in carbohydrate metabolism, **detoxifies** drugs and poisons (especially in the liver), and in muscle cells **stores Ca²⁺** ions needed for contraction."
+      },
+      {
+        "heading": "Golgi apparatus",
+        "body": "The **Golgi apparatus** (complex), discovered by **Camillo Golgi** in 1898 in nerve cells, is a stack of **flattened single-membrane sacs (cisternae)** with many small **vesicles** around it.\n\nIt receives proteins and lipids from the ER and:\n\n- **modifies** them (for example, adds carbohydrate chains);\n- **sorts and packages** them into vesicles;\n- sends them to the **cell membrane for secretion** (enzymes, hormones, mucus) or to other organelles;\n- forms **lysosomes**;\n- in plant cells, makes **polysaccharides for the cell wall**;\n- in sperm, forms the **acrosome**, the enzyme cap that helps the sperm enter the egg.\n\nIt is largest in **secretory cells**."
+      },
+      {
+        "heading": "Lysosomes",
+        "body": "**Lysosomes**, discovered by Christian de Duve (1955), are small **single-membrane vesicles** filled with about **50 digestive (hydrolytic) enzymes** that break down proteins, nucleic acids, carbohydrates and lipids. They are made by the Golgi apparatus.\n\nThey carry out:\n\n- **digestion** of material taken in by phagocytosis and pinocytosis;\n- **autophagy**: breaking down the cell's own worn-out organelles and reusing their parts;\n- **autolysis**: destroying whole cells or tissues when needed, as when a **tadpole's tail** is absorbed during metamorphosis.\n\nThe membrane protects the rest of the cell from these enzymes."
+      },
+      {
+        "heading": "Mitochondria",
+        "body": "**Mitochondria** are the cell's **\"power stations\"**: they carry out **aerobic respiration** and make most of the cell's **ATP**. They are usually rod-shaped, about 0.5–1 µm wide, and their number reflects a cell's energy needs (from a few to thousands; many in muscle and liver cells).\n\nA mitochondrion has **two membranes**:\n\n- a smooth **outer membrane**;\n- an **inner membrane** folded into **cristae**, which greatly increases its surface. The enzymes of the electron transport chain and **ATP synthase** are built into it;\n- inside is the **matrix**, holding enzymes of the oxidation of organic substances, plus the mitochondrion's own **circular DNA** and **ribosomes**.\n\nMitochondria **divide by fission** on their own and are passed to the next generation through the **egg's cytoplasm**, so they are inherited from the mother."
+      },
+      {
+        "heading": "Plastids",
+        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 4–10 µm long. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and leaves turn yellow in autumn or fruits ripen (chloroplasts → chromoplasts)."
+      }
+    ],
+    "keyPoints": [
+      "Rough ER (with ribosomes) makes and transports proteins; smooth ER makes lipids, detoxifies and stores Ca²⁺.",
+      "The Golgi apparatus modifies, sorts and packages substances, secretes them, and forms lysosomes.",
+      "Lysosomes hold digestive enzymes: digestion of engulfed material, autophagy and autolysis.",
+      "Mitochondria (double membrane, cristae, matrix) make ATP by aerobic respiration and have their own DNA.",
+      "Chloroplasts have thylakoids stacked in grana inside the stroma; chlorophyll is in the thylakoids.",
+      "Chromoplasts colour fruits and petals; leucoplasts store starch; plastids can change into one another."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t11.f01",
+      "front": "Rough ER",
+      "back": "Single-membrane channels with ribosomes: makes and transports proteins."
+    },
+    {
+      "id": "bio.general.t11.f02",
+      "front": "Smooth ER",
+      "back": "No ribosomes: makes lipids and steroids, detoxifies, stores Ca²⁺."
+    },
+    {
+      "id": "bio.general.t11.f03",
+      "front": "Golgi apparatus",
+      "back": "Stacked sacs that modify, sort, package and secrete; makes lysosomes."
+    },
+    {
+      "id": "bio.general.t11.f04",
+      "front": "Who discovered the Golgi apparatus",
+      "back": "Camillo Golgi, 1898."
+    },
+    {
+      "id": "bio.general.t11.f05",
+      "front": "Lysosome",
+      "back": "Single-membrane vesicle with digestive enzymes."
+    },
+    {
+      "id": "bio.general.t11.f06",
+      "front": "Autophagy",
+      "back": "Lysosomes digesting the cell's own worn-out organelles."
+    },
+    {
+      "id": "bio.general.t11.f07",
+      "front": "Autolysis example",
+      "back": "Absorption of a tadpole's tail."
+    },
+    {
+      "id": "bio.general.t11.f08",
+      "front": "Cristae",
+      "back": "Folds of the mitochondrial inner membrane."
+    },
+    {
+      "id": "bio.general.t11.f09",
+      "front": "Mitochondrial matrix",
+      "back": "Inner space with enzymes, circular DNA and ribosomes."
+    },
+    {
+      "id": "bio.general.t11.f10",
+      "front": "Main job of mitochondria",
+      "back": "Aerobic respiration: making ATP."
+    },
+    {
+      "id": "bio.general.t11.f11",
+      "front": "How mitochondria are inherited",
+      "back": "From the mother, through the egg's cytoplasm."
+    },
+    {
+      "id": "bio.general.t11.f12",
+      "front": "Thylakoids and grana",
+      "back": "Flat membrane sacs in chloroplasts, stacked into grana."
+    },
+    {
+      "id": "bio.general.t11.f13",
+      "front": "Stroma",
+      "back": "Fluid inside the chloroplast where sugars are built."
+    },
+    {
+      "id": "bio.general.t11.f14",
+      "front": "Pigments of chromoplasts",
+      "back": "Carotenoids (yellow, orange, red)."
+    },
+    {
+      "id": "bio.general.t11.f15",
+      "front": "Potato tubers turning green",
+      "back": "Leucoplasts becoming chloroplasts in light."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t11.q01",
+      "type": "matching",
+      "prompt": "Match each kind of ER to its job.",
+      "pairs": [
+        {
+          "left": "Rough ER",
+          "right": "Making proteins for export"
+        },
+        {
+          "left": "Smooth ER in the liver",
+          "right": "Detoxifying drugs"
+        },
+        {
+          "left": "Smooth ER in muscle",
+          "right": "Storing Ca²⁺"
+        }
+      ],
+      "explanation": "Ribosomes make the difference between rough and smooth ER.",
+      "difficulty": 2,
+      "tags": ["ER"]
+    },
+    {
+      "id": "bio.general.t11.q02",
+      "type": "single",
+      "prompt": "Which organelle packages proteins into vesicles for secretion and forms lysosomes?",
+      "options": [
+        {
+          "text": "Golgi apparatus",
+          "explanation": "Right."
+        },
+        {
+          "text": "Rough ER",
+          "explanation": "It makes the proteins and passes them on."
+        },
+        {
+          "text": "Mitochondrion",
+          "explanation": "It makes ATP."
+        },
+        {
+          "text": "Ribosome",
+          "explanation": "It builds protein chains."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is large in secretory cells.",
+      "difficulty": 2,
+      "tags": ["Golgi"]
+    },
+    {
+      "id": "bio.general.t11.q03",
+      "type": "multiple",
+      "prompt": "Which are jobs of the Golgi apparatus? Select all that apply.",
+      "options": [
+        {
+          "text": "Forming lysosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Making cell wall polysaccharides in plants",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Forming the sperm's acrosome",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "No: chloroplasts."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Its main role is processing and packaging.",
+      "difficulty": 2,
+      "tags": ["Golgi"]
+    },
+    {
+      "id": "bio.general.t11.q04",
+      "type": "single",
+      "prompt": "During metamorphosis, a tadpole's tail is absorbed. Which organelles do this?",
+      "options": [
+        {
+          "text": "Lysosomes",
+          "explanation": "Right: autolysis."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "They supply energy."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "Animals have none."
+        },
+        {
+          "text": "Ribosomes",
+          "explanation": "They make proteins."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Lysosome enzymes digest the tail's cells.",
+      "difficulty": 2,
+      "tags": ["lysosomes"]
+    },
+    {
+      "id": "bio.general.t11.q05",
+      "type": "fill_blank",
+      "prompt": "The folds of the inner mitochondrial membrane are called ___.",
+      "answer": ["cristae", "crista"],
+      "explanation": "They increase the surface for making ATP.",
+      "difficulty": 1,
+      "tags": ["mitochondria"]
+    },
+    {
+      "id": "bio.general.t11.q06",
+      "type": "true_false",
+      "prompt": "Mitochondria contain their own DNA and ribosomes.",
+      "answer": true,
+      "explanation": "True. They can make some of their own proteins and divide by fission.",
+      "difficulty": 2,
+      "tags": ["mitochondria"]
+    },
+    {
+      "id": "bio.general.t11.q07",
+      "type": "single",
+      "prompt": "Which cells have the most mitochondria?",
+      "options": [
+        {
+          "text": "Cells with high energy needs, like muscle cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mature red blood cells",
+          "explanation": "They have none."
+        },
+        {
+          "text": "Fat storage cells",
+          "explanation": "Fairly few."
+        },
+        {
+          "text": "Dead cork cells",
+          "explanation": "Dead cells have none."
+        }
+      ],
+      "answer": 0,
+      "explanation": "More ATP needed, more mitochondria.",
+      "difficulty": 2,
+      "tags": ["mitochondria"]
+    },
+    {
+      "id": "bio.general.t11.q08",
+      "type": "matching",
+      "prompt": "Match each part of the chloroplast to its description.",
+      "pairs": [
+        {
+          "left": "Thylakoid",
+          "right": "Flat membrane sac with chlorophyll"
+        },
+        {
+          "left": "Granum",
+          "right": "Stack of thylakoids"
+        },
+        {
+          "left": "Stroma",
+          "right": "Fluid where sugars are built"
+        }
+      ],
+      "explanation": "Light reactions in thylakoids, sugar building in the stroma.",
+      "difficulty": 2,
+      "tags": ["chloroplast"]
+    },
+    {
+      "id": "bio.general.t11.q09",
+      "type": "matching",
+      "prompt": "Match each plastid to its pigment or contents.",
+      "pairs": [
+        {
+          "left": "Chloroplast",
+          "right": "Chlorophyll"
+        },
+        {
+          "left": "Chromoplast",
+          "right": "Carotenoids"
+        },
+        {
+          "left": "Leucoplast",
+          "right": "Starch, no pigment"
+        }
+      ],
+      "explanation": "Plastids differ by what they hold.",
+      "difficulty": 2,
+      "tags": ["plastids"]
+    },
+    {
+      "id": "bio.general.t11.q10",
+      "type": "single",
+      "prompt": "Why do leaves turn yellow in autumn?",
+      "options": [
+        {
+          "text": "Chloroplasts turn into chromoplasts as chlorophyll breaks down",
+          "explanation": "Right."
+        },
+        {
+          "text": "Leucoplasts fill with starch",
+          "explanation": "No."
+        },
+        {
+          "text": "Mitochondria multiply",
+          "explanation": "No."
+        },
+        {
+          "text": "The cell wall changes colour",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carotenoids that were hidden by chlorophyll show through.",
+      "difficulty": 2,
+      "tags": ["plastids"]
+    },
+    {
+      "id": "bio.general.t11.q11",
+      "type": "multiple",
+      "prompt": "Which organelles have two membranes? Select all that apply.",
+      "options": [
+        {
+          "text": "Mitochondria",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chromoplasts",
+          "explanation": "Yes: all plastids."
+        },
+        {
+          "text": "Lysosomes",
+          "explanation": "No: one membrane."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The double-membrane organelles are the semi-autonomous ones.",
+      "difficulty": 3,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.t11.q12",
+      "type": "ordering",
+      "prompt": "Put the organelles in the order a digestive enzyme passes through on its way out of a pancreas cell.",
+      "items": [
+        "Ribosome on the rough ER",
+        "ER channel",
+        "Golgi apparatus",
+        "Secretory vesicle",
+        "Cell membrane"
+      ],
+      "explanation": "Made, transported, packaged, released.",
+      "difficulty": 3,
+      "tags": ["secretion"]
+    },
+    {
+      "id": "bio.general.t11.q13",
+      "type": "true_false",
+      "prompt": "A person's mitochondria come mainly from their mother.",
+      "answer": true,
+      "explanation": "True. They are passed on in the egg's cytoplasm.",
+      "difficulty": 2,
+      "tags": ["inheritance"]
+    }
+  ],
+  "sources": [
+    "Membranous organelles of the cell (endoplasmic reticulum, Golgi complex, lysosomes, mitochondria, plastids). Structure and functions."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 8)",
+    "reviewedAt": "2026-12-07"
+  }
+}
