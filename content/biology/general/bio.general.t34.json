@@ -28,7 +28,12 @@
       },
       {
         "heading": "Mendel's second law: segregation",
-        "body": "Mendel then let the F1 plants self-pollinate: Aa × Aa. Each F1 plant makes **two types of gametes**, A and a, in equal numbers. A **Punnett square** shows all combinations:\n\n| | A | a |\n| --- | --- | --- |\n| **A** | AA | Aa |\n| **a** | Aa | aa |\n\nIn **F2**, the recessive trait reappears:\n\n- **phenotype** ratio **3 : 1** (3 yellow : 1 green); Mendel counted 6,022 yellow and 2,001 green seeds;\n- **genotype** ratio **1 : 2 : 1** (1 AA : 2 Aa : 1 aa).\n\nThis is the **law of segregation**: *when F1 hybrids are crossed, the offspring split (segregate) in a 3 : 1 phenotype ratio and a 1 : 2 : 1 genotype ratio.*\n\nTo explain it, Mendel proposed that hereditary factors don't blend: the two alleles stay separate in the hybrid and part in gamete formation. This is the **law (hypothesis) of purity of gametes**: *each gamete carries only one allele of each gene.*"
+        "body": "Mendel then let the F1 plants self-pollinate: Aa × Aa. Each F1 plant makes **two types of gametes**, A and a, in equal numbers. A **Punnett square** shows all combinations:\n\n| | A | a |\n| --- | --- | --- |\n| **A** | AA | Aa |\n| **a** | Aa | aa |\n\nIn **F2**, the recessive trait reappears:\n\n- **phenotype** ratio **3 : 1** (3 yellow : 1 green); Mendel counted 6,022 yellow and 2,001 green seeds;\n- **genotype** ratio **1 : 2 : 1** (1 AA : 2 Aa : 1 aa).\n\nThis is the **law of segregation**: *when F1 hybrids are crossed, the offspring split (segregate) in a 3 : 1 phenotype ratio and a 1 : 2 : 1 genotype ratio.*\n\nTo explain it, Mendel proposed that hereditary factors don't blend: the two alleles stay separate in the hybrid and part in gamete formation. This is the **law (hypothesis) of purity of gametes**: *each gamete carries only one allele of each gene.*",
+        "figure": {
+          "file": "bio.general.t34.peas.svg",
+          "alt": "Mendel's cross drawn as rows of peas. P: a yellow pea AA crossed with a green pea aa. F1: four yellow peas, all Aa. F1 crossed with F1 gives F2: three yellow peas, AA, Aa and Aa, and one green pea aa.",
+          "caption": "Monohybrid cross: uniform F1, then 3 : 1 in F2."
+        }
       },
       {
         "heading": "Cytological basis and limits",

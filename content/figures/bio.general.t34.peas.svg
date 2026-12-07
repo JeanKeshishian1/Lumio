@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 312">
+  <!-- Mendel's monohybrid cross of yellow and green peas from P to F2. -->
+  <text x="12" y="46">P</text>
+  <circle class="butter" cx="120" cy="40" r="16"/>
+  <text class="small" x="120" y="74" text-anchor="middle">AA</text>
+  <text x="175" y="46" text-anchor="middle">×</text>
+  <circle class="mint" cx="230" cy="40" r="16"/>
+  <text class="small" x="230" y="74" text-anchor="middle">aa</text>
+  <text class="small muted" x="120" y="96" text-anchor="middle">yellow</text>
+  <text class="small muted" x="230" y="96" text-anchor="middle">green</text>
+  <path class="thin" d="M175 60L175 112"/>
+  <text x="12" y="140">F1</text>
+  <circle class="butter" cx="100" cy="134" r="16"/>
+  <text class="small" x="100" y="168" text-anchor="middle">Aa</text>
+  <circle class="butter" cx="150" cy="134" r="16"/>
+  <text class="small" x="150" y="168" text-anchor="middle">Aa</text>
+  <circle class="butter" cx="200" cy="134" r="16"/>
+  <text class="small" x="200" y="168" text-anchor="middle">Aa</text>
+  <circle class="butter" cx="250" cy="134" r="16"/>
+  <text class="small" x="250" y="168" text-anchor="middle">Aa</text>
+  <text class="small muted" x="175" y="190" text-anchor="middle">all yellow</text>
+  <path class="thin" d="M175 198L175 214"/>
+  <text class="small" x="214" y="212">F1 × F1</text>
+  <text x="12" y="246">F2</text>
+  <circle class="butter" cx="100" cy="240" r="16"/>
+  <text class="small" x="100" y="274" text-anchor="middle">AA</text>
+  <circle class="butter" cx="150" cy="240" r="16"/>
+  <text class="small" x="150" y="274" text-anchor="middle">Aa</text>
+  <circle class="butter" cx="200" cy="240" r="16"/>
+  <text class="small" x="200" y="274" text-anchor="middle">Aa</text>
+  <circle class="mint" cx="250" cy="240" r="16"/>
+  <text class="small" x="250" y="274" text-anchor="middle">aa</text>
+  <text class="small" x="175" y="298" text-anchor="middle">3 yellow : 1 green</text>
+</svg>
