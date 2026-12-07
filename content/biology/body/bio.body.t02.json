@@ -1,0 +1,436 @@
+{
+  "id": "bio.body.t02",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c01",
+  "number": 2,
+  "title": "Endocrine glands",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Glands and hormones",
+        "body": "Glands are of three kinds:\n\n- **exocrine** glands release their products through **ducts** onto a surface or into a cavity (sweat, salivary, digestive glands);\n- **endocrine** glands have **no ducts** and release **hormones** straight into the blood;\n- **mixed** glands do both: the **pancreas** and the **sex glands**.\n\n**Hormones** are chemical messengers. They work in tiny amounts, travel in the blood and act only on **target cells** that have matching receptors. Their levels are kept in balance mainly by **negative feedback**: when a hormone's effect is achieved, its release slows down.\n\nThe endocrine and nervous systems work together. The **hypothalamus**, part of the brain, controls the **pituitary gland**, which in turn controls several other glands. Too much (**hyperfunction**) or too little (**hypofunction**) of a hormone causes disease."
+      },
+      {
+        "heading": "Pituitary, thyroid and parathyroids",
+        "body": "The **pituitary** is a pea-sized gland under the brain, called the \"master gland\".\n\n- Its front lobe makes **growth hormone** and hormones that control the thyroid, the adrenal cortex and the sex glands. Too much growth hormone in childhood causes **gigantism**, and in adults **acromegaly** (enlarged hands, feet, jaw); too little in childhood causes **pituitary dwarfism**, with normal body proportions and intelligence.\n- Its back lobe releases two hormones made in the hypothalamus: **antidiuretic hormone** (ADH, vasopressin), which makes the kidneys keep water (lack of it causes *diabetes insipidus*, with large amounts of urine), and **oxytocin**, which contracts the uterus in childbirth and releases milk.\n\nThe **thyroid** in the neck makes iodine-containing **thyroxine**, which speeds up metabolism, growth and development. Too little in childhood causes **cretinism** (poor growth and mental development), and in adults **myxoedema** (slowness, swelling). Too much causes **Graves' disease**: fast heartbeat, weight loss, bulging eyes and goitre. Lack of iodine in food enlarges the gland (**endemic goitre**), so iodised salt is used.\n\nFour small **parathyroid glands** behind the thyroid regulate **blood calcium**."
+      },
+      {
+        "heading": "Adrenal glands",
+        "body": "The **adrenal glands** sit on top of the kidneys and have two parts:\n\n- the **cortex** makes **cortisol** (helps the body cope with long-term stress and raises blood glucose), **aldosterone** (controls sodium and potassium, and so water balance) and some sex hormones. Failure of the cortex causes **Addison's disease** (bronze skin, weakness);\n- the **medulla** makes **adrenaline** (epinephrine), the \"fight or flight\" hormone: it speeds up the heart, raises blood pressure and blood glucose, widens the airways and pupils and redirects blood to the muscles."
+      },
+      {
+        "heading": "Pancreas, sex glands and others",
+        "body": "The **pancreas** is a mixed gland. Besides digestive juice, its **islets of Langerhans** make two hormones with opposite effects:\n\n- **insulin** (beta cells) **lowers** blood glucose: it helps cells take up glucose and makes the liver and muscles store it as **glycogen**;\n- **glucagon** (alpha cells) **raises** blood glucose by breaking glycogen down.\n\nLack of insulin, or cells not responding to it, causes **diabetes mellitus**: high blood sugar, sugar in the urine, thirst and large amounts of urine.\n\nThe **sex glands** are also mixed: the testes make **testosterone**, and the ovaries make **oestrogens** and **progesterone**, which control secondary sexual characteristics and reproduction.\n\nThe **pineal gland** in the brain makes **melatonin**, which regulates the sleep–wake rhythm. The **thymus** behind the breastbone helps immune cells (T lymphocytes) mature; it is largest in childhood and shrinks after puberty."
+      }
+    ],
+    "keyPoints": [
+      "Endocrine glands have no ducts and release hormones into the blood; the pancreas and sex glands are mixed.",
+      "Hormones act in tiny amounts on target cells and are balanced by negative feedback.",
+      "Growth hormone: gigantism, acromegaly or dwarfism; ADH lack: diabetes insipidus.",
+      "Thyroxine (with iodine) speeds metabolism; lack causes cretinism or myxoedema, excess causes Graves' disease.",
+      "Adrenaline prepares the body for fight or flight; insulin lowers and glucagon raises blood glucose."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t02.f01",
+      "front": "Endocrine gland",
+      "back": "A ductless gland that releases hormones into the blood."
+    },
+    {
+      "id": "bio.body.t02.f02",
+      "front": "Mixed glands",
+      "back": "Pancreas and sex glands: both exocrine and endocrine."
+    },
+    {
+      "id": "bio.body.t02.f03",
+      "front": "Negative feedback",
+      "back": "When a hormone's effect is reached, its release slows."
+    },
+    {
+      "id": "bio.body.t02.f04",
+      "front": "Link between nervous and endocrine systems",
+      "back": "The hypothalamus, which controls the pituitary."
+    },
+    {
+      "id": "bio.body.t02.f05",
+      "front": "Excess growth hormone",
+      "back": "Gigantism in children, acromegaly in adults."
+    },
+    {
+      "id": "bio.body.t02.f06",
+      "front": "Lack of growth hormone in childhood",
+      "back": "Pituitary dwarfism (normal proportions and intelligence)."
+    },
+    {
+      "id": "bio.body.t02.f07",
+      "front": "ADH (vasopressin)",
+      "back": "Makes the kidneys keep water; lack causes diabetes insipidus."
+    },
+    {
+      "id": "bio.body.t02.f08",
+      "front": "Oxytocin",
+      "back": "Contracts the uterus in childbirth and releases milk."
+    },
+    {
+      "id": "bio.body.t02.f09",
+      "front": "Thyroxine",
+      "back": "Iodine-containing thyroid hormone that speeds metabolism and growth."
+    },
+    {
+      "id": "bio.body.t02.f10",
+      "front": "Cretinism",
+      "back": "Lack of thyroid hormone in childhood: poor growth and mental development."
+    },
+    {
+      "id": "bio.body.t02.f11",
+      "front": "Graves' disease",
+      "back": "Too much thyroid hormone: fast heartbeat, weight loss, bulging eyes, goitre."
+    },
+    {
+      "id": "bio.body.t02.f12",
+      "front": "Endemic goitre",
+      "back": "Enlarged thyroid from lack of iodine in food."
+    },
+    {
+      "id": "bio.body.t02.f13",
+      "front": "Adrenaline",
+      "back": "Adrenal medulla hormone of fight or flight: faster heart, more glucose, wider airways."
+    },
+    {
+      "id": "bio.body.t02.f14",
+      "front": "Insulin",
+      "back": "Lowers blood glucose; made by beta cells of the islets of Langerhans."
+    },
+    {
+      "id": "bio.body.t02.f15",
+      "front": "Glucagon",
+      "back": "Raises blood glucose by breaking down glycogen."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t02.q01",
+      "type": "single",
+      "prompt": "How do endocrine glands differ from exocrine glands?",
+      "options": [
+        {
+          "text": "They have no ducts and release hormones into the blood",
+          "explanation": "Right."
+        },
+        {
+          "text": "They release sweat and saliva",
+          "explanation": "Those are exocrine products."
+        },
+        {
+          "text": "They are found only in the brain",
+          "explanation": "Endocrine glands are all over the body."
+        },
+        {
+          "text": "They release their products through ducts",
+          "explanation": "That is exocrine glands."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ductless glands send hormones through the bloodstream.",
+      "difficulty": 1,
+      "tags": ["glands"]
+    },
+    {
+      "id": "bio.body.t02.q02",
+      "type": "multiple",
+      "prompt": "Which glands are mixed (both exocrine and endocrine)? Select all that apply.",
+      "options": [
+        {
+          "text": "Pancreas",
+          "explanation": "Yes: digestive juice and insulin/glucagon."
+        },
+        {
+          "text": "Testes",
+          "explanation": "Yes: sperm and testosterone."
+        },
+        {
+          "text": "Ovaries",
+          "explanation": "Yes: eggs and oestrogens."
+        },
+        {
+          "text": "Thyroid",
+          "explanation": "No: purely endocrine."
+        },
+        {
+          "text": "Salivary glands",
+          "explanation": "No: purely exocrine."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The pancreas and the sex glands are the mixed glands.",
+      "difficulty": 2,
+      "tags": ["glands"]
+    },
+    {
+      "id": "bio.body.t02.q03",
+      "type": "matching",
+      "prompt": "Match each hormone to the gland that makes it.",
+      "pairs": [
+        {
+          "left": "Thyroxine",
+          "right": "Thyroid"
+        },
+        {
+          "left": "Insulin",
+          "right": "Pancreas"
+        },
+        {
+          "left": "Adrenaline",
+          "right": "Adrenal medulla"
+        },
+        {
+          "left": "Growth hormone",
+          "right": "Pituitary"
+        },
+        {
+          "left": "Melatonin",
+          "right": "Pineal gland"
+        }
+      ],
+      "explanation": "Each gland has its own hormones.",
+      "difficulty": 1,
+      "tags": ["hormones"]
+    },
+    {
+      "id": "bio.body.t02.q04",
+      "type": "matching",
+      "prompt": "Match each disorder to its cause.",
+      "pairs": [
+        {
+          "left": "Gigantism",
+          "right": "Too much growth hormone in childhood"
+        },
+        {
+          "left": "Cretinism",
+          "right": "Too little thyroid hormone in childhood"
+        },
+        {
+          "left": "Diabetes mellitus",
+          "right": "Lack of insulin or response to it"
+        },
+        {
+          "left": "Diabetes insipidus",
+          "right": "Lack of ADH"
+        },
+        {
+          "left": "Endemic goitre",
+          "right": "Lack of iodine in food"
+        }
+      ],
+      "explanation": "Each disorder points to a specific gland and hormone.",
+      "difficulty": 2,
+      "tags": ["disorders"]
+    },
+    {
+      "id": "bio.body.t02.q05",
+      "type": "single",
+      "prompt": "An adult's hands, feet and jaw keep growing. Which hormone is likely in excess?",
+      "options": [
+        {
+          "text": "Growth hormone",
+          "explanation": "Right: this is acromegaly."
+        },
+        {
+          "text": "Insulin",
+          "explanation": "Insulin regulates blood glucose."
+        },
+        {
+          "text": "Adrenaline",
+          "explanation": "Adrenaline acts in short-term stress."
+        },
+        {
+          "text": "Oxytocin",
+          "explanation": "Oxytocin acts in childbirth and milk release."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In adults the long bones can't lengthen, so the extremities and jaw thicken.",
+      "difficulty": 2,
+      "tags": ["pituitary"]
+    },
+    {
+      "id": "bio.body.t02.q06",
+      "type": "true_false",
+      "prompt": "People with pituitary dwarfism have normal body proportions and normal intelligence.",
+      "answer": true,
+      "explanation": "True. This distinguishes it from cretinism, where mental development is also affected.",
+      "difficulty": 2,
+      "tags": ["pituitary"]
+    },
+    {
+      "id": "bio.body.t02.q07",
+      "type": "fill_blank",
+      "prompt": "Thyroid hormones contain the element ___, so it must be present in the diet.",
+      "answer": ["iodine", "I"],
+      "explanation": "Iodised salt prevents endemic goitre.",
+      "difficulty": 1,
+      "tags": ["thyroid"]
+    },
+    {
+      "id": "bio.body.t02.q08",
+      "type": "single",
+      "prompt": "Which signs suggest an overactive thyroid (Graves' disease)?",
+      "options": [
+        {
+          "text": "Fast heartbeat, weight loss and bulging eyes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Slowness, weight gain and swelling",
+          "explanation": "Those suggest myxoedema (underactive thyroid)."
+        },
+        {
+          "text": "High blood sugar and thirst",
+          "explanation": "Those suggest diabetes mellitus."
+        },
+        {
+          "text": "Bronze skin and weakness",
+          "explanation": "Those suggest Addison's disease."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Too much thyroxine speeds up metabolism.",
+      "difficulty": 2,
+      "tags": ["thyroid"]
+    },
+    {
+      "id": "bio.body.t02.q09",
+      "type": "multiple",
+      "prompt": "What does adrenaline do? Select all that apply.",
+      "options": [
+        {
+          "text": "Speeds up the heart",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Raises blood glucose",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Widens the airways",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Speeds up digestion",
+          "explanation": "No: digestion slows during fight or flight."
+        },
+        {
+          "text": "Narrows the pupils",
+          "explanation": "No: the pupils widen."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Adrenaline prepares the body for sudden action.",
+      "difficulty": 2,
+      "tags": ["adrenal"]
+    },
+    {
+      "id": "bio.body.t02.q10",
+      "type": "single",
+      "prompt": "After a sweet meal, blood glucose rises. Which hormone brings it back down?",
+      "options": [
+        {
+          "text": "Insulin",
+          "explanation": "Right: glucose enters cells and is stored as glycogen."
+        },
+        {
+          "text": "Glucagon",
+          "explanation": "Glucagon raises blood glucose."
+        },
+        {
+          "text": "Adrenaline",
+          "explanation": "Adrenaline raises blood glucose."
+        },
+        {
+          "text": "Thyroxine",
+          "explanation": "Thyroxine controls the general rate of metabolism."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Insulin and glucagon work in opposite directions.",
+      "difficulty": 2,
+      "tags": ["pancreas"]
+    },
+    {
+      "id": "bio.body.t02.q11",
+      "type": "true_false",
+      "prompt": "Glucagon lowers blood glucose.",
+      "answer": false,
+      "explanation": "False. Glucagon raises blood glucose by breaking down glycogen; insulin lowers it.",
+      "difficulty": 1,
+      "tags": ["pancreas"]
+    },
+    {
+      "id": "bio.body.t02.q12",
+      "type": "single",
+      "prompt": "Which part of the brain links the nervous and endocrine systems by controlling the pituitary?",
+      "options": [
+        {
+          "text": "The hypothalamus",
+          "explanation": "Right."
+        },
+        {
+          "text": "The cerebellum",
+          "explanation": "It coordinates movement."
+        },
+        {
+          "text": "The medulla oblongata",
+          "explanation": "It controls breathing and heartbeat."
+        },
+        {
+          "text": "The cerebral cortex",
+          "explanation": "It handles conscious activity."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The hypothalamus releases hormones that control the pituitary and makes ADH and oxytocin.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.t02.q13",
+      "type": "single",
+      "prompt": "Blood levels of thyroxine rise, and the pituitary then releases less thyroid-stimulating hormone. What is this an example of?",
+      "options": [
+        {
+          "text": "Negative feedback",
+          "explanation": "Right: the result switches off its own cause."
+        },
+        {
+          "text": "Positive feedback",
+          "explanation": "That would push levels even higher."
+        },
+        {
+          "text": "A reflex arc",
+          "explanation": "That is a nervous mechanism."
+        },
+        {
+          "text": "Hypofunction",
+          "explanation": "That means a gland makes too little hormone."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Negative feedback keeps hormone levels within a normal range.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    }
+  ],
+  "sources": ["Endocrine glands."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 17)",
+    "reviewedAt": "2026-12-07"
+  }
+}
