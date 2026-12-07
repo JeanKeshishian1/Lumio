@@ -1,0 +1,457 @@
+{
+  "id": "chem.organic.t35",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c04",
+  "number": 35,
+  "title": "Aldehydes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure and naming",
+        "body": "**Aldehydes** contain the **aldehyde group –CHO**: a **carbonyl group** (C=O) with a hydrogen on the same carbon. The saturated aldehydes have the general formula **CₙH₂ₙO** (or CₙH₂ₙ₊₁CHO).\n\n| Formula | Systematic name | Common name |\n|---|---|---|\n| HCHO | methanal | **formaldehyde** |\n| CH₃CHO | ethanal | **acetaldehyde** |\n| C₂H₅CHO | propanal | propionaldehyde |\n\nThe name ends in **-al**, and the CHO carbon is carbon 1. The C=O bond is **polar** (O is partly negative, C partly positive), which makes aldehydes reactive.\n\n**Isomerism**: of the carbon chain, and **interclass** isomerism with **ketones**, which have the C=O inside the chain: propanal CH₃CH₂CHO and **acetone** (propanone) CH₃COCH₃ are both C₃H₆O.\n\nFormaldehyde is a gas with a sharp smell; its 40% water solution is **formalin**. Acetaldehyde is a volatile liquid (boils at about 20 °C). Aldehydes don't form hydrogen bonds with each other, so they boil lower than the alcohols they come from. Formaldehyde is toxic."
+      },
+      {
+        "heading": "Preparation",
+        "body": "- **Oxidation of primary alcohols**: C₂H₅OH + CuO → CH₃CHO + Cu + H₂O (heat). In industry methanol is oxidised by air over a copper or silver catalyst: 2CH₃OH + O₂ → 2HCHO + 2H₂O.\n- **Kucherov reaction**: hydration of acetylene with Hg²⁺ salts: C₂H₂ + H₂O → CH₃CHO.\n- **Oxidation of ethene** by oxygen over a PdCl₂/CuCl₂ catalyst: 2CH₂=CH₂ + O₂ → 2CH₃CHO (the main industrial route)."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "**Reduction (addition of hydrogen)** across C=O gives **primary alcohols**: CH₃CHO + H₂ → C₂H₅OH (Ni, heat).\n\n**Oxidation** is easy: aldehydes are oxidised to **carboxylic acids**. Two classic tests use this:\n\n- **Silver mirror reaction**: with an ammonia solution of silver oxide (Tollens' reagent), silver is reduced and coats the tube as a shiny mirror. In short: CH₃CHO + Ag₂O → CH₃COOH + 2Ag↓ (NH₃ solution, warming).\n- **Copper(II) hydroxide test**: on heating, the blue Cu(OH)₂ turns into a **red-brick precipitate** of Cu₂O: CH₃CHO + 2Cu(OH)₂ → CH₃COOH + Cu₂O↓ + 2H₂O.\n\nThese tests tell aldehydes from **ketones**, which don't give them. **Formaldehyde** is special: it has two H atoms on its carbonyl, so it can be oxidised further, all the way to CO₂, and **1 mol HCHO gives 4 mol Ag**.\n\nAldehydes also **burn**, and **decolourise bromine water and KMnO₄** (they are oxidised).\n\n**Polycondensation**: formaldehyde with phenol gives **phenol-formaldehyde resins**."
+      },
+      {
+        "heading": "Uses",
+        "body": "**Formaldehyde** makes phenol-formaldehyde and urea resins (plastics, glues, chipboard); **formalin** preserves biological specimens and disinfects. **Acetaldehyde** is mainly turned into **acetic acid**. Many aldehydes have pleasant smells and are used in perfumes and food flavours (vanillin, cinnamaldehyde)."
+      }
+    ],
+    "keyPoints": [
+      "Aldehydes contain –CHO; saturated aldehydes are CₙH₂ₙO; names end in -al. Ketones (acetone) are their interclass isomers.",
+      "Made by oxidising primary alcohols (CuO), the Kucherov reaction, or oxidising ethene.",
+      "Reduction with H₂ gives primary alcohols; oxidation gives carboxylic acids.",
+      "Tests: silver mirror (Ag₂O in NH₃) and red-brick Cu₂O with Cu(OH)₂ on heating; ketones don't react.",
+      "1 mol HCHO gives 4 mol Ag; 1 mol of another aldehyde gives 2 mol Ag.",
+      "Formaldehyde: resins and formalin; acetaldehyde: acetic acid."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t35.f01",
+      "front": "Aldehyde group",
+      "back": "–CHO (a carbonyl with H)."
+    },
+    {
+      "id": "chem.organic.t35.f02",
+      "front": "General formula of saturated aldehydes",
+      "back": "CₙH₂ₙO."
+    },
+    {
+      "id": "chem.organic.t35.f03",
+      "front": "Formaldehyde",
+      "back": "Methanal, HCHO."
+    },
+    {
+      "id": "chem.organic.t35.f04",
+      "front": "Acetaldehyde",
+      "back": "Ethanal, CH₃CHO."
+    },
+    {
+      "id": "chem.organic.t35.f05",
+      "front": "Formalin",
+      "back": "A 40% water solution of formaldehyde."
+    },
+    {
+      "id": "chem.organic.t35.f06",
+      "front": "Interclass isomer of propanal",
+      "back": "Acetone (propanone), CH₃COCH₃."
+    },
+    {
+      "id": "chem.organic.t35.f07",
+      "front": "Ethanol + CuO",
+      "back": "CH₃CHO + Cu + H₂O."
+    },
+    {
+      "id": "chem.organic.t35.f08",
+      "front": "Kucherov reaction",
+      "back": "C₂H₂ + H₂O → CH₃CHO (Hg²⁺)."
+    },
+    {
+      "id": "chem.organic.t35.f09",
+      "front": "Hydrogenation of an aldehyde",
+      "back": "Gives a primary alcohol."
+    },
+    {
+      "id": "chem.organic.t35.f10",
+      "front": "Oxidation of an aldehyde",
+      "back": "Gives a carboxylic acid."
+    },
+    {
+      "id": "chem.organic.t35.f11",
+      "front": "Silver mirror reaction",
+      "back": "Aldehyde + Ag₂O (NH₃ solution) → acid + 2Ag."
+    },
+    {
+      "id": "chem.organic.t35.f12",
+      "front": "Aldehyde + Cu(OH)₂, heat",
+      "back": "Red-brick Cu₂O precipitate."
+    },
+    {
+      "id": "chem.organic.t35.f13",
+      "front": "Silver from 1 mol HCHO",
+      "back": "4 mol Ag."
+    },
+    {
+      "id": "chem.organic.t35.f14",
+      "front": "Main use of acetaldehyde",
+      "back": "Making acetic acid."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t35.e01",
+      "prompt": "What mass of silver forms when 4.4 g of acetaldehyde reacts with excess ammonia solution of silver oxide? (M: CH₃CHO 44, Ag 108 g/mol)",
+      "answer": 21.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.4 / 44 * 2 * 108",
+      "hints": ["CH₃CHO + Ag₂O → CH₃COOH + 2Ag: 1 mol gives 2 mol Ag."],
+      "solution": "n(CH₃CHO) = 0.1 mol; n(Ag) = 0.2 mol; m = 0.2 × 108 = **21.6 g**."
+    },
+    {
+      "id": "chem.organic.t35.e02",
+      "prompt": "What mass of silver forms from 3 g of formaldehyde in the silver mirror reaction? (M: HCHO 30, Ag 108 g/mol)",
+      "answer": 43.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "3 / 30 * 4 * 108",
+      "hints": ["Formaldehyde gives 4 mol Ag per mol."],
+      "solution": "n(HCHO) = 0.1 mol; n(Ag) = 0.4 mol; m = **43.2 g**."
+    },
+    {
+      "id": "chem.organic.t35.e03",
+      "prompt": "What mass of acetaldehyde forms from 4.48 L of acetylene (STP) by the Kucherov reaction? (M(CH₃CHO) = 44 g/mol)",
+      "answer": 8.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.48 / 22.4 * 44",
+      "hints": ["C₂H₂ + H₂O → CH₃CHO: 1 : 1."],
+      "solution": "n = 0.2 mol; m = 0.2 × 44 = **8.8 g**."
+    },
+    {
+      "id": "chem.organic.t35.e04",
+      "prompt": "What mass of Cu₂O precipitates when 8.8 g of acetaldehyde is heated with excess Cu(OH)₂? (M: CH₃CHO 44, Cu₂O 144 g/mol)",
+      "answer": 28.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "8.8 / 44 * 144",
+      "hints": ["CH₃CHO + 2Cu(OH)₂ → CH₃COOH + Cu₂O + 2H₂O: 1 : 1."],
+      "solution": "n = 0.2 mol; m(Cu₂O) = 0.2 × 144 = **28.8 g**."
+    },
+    {
+      "id": "chem.organic.t35.e05",
+      "prompt": "An aldehyde of the CₙH₂ₙO series weighing 2.9 g gives 10.8 g of silver in the silver mirror reaction. How many carbon atoms does it have? (Ar: Ag 108, C 12, H 1, O 16)",
+      "answer": 3,
+      "unit": "",
+      "tolerance": 0,
+      "check": "(2.9 / (10.8 / 108 / 2) - 16) / 14",
+      "hints": [
+        "Assume it isn't formaldehyde: n(aldehyde) = n(Ag) / 2.",
+        "M(CₙH₂ₙO) = 14n + 16."
+      ],
+      "solution": "1. n(Ag) = 0.1 mol, so n(aldehyde) = 0.05 mol.\n2. M = 2.9 / 0.05 = 58 g/mol.\n3. 14n + 16 = 58, n = **3**: propanal, C₂H₅CHO."
+    },
+    {
+      "id": "chem.organic.t35.e06",
+      "prompt": "What mass of formaldehyde is needed to make 500 g of formalin (a 40% solution)?",
+      "answer": 200,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "500 * 0.4",
+      "hints": ["m(solute) = m(solution) × mass fraction."],
+      "solution": "500 × 0.40 = **200 g**."
+    },
+    {
+      "id": "chem.organic.t35.e07",
+      "prompt": "What volume of hydrogen (STP) is needed to reduce 11 g of acetaldehyde to ethanol? (M(CH₃CHO) = 44 g/mol)",
+      "answer": 5.6,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "11 / 44 * 22.4",
+      "hints": ["CH₃CHO + H₂ → C₂H₅OH: 1 : 1."],
+      "solution": "n = 0.25 mol; V = 0.25 × 22.4 = **5.6 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t35.q01",
+      "type": "single",
+      "prompt": "Which functional group do aldehydes contain?",
+      "options": [
+        {
+          "text": "–CHO",
+          "explanation": "Right."
+        },
+        {
+          "text": "–OH",
+          "explanation": "That is alcohols."
+        },
+        {
+          "text": "–COOH",
+          "explanation": "That is carboxylic acids."
+        },
+        {
+          "text": "C=O inside the chain",
+          "explanation": "That is ketones."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A carbonyl group with a hydrogen on the same carbon.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t35.q02",
+      "type": "fill_blank",
+      "prompt": "The systematic name of CH₃CHO is ___.",
+      "answer": ["ethanal"],
+      "explanation": "Its common name is acetaldehyde.",
+      "difficulty": 1,
+      "tags": ["naming"]
+    },
+    {
+      "id": "chem.organic.t35.q03",
+      "type": "single",
+      "prompt": "Which compound is an isomer of propanal?",
+      "options": [
+        {
+          "text": "Acetone (propanone)",
+          "explanation": "Right: both C₃H₆O."
+        },
+        {
+          "text": "Propan-1-ol",
+          "explanation": "C₃H₈O, two more H."
+        },
+        {
+          "text": "Acetaldehyde",
+          "explanation": "A homologue."
+        },
+        {
+          "text": "Propanoic acid",
+          "explanation": "C₃H₆O₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Aldehydes and ketones are interclass isomers.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t35.q04",
+      "type": "matching",
+      "prompt": "Match each starting material to the reaction that turns it into acetaldehyde.",
+      "pairs": [
+        {
+          "left": "Ethanol",
+          "right": "Oxidation by hot CuO"
+        },
+        {
+          "left": "Acetylene",
+          "right": "Hydration with Hg²⁺ (Kucherov)"
+        },
+        {
+          "left": "Ethene",
+          "right": "Oxidation by O₂ (PdCl₂ catalyst)"
+        }
+      ],
+      "explanation": "Three routes to the same aldehyde.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t35.q05",
+      "type": "single",
+      "prompt": "What does acetaldehyde give when hydrogenated over nickel?",
+      "options": [
+        {
+          "text": "Ethanol",
+          "explanation": "Right: a primary alcohol."
+        },
+        {
+          "text": "Acetic acid",
+          "explanation": "That is oxidation."
+        },
+        {
+          "text": "Ethane",
+          "explanation": "C=O is reduced, not removed."
+        },
+        {
+          "text": "Acetone",
+          "explanation": "That is a ketone."
+        }
+      ],
+      "answer": 0,
+      "explanation": "CH₃CHO + H₂ → C₂H₅OH.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t35.q06",
+      "type": "multiple",
+      "prompt": "Which reagents can show that a substance is an aldehyde? Select all that apply.",
+      "options": [
+        {
+          "text": "Ammonia solution of Ag₂O",
+          "explanation": "Yes: a silver mirror."
+        },
+        {
+          "text": "Cu(OH)₂ on heating",
+          "explanation": "Yes: a red-brick precipitate."
+        },
+        {
+          "text": "FeCl₃",
+          "explanation": "No: that tests for phenol."
+        },
+        {
+          "text": "Sodium metal",
+          "explanation": "No: that tests for –OH."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Both tests rely on aldehydes being easily oxidised.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t35.q07",
+      "type": "true_false",
+      "prompt": "Acetone gives a silver mirror.",
+      "answer": false,
+      "explanation": "False. Ketones are not oxidised by Tollens' reagent.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t35.q08",
+      "type": "single",
+      "prompt": "What colour is the precipitate when an aldehyde is heated with Cu(OH)₂?",
+      "options": [
+        {
+          "text": "Red-brick (Cu₂O)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Blue",
+          "explanation": "That is Cu(OH)₂ itself."
+        },
+        {
+          "text": "White",
+          "explanation": "No white precipitate forms."
+        },
+        {
+          "text": "Black",
+          "explanation": "That would be CuO, from heating Cu(OH)₂ without an aldehyde."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cu(II) is reduced to Cu(I) oxide.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t35.q09",
+      "type": "true_false",
+      "prompt": "One mole of formaldehyde can reduce four moles of silver ions.",
+      "answer": true,
+      "explanation": "True. HCHO is oxidised all the way to CO₂, giving 4 Ag.",
+      "difficulty": 3,
+      "tags": ["formaldehyde"]
+    },
+    {
+      "id": "chem.organic.t35.q10",
+      "type": "matching",
+      "prompt": "Match each substance to a use.",
+      "pairs": [
+        {
+          "left": "Formalin",
+          "right": "Preserving specimens"
+        },
+        {
+          "left": "Formaldehyde + phenol",
+          "right": "Plastics (resins)"
+        },
+        {
+          "left": "Acetaldehyde",
+          "right": "Making acetic acid"
+        }
+      ],
+      "explanation": "Formaldehyde and acetaldehyde are the most used aldehydes.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t35.q11",
+      "type": "ordering",
+      "prompt": "Put these in the order of an oxidation chain, starting from the alkene.",
+      "items": ["Ethene", "Ethanol", "Acetaldehyde", "Acetic acid"],
+      "explanation": "Hydration, then oxidation to the aldehyde, then oxidation to the acid.",
+      "difficulty": 3,
+      "tags": ["oxidation"]
+    },
+    {
+      "id": "chem.organic.t35.q12",
+      "type": "single",
+      "prompt": "Why does acetaldehyde boil (about 20 °C) much lower than ethanol (78 °C)?",
+      "options": [
+        {
+          "text": "Aldehyde molecules don't form hydrogen bonds with each other",
+          "explanation": "Right: no O–H group."
+        },
+        {
+          "text": "Acetaldehyde is much heavier",
+          "explanation": "It is slightly lighter, but that isn't the main reason."
+        },
+        {
+          "text": "Acetaldehyde is ionic",
+          "explanation": "It is covalent."
+        },
+        {
+          "text": "Ethanol has a double bond",
+          "explanation": "Acetaldehyde has the double bond."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without O–H, only weaker forces hold the molecules together.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.organic.t35.q13",
+      "type": "numeric",
+      "prompt": "How many grams of silver form from 0.05 mol of acetaldehyde in the silver mirror reaction? (Ar(Ag) = 108)",
+      "answer": 10.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.05 * 2 * 108",
+      "explanation": "0.05 mol × 2 = 0.1 mol Ag = 10.8 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Aldehydes, structure, preparing methods and properties."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 19, and OpenStax Chemistry 2e, section 20.3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
