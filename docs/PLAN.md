@@ -217,11 +217,19 @@ Note: on iPhone, web push only works once the app is added to the Home Screen
 - **XP**: +5 per explanation section read, +10 per correct quiz answer, +20 per
   topic completed, +50 per chapter quiz passed, +100 per section exam passed,
   +5 per review item cleared, +15 per pomodoro finished.
-- **Levels**: level n needs `round(100 * n^1.5)` total XP. Level-up animation.
+- **Levels**: everyone starts at level 1; level n + 1 needs `round(100 * n^1.5)`
+  total XP (100, 283, 520, 800, ...). Level-up animation.
 - **Badges** (examples): First topic, First chapter, Section done, Subject done,
   3/7/30/100-day streak, Perfect quiz, 10 mistakes mastered, Night owl, Early bird,
   Calculator (all exercises in a topic without hints), Comeback (streak rebuilt after a miss).
 - **Confetti** on checkbox fills, level-ups and badges (respects reduced motion).
+- How it runs (`lib/domain/xp.ts`, `lib/domain/badges.ts`): XP and badges are
+  worked out from saved work on each visit, never stored as running totals, so
+  nothing is counted twice. "Review item cleared" = a right answer in a review
+  session (those earn 5, not 10). Chapter quizzes and section exams earn their
+  bonus once each. Pair quizzes earn through their answers. "Calculator" waits
+  until hint use is saved. Level-ups and new badges are celebrated once per
+  device (Today and Me).
 - **Mascot "Lumi"**: an original pastel firefly in line-art style. Moods: glowing
   (streak alive), sleepy (nothing done yet today), wrapped in a blanket (freeze used),
   party hat (badge/level). Appears on Today, results screens and empty states.
