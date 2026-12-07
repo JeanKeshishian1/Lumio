@@ -1,0 +1,390 @@
+{
+  "id": "bio.general.t54",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c18",
+  "number": 54,
+  "title": "Evidence of evolution",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Unity of life",
+        "body": "All living things share deep similarities. They are built of **cells**, store heredity in **DNA** with the same **genetic code**, use **ATP** for energy and build proteins from the same 20 amino acids. The simplest explanation is a **common origin**: all life descends from shared ancestors.\n\nEvolution is supported by several independent kinds of evidence: **comparative anatomical**, **embryological**, **paleontological**, **biogeographical** and **molecular**."
+      },
+      {
+        "heading": "Homologous and analogous organs",
+        "body": "**Homologous organs** have the **same origin** and the same basic plan, even if they do different jobs. The arm of a human, the flipper of a whale, the wing of a bat and the forelimb of a mole all have one upper-arm bone, two forearm bones, wrist bones and fingers. In plants, cactus spines, pea tendrils and barberry spines are all **modified leaves**. Homologous organs come from **divergence**: one ancestral structure adapted to different uses.\n\n**Analogous organs** do the **same job** but have a **different origin**: the wings of a bird and of a butterfly, or the digging forelimbs of a mole and of a mole cricket. They come from **convergence**: unrelated organisms in similar conditions evolving similar features.\n\nOnly homologous organs show common ancestry."
+      },
+      {
+        "heading": "Vestiges and atavisms",
+        "body": "**Vestigial organs** (rudiments) are reduced organs that have lost most or all of their original function. They are present in **every** member of the species. In humans they include the **coccyx** (remnant of a tail), the **appendix**, the **wisdom teeth**, the **ear muscles** and the fold in the inner corner of the eye (remnant of a third eyelid). Whales and pythons keep small **pelvic bones** from their four-legged ancestors.\n\n**Atavisms** are the **reappearance** of an ancestral trait in **rare individuals**: a human baby born with a small **tail**, with **extra nipples** or with **thick hair** over the whole body, or a horse born with extra side toes.\n\nVestiges in everyone and atavisms in a few both show that the genes of ancestral traits are still there."
+      },
+      {
+        "heading": "Embryological evidence",
+        "body": "Early embryos of different vertebrates look **strikingly similar**. Fish, frogs, lizards, birds and humans all have a **notochord**, **pharyngeal (gill) pouches** and a **tail** at an early stage. The differences of class, order and species appear later, one after another (**Baer's law of embryonic similarity**).\n\nFrom this, Müller and **Haeckel** formulated the **biogenetic law**: ontogeny (individual development) briefly repeats phylogeny (the history of the group). More exactly, an embryo repeats stages of its ancestors' **embryos**, not of the adult ancestors: a human embryo has gill pouches like a fish embryo, but never working gills."
+      },
+      {
+        "heading": "Fossils and other evidence",
+        "body": "**Paleontological** evidence comes from fossils. Older rock layers hold simpler organisms; younger layers hold more complex ones.\n\n- **Transitional forms** combine features of two groups. **Archaeopteryx** had feathers and wings like a bird, but teeth, clawed fingers and a long bony tail like a reptile. **Seed ferns** link ferns and seed plants.\n- **Phylogenetic series** show a line of change through time. In the **horse** series, described by V. O. Kovalevsky, a small forest animal with four front toes became the large, one-toed grazing horse of today.\n\n**Biogeographical** evidence: islands and isolated continents have their own species, such as the marsupials of Australia, which evolved there after the continent split off.\n\n**Molecular** evidence: the closer two species are related, the more alike their DNA and proteins are. Human and chimpanzee DNA is about 98–99% identical."
+      }
+    ],
+    "keyPoints": [
+      "Shared cells, DNA, genetic code and ATP point to a common origin of all life.",
+      "Homologous organs: same origin, different function (divergence); analogous: same function, different origin (convergence).",
+      "Vestiges are reduced organs present in everyone (coccyx, appendix); atavisms are ancestral traits in rare individuals (human tail).",
+      "Vertebrate embryos are similar early on (Baer); ontogeny briefly repeats phylogeny (Müller–Haeckel).",
+      "Fossils show transitional forms (Archaeopteryx) and phylogenetic series (the horse).",
+      "Biogeography and DNA similarity also support evolution."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t54.f01",
+      "front": "Homologous organs",
+      "back": "Same origin and plan, possibly different functions."
+    },
+    {
+      "id": "bio.general.t54.f02",
+      "front": "Analogous organs",
+      "back": "Same function, different origin."
+    },
+    {
+      "id": "bio.general.t54.f03",
+      "front": "Homology arises by",
+      "back": "Divergence."
+    },
+    {
+      "id": "bio.general.t54.f04",
+      "front": "Analogy arises by",
+      "back": "Convergence."
+    },
+    {
+      "id": "bio.general.t54.f05",
+      "front": "Homologues of a leaf",
+      "back": "Cactus spines, pea tendrils, barberry spines."
+    },
+    {
+      "id": "bio.general.t54.f06",
+      "front": "Vestigial organ",
+      "back": "A reduced organ that lost its function, present in all members."
+    },
+    {
+      "id": "bio.general.t54.f07",
+      "front": "Human vestiges",
+      "back": "Coccyx, appendix, wisdom teeth, ear muscles."
+    },
+    {
+      "id": "bio.general.t54.f08",
+      "front": "Atavism",
+      "back": "Reappearance of an ancestral trait in rare individuals."
+    },
+    {
+      "id": "bio.general.t54.f09",
+      "front": "Human atavisms",
+      "back": "A tail, extra nipples, thick body hair."
+    },
+    {
+      "id": "bio.general.t54.f10",
+      "front": "Baer's law",
+      "back": "Early embryos of related animals are very similar."
+    },
+    {
+      "id": "bio.general.t54.f11",
+      "front": "Biogenetic law",
+      "back": "Ontogeny briefly repeats phylogeny (Müller and Haeckel)."
+    },
+    {
+      "id": "bio.general.t54.f12",
+      "front": "Archaeopteryx",
+      "back": "Transitional form between reptiles and birds."
+    },
+    {
+      "id": "bio.general.t54.f13",
+      "front": "Horse phylogenetic series",
+      "back": "Studied by Kovalevsky: four toes to one."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t54.q01",
+      "type": "single",
+      "prompt": "Which pair are homologous organs?",
+      "options": [
+        {
+          "text": "A bat's wing and a whale's flipper",
+          "explanation": "Right: same bones, different jobs."
+        },
+        {
+          "text": "A bird's wing and a butterfly's wing",
+          "explanation": "Those are analogous."
+        },
+        {
+          "text": "A mole's and a mole cricket's forelimbs",
+          "explanation": "Analogous."
+        },
+        {
+          "text": "An octopus's eye and a human eye",
+          "explanation": "Those are analogous: they evolved separately."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Same origin and plan.",
+      "difficulty": 2,
+      "tags": ["homology"]
+    },
+    {
+      "id": "bio.general.t54.q02",
+      "type": "matching",
+      "prompt": "Match each term to its definition.",
+      "pairs": [
+        {
+          "left": "Homologous organs",
+          "right": "Same origin, may differ in function"
+        },
+        {
+          "left": "Analogous organs",
+          "right": "Same function, different origin"
+        },
+        {
+          "left": "Vestigial organs",
+          "right": "Reduced organs that lost their function"
+        },
+        {
+          "left": "Atavism",
+          "right": "Ancestral trait reappearing in a rare individual"
+        }
+      ],
+      "explanation": "Four kinds of anatomical evidence.",
+      "difficulty": 2,
+      "tags": ["terms"]
+    },
+    {
+      "id": "bio.general.t54.q03",
+      "type": "true_false",
+      "prompt": "Analogous organs prove that two species share a close common ancestor.",
+      "answer": false,
+      "explanation": "False. They arise by convergence in unrelated organisms.",
+      "difficulty": 2,
+      "tags": ["analogy"]
+    },
+    {
+      "id": "bio.general.t54.q04",
+      "type": "multiple",
+      "prompt": "Which are vestigial organs in humans? Select all that apply.",
+      "options": [
+        {
+          "text": "Coccyx",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Appendix",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ear muscles",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A tail in a newborn",
+          "explanation": "No: that is an atavism."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Vestiges are in everyone; atavisms in a few.",
+      "difficulty": 2,
+      "tags": ["vestiges"]
+    },
+    {
+      "id": "bio.general.t54.q05",
+      "type": "single",
+      "prompt": "A baby is born with extra nipples. What is this?",
+      "options": [
+        {
+          "text": "An atavism",
+          "explanation": "Right: an ancestral trait in a rare individual."
+        },
+        {
+          "text": "A vestige",
+          "explanation": "Vestiges are in everyone."
+        },
+        {
+          "text": "An analogous organ",
+          "explanation": "No."
+        },
+        {
+          "text": "A modification",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ancestral mammals had many nipples.",
+      "difficulty": 2,
+      "tags": ["atavism"]
+    },
+    {
+      "id": "bio.general.t54.q06",
+      "type": "single",
+      "prompt": "Cactus spines and pea tendrils are homologous to what?",
+      "options": [
+        {
+          "text": "Leaves",
+          "explanation": "Right."
+        },
+        {
+          "text": "Roots",
+          "explanation": "No."
+        },
+        {
+          "text": "Flowers",
+          "explanation": "No."
+        },
+        {
+          "text": "Each other only by function",
+          "explanation": "Their functions differ."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both are modified leaves.",
+      "difficulty": 2,
+      "tags": ["plants"]
+    },
+    {
+      "id": "bio.general.t54.q07",
+      "type": "fill_blank",
+      "prompt": "The biogenetic law states that ontogeny briefly repeats ___.",
+      "answer": ["phylogeny"],
+      "explanation": "Formulated by Müller and Haeckel.",
+      "difficulty": 2,
+      "tags": ["biogenetic"]
+    },
+    {
+      "id": "bio.general.t54.q08",
+      "type": "multiple",
+      "prompt": "Which features do early embryos of all vertebrates share? Select all that apply.",
+      "options": [
+        {
+          "text": "Notochord",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pharyngeal (gill) pouches",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A tail",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Feathers",
+          "explanation": "No: only birds develop them, later."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Baer's law of embryonic similarity.",
+      "difficulty": 2,
+      "tags": ["embryo"]
+    },
+    {
+      "id": "bio.general.t54.q09",
+      "type": "single",
+      "prompt": "Why is Archaeopteryx important?",
+      "options": [
+        {
+          "text": "It is a transitional form between reptiles and birds",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is the oldest mammal",
+          "explanation": "No."
+        },
+        {
+          "text": "It is a vestigial organ",
+          "explanation": "No."
+        },
+        {
+          "text": "It shows convergence",
+          "explanation": "It shows a link between groups."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Feathers and wings, but teeth and a bony tail.",
+      "difficulty": 2,
+      "tags": ["fossils"]
+    },
+    {
+      "id": "bio.general.t54.q10",
+      "type": "matching",
+      "prompt": "Match each finding to the kind of evidence.",
+      "pairs": [
+        {
+          "left": "Horse series from four toes to one",
+          "right": "Paleontological"
+        },
+        {
+          "left": "Gill pouches in a human embryo",
+          "right": "Embryological"
+        },
+        {
+          "left": "Marsupials living mainly in Australia",
+          "right": "Biogeographical"
+        },
+        {
+          "left": "Human and chimp DNA nearly identical",
+          "right": "Molecular"
+        }
+      ],
+      "explanation": "Independent lines point the same way.",
+      "difficulty": 3,
+      "tags": ["evidence"]
+    },
+    {
+      "id": "bio.general.t54.q11",
+      "type": "true_false",
+      "prompt": "A human embryo passes through a stage with working fish gills.",
+      "answer": false,
+      "explanation": "False. It has gill pouches like a fish embryo, not adult gills.",
+      "difficulty": 3,
+      "tags": ["biogenetic"]
+    },
+    {
+      "id": "bio.general.t54.q12",
+      "type": "single",
+      "prompt": "Which fact best supports the common origin of all life?",
+      "options": [
+        {
+          "text": "All organisms use the same genetic code",
+          "explanation": "Right."
+        },
+        {
+          "text": "Birds and insects both fly",
+          "explanation": "That is convergence."
+        },
+        {
+          "text": "Some animals live in water",
+          "explanation": "Not evidence of common origin."
+        },
+        {
+          "text": "Organisms vary in size",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A shared code is hard to explain without shared ancestry.",
+      "difficulty": 3,
+      "tags": ["unity"]
+    }
+  ],
+  "sources": [
+    "Common origin of wildlife and evidence of evolution. Homologous organs, vestiges and atavisms."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18 and 20, and Campbell Biology, chapter 22)",
+    "reviewedAt": "2026-12-07"
+  }
+}
