@@ -25,7 +25,12 @@
     "sections": [
       {
         "heading": "The digestive system",
-        "body": "**Digestion** breaks large food molecules into small ones that can pass into the blood: proteins into **amino acids**, carbohydrates into **glucose**, and fats into **glycerol and fatty acids**. It is done mechanically (chewing, churning) and chemically, by **enzymes** in digestive juices.\n\nThe **digestive tract** runs mouth → pharynx → **oesophagus** → **stomach** → **small intestine** → **large intestine** → anus. Large **digestive glands** pour their juices into it: the salivary glands, the **liver** and the **pancreas**. Waves of smooth muscle contraction (**peristalsis**) push food along. The study of digestion owes much to **I. P. Pavlov**, who received the Nobel Prize in 1904 for this work."
+        "body": "**Digestion** breaks large food molecules into small ones that can pass into the blood: proteins into **amino acids**, carbohydrates into **glucose**, and fats into **glycerol and fatty acids**. It is done mechanically (chewing, churning) and chemically, by **enzymes** in digestive juices.\n\nThe **digestive tract** runs mouth → pharynx → **oesophagus** → **stomach** → **small intestine** → **large intestine** → anus. Large **digestive glands** pour their juices into it: the salivary glands, the **liver** and the **pancreas**. Waves of smooth muscle contraction (**peristalsis**) push food along. The study of digestion owes much to **I. P. Pavlov**, who received the Nobel Prize in 1904 for this work.",
+        "figure": {
+          "file": "bio.body.t11.digestive.svg",
+          "alt": "The digestive tract from the front. Food goes from the mouth down the oesophagus to the stomach, then through the coiled small intestine and around the large intestine to the rectum and anus. The liver with the gallbladder lies above on the right side of the body, and the pancreas lies below the stomach.",
+          "caption": "The digestive tract and its large glands, seen from the front (the body’s right side is on your left)."
+        }
       },
       {
         "heading": "Digestion in the mouth",
