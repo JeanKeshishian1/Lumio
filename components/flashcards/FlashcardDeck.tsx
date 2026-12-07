@@ -8,6 +8,7 @@ import { ProgressBar } from "@/components/ui/ProgressBar";
 import type { Flashcard } from "@/lib/content";
 import {
   answerCard,
+  deckResults,
   firstTryCount,
   isDeckFinished,
   startDeck,
@@ -16,16 +17,18 @@ import {
 /**
  * A round of flashcards: tap the card to turn it over, then say whether you
  * knew it. Again brings the card back later in the round. Finishing the
- * round calls `onFinish` once, which ticks the topic's flashcards step.
+ * round calls `onFinish` once with how each card went.
  */
 export function FlashcardDeck({
   cards,
   onFinish,
   backHref,
+  backLabel = "Back to the topic",
 }: {
   cards: Flashcard[];
-  onFinish: () => Promise<void>;
+  onFinish: (results: { cardId: string; knew: boolean }[]) => Promise<void>;
   backHref: string;
+  backLabel?: string;
 }) {
   const byId = new Map(cards.map((card) => [card.id, card]));
   const [deck, setDeck] = useState(() => startDeck(cards.map((c) => c.id)));
@@ -40,12 +43,12 @@ export function FlashcardDeck({
     saved.current = true;
     startSaving(async () => {
       try {
-        await onFinish();
+        await onFinish(deckResults(deck));
       } catch {
         setSaveFailed(true);
       }
     });
-  }, [finished, onFinish]);
+  }, [finished, onFinish, deck]);
 
   if (finished) {
     const firstTry = firstTryCount(deck);
@@ -76,7 +79,7 @@ export function FlashcardDeck({
             href={backHref}
             className="bg-accent text-accent-contrast flex min-h-11 items-center justify-center rounded-full px-6 font-bold"
           >
-            Back to the topic
+            {backLabel}
           </Link>
         </div>
       </section>

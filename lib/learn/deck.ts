@@ -41,3 +41,13 @@ export function isDeckFinished(state: DeckState): boolean {
 export function firstTryCount(state: DeckState): number {
   return state.done.filter((id) => !state.again[id]).length;
 }
+
+/**
+ * How each card went, for spaced review (PLAN 3.4): known means "Got it"
+ * on the first try; any "Again" means not yet.
+ */
+export function deckResults(
+  state: DeckState,
+): { cardId: string; knew: boolean }[] {
+  return state.done.map((cardId) => ({ cardId, knew: !state.again[cardId] }));
+}
