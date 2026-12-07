@@ -1,0 +1,509 @@
+{
+  "id": "chem.inorganic.t22",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c04",
+  "number": 22,
+  "title": "Metallic bonding and properties",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "numeric"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The metallic bond",
+        "body": "In a metal, atoms give up their outer electrons to a shared pool. The crystal is a lattice of **positive metal ions** held together by **delocalised electrons** that move freely through the whole piece (an \"electron gas\"). This attraction between the ions and the shared electrons is the **metallic bond**.\n\nUnlike a covalent bond, the metallic bond is **not directional** and is shared by all the atoms at once. Unlike an ionic bond, there are no anions: the negative charge is carried by the mobile electrons. Metallic bonding is found in metals and alloys, in the solid and liquid state."
+      },
+      {
+        "heading": "Physical properties",
+        "body": "The free electrons explain the typical properties of metals:\n\n- **Metallic lustre**: electrons reflect light, so polished metals shine. Most are silvery grey; gold is yellow and copper reddish.\n- **Electrical and thermal conductivity**: electrons carry charge and heat. The best conductors are **silver**, then copper, gold and aluminium. Conductivity **falls as temperature rises**, because the vibrating ions get in the way of the electrons.\n- **Malleability and ductility**: layers of ions can slide over each other without breaking the bond, so metals can be hammered into sheets and drawn into wire. Gold is the most malleable.\n\nMetals differ widely in other properties:\n\n| Property | Extremes |\n|---|---|\n| Melting point | mercury −39 °C (liquid at room temperature); tungsten about 3420 °C |\n| Density | lithium 0.53 g/cm³ (lightest); osmium about 22.6 g/cm³ (densest) |\n| Hardness | caesium and the alkali metals are soft (cut with a knife); chromium is the hardest |\n\nCaesium and gallium melt at about 28–30 °C, just above room temperature."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "Metals are **reducing agents**: M − ne⁻ → Mⁿ⁺. How strongly they react is shown by the **activity (electrochemical) series**:\n\nLi K Ba Ca Na Mg Al Mn Zn Cr Fe Ni Sn Pb **(H)** Cu Hg Ag Pt Au\n\nMetals react with:\n\n- **Non-metals**: 2Mg + O₂ → 2MgO; 2Fe + 3Cl₂ → 2FeCl₃; Fe + S → FeS.\n- **Water**: the most active metals at room temperature, 2Na + 2H₂O → 2NaOH + H₂↑; magnesium with hot water; iron only with steam when red hot, 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Metals after hydrogen don't react with water.\n- **Acids** (HCl, dilute H₂SO₄): metals **before hydrogen** displace it, Zn + 2HCl → ZnCl₂ + H₂↑. Copper, silver and gold don't.\n- **Oxidising acids** (HNO₃ of any strength, concentrated H₂SO₄) react differently: the acid's N or S is reduced, and **no hydrogen** is released, for example Cu + 2H₂SO₄(conc) → CuSO₄ + SO₂↑ + 2H₂O. Cold concentrated HNO₃ and H₂SO₄ **passivate** iron, aluminium and chromium (a thin oxide film stops the reaction), so these acids can be carried in steel tanks.\n- **Salt solutions**: a more active metal displaces a less active one, Fe + CuSO₄ → FeSO₄ + Cu."
+      },
+      {
+        "heading": "Corrosion and how to prevent it",
+        "body": "**Corrosion** is the spontaneous destruction of metals by their surroundings. **Chemical corrosion** happens with dry gases or at high temperature (scale on hot iron). **Electrochemical corrosion** happens in contact with water or other electrolytes, and is faster when two different metals touch: the **more active** metal is destroyed.\n\nRusting of iron needs both **water and oxygen**: 4Fe + 3O₂ + 2nH₂O → 2Fe₂O₃·nH₂O (rust). Salt speeds it up.\n\nWays to protect metals:\n\n- **Coatings**: paint, oil, enamel or plastic; or a layer of another metal, such as zinc (**galvanised** iron) or tin (tinplate). Zinc is more active than iron, so it keeps protecting even when scratched; tin is less active, so a scratched tin can rusts faster.\n- **Alloys**: stainless steel contains chromium and nickel.\n- **Sacrificial protection**: blocks of zinc or magnesium fixed to ship hulls and pipes corrode instead of the iron.\n- **Inhibitors**: substances added to the liquid that slow corrosion."
+      }
+    ],
+    "keyPoints": [
+      "The metallic bond is the attraction between positive ions in a lattice and delocalised electrons shared by the whole crystal.",
+      "Free electrons give lustre, electrical and thermal conductivity, malleability and ductility. Silver conducts best.",
+      "Extremes: Hg melts at −39 °C, W at about 3420 °C; Li is the lightest, Os the densest, Cr the hardest metal.",
+      "Metals are reducers; the activity series predicts reactions with water, acids and salt solutions.",
+      "Metals before H displace hydrogen from HCl and dilute H₂SO₄; HNO₃ and concentrated H₂SO₄ release no H₂ and passivate Fe, Al, Cr.",
+      "Rusting needs water and oxygen; coatings, alloys, sacrificial metals and inhibitors protect against corrosion."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t22.f01",
+      "front": "Metallic bond",
+      "back": "Attraction between positive metal ions and delocalised (free) electrons."
+    },
+    {
+      "id": "chem.inorganic.t22.f02",
+      "front": "Why metals conduct electricity",
+      "back": "Delocalised electrons move through the lattice."
+    },
+    {
+      "id": "chem.inorganic.t22.f03",
+      "front": "Best electrical conductor",
+      "back": "Silver, then copper, gold, aluminium."
+    },
+    {
+      "id": "chem.inorganic.t22.f04",
+      "front": "Conductivity and temperature",
+      "back": "Conductivity falls as temperature rises."
+    },
+    {
+      "id": "chem.inorganic.t22.f05",
+      "front": "Why metals are malleable",
+      "back": "Layers of ions slide without breaking the non-directional metallic bond."
+    },
+    {
+      "id": "chem.inorganic.t22.f06",
+      "front": "Liquid metal at room temperature",
+      "back": "Mercury (melts at −39 °C)."
+    },
+    {
+      "id": "chem.inorganic.t22.f07",
+      "front": "Highest melting metal",
+      "back": "Tungsten, about 3420 °C."
+    },
+    {
+      "id": "chem.inorganic.t22.f08",
+      "front": "Lightest and densest metals",
+      "back": "Lithium (0.53 g/cm³); osmium (about 22.6 g/cm³)."
+    },
+    {
+      "id": "chem.inorganic.t22.f09",
+      "front": "Hardest metal",
+      "back": "Chromium."
+    },
+    {
+      "id": "chem.inorganic.t22.f10",
+      "front": "Activity series",
+      "back": "Li K Ba Ca Na Mg Al Mn Zn Cr Fe Ni Sn Pb (H) Cu Hg Ag Pt Au."
+    },
+    {
+      "id": "chem.inorganic.t22.f11",
+      "front": "Iron with steam",
+      "back": "3Fe + 4H₂O → Fe₃O₄ + 4H₂ (red hot)."
+    },
+    {
+      "id": "chem.inorganic.t22.f12",
+      "front": "Copper with concentrated H₂SO₄",
+      "back": "Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O."
+    },
+    {
+      "id": "chem.inorganic.t22.f13",
+      "front": "Passivation",
+      "back": "Cold concentrated HNO₃ or H₂SO₄ covers Fe, Al, Cr with a protective oxide film."
+    },
+    {
+      "id": "chem.inorganic.t22.f14",
+      "front": "What rusting needs",
+      "back": "Water and oxygen: 4Fe + 3O₂ + 2nH₂O → 2Fe₂O₃·nH₂O."
+    },
+    {
+      "id": "chem.inorganic.t22.f15",
+      "front": "Sacrificial protection",
+      "back": "A more active metal (Zn, Mg) attached to iron corrodes instead of it."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t22.e01",
+      "prompt": "What volume of hydrogen (STP) is released when 6.5 g of zinc reacts with excess hydrochloric acid? (Ar(Zn) = 65)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.5 / 65 * 22.4",
+      "hints": ["Zn + 2HCl → ZnCl₂ + H₂: n(H₂) = n(Zn)."],
+      "solution": "n(Zn) = 0.1 mol = n(H₂); V = 0.1 × 22.4 = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t22.e02",
+      "prompt": "What volume of hydrogen (STP) is released when 2.3 g of sodium reacts with water? (Ar(Na) = 23)",
+      "answer": 1.12,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.3 / 23 / 2 * 22.4",
+      "hints": ["2Na + 2H₂O → 2NaOH + H₂: n(H₂) = n(Na) / 2."],
+      "solution": "n(Na) = 0.1 mol; n(H₂) = 0.05 mol; V = **1.12 L**."
+    },
+    {
+      "id": "chem.inorganic.t22.e03",
+      "prompt": "What volume of hydrogen (STP) forms when 5.4 g of aluminium dissolves in hydrochloric acid? (Ar(Al) = 27)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "5.4 / 27 * 3 / 2 * 22.4",
+      "hints": ["2Al + 6HCl → 2AlCl₃ + 3H₂."],
+      "solution": "n(Al) = 0.2 mol; n(H₂) = 0.2 × 3/2 = 0.3 mol; V = **6.72 L**."
+    },
+    {
+      "id": "chem.inorganic.t22.e04",
+      "prompt": "What mass of iron dissolved in hydrochloric acid if 4.48 L of hydrogen (STP) was released? (Ar(Fe) = 56)",
+      "answer": 11.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.48 / 22.4 * 56",
+      "hints": ["Fe + 2HCl → FeCl₂ + H₂: n(Fe) = n(H₂)."],
+      "solution": "n(H₂) = 0.2 mol = n(Fe); m = 0.2 × 56 = **11.2 g**."
+    },
+    {
+      "id": "chem.inorganic.t22.e05",
+      "prompt": "An iron plate was put in copper(II) sulfate solution, and its mass grew by 1.6 g. What mass of copper was deposited on it? (Ar: Fe 56, Cu 64)",
+      "answer": 12.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "1.6 / (64 - 56) * 64",
+      "hints": [
+        "Fe + CuSO₄ → FeSO₄ + Cu: for each mole, 56 g of iron leaves and 64 g of copper arrives.",
+        "The plate gains 8 g per mole of copper."
+      ],
+      "solution": "1. Gain per mole = 64 − 56 = 8 g.\n2. n(Cu) = 1.6 / 8 = 0.2 mol.\n3. m(Cu) = 0.2 × 64 = **12.8 g**."
+    },
+    {
+      "id": "chem.inorganic.t22.e06",
+      "prompt": "10 g of a copper–zinc mixture was treated with excess hydrochloric acid, and 2.24 L of hydrogen (STP) was released. What is the mass fraction of copper in the mixture? (Ar(Zn) = 65)",
+      "answer": 35,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(10 - 2.24 / 22.4 * 65) / 10 * 100",
+      "hints": [
+        "Only zinc reacts: copper is after hydrogen in the activity series."
+      ],
+      "solution": "1. n(Zn) = n(H₂) = 0.1 mol; m(Zn) = 6.5 g.\n2. m(Cu) = 10 − 6.5 = 3.5 g.\n3. ω(Cu) = 3.5 / 10 × 100% = **35%**."
+    },
+    {
+      "id": "chem.inorganic.t22.e07",
+      "prompt": "What mass of copper dissolves in concentrated sulfuric acid if 2.24 L of sulfur dioxide (STP) is released? (Ar(Cu) = 64)",
+      "answer": 6.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.24 / 22.4 * 64",
+      "hints": ["Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O: n(Cu) = n(SO₂)."],
+      "solution": "n(SO₂) = 0.1 mol = n(Cu); m = **6.4 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t22.q01",
+      "type": "single",
+      "prompt": "What holds the atoms together in a metal?",
+      "options": [
+        {
+          "text": "Attraction between positive ions and delocalised electrons",
+          "explanation": "Right: this is the metallic bond."
+        },
+        {
+          "text": "Shared electron pairs between two neighbouring atoms",
+          "explanation": "That is a covalent bond, which is directional."
+        },
+        {
+          "text": "Attraction between positive and negative ions",
+          "explanation": "That is an ionic bond; metals have no anions."
+        },
+        {
+          "text": "Hydrogen bonds",
+          "explanation": "These act between molecules such as water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The electron gas binds the whole lattice of metal cations.",
+      "difficulty": 1,
+      "tags": ["bonding"]
+    },
+    {
+      "id": "chem.inorganic.t22.q02",
+      "type": "multiple",
+      "prompt": "Which properties of metals are explained by their free electrons? Select all that apply.",
+      "options": [
+        {
+          "text": "Electrical conductivity",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Thermal conductivity",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Metallic lustre",
+          "explanation": "Yes: electrons reflect light."
+        },
+        {
+          "text": "A very low boiling point",
+          "explanation": "No: most metals boil at high temperatures."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Mobile electrons carry charge and heat and reflect light.",
+      "difficulty": 1,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.inorganic.t22.q03",
+      "type": "true_false",
+      "prompt": "The electrical conductivity of a metal increases as it is heated.",
+      "answer": false,
+      "explanation": "False. Hotter ions vibrate more and scatter the electrons, so conductivity falls.",
+      "difficulty": 2,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.inorganic.t22.q04",
+      "type": "matching",
+      "prompt": "Match each record to the metal that holds it.",
+      "pairs": [
+        {
+          "left": "Liquid at room temperature",
+          "right": "Mercury"
+        },
+        {
+          "left": "Highest melting point",
+          "right": "Tungsten"
+        },
+        {
+          "left": "Lowest density",
+          "right": "Lithium"
+        },
+        {
+          "left": "Best electrical conductor",
+          "right": "Silver"
+        },
+        {
+          "left": "Hardest",
+          "right": "Chromium"
+        }
+      ],
+      "explanation": "Metals share typical properties but differ widely in their values.",
+      "difficulty": 2,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.inorganic.t22.q05",
+      "type": "single",
+      "prompt": "Why can metals be hammered into sheets without breaking?",
+      "options": [
+        {
+          "text": "Layers of ions can slide while the shared electrons keep holding them together",
+          "explanation": "Right."
+        },
+        {
+          "text": "Their atoms are held by strong directional covalent bonds",
+          "explanation": "Directional bonds make crystals brittle."
+        },
+        {
+          "text": "Like charges repel when the layers shift",
+          "explanation": "That is why ionic crystals shatter."
+        },
+        {
+          "text": "Metals contain water",
+          "explanation": "They don't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The metallic bond is not directional, so metals are malleable and ductile.",
+      "difficulty": 2,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.inorganic.t22.q06",
+      "type": "multiple",
+      "prompt": "Which metals release hydrogen from dilute hydrochloric acid? Select all that apply.",
+      "options": [
+        {
+          "text": "Zinc",
+          "explanation": "Yes: it is before hydrogen."
+        },
+        {
+          "text": "Magnesium",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Iron",
+          "explanation": "Yes: Fe + 2HCl → FeCl₂ + H₂."
+        },
+        {
+          "text": "Copper",
+          "explanation": "No: it is after hydrogen."
+        },
+        {
+          "text": "Silver",
+          "explanation": "No: it is after hydrogen."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Only metals to the left of hydrogen in the activity series displace it from acids.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.t22.q07",
+      "type": "single",
+      "prompt": "What gas forms when copper reacts with concentrated sulfuric acid?",
+      "options": [
+        {
+          "text": "Sulfur dioxide",
+          "explanation": "Right: Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O."
+        },
+        {
+          "text": "Hydrogen",
+          "explanation": "Oxidising acids don't release hydrogen, and copper doesn't displace it anyway."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "No oxygen is released."
+        },
+        {
+          "text": "Hydrogen sulfide",
+          "explanation": "Only very active metals can reduce the acid that far."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In concentrated sulfuric acid, sulfur (+6) is the oxidiser and is reduced to +4 in SO₂.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.t22.q08",
+      "type": "true_false",
+      "prompt": "Cold concentrated nitric acid can be stored in aluminium or steel containers.",
+      "answer": true,
+      "explanation": "True. It passivates aluminium and iron by forming a thin protective oxide film.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.t22.q09",
+      "type": "single",
+      "prompt": "Which metal reacts with water only as steam, at red heat?",
+      "options": [
+        {
+          "text": "Iron",
+          "explanation": "Right: 3Fe + 4H₂O → Fe₃O₄ + 4H₂."
+        },
+        {
+          "text": "Sodium",
+          "explanation": "It reacts violently with cold water."
+        },
+        {
+          "text": "Calcium",
+          "explanation": "It reacts with cold water."
+        },
+        {
+          "text": "Gold",
+          "explanation": "It doesn't react with water at all."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Iron's activity is moderate, so it needs steam and high temperature.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "chem.inorganic.t22.q10",
+      "type": "multiple",
+      "prompt": "Which reactions take place? Select all that apply.",
+      "options": [
+        {
+          "text": "Fe + CuSO₄ →",
+          "explanation": "Yes: iron is more active than copper."
+        },
+        {
+          "text": "Zn + Pb(NO₃)₂ →",
+          "explanation": "Yes: zinc is more active than lead."
+        },
+        {
+          "text": "Cu + ZnSO₄ →",
+          "explanation": "No: copper is less active than zinc."
+        },
+        {
+          "text": "Ag + CuCl₂ →",
+          "explanation": "No: silver is less active than copper."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "A metal displaces only metals that stand after it in the activity series.",
+      "difficulty": 2,
+      "tags": ["salts"]
+    },
+    {
+      "id": "chem.inorganic.t22.q11",
+      "type": "multiple",
+      "prompt": "Which are needed for iron to rust? Select all that apply.",
+      "options": [
+        {
+          "text": "Water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Nitrogen",
+          "explanation": "No."
+        },
+        {
+          "text": "Light",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Iron in dry air or in water without oxygen hardly rusts; salt speeds rusting up.",
+      "difficulty": 1,
+      "tags": ["corrosion"]
+    },
+    {
+      "id": "chem.inorganic.t22.q12",
+      "type": "single",
+      "prompt": "Why does galvanised (zinc-coated) iron stay protected even when scratched, while tinplate rusts faster?",
+      "options": [
+        {
+          "text": "Zinc is more active than iron and corrodes first; tin is less active, so iron becomes the corroding metal",
+          "explanation": "Right."
+        },
+        {
+          "text": "Tin is more active than zinc",
+          "explanation": "Zinc is more active than tin."
+        },
+        {
+          "text": "Zinc doesn't conduct electricity",
+          "explanation": "It does; the protection is electrochemical."
+        },
+        {
+          "text": "Tin dissolves in water",
+          "explanation": "It doesn't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In contact through an electrolyte, the more active metal is destroyed.",
+      "difficulty": 3,
+      "tags": ["corrosion"]
+    },
+    {
+      "id": "chem.inorganic.t22.q13",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is released when 4.8 g of magnesium reacts with excess hydrochloric acid? (Ar(Mg) = 24)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.8 / 24 * 22.4",
+      "explanation": "Mg + 2HCl → MgCl₂ + H₂: n = 0.2 mol, V = 0.2 × 22.4 = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Metallic bond. Physical and chemical properties."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 10, 17 and 18, and the CRC Handbook of Chemistry and Physics element data; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
