@@ -1,0 +1,151 @@
+{
+  "id": "bio.general.c01.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t01", "bio.general.t02"],
+  "questions": [
+    {
+      "id": "bio.general.c01.pair1.q01",
+      "type": "single",
+      "prompt": "Why do phospholipids form a bilayer rather than dissolving in the water of the cell?",
+      "options": [
+        {
+          "text": "Their tails are hydrophobic and avoid water, while their heads are hydrophilic",
+          "explanation": "Right."
+        },
+        {
+          "text": "Water is non-polar",
+          "explanation": "Water is polar."
+        },
+        {
+          "text": "Phospholipids are ionic salts",
+          "explanation": "They are lipids."
+        },
+        {
+          "text": "Phospholipids are polysaccharides",
+          "explanation": "They are lipids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Polar water dissolves hydrophilic parts and pushes hydrophobic parts together.",
+      "difficulty": 2,
+      "tags": ["water", "lipids"]
+    },
+    {
+      "id": "bio.general.c01.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each element to the organic molecule it is typical of.",
+      "pairs": [
+        {
+          "left": "Sulfur",
+          "right": "Proteins (cysteine, methionine)"
+        },
+        {
+          "left": "Magnesium",
+          "right": "Chlorophyll"
+        },
+        {
+          "left": "Iron",
+          "right": "Haemoglobin"
+        }
+      ],
+      "explanation": "Trace and macroelements often sit at the heart of key molecules.",
+      "difficulty": 2,
+      "tags": ["elements", "molecules"]
+    },
+    {
+      "id": "bio.general.c01.pair1.q03",
+      "type": "multiple",
+      "prompt": "In which processes is water a reactant? Select all that apply.",
+      "options": [
+        {
+          "text": "Hydrolysis of starch to glucose",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Hydrolysis of proteins to amino acids",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "Yes: water is split to release O₂."
+        },
+        {
+          "text": "Joining amino acids into a protein",
+          "explanation": "No: that releases water."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Condensation releases water; hydrolysis uses it.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "bio.general.c01.pair1.q04",
+      "type": "true_false",
+      "prompt": "Glucose and amino acids are hydrophilic, while fats are hydrophobic.",
+      "answer": true,
+      "explanation": "True. Polar molecules dissolve in water; fats don't.",
+      "difficulty": 2,
+      "tags": ["hydrophilic"]
+    },
+    {
+      "id": "bio.general.c01.pair1.q05",
+      "type": "single",
+      "prompt": "Which gives the most energy per gram when oxidised in the body?",
+      "options": [
+        {
+          "text": "Fat",
+          "explanation": "Right: about 39 kJ/g."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "About 17 kJ/g."
+        },
+        {
+          "text": "Protein",
+          "explanation": "About 17 kJ/g."
+        },
+        {
+          "text": "Water",
+          "explanation": "Water gives no energy."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fat is the densest energy store.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.c01.pair1.q06",
+      "type": "single",
+      "prompt": "Which element is found in proteins but not in carbohydrates or fats?",
+      "options": [
+        {
+          "text": "Nitrogen",
+          "explanation": "Right: in every amino group."
+        },
+        {
+          "text": "Carbon",
+          "explanation": "In all three."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "In all three."
+        },
+        {
+          "text": "Hydrogen",
+          "explanation": "In all three."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carbohydrates and fats contain only C, H and O.",
+      "difficulty": 3,
+      "tags": ["elements"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 2, 3 and 14)",
+    "reviewedAt": "2026-12-07"
+  }
+}
