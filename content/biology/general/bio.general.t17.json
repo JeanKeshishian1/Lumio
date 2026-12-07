@@ -1,0 +1,410 @@
+{
+  "id": "bio.general.t17",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c06",
+  "number": 17,
+  "title": "Genetic code",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What the genetic code is",
+        "body": "The **genetic code** is the rule by which the sequence of nucleotides in DNA (and then in mRNA) is translated into the sequence of **amino acids** in a protein. A gene holds the information; the code is the \"dictionary\" used to read it.\n\nmRNA has four bases (**A, U, G, C**), but proteins are built from **20 amino acids**. One base per amino acid would give only 4 words and two bases only 4 × 4 = 16, too few. Three bases give 4 × 4 × 4 = **64** combinations, more than enough. So each amino acid is coded by a group of **three nucleotides**, called a **codon** (or triplet).\n\nThe triplet nature of the code was shown by **Crick and Brenner** in 1961. The same year **Nirenberg and Matthaei** read the first codon: an artificial mRNA made only of uracil (poly-U) produced a chain of phenylalanine, so **UUU codes for phenylalanine**. The whole table was worked out by 1966."
+      },
+      {
+        "heading": "Sense codons, start and stop",
+        "body": "Of the 64 codons:\n\n- **61 are sense codons**, each standing for an amino acid;\n- **3 are stop codons** (**UAA, UAG, UGA**), also called nonsense or termination codons. They code for no amino acid and tell the ribosome to end the chain.\n\n**AUG** is the **start codon**. It codes for **methionine**, so new proteins begin with methionine (often removed later). AUG inside a gene simply adds another methionine.\n\nThe code is written as mRNA codons. The matching DNA triplets on the coding strand have **T** in place of U, for example DNA ATG for mRNA AUG."
+      },
+      {
+        "heading": "Properties of the genetic code",
+        "body": "- **Triplet.** One amino acid is coded by three adjacent nucleotides.\n- **Degenerate** (redundant). Most amino acids have **more than one codon**: 61 codons for 20 amino acids. Leucine, serine and arginine have six codons each, while **methionine** and **tryptophan** have only **one**. Synonymous codons usually differ in the **third base**, so many mutations there don't change the protein.\n- **Unambiguous** (specific). Each codon codes for **only one** amino acid. GGU is always glycine, never anything else.\n- **Non-overlapping.** Each nucleotide belongs to only one codon; codons are read one after another.\n- **Comma-free** (continuous). There are no gaps or \"punctuation\" between codons. Reading starts at the start codon and goes on in steps of three, so adding or deleting one nucleotide shifts the whole **reading frame** (a frameshift).\n- **Universal.** The same codons mean the same amino acids in almost all organisms, from bacteria to humans. This points to a common origin of life and is why a human gene can be made to work in bacteria (for example, to make insulin). There are a few exceptions: in human **mitochondria**, UGA codes for tryptophan instead of stop.\n- **Collinear** (colinearity). The order of codons in the gene matches the order of amino acids in the protein.\n- **Polar.** mRNA is read in one direction only, from the **5′ end to the 3′ end**."
+      },
+      {
+        "heading": "Counting with the code",
+        "body": "Because one codon = three nucleotides, simple counts follow.\n\n- A protein of **n** amino acids needs **3n** nucleotides of coding mRNA, plus 3 for the stop codon.\n- The coding region of a gene in DNA is **double-stranded**, so it has twice as many nucleotides as the mRNA.\n\nFor example, a protein of 100 amino acids needs 300 coding nucleotides in mRNA (303 with the stop codon). These counts ignore introns and untranslated regions, which real eukaryotic genes also have."
+      }
+    ],
+    "keyPoints": [
+      "The genetic code links mRNA codons (triplets of bases) to amino acids.",
+      "4 bases in triplets give 64 codons: 61 sense codons and 3 stop codons (UAA, UAG, UGA).",
+      "AUG is the start codon and codes for methionine.",
+      "The code is triplet, degenerate, unambiguous, non-overlapping, comma-free, universal, collinear and read 5′ to 3′.",
+      "Degenerate: most amino acids have several codons; Met and Trp have only one.",
+      "A protein of n amino acids needs 3n coding nucleotides in mRNA (+3 for stop)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t17.f01",
+      "front": "Codon",
+      "back": "Three adjacent mRNA nucleotides coding for one amino acid (or stop)."
+    },
+    {
+      "id": "bio.general.t17.f02",
+      "front": "Number of codons",
+      "back": "64 (4 × 4 × 4)."
+    },
+    {
+      "id": "bio.general.t17.f03",
+      "front": "Sense codons",
+      "back": "61 codons that code for amino acids."
+    },
+    {
+      "id": "bio.general.t17.f04",
+      "front": "Stop codons",
+      "back": "UAA, UAG, UGA."
+    },
+    {
+      "id": "bio.general.t17.f05",
+      "front": "Start codon",
+      "back": "AUG, coding for methionine."
+    },
+    {
+      "id": "bio.general.t17.f06",
+      "front": "Degenerate code",
+      "back": "Most amino acids have more than one codon."
+    },
+    {
+      "id": "bio.general.t17.f07",
+      "front": "Amino acids with one codon",
+      "back": "Methionine (AUG) and tryptophan (UGG)."
+    },
+    {
+      "id": "bio.general.t17.f08",
+      "front": "Unambiguous code",
+      "back": "Each codon codes for only one amino acid."
+    },
+    {
+      "id": "bio.general.t17.f09",
+      "front": "Non-overlapping code",
+      "back": "Each nucleotide belongs to only one codon."
+    },
+    {
+      "id": "bio.general.t17.f10",
+      "front": "Comma-free code",
+      "back": "No gaps between codons; read continuously in threes."
+    },
+    {
+      "id": "bio.general.t17.f11",
+      "front": "Universal code",
+      "back": "Same codons, same amino acids in almost all organisms."
+    },
+    {
+      "id": "bio.general.t17.f12",
+      "front": "Exception to universality",
+      "back": "Mitochondria: e.g. UGA = tryptophan in human mitochondria."
+    },
+    {
+      "id": "bio.general.t17.f13",
+      "front": "Collinearity",
+      "back": "Codon order in the gene matches amino acid order in the protein."
+    },
+    {
+      "id": "bio.general.t17.f14",
+      "front": "First codon deciphered",
+      "back": "UUU = phenylalanine (Nirenberg and Matthaei, 1961)."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t17.q01",
+      "type": "single",
+      "prompt": "How many nucleotides make up one codon?",
+      "options": [
+        {
+          "text": "3",
+          "explanation": "Right."
+        },
+        {
+          "text": "2",
+          "explanation": "Two bases give only 16 combinations, too few for 20 amino acids."
+        },
+        {
+          "text": "4",
+          "explanation": "No: the code is a triplet code."
+        },
+        {
+          "text": "1",
+          "explanation": "One base gives only 4 words."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A codon is a triplet of nucleotides.",
+      "difficulty": 1,
+      "tags": ["codon"]
+    },
+    {
+      "id": "bio.general.t17.q02",
+      "type": "numeric",
+      "prompt": "How many different codons can be made from 4 bases taken three at a time?",
+      "answer": 64,
+      "unit": "",
+      "tolerance": 0,
+      "check": "4 * 4 * 4",
+      "explanation": "4 × 4 × 4 = 64.",
+      "difficulty": 2,
+      "tags": ["codon", "calculation"]
+    },
+    {
+      "id": "bio.general.t17.q03",
+      "type": "multiple",
+      "prompt": "Which codons are stop codons? Select all that apply.",
+      "options": [
+        {
+          "text": "UAA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "UAG",
+          "explanation": "Yes."
+        },
+        {
+          "text": "UGA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "AUG",
+          "explanation": "No: AUG is the start codon (methionine)."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The three stop codons code for no amino acid.",
+      "difficulty": 2,
+      "tags": ["stop"]
+    },
+    {
+      "id": "bio.general.t17.q04",
+      "type": "single",
+      "prompt": "Which amino acid does the start codon AUG code for?",
+      "options": [
+        {
+          "text": "Methionine",
+          "explanation": "Right."
+        },
+        {
+          "text": "Phenylalanine",
+          "explanation": "That is UUU or UUC."
+        },
+        {
+          "text": "Tryptophan",
+          "explanation": "That is UGG."
+        },
+        {
+          "text": "None: it only starts translation",
+          "explanation": "AUG also codes for methionine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "New proteins begin with methionine.",
+      "difficulty": 2,
+      "tags": ["start"]
+    },
+    {
+      "id": "bio.general.t17.q05",
+      "type": "matching",
+      "prompt": "Match each property of the genetic code to its meaning.",
+      "pairs": [
+        {
+          "left": "Degenerate",
+          "right": "One amino acid can have several codons"
+        },
+        {
+          "left": "Unambiguous",
+          "right": "One codon codes for only one amino acid"
+        },
+        {
+          "left": "Universal",
+          "right": "The same in almost all organisms"
+        },
+        {
+          "left": "Non-overlapping",
+          "right": "Each nucleotide belongs to one codon"
+        },
+        {
+          "left": "Comma-free",
+          "right": "No gaps between codons"
+        }
+      ],
+      "explanation": "Degenerate and unambiguous are easy to mix up: many-to-one is allowed, one-to-many is not.",
+      "difficulty": 3,
+      "tags": ["properties"]
+    },
+    {
+      "id": "bio.general.t17.q06",
+      "type": "single",
+      "prompt": "Leucine is coded by six different codons. Which property does this show?",
+      "options": [
+        {
+          "text": "Degeneracy",
+          "explanation": "Right."
+        },
+        {
+          "text": "Universality",
+          "explanation": "That means the code is shared by organisms."
+        },
+        {
+          "text": "Unambiguity",
+          "explanation": "That means each codon has only one meaning."
+        },
+        {
+          "text": "Collinearity",
+          "explanation": "That is about matching order."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Several codons for one amino acid = degenerate (redundant) code.",
+      "difficulty": 3,
+      "tags": ["properties"]
+    },
+    {
+      "id": "bio.general.t17.q07",
+      "type": "true_false",
+      "prompt": "A single codon can code for two different amino acids depending on the cell.",
+      "answer": false,
+      "explanation": "False. The code is unambiguous: each codon has one meaning.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "bio.general.t17.q08",
+      "type": "single",
+      "prompt": "Why can bacteria make human insulin from a human gene?",
+      "options": [
+        {
+          "text": "The genetic code is universal",
+          "explanation": "Right."
+        },
+        {
+          "text": "Bacteria have the same genes as humans",
+          "explanation": "They don't."
+        },
+        {
+          "text": "The code is degenerate",
+          "explanation": "Degeneracy is about several codons per amino acid."
+        },
+        {
+          "text": "Bacteria have no stop codons",
+          "explanation": "They do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The same codons mean the same amino acids in bacteria and humans.",
+      "difficulty": 2,
+      "tags": ["universal"]
+    },
+    {
+      "id": "bio.general.t17.q09",
+      "type": "true_false",
+      "prompt": "The genetic code has no exceptions at all.",
+      "answer": false,
+      "explanation": "False. Mitochondria have small differences, such as UGA coding for tryptophan.",
+      "difficulty": 3,
+      "tags": ["universal"]
+    },
+    {
+      "id": "bio.general.t17.q10",
+      "type": "single",
+      "prompt": "Deleting one nucleotide near the start of a gene changes almost every amino acid after it. Which property explains this?",
+      "options": [
+        {
+          "text": "The code is comma-free and read in fixed triplets",
+          "explanation": "Right: the reading frame shifts."
+        },
+        {
+          "text": "The code is degenerate",
+          "explanation": "Degeneracy would hide some changes, not cause them."
+        },
+        {
+          "text": "The code is universal",
+          "explanation": "Not related."
+        },
+        {
+          "text": "The code is overlapping",
+          "explanation": "It isn't overlapping."
+        }
+      ],
+      "answer": 0,
+      "explanation": "With no gaps, every codon after the deletion is read wrongly.",
+      "difficulty": 3,
+      "tags": ["frameshift"]
+    },
+    {
+      "id": "bio.general.t17.q11",
+      "type": "fill_blank",
+      "prompt": "The first codon to be deciphered was UUU, which codes for ___.",
+      "answer": ["phenylalanine", "Phe"],
+      "explanation": "Nirenberg and Matthaei, 1961, with poly-U mRNA.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t17.q12",
+      "type": "numeric",
+      "prompt": "A protein has 150 amino acids. How many nucleotides of mRNA code for it, not counting the stop codon?",
+      "answer": 450,
+      "unit": "nucleotides",
+      "tolerance": 0,
+      "check": "150 * 3",
+      "explanation": "3 nucleotides per amino acid: 150 × 3 = 450.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t17.q13",
+      "type": "numeric",
+      "prompt": "The coding mRNA of a protein (without the stop codon) is 600 nucleotides long. How many amino acids does the protein have?",
+      "answer": 200,
+      "unit": "amino acids",
+      "tolerance": 0,
+      "check": "600 / 3",
+      "explanation": "600 / 3 = 200.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t17.q14",
+      "type": "single",
+      "prompt": "In which direction is mRNA read?",
+      "options": [
+        {
+          "text": "5′ to 3′",
+          "explanation": "Right."
+        },
+        {
+          "text": "3′ to 5′",
+          "explanation": "No: the opposite."
+        },
+        {
+          "text": "Both directions",
+          "explanation": "Only one."
+        },
+        {
+          "text": "From the middle outwards",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ribosomes move along mRNA from its 5′ end to its 3′ end.",
+      "difficulty": 2,
+      "tags": ["polarity"]
+    }
+  ],
+  "sources": ["Genetic code and its characteristics."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 15, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
