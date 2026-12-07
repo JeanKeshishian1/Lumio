@@ -1,0 +1,217 @@
+{
+  "id": "bio.general.c06.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t16", "bio.general.t17", "bio.general.t18"],
+  "questions": [
+    {
+      "id": "bio.general.c06.chapter.q01",
+      "type": "ordering",
+      "prompt": "Put the flow of genetic information in order.",
+      "items": [
+        "Gene in a chromosome (DNA)",
+        "Transcription",
+        "mRNA read in codons",
+        "Protein"
+      ],
+      "explanation": "DNA → RNA → protein.",
+      "difficulty": 2,
+      "tags": ["flow"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q02",
+      "type": "single",
+      "prompt": "The template DNA strand reads 3′-TAC-5′. Which amino acid will the resulting codon code for?",
+      "options": [
+        {
+          "text": "Methionine",
+          "explanation": "Right: the codon is 5′-AUG-3′."
+        },
+        {
+          "text": "Tyrosine",
+          "explanation": "TAC is the DNA, not the codon."
+        },
+        {
+          "text": "Stop",
+          "explanation": "AUG is a start codon."
+        },
+        {
+          "text": "Tryptophan",
+          "explanation": "That is UGG."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Transcription gives AUG, the start codon.",
+      "difficulty": 3,
+      "tags": ["transcription", "code"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q03",
+      "type": "matching",
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        {
+          "left": "Karyotype",
+          "right": "A cell's full chromosome set"
+        },
+        {
+          "left": "Codon",
+          "right": "Three mRNA nucleotides"
+        },
+        {
+          "left": "Promoter",
+          "right": "Where RNA polymerase binds"
+        },
+        {
+          "left": "Intron",
+          "right": "Part of pre-mRNA cut out in splicing"
+        }
+      ],
+      "explanation": "One term from each topic of the chapter, plus splicing.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q04",
+      "type": "true_false",
+      "prompt": "Introns are translated into protein after splicing.",
+      "answer": false,
+      "explanation": "False. Introns are removed; only exons reach the mature mRNA.",
+      "difficulty": 2,
+      "tags": ["transcription"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q05",
+      "type": "single",
+      "prompt": "Where does transcription of nuclear genes happen in a human cell?",
+      "options": [
+        {
+          "text": "In the nucleus",
+          "explanation": "Right."
+        },
+        {
+          "text": "On ribosomes",
+          "explanation": "That is where translation happens."
+        },
+        {
+          "text": "In the Golgi apparatus",
+          "explanation": "No."
+        },
+        {
+          "text": "In lysosomes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mature mRNA then leaves through nuclear pores.",
+      "difficulty": 2,
+      "tags": ["transcription"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q06",
+      "type": "fill_blank",
+      "prompt": "The coding DNA strand reads 5′-TTTGGC-3′, so the mRNA reads 5′-___-3′.",
+      "answer": ["UUUGGC"],
+      "explanation": "mRNA matches the coding strand with U instead of T.",
+      "difficulty": 2,
+      "tags": ["transcription"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q07",
+      "type": "numeric",
+      "prompt": "A mature mRNA has a coding region of 900 nucleotides, ending with a stop codon. How many amino acids are in the protein?",
+      "answer": 299,
+      "unit": "amino acids",
+      "tolerance": 0,
+      "check": "900 / 3 - 1",
+      "explanation": "900 / 3 = 300 codons; the last is a stop codon, so 299 amino acids.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q08",
+      "type": "single",
+      "prompt": "A mutation changes the third base of a codon, but the protein stays the same. Which property of the code explains this?",
+      "options": [
+        {
+          "text": "Degeneracy",
+          "explanation": "Right: synonymous codons often differ in the third base."
+        },
+        {
+          "text": "Universality",
+          "explanation": "Not related."
+        },
+        {
+          "text": "Polarity",
+          "explanation": "That is the reading direction."
+        },
+        {
+          "text": "Continuity",
+          "explanation": "That is a chromosome rule."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Several codons code for the same amino acid.",
+      "difficulty": 3,
+      "tags": ["code"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q09",
+      "type": "multiple",
+      "prompt": "Which are features of eukaryotic but not bacterial mRNA production? Select all that apply.",
+      "options": [
+        {
+          "text": "Splicing of introns",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A 5′ cap and poly-A tail",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Use of RNA polymerase",
+          "explanation": "No: both use it."
+        },
+        {
+          "text": "Three different nuclear RNA polymerases",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Bacteria have one RNA polymerase and no introns.",
+      "difficulty": 3,
+      "tags": ["processing"]
+    },
+    {
+      "id": "bio.general.c06.chapter.q10",
+      "type": "single",
+      "prompt": "Which karyotype belongs to a healthy woman?",
+      "options": [
+        {
+          "text": "46,XX",
+          "explanation": "Right."
+        },
+        {
+          "text": "45,X",
+          "explanation": "That is Turner syndrome."
+        },
+        {
+          "text": "47,XXY",
+          "explanation": "That is Klinefelter syndrome."
+        },
+        {
+          "text": "46,XY",
+          "explanation": "That is a man."
+        }
+      ],
+      "answer": 0,
+      "explanation": "22 pairs of autosomes plus two X chromosomes.",
+      "difficulty": 2,
+      "tags": ["chromosomes"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10, 13 and 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}
