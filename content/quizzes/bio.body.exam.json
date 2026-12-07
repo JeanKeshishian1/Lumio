@@ -314,7 +314,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "The zygote reaches the uterus about a week later.",
+      "explanation": "The embryo reaches the uterus 3–4 days later and implants about a week after fertilisation.",
       "difficulty": 2,
       "tags": ["reproduction"]
     },
@@ -348,7 +348,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for the Human body topics, plus Wikipedia's Implantation (embryology) article; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }
