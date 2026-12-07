@@ -32,7 +32,7 @@
       },
       {
         "heading": "Hydrolysis of salts",
-        "body": "**Hydrolysis** is the reaction of salt ions with water. It happens when the salt contains the ion of a **weak** acid or a **weak** base, and it shifts the pH. The rule: the solution shows the character of the *stronger* partner.\n\n| Salt made from | Example | Hydrolysis | Solution |\n|---|---|---|---|\n| strong base + strong acid | NaCl, K₂SO₄, KNO₃ | none | neutral, pH = 7 |\n| strong base + weak acid | Na₂CO₃, K₂S, CH₃COONa | by the anion | alkaline, pH > 7 |\n| weak base + strong acid | NH₄Cl, CuSO₄, ZnCl₂, AlCl₃ | by the cation | acidic, pH < 7 |\n| weak base + weak acid | CH₃COONH₄, Al₂S₃ | both ions | near neutral |\n\nFor example, CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ makes soda solution alkaline, and Cu²⁺ + H₂O ⇌ CuOH⁺ + H⁺ makes copper sulfate solution acidic. Some salts of a weak base and a weak acid, such as Al₂S₃, are hydrolysed completely: Al₂S₃ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑, so they cannot exist in water."
+        "body": "**Hydrolysis** is the reaction of salt ions with water. It happens when the salt contains the ion of a **weak** acid or a **weak** base, and it shifts the pH. The rule: the solution shows the character of the *stronger* partner.\n\n| Salt made from | Example | Hydrolysis | Solution |\n|---|---|---|---|\n| strong base + strong acid | NaCl, K₂SO₄, KNO₃ | none | neutral, pH = 7 |\n| strong base + weak acid | Na₂CO₃, K₂S, CH₃COONa | by the anion | alkaline, pH > 7 |\n| weak base + strong acid | NH₄Cl, CuSO₄, ZnCl₂, AlCl₃ | by the cation | acidic, pH < 7 |\n| weak base + weak acid | CH₃COONH₄, Al₂S₃ | both ions | depends on which is weaker (often near neutral) |\n\nFor example, CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ makes soda solution alkaline, and Cu²⁺ + H₂O ⇌ CuOH⁺ + H⁺ makes copper sulfate solution acidic. Some salts of a weak base and a weak acid, such as Al₂S₃, are hydrolysed completely: Al₂S₃ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑, so they cannot exist in water."
       }
     ],
     "keyPoints": [
@@ -407,7 +407,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 4, 14 and 18)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 14.4)",
     "reviewedAt": "2026-12-07"
   }
 }

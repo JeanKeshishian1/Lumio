@@ -33,7 +33,7 @@
       },
       {
         "heading": "Le Chatelier's principle",
-        "body": "If an equilibrium is disturbed, it shifts in the direction that weakens the disturbance.\n\n- **Concentration:** adding a reactant or removing a product shifts it to the right (towards products).\n- **Temperature:** heating favours the **endothermic** direction; cooling favours the exothermic one.\n- **Pressure** (gases): raising the pressure favours the side with **fewer gas molecules**. If both sides have the same number, pressure has no effect.\n- **A catalyst does not shift equilibrium.** It speeds up both directions equally, so equilibrium is only reached sooner.\n\n*Ammonia synthesis:* N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ. High pressure (4 gas molecules → 2) and removing ammonia push it right. Heating pushes it left, but a moderate temperature (about 400–450 °C) with an iron catalyst is used so that the reaction is fast enough."
+        "body": "If an equilibrium is disturbed, it shifts in the direction that weakens the disturbance.\n\n- **Concentration:** adding a reactant or removing a product shifts it to the right (towards products).\n- **Temperature:** heating favours the **endothermic** direction; cooling favours the exothermic one.\n- **Pressure** (gases): raising the pressure favours the side with **fewer gas molecules**. If both sides have the same number, pressure has no effect.\n- **A catalyst does not shift equilibrium.** It speeds up both directions equally, so equilibrium is only reached sooner.\n\n*Ammonia synthesis:* N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ. High pressure (4 gas molecules → 2) and removing ammonia push it right. Heating pushes it left, but a moderate temperature (about 400–500 °C) with an iron catalyst is used so that the reaction is fast enough."
       }
     ],
     "keyPoints": [
@@ -467,7 +467,7 @@
   "sources": ["Rate of chemical reactions and chemical equilibrium."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 12 and 13)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 13.3, and Wikipedia's Haber process article)",
     "reviewedAt": "2026-12-07"
   }
 }

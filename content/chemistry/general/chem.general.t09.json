@@ -507,7 +507,7 @@
   "sources": ["Oxidation- reduction reactions. Oxidation and reduction."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e; every equation re-balanced)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Potassium permanganate article)",
+    "reviewedAt": "2026-12-07"
   }
 }

@@ -475,7 +475,7 @@
   "sources": ["Atom. Molecule. Relative atomic & molecular masses."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Chemical element article)",
+    "reviewedAt": "2026-12-07"
   }
 }

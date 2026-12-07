@@ -380,7 +380,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and Chemistry LibreTexts bond tables)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, sections 7.5 and 8.2)",
+    "reviewedAt": "2026-12-07"
   }
 }
