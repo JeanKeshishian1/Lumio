@@ -131,7 +131,7 @@ export function NotificationsCard({
       className="rounded-card bg-surface shadow-card flex flex-col gap-3 p-6"
     >
       <h2 id="notifications-title" className="text-lg font-bold">
-        Reminders
+        On this device
       </h2>
       {state === "install-first" ? (
         <p className="text-muted">

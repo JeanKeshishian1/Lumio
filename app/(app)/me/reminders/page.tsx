@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { connection } from "next/server";
 
+import { NotificationsCard } from "@/components/pwa/NotificationsCard";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { clockMinutes } from "@/lib/domain/reminders";
+import { getVapidKeys } from "@/lib/push/config";
 import { createClient } from "@/lib/supabase/server";
 
 import { saveReminderSettings } from "./actions";
@@ -35,6 +37,7 @@ export default async function ReminderSettingsPage({
   const endMinutes = clockMinutes(data?.reminder_window_end ?? "21:00");
   const end = endMinutes >= 23 * 60 + 59 ? 24 : Math.floor(endMinutes / 60);
   const count = data?.reminders_per_day ?? 3;
+  const vapid = getVapidKeys();
 
   const select =
     "border-border bg-surface min-h-11 rounded-2xl border px-3 font-semibold";
@@ -46,6 +49,10 @@ export default async function ReminderSettingsPage({
         Lumi nudges you at random times inside your window, at least 90 minutes
         apart. Changes apply from tomorrow.
       </PageHeader>
+
+      {vapid && data ? (
+        <NotificationsCard vapidPublicKey={vapid.publicKey} />
+      ) : null}
 
       <form
         action={saveReminderSettings}
