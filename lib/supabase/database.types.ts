@@ -214,6 +214,59 @@ export type Database = {
         };
         Relationships: [];
       };
+      streak_days: {
+        Row: {
+          closed_at: string;
+          local_date: string;
+          status: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          closed_at?: string;
+          local_date: string;
+          status: string;
+          user_id: string;
+        };
+        Update: {
+          closed_at?: string;
+          local_date?: string;
+          status?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      streak_state: {
+        Row: {
+          current: number;
+          freeze_month: string;
+          freezes_used: number;
+          last_closed: string;
+          longest: number;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          current?: number;
+          freeze_month: string;
+          freezes_used?: number;
+          last_closed: string;
+          longest?: number;
+          updated_at?: string;
+          user_id: string;
+        };
+        Update: {
+          current?: number;
+          freeze_month?: string;
+          freezes_used?: number;
+          last_closed?: string;
+          longest?: number;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       topic_progress: {
         Row: {
           best_quiz_score: number | null;
