@@ -183,6 +183,46 @@ export type Database = {
         };
         Relationships: [];
       };
+      reminders: {
+        Row: {
+          done_at: string | null;
+          id: string;
+          item_id: string | null;
+          kind: string;
+          local_date: string;
+          send_at: string;
+          sent_at: string | null;
+          skipped_at: string | null;
+          url: string | null;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          done_at?: string | null;
+          id?: string;
+          item_id?: string | null;
+          kind: string;
+          local_date: string;
+          send_at: string;
+          sent_at?: string | null;
+          skipped_at?: string | null;
+          url?: string | null;
+          user_id: string;
+        };
+        Update: {
+          done_at?: string | null;
+          id?: string;
+          item_id?: string | null;
+          kind?: string;
+          local_date?: string;
+          send_at?: string;
+          sent_at?: string | null;
+          skipped_at?: string | null;
+          url?: string | null;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       review_items: {
         Row: {
           created_at: string;
