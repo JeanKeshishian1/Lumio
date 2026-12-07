@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+  <!-- An insect seen from above: head, thorax and abdomen. Wings shown on the right side only. -->
+  <!-- Legs: three pairs, all on the thorax -->
+  <path d="M158 104L120 84L106 60M156 118L112 118L92 136M160 132L124 156L116 190"/>
+  <path d="M182 104L220 84L234 60M184 118L228 118L248 136M180 132L216 156L224 190"/>
+  <!-- Wings (two pairs) on the right side -->
+  <path class="sky thin" d="M186 106Q260 70 316 92Q318 110 262 124Q220 126 188 116Z"/>
+  <path class="sky thin" d="M186 122Q250 120 292 150Q290 170 246 162Q210 150 186 130Z"/>
+  <!-- Antennae -->
+  <path d="M164 48Q150 20 128 12M176 48Q190 20 212 12"/>
+  <!-- Head with compound eyes -->
+  <ellipse class="peach" cx="170" cy="66" rx="20" ry="22"/>
+  <ellipse class="lilac" cx="154" cy="62" rx="6" ry="9"/>
+  <ellipse class="lilac" cx="186" cy="62" rx="6" ry="9"/>
+  <!-- Thorax -->
+  <ellipse class="butter" cx="170" cy="118" rx="18" ry="30"/>
+  <!-- Abdomen with segments and spiracles -->
+  <path class="peach" d="M170 146Q196 148 198 190Q200 250 170 272Q140 250 142 190Q144 148 170 146Z"/>
+  <path class="thin" d="M146 172H194M144 192H196M144 212H196M148 232H192M156 252H184"/>
+  <g>
+    <circle class="ink no-line" cx="150" cy="182" r="2"/><circle class="ink no-line" cx="190" cy="182" r="2"/>
+    <circle class="ink no-line" cx="149" cy="202" r="2"/><circle class="ink no-line" cx="191" cy="202" r="2"/>
+    <circle class="ink no-line" cx="151" cy="222" r="2"/><circle class="ink no-line" cx="189" cy="222" r="2"/>
+  </g>
+  <!-- Labels -->
+  <path class="lead" d="M134 14L96 14"/>
+  <text class="small" x="4" y="18">Antennae</text>
+  <path class="lead" d="M148 66L96 66"/>
+  <text x="4" y="62">Head</text>
+  <text class="small muted" x="4" y="76">compound eyes</text>
+  <path class="lead" d="M152 118L60 112"/>
+  <text x="4" y="116">Thorax</text>
+  <path class="lead" d="M96 136L60 158"/>
+  <text class="small" x="4" y="164">3 pairs</text>
+  <text class="small" x="4" y="178">of legs</text>
+  <path class="lead" d="M144 228L80 228"/>
+  <text x="4" y="224">Abdomen</text>
+  <text class="small muted" x="4" y="238">spiracles</text>
+  <path class="lead" d="M262 160L272 182"/>
+  <text class="small" x="276" y="196" text-anchor="middle">2 pairs of wings</text>
+</svg>
