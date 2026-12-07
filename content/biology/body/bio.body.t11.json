@@ -1,0 +1,432 @@
+{
+  "id": "bio.body.t11",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c04",
+  "number": 11,
+  "title": "Digestive system",
+  "subtopics": [
+    "Digestion in the mouth.",
+    "Digestion in the stomach.",
+    "Digestion in the small intestine.",
+    "The role of the liver in the digestive process."
+  ],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The digestive system",
+        "body": "**Digestion** breaks large food molecules into small ones that can pass into the blood: proteins into **amino acids**, carbohydrates into **glucose**, and fats into **glycerol and fatty acids**. It is done mechanically (chewing, churning) and chemically, by **enzymes** in digestive juices.\n\nThe **digestive tract** runs mouth → pharynx → **oesophagus** → **stomach** → **small intestine** → **large intestine** → anus. Large **digestive glands** pour their juices into it: the salivary glands, the **liver** and the **pancreas**. Waves of smooth muscle contraction (**peristalsis**) push food along. The study of digestion owes much to **I. P. Pavlov**, who received the Nobel Prize in 1904 for this work."
+      },
+      {
+        "heading": "Digestion in the mouth",
+        "body": "**Teeth** cut and grind food. An adult has **32** teeth: 8 incisors, 4 canines, 8 premolars and 12 molars; a child has 20 milk teeth. A tooth has a crown covered by **enamel**, the hardest substance in the body, over **dentin**, with a **pulp** cavity of nerves and vessels inside.\n\nThree pairs of **salivary glands** (parotid, submandibular and sublingual) make about 1–1.5 L of **saliva** a day. Saliva is nearly neutral to slightly alkaline and contains:\n\n- **amylase**, which starts breaking **starch** into the sugar maltose;\n- **mucin**, which makes food slippery for swallowing;\n- **lysozyme**, which kills bacteria.\n\nThe **tongue** mixes food and shapes it into a ball, then swallowing, a reflex, sends it down the oesophagus (about 25 cm long) while the epiglottis closes the airway. Food stays in the mouth only briefly, so starch digestion there is just a start."
+      },
+      {
+        "heading": "Digestion in the stomach",
+        "body": "The **stomach** is a muscular bag that can hold about 2–3 L. Its glands make about 2 L of **gastric juice** a day, which is strongly **acidic** (pH about 1.5–2) because it contains **hydrochloric acid**. The acid:\n\n- kills most microbes in food;\n- makes proteins swell and unfold;\n- turns inactive **pepsinogen** into the enzyme **pepsin**, which breaks **proteins** into shorter chains (polypeptides).\n\nGastric juice also contains a little **lipase**, which acts on emulsified fat such as milk fat. **Mucus** covers the stomach wall and protects it from its own acid and enzymes. Carbohydrate digestion stops once saliva's amylase is mixed with acid. Food stays in the stomach for a few hours, then passes in small portions into the small intestine.\n\nPavlov showed that the sight and smell of food make gastric juice flow even before food arrives (a **reflex** secretion)."
+      },
+      {
+        "heading": "Digestion in the small intestine and the role of the liver",
+        "body": "The **small intestine** is several metres long. Its first part, the **duodenum**, receives two juices through ducts:\n\n- **Pancreatic juice**, alkaline, with enzymes for all nutrients: **trypsin** (proteins and peptides), **amylase** (starch), **lipase** (fats into glycerol and fatty acids), and nucleases.\n- **Bile** from the **liver**, stored in the **gallbladder**.\n\nIntestinal juice finishes the job, and much digestion happens right on the cell surface of the lining (**membrane digestion**). The inner wall is folded into millions of **villi**, covered by microvilli, giving a huge surface. **Absorption**: glucose and amino acids enter the **blood capillaries** of the villi; glycerol and fatty acids are rebuilt into fat and enter the **lymph vessel** (lacteal) of each villus.\n\nThe **liver** is the largest gland (about 1.5 kg). For digestion it makes **bile**, which has **no enzymes** but **emulsifies fats** into tiny droplets, activates lipase, helps neutralise acid from the stomach and stimulates peristalsis. Blood from the intestine goes first to the liver through the **portal vein**: the liver stores glucose as **glycogen** and **neutralises poisons** (barrier role)."
+      },
+      {
+        "heading": "The large intestine",
+        "body": "In the **large intestine** (about 1.5 m) most remaining **water** is absorbed. Its many **bacteria** digest some fibre and make certain **vitamins** (K and some B vitamins). Undigested remains form faeces. The **appendix** branches off its first part.\n\nHealthy habits: eat regularly, chew well, include fibre, wash hands and food, and avoid alcohol and smoking, which damage the stomach and liver."
+      }
+    ],
+    "keyPoints": [
+      "Digestion breaks proteins to amino acids, carbohydrates to glucose and fats to glycerol and fatty acids, using enzymes.",
+      "Mouth: 32 teeth; saliva with amylase (starch), mucin and lysozyme.",
+      "Stomach: acidic gastric juice with HCl and pepsin (proteins); mucus protects the wall.",
+      "Small intestine: pancreatic juice (trypsin, amylase, lipase), bile and intestinal juice finish digestion; villi absorb nutrients.",
+      "The liver makes bile (no enzymes, emulsifies fats), stores glycogen and neutralises poisons from portal blood.",
+      "The large intestine absorbs water; its bacteria make vitamins K and B."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t11.f01",
+      "front": "Products of digestion",
+      "back": "Amino acids, glucose, glycerol and fatty acids."
+    },
+    {
+      "id": "bio.body.t11.f02",
+      "front": "Number of adult teeth",
+      "back": "32: 8 incisors, 4 canines, 8 premolars, 12 molars."
+    },
+    {
+      "id": "bio.body.t11.f03",
+      "front": "Hardest substance in the body",
+      "back": "Tooth enamel."
+    },
+    {
+      "id": "bio.body.t11.f04",
+      "front": "Enzyme in saliva",
+      "back": "Amylase: starts breaking down starch."
+    },
+    {
+      "id": "bio.body.t11.f05",
+      "front": "Lysozyme",
+      "back": "Antibacterial substance in saliva and tears."
+    },
+    {
+      "id": "bio.body.t11.f06",
+      "front": "pH of gastric juice",
+      "back": "About 1.5–2 (strongly acidic)."
+    },
+    {
+      "id": "bio.body.t11.f07",
+      "front": "Roles of hydrochloric acid in the stomach",
+      "back": "Kills microbes, unfolds proteins, activates pepsin."
+    },
+    {
+      "id": "bio.body.t11.f08",
+      "front": "Pepsin",
+      "back": "Stomach enzyme that breaks proteins into polypeptides."
+    },
+    {
+      "id": "bio.body.t11.f09",
+      "front": "What protects the stomach wall",
+      "back": "A layer of mucus."
+    },
+    {
+      "id": "bio.body.t11.f10",
+      "front": "Pancreatic enzymes",
+      "back": "Trypsin (proteins), amylase (starch), lipase (fats)."
+    },
+    {
+      "id": "bio.body.t11.f11",
+      "front": "Bile",
+      "back": "Made by the liver, stored in the gallbladder; no enzymes, emulsifies fats."
+    },
+    {
+      "id": "bio.body.t11.f12",
+      "front": "Villi",
+      "back": "Finger-like folds of the small intestine that absorb nutrients."
+    },
+    {
+      "id": "bio.body.t11.f13",
+      "front": "Where fats are absorbed",
+      "back": "Into the lymph vessel (lacteal) of each villus."
+    },
+    {
+      "id": "bio.body.t11.f14",
+      "front": "Portal vein",
+      "back": "Takes blood from the intestine to the liver."
+    },
+    {
+      "id": "bio.body.t11.f15",
+      "front": "Large intestine",
+      "back": "Absorbs water; bacteria make vitamins K and B."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t11.q01",
+      "type": "ordering",
+      "prompt": "Put the parts of the digestive tract in order.",
+      "items": [
+        "Mouth",
+        "Pharynx",
+        "Oesophagus",
+        "Stomach",
+        "Small intestine",
+        "Large intestine"
+      ],
+      "explanation": "Food moves through the tract by peristalsis.",
+      "difficulty": 1,
+      "tags": ["tract"]
+    },
+    {
+      "id": "bio.body.t11.q02",
+      "type": "matching",
+      "prompt": "Match each enzyme to the food it digests.",
+      "pairs": [
+        {
+          "left": "Salivary amylase",
+          "right": "Starch"
+        },
+        {
+          "left": "Pepsin",
+          "right": "Proteins"
+        },
+        {
+          "left": "Lipase",
+          "right": "Fats"
+        },
+        {
+          "left": "Trypsin",
+          "right": "Proteins and peptides"
+        }
+      ],
+      "explanation": "Each enzyme acts on one type of nutrient.",
+      "difficulty": 2,
+      "tags": ["enzymes"]
+    },
+    {
+      "id": "bio.body.t11.q03",
+      "type": "multiple",
+      "prompt": "What does saliva contain? Select all that apply.",
+      "options": [
+        {
+          "text": "Amylase",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mucin",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Lysozyme",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pepsin",
+          "explanation": "No: that is in gastric juice."
+        },
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "No: saliva is nearly neutral."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Saliva starts starch digestion, wets food and fights bacteria.",
+      "difficulty": 2,
+      "tags": ["mouth"]
+    },
+    {
+      "id": "bio.body.t11.q04",
+      "type": "fill_blank",
+      "prompt": "An adult has ___ teeth.",
+      "answer": ["32", "thirty-two"],
+      "explanation": "8 incisors, 4 canines, 8 premolars and 12 molars.",
+      "difficulty": 1,
+      "tags": ["mouth"]
+    },
+    {
+      "id": "bio.body.t11.q05",
+      "type": "multiple",
+      "prompt": "What does hydrochloric acid do in the stomach? Select all that apply.",
+      "options": [
+        {
+          "text": "Kills most microbes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Activates pepsin",
+          "explanation": "Yes: it turns pepsinogen into pepsin."
+        },
+        {
+          "text": "Makes proteins unfold",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Digests starch",
+          "explanation": "No: acid stops amylase."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The acid prepares proteins for pepsin and protects us from germs.",
+      "difficulty": 2,
+      "tags": ["stomach"]
+    },
+    {
+      "id": "bio.body.t11.q06",
+      "type": "single",
+      "prompt": "Why doesn't the stomach digest its own wall?",
+      "options": [
+        {
+          "text": "The wall is covered by protective mucus, and pepsin is made in an inactive form",
+          "explanation": "Right."
+        },
+        {
+          "text": "The stomach contains no enzymes",
+          "explanation": "It contains pepsin."
+        },
+        {
+          "text": "Gastric juice is alkaline",
+          "explanation": "It is strongly acidic."
+        },
+        {
+          "text": "The wall is made of bone",
+          "explanation": "It is smooth muscle and epithelium."
+        }
+      ],
+      "answer": 0,
+      "explanation": "When this protection fails, an ulcer can form.",
+      "difficulty": 2,
+      "tags": ["stomach"]
+    },
+    {
+      "id": "bio.body.t11.q07",
+      "type": "true_false",
+      "prompt": "Bile contains enzymes that break down fats.",
+      "answer": false,
+      "explanation": "False. Bile has no enzymes; it emulsifies fats so lipase can act on them.",
+      "difficulty": 2,
+      "tags": ["liver"]
+    },
+    {
+      "id": "bio.body.t11.q08",
+      "type": "single",
+      "prompt": "Which juice contains enzymes for proteins, carbohydrates and fats?",
+      "options": [
+        {
+          "text": "Pancreatic juice",
+          "explanation": "Right: trypsin, amylase and lipase."
+        },
+        {
+          "text": "Saliva",
+          "explanation": "It has mainly amylase."
+        },
+        {
+          "text": "Gastric juice",
+          "explanation": "It has mainly pepsin."
+        },
+        {
+          "text": "Bile",
+          "explanation": "It has no enzymes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The pancreas sends its juice into the duodenum.",
+      "difficulty": 2,
+      "tags": ["small intestine"]
+    },
+    {
+      "id": "bio.body.t11.q09",
+      "type": "matching",
+      "prompt": "Match each product of digestion to where it is absorbed in a villus.",
+      "pairs": [
+        {
+          "left": "Glucose",
+          "right": "Blood capillaries"
+        },
+        {
+          "left": "Amino acids",
+          "right": "Blood capillaries"
+        },
+        {
+          "left": "Glycerol and fatty acids",
+          "right": "Lymph vessel (lacteal)"
+        }
+      ],
+      "explanation": "Fats are rebuilt in the intestinal cells and carried away in lymph.",
+      "difficulty": 2,
+      "tags": ["absorption"]
+    },
+    {
+      "id": "bio.body.t11.q10",
+      "type": "multiple",
+      "prompt": "What does the liver do? Select all that apply.",
+      "options": [
+        {
+          "text": "Makes bile",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Stores glucose as glycogen",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Neutralises poisons from the intestine",
+          "explanation": "Yes: its barrier role."
+        },
+        {
+          "text": "Makes pepsin",
+          "explanation": "No: that is the stomach."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Blood from the gut reaches the liver first through the portal vein.",
+      "difficulty": 2,
+      "tags": ["liver"]
+    },
+    {
+      "id": "bio.body.t11.q11",
+      "type": "single",
+      "prompt": "What is the job of the villi?",
+      "options": [
+        {
+          "text": "They give a huge surface for absorbing nutrients",
+          "explanation": "Right."
+        },
+        {
+          "text": "They make bile",
+          "explanation": "That is the liver."
+        },
+        {
+          "text": "They grind food",
+          "explanation": "That is teeth and the stomach's churning."
+        },
+        {
+          "text": "They absorb most of the water",
+          "explanation": "Most water is absorbed in the large intestine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Villi and microvilli multiply the surface of the small intestine many times.",
+      "difficulty": 2,
+      "tags": ["small intestine"]
+    },
+    {
+      "id": "bio.body.t11.q12",
+      "type": "true_false",
+      "prompt": "Bacteria in the large intestine make some vitamins, such as vitamin K.",
+      "answer": true,
+      "explanation": "True. They also make some B vitamins.",
+      "difficulty": 1,
+      "tags": ["large intestine"]
+    },
+    {
+      "id": "bio.body.t11.q13",
+      "type": "single",
+      "prompt": "Who received the 1904 Nobel Prize for work on the physiology of digestion?",
+      "options": [
+        {
+          "text": "I. P. Pavlov",
+          "explanation": "Right."
+        },
+        {
+          "text": "I. I. Mechnikov",
+          "explanation": "He studied phagocytosis."
+        },
+        {
+          "text": "William Harvey",
+          "explanation": "He described blood circulation."
+        },
+        {
+          "text": "A. M. Butlerov",
+          "explanation": "He was a chemist."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Pavlov showed how nerves control the flow of digestive juices.",
+      "difficulty": 2,
+      "tags": ["history"]
+    }
+  ],
+  "sources": [
+    "Digestive system structure and functions:",
+    "Digestion in the mouth.",
+    "Digestion in the stomach.",
+    "Digestion in the small intestine.",
+    "The role of the liver in the digestive process."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 23)",
+    "reviewedAt": "2026-12-07"
+  }
+}
