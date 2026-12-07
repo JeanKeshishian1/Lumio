@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300">
+  <!-- The two circuits of blood. Heart seen from the front, so its right
+       side is on the left of the picture. -->
+  <rect class="mint" x="100" y="14" width="150" height="44" rx="14"/>
+  <text x="175" y="33" text-anchor="middle">Lungs</text>
+  <text class="small plain" x="175" y="50" text-anchor="middle">take up O₂, give off CO₂</text>
+
+  <rect class="peach" x="100" y="250" width="150" height="44" rx="14"/>
+  <text x="175" y="269" text-anchor="middle">Body organs</text>
+  <text class="small plain" x="175" y="286" text-anchor="middle">give up O₂, take up CO₂</text>
+
+  <!-- Heart wall -->
+  <rect class="peach" x="88" y="104" width="174" height="106" rx="22"/>
+
+  <!-- Vessels -->
+  <path class="sky-ink bold" d="M165 180H175V58"/>
+  <path class="rose-ink bold" d="M250 36H275V132H255"/>
+  <path class="rose-ink bold" d="M255 180H305V272H250"/>
+  <path class="sky-ink bold" d="M100 272H45V132H95"/>
+
+  <!-- Chambers -->
+  <rect class="sky" x="95" y="112" width="70" height="40" rx="10"/>
+  <rect class="rose" x="185" y="112" width="70" height="40" rx="10"/>
+  <rect class="sky" x="95" y="158" width="70" height="44" rx="10"/>
+  <rect class="rose" x="185" y="158" width="70" height="44" rx="10"/>
+  <text class="small" x="130" y="128" text-anchor="middle">Right</text>
+  <text class="small" x="130" y="143" text-anchor="middle">atrium</text>
+  <text class="small" x="220" y="128" text-anchor="middle">Left</text>
+  <text class="small" x="220" y="143" text-anchor="middle">atrium</text>
+  <text class="small" x="130" y="176" text-anchor="middle">Right</text>
+  <text class="small" x="130" y="191" text-anchor="middle">ventricle</text>
+  <text class="small" x="220" y="176" text-anchor="middle">Left</text>
+  <text class="small" x="220" y="191" text-anchor="middle">ventricle</text>
+
+  <!-- Flow arrows -->
+  <path class="sky-ink ink" d="M169 86L181 86L175 76Z"/>
+  <path class="rose-ink ink" d="M269 84L281 84L275 94Z"/>
+  <path class="rose-ink ink" d="M299 222L311 222L305 232Z"/>
+  <path class="sky-ink ink" d="M39 206L51 206L45 196Z"/>
+
+  <!-- Vessel labels -->
+  <text class="small" x="166" y="82" text-anchor="end">Pulmonary</text>
+  <text class="small" x="166" y="96" text-anchor="end">arteries</text>
+  <text class="small" x="186" y="82">Pulmonary</text>
+  <text class="small" x="186" y="96">veins</text>
+  <text class="small" x="312" y="248">Aorta</text>
+  <text class="small" x="54" y="222">Venae</text>
+  <text class="small" x="54" y="236">cavae</text>
+</svg>
