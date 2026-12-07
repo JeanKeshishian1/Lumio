@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260">
+  <!-- Spinal cord in cross-section (back at the top) with a simple reflex arc. -->
+  <!-- Spinal cord: white matter outside, butterfly-shaped grey matter inside -->
+  <ellipse class="surface" cx="252" cy="128" rx="74" ry="56"/>
+  <path class="lilac" d="M252 112Q240 84 222 82Q212 86 222 100Q234 116 226 128Q214 146 220 166Q232 172 244 150L252 142L260 150Q272 172 284 166Q290 146 278 128Q270 116 282 100Q292 86 282 82Q264 84 252 112Z"/>
+  <circle class="ink no-line" cx="252" cy="128" r="3"/>
+  <!-- Roots -->
+  <path class="peach" d="M214 92L152 66L150 78L210 104Z"/>
+  <ellipse class="peach" cx="156" cy="72" rx="16" ry="11"/>
+  <path class="peach" d="M214 156L150 178L152 190L218 168Z"/>
+  <!-- Receptor in the skin and effector muscle -->
+  <path class="peach" d="M8 22H72V40H8Z"/>
+  <circle class="sky" cx="40" cy="44" r="7"/>
+  <ellipse class="rose" cx="54" cy="214" rx="44" ry="20"/>
+  <path class="thin" d="M20 210Q54 200 88 210M20 218Q54 228 88 218"/>
+  <!-- Sensory neuron: receptor to ganglion to dorsal horn -->
+  <path class="sky-ink bold" d="M46 50Q96 76 156 72L212 98L226 104"/>
+  <circle class="sky-ink ink" cx="156" cy="72" r="5"/>
+  <!-- Interneuron in the grey matter -->
+  <path class="lilac-ink bold" d="M228 104Q238 122 230 146"/>
+  <!-- Motor neuron: ventral horn out to the muscle -->
+  <circle class="rose-ink ink" cx="232" cy="150" r="5"/>
+  <path class="rose-ink bold" d="M232 150L216 162L151 184Q110 196 94 208"/>
+  <!-- Arrows show the direction of the signal -->
+  <path class="sky-ink ink" d="M98 64L108 70L97 72Z"/>
+  <path class="rose-ink ink" d="M124 186L114 192L124 196Z"/>
+  <!-- Labels -->
+  <text class="small" x="8" y="14">Receptor in the skin</text>
+  <text class="small" x="10" y="252">Muscle (effector)</text>
+  <text class="small" x="36" y="100">1 Sensory neuron</text>
+  <text class="small" x="36" y="160">3 Motor neuron</text>
+  <path class="lead" d="M230 126L190 128"/>
+  <text class="small" x="186" y="132" text-anchor="end">2 Interneuron</text>
+  <path class="lead" d="M166 62L178 48"/>
+  <text class="small" x="176" y="28">Dorsal root</text>
+  <text class="small muted" x="176" y="42">with ganglion</text>
+  <path class="lead" d="M186 176L196 198"/>
+  <text class="small" x="200" y="214" text-anchor="middle">Ventral root</text>
+  <path class="lead" d="M282 96L306 58"/>
+  <text class="small" x="336" y="52" text-anchor="end">Grey matter</text>
+  <path class="lead" d="M312 150L320 200"/>
+  <text class="small" x="336" y="214" text-anchor="end">White matter</text>
+</svg>
