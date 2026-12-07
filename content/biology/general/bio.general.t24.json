@@ -1,0 +1,409 @@
+{
+  "id": "bio.general.t24",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c08",
+  "number": 24,
+  "title": "Sexual reproduction",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The sexual process in unicellular organisms",
+        "body": "Single-celled eukaryotes can combine genetic material in two ways.\n\n- **Copulation** (syngamy): two individual cells act as **gametes** and **fuse** completely into a zygote. In the green alga *Chlamydomonas*, the cell divides to form small gametes, and two of them fuse. The zygote has a thick wall that survives bad conditions, then divides by meiosis.\n- **Conjugation**: two cells join temporarily and **exchange genetic material**, then separate. In **paramecium**, the two partners line up side by side, each small nucleus (micronucleus) undergoes meiosis, and the partners swap one haploid nucleus each through a cytoplasmic bridge. Each then fuses its own nucleus with the one received. The cells separate with a **new combination of genes**, but their **number doesn't increase**, so conjugation is a sexual **process**, not reproduction.\n\nBacteria can also pass DNA from one cell to another by conjugation, through a bridge (pilus), without any increase in number."
+      },
+      {
+        "heading": "Types of gametes",
+        "body": "Gametes can be alike or different:\n\n- **Isogamy**: the two fusing gametes are the **same** in size and shape, both mobile (some species of *Chlamydomonas*).\n- **Anisogamy** (heterogamy): both gametes are mobile, but one is **larger** than the other.\n- **Oogamy**: a **large, immobile egg** rich in nutrients and a **small, mobile sperm**. This is found in **most animals and plants**, including humans.\n\nIn multicellular organisms, gametes form in special organs. In animals these are the **gonads**: **testes** make sperm and **ovaries** make eggs. In flowering plants, sperm cells come from pollen formed in the **anthers**, and the egg forms in the **ovule** inside the ovary of the flower."
+      },
+      {
+        "heading": "Sexual reproduction in multicellular organisms",
+        "body": "Most animals are **dioecious** (with separate sexes): each individual is either male or female. **Hermaphrodites** have both male and female organs in one individual. Examples are the earthworm, flatworms, many snails, and most flowering plants. Even hermaphrodites usually exchange gametes with a partner (**cross-fertilisation**), which keeps variation high.\n\n**Fertilisation** is the fusion of an egg and a sperm to form a **zygote**.\n\n- **External** fertilisation happens in water: most fish and amphibians release eggs and sperm, so they produce huge numbers of gametes.\n- **Internal** fertilisation happens inside the female's body: insects, reptiles, birds and mammals. Fewer eggs are needed because more of them are fertilised and protected.\n\nIn flowering plants, fertilisation is **double** (discovered by **S. G. Navashin** in 1898). The pollen tube brings **two sperm cells** into the ovule:\n\n- one fuses with the **egg**, giving the diploid **zygote** (2n), which becomes the embryo;\n- the other fuses with the diploid **central cell**, giving the **triploid endosperm** (3n), the food store of the seed."
+      },
+      {
+        "heading": "Parthenogenesis",
+        "body": "**Parthenogenesis** (\"virgin birth\") is the development of an embryo from an **unfertilised egg**. It is a form of sexual reproduction because it uses a gamete.\n\n- **Aphids** and **water fleas** (*Daphnia*) produce many generations of females this way in summer, then reproduce with males in autumn.\n- In **honeybees**, unfertilised eggs develop into **drones** (males), which are **haploid**; fertilised eggs give females (workers and queens).\n- Some lizards (such as whiptails) and some fish have all-female populations reproducing only by parthenogenesis.\n\nParthenogenesis lets a population grow fast when conditions are good."
+      }
+    ],
+    "keyPoints": [
+      "Unicellular sexual processes: copulation (two cells fuse as gametes) and conjugation (exchange of nuclei, no increase in number).",
+      "Gamete types: isogamy (alike), anisogamy (different size, both mobile), oogamy (big still egg, small mobile sperm).",
+      "Gonads make gametes: testes make sperm, ovaries make eggs.",
+      "Dioecious species have separate sexes; hermaphrodites have both, but usually cross-fertilise.",
+      "Fertilisation is external (fish, amphibians) or internal (insects, reptiles, birds, mammals).",
+      "Flowering plants have double fertilisation (zygote 2n + endosperm 3n); parthenogenesis is development from an unfertilised egg."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t24.f01",
+      "front": "Copulation (syngamy)",
+      "back": "Two unicellular individuals fuse as gametes."
+    },
+    {
+      "id": "bio.general.t24.f02",
+      "front": "Conjugation in paramecium",
+      "back": "Exchange of haploid nuclei; no increase in number."
+    },
+    {
+      "id": "bio.general.t24.f03",
+      "front": "Isogamy",
+      "back": "Fusing gametes are alike."
+    },
+    {
+      "id": "bio.general.t24.f04",
+      "front": "Anisogamy",
+      "back": "Both gametes mobile, but different in size."
+    },
+    {
+      "id": "bio.general.t24.f05",
+      "front": "Oogamy",
+      "back": "Large immobile egg + small mobile sperm."
+    },
+    {
+      "id": "bio.general.t24.f06",
+      "front": "Gonads",
+      "back": "Organs making gametes: testes and ovaries."
+    },
+    {
+      "id": "bio.general.t24.f07",
+      "front": "Hermaphrodite",
+      "back": "One individual with male and female organs."
+    },
+    {
+      "id": "bio.general.t24.f08",
+      "front": "Examples of hermaphrodites",
+      "back": "Earthworm, flatworms, most flowering plants."
+    },
+    {
+      "id": "bio.general.t24.f09",
+      "front": "External fertilisation",
+      "back": "In water, e.g. most fish and amphibians."
+    },
+    {
+      "id": "bio.general.t24.f10",
+      "front": "Internal fertilisation",
+      "back": "Inside the female: insects, reptiles, birds, mammals."
+    },
+    {
+      "id": "bio.general.t24.f11",
+      "front": "Double fertilisation",
+      "back": "Sperm + egg → zygote (2n); sperm + central cell → endosperm (3n)."
+    },
+    {
+      "id": "bio.general.t24.f12",
+      "front": "Discoverer of double fertilisation",
+      "back": "S. G. Navashin, 1898."
+    },
+    {
+      "id": "bio.general.t24.f13",
+      "front": "Parthenogenesis",
+      "back": "Development from an unfertilised egg."
+    },
+    {
+      "id": "bio.general.t24.f14",
+      "front": "Honeybee drones",
+      "back": "Haploid males from unfertilised eggs."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t24.q01",
+      "type": "single",
+      "prompt": "Why is conjugation in paramecium a sexual process but not reproduction?",
+      "options": [
+        {
+          "text": "Genes are exchanged, but the number of cells doesn't increase",
+          "explanation": "Right."
+        },
+        {
+          "text": "No genetic material is exchanged",
+          "explanation": "Nuclei are exchanged."
+        },
+        {
+          "text": "The cells die afterwards",
+          "explanation": "No."
+        },
+        {
+          "text": "It produces four new cells",
+          "explanation": "It doesn't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Two cells go in, two cells come out, with new gene combinations.",
+      "difficulty": 2,
+      "tags": ["conjugation"]
+    },
+    {
+      "id": "bio.general.t24.q02",
+      "type": "matching",
+      "prompt": "Match each type of gamete fusion to its description.",
+      "pairs": [
+        {
+          "left": "Isogamy",
+          "right": "Gametes are alike"
+        },
+        {
+          "left": "Anisogamy",
+          "right": "Both mobile, different sizes"
+        },
+        {
+          "left": "Oogamy",
+          "right": "Large still egg, small mobile sperm"
+        }
+      ],
+      "explanation": "Oogamy is the most common in animals and plants.",
+      "difficulty": 2,
+      "tags": ["gametes"]
+    },
+    {
+      "id": "bio.general.t24.q03",
+      "type": "single",
+      "prompt": "Which type of gamete fusion do humans have?",
+      "options": [
+        {
+          "text": "Oogamy",
+          "explanation": "Right."
+        },
+        {
+          "text": "Isogamy",
+          "explanation": "Our gametes differ a lot."
+        },
+        {
+          "text": "Anisogamy",
+          "explanation": "The human egg is not mobile."
+        },
+        {
+          "text": "Conjugation",
+          "explanation": "That is in single-celled organisms."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The egg is large and immobile; sperm are small and swim.",
+      "difficulty": 1,
+      "tags": ["gametes"]
+    },
+    {
+      "id": "bio.general.t24.q04",
+      "type": "multiple",
+      "prompt": "Which of these are hermaphrodites? Select all that apply.",
+      "options": [
+        {
+          "text": "Earthworm",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Planarian (flatworm)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Most flowering plants",
+          "explanation": "Yes: their flowers have stamens and pistils."
+        },
+        {
+          "text": "Frog",
+          "explanation": "No: frogs have separate sexes."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Hermaphrodites usually still cross-fertilise.",
+      "difficulty": 2,
+      "tags": ["hermaphrodites"]
+    },
+    {
+      "id": "bio.general.t24.q05",
+      "type": "matching",
+      "prompt": "Match each animal to its type of fertilisation.",
+      "pairs": [
+        {
+          "left": "Frog",
+          "right": "External"
+        },
+        {
+          "left": "Cod (fish)",
+          "right": "External"
+        },
+        {
+          "left": "Bird",
+          "right": "Internal"
+        },
+        {
+          "left": "Human",
+          "right": "Internal"
+        }
+      ],
+      "explanation": "External fertilisation needs water.",
+      "difficulty": 2,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.general.t24.q06",
+      "type": "true_false",
+      "prompt": "Animals with external fertilisation usually produce more eggs than those with internal fertilisation.",
+      "answer": true,
+      "explanation": "True. Many eggs are lost or never fertilised in water.",
+      "difficulty": 2,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.general.t24.q07",
+      "type": "single",
+      "prompt": "In double fertilisation, what does the second sperm cell fuse with?",
+      "options": [
+        {
+          "text": "The diploid central cell, forming triploid endosperm",
+          "explanation": "Right."
+        },
+        {
+          "text": "The egg, forming the zygote",
+          "explanation": "That is the first sperm."
+        },
+        {
+          "text": "The pollen tube",
+          "explanation": "No."
+        },
+        {
+          "text": "Another sperm",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "n + 2n = 3n endosperm feeds the embryo.",
+      "difficulty": 3,
+      "tags": ["double fertilisation"]
+    },
+    {
+      "id": "bio.general.t24.q08",
+      "type": "fill_blank",
+      "prompt": "The endosperm of a flowering plant seed is ___ (give the ploidy, e.g. 2n).",
+      "answer": ["3n", "triploid"],
+      "explanation": "One sperm (n) + the central cell (2n).",
+      "difficulty": 2,
+      "tags": ["double fertilisation"]
+    },
+    {
+      "id": "bio.general.t24.q09",
+      "type": "single",
+      "prompt": "What is parthenogenesis?",
+      "options": [
+        {
+          "text": "Development of an embryo from an unfertilised egg",
+          "explanation": "Right."
+        },
+        {
+          "text": "Fusion of two eggs",
+          "explanation": "No."
+        },
+        {
+          "text": "Budding of a new individual",
+          "explanation": "That is asexual."
+        },
+        {
+          "text": "Fertilisation inside the body",
+          "explanation": "That is internal fertilisation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Seen in aphids, Daphnia, bees and some lizards.",
+      "difficulty": 2,
+      "tags": ["parthenogenesis"]
+    },
+    {
+      "id": "bio.general.t24.q10",
+      "type": "single",
+      "prompt": "Honeybee drones develop from unfertilised eggs. What is their chromosome set?",
+      "options": [
+        {
+          "text": "Haploid",
+          "explanation": "Right."
+        },
+        {
+          "text": "Diploid",
+          "explanation": "Females (workers and queens) are diploid."
+        },
+        {
+          "text": "Triploid",
+          "explanation": "No."
+        },
+        {
+          "text": "Tetraploid",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The egg is haploid, and no sperm adds a second set.",
+      "difficulty": 3,
+      "tags": ["parthenogenesis"]
+    },
+    {
+      "id": "bio.general.t24.q11",
+      "type": "single",
+      "prompt": "Where are eggs formed in animals?",
+      "options": [
+        {
+          "text": "In the ovaries",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the testes",
+          "explanation": "They make sperm."
+        },
+        {
+          "text": "In the anthers",
+          "explanation": "Anthers are in flowers and make pollen."
+        },
+        {
+          "text": "In the kidneys",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ovaries and testes are the gonads.",
+      "difficulty": 2,
+      "tags": ["gonads"]
+    },
+    {
+      "id": "bio.general.t24.q12",
+      "type": "true_false",
+      "prompt": "In copulation of single-celled organisms, two cells fuse completely into a zygote.",
+      "answer": true,
+      "explanation": "True, as in Chlamydomonas.",
+      "difficulty": 2,
+      "tags": ["copulation"]
+    },
+    {
+      "id": "bio.general.t24.q13",
+      "type": "ordering",
+      "prompt": "Put the steps of conjugation in paramecium in order.",
+      "items": [
+        "Two cells join side by side",
+        "Micronuclei divide by meiosis",
+        "The cells swap one haploid nucleus each",
+        "Own and received nuclei fuse",
+        "The cells separate"
+      ],
+      "explanation": "Each partner leaves with a new genetic combination.",
+      "difficulty": 3,
+      "tags": ["conjugation"]
+    }
+  ],
+  "sources": [
+    "Sexual reproduction in unicellular and multicellular organisms."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 23, 32 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
