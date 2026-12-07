@@ -1,0 +1,435 @@
+{
+  "id": "bio.general.t41",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c14",
+  "number": 41,
+  "title": "Inheritance of sex",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Sex chromosomes",
+        "body": "In most animals sex is set at **fertilisation** by the **sex chromosomes**. All the other chromosomes, the same in both sexes, are **autosomes**.\n\nHumans have 22 pairs of autosomes and one pair of sex chromosomes: women **46,XX**, men **46,XY**. X is a large chromosome with many genes (about 800 protein-coding genes); Y is small, with few genes.\n\n- The sex with **two identical** sex chromosomes forms **one type** of gamete for them. It is the **homogametic** sex: in humans the **female** (all eggs carry X).\n- The sex with **two different** sex chromosomes forms **two types** of gametes. It is the **heterogametic** sex: in humans the **male** (sperm with X or with Y, in equal numbers)."
+      },
+      {
+        "heading": "How sex is inherited in humans",
+        "body": "- P: ♀ XX × ♂ XY\n- G: X; X and Y\n- Offspring: **XX** (girls) and **XY** (boys) in a **1 : 1** ratio.\n\nSo the **father's sperm decides** the child's sex, and each child has a **50%** chance of being a boy, regardless of earlier children. (In reality slightly more boys are born, about 105 boys per 100 girls.)\n\nOn the Y chromosome lies the **SRY gene** (sex-determining region of Y). Around the 7th week of development it switches on the formation of **testes**, whose hormones (testosterone) then direct male development. Without SRY, the embryo develops as a female. So the **presence of a Y** chromosome, not the number of X chromosomes, decides male sex in humans."
+      },
+      {
+        "heading": "Types of sex determination",
+        "body": "| Type | Female | Male | Heterogametic sex | Examples |\n| --- | --- | --- | --- | --- |\n| XX–XY | XX | XY | Male | Mammals, fruit fly, some plants |\n| XX–X0 | XX | X0 (one X, no Y) | Male | Grasshoppers, some bugs |\n| ZW–ZZ | ZW | ZZ | **Female** | Birds, butterflies and moths, some reptiles and fish |\n| Haplo-diploid | 2n | n | — | Bees, ants, wasps |\n\nIn birds and butterflies it is the **mother** who decides the sex of the offspring.\n\nIn some reptiles, sex depends on the **environment**: in many turtles and in crocodiles, the **temperature** at which the eggs are incubated sets the sex."
+      },
+      {
+        "heading": "Barr bodies and sex chromosome disorders",
+        "body": "In each body cell of a woman, **one X chromosome is inactivated** early in development and stays condensed as a dark spot at the edge of the nucleus: the **Barr body** (sex chromatin). This balances the dose of X genes between the sexes. The number of Barr bodies equals the **number of X chromosomes minus one**.\n\nErrors in meiosis (non-disjunction) can give abnormal numbers of sex chromosomes:\n\n| Karyotype | Condition | Sex | Barr bodies |\n| --- | --- | --- | --- |\n| 45,X | Turner syndrome | Female | 0 |\n| 47,XXY | Klinefelter syndrome | Male | 1 |\n| 47,XXX | Triple X syndrome | Female | 2 |\n| 47,XYY | XYY syndrome | Male | 0 |\n\nTurner and Klinefelter syndromes usually cause infertility. A **45,Y** embryo doesn't survive, because the X chromosome carries genes essential for life."
+      }
+    ],
+    "keyPoints": [
+      "Sex is set at fertilisation by sex chromosomes; humans: 46,XX women and 46,XY men.",
+      "Homogametic sex forms one gamete type (human female); heterogametic forms two (human male).",
+      "XX × XY gives a 1 : 1 sex ratio; the father's sperm decides the child's sex.",
+      "The SRY gene on Y triggers testis formation; the presence of Y makes a human male.",
+      "Other systems: XX–X0 (grasshoppers), ZW–ZZ with heterogametic females (birds, butterflies), haplo-diploidy (bees), temperature (turtles, crocodiles).",
+      "Barr bodies = number of X − 1; sex chromosome disorders include Turner (45,X) and Klinefelter (47,XXY)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t41.f01",
+      "front": "Autosomes",
+      "back": "Chromosomes that are the same in both sexes (22 pairs in humans)."
+    },
+    {
+      "id": "bio.general.t41.f02",
+      "front": "Homogametic sex",
+      "back": "Forms one type of gamete for sex chromosomes."
+    },
+    {
+      "id": "bio.general.t41.f03",
+      "front": "Heterogametic sex",
+      "back": "Forms two types of gametes (e.g. X and Y sperm)."
+    },
+    {
+      "id": "bio.general.t41.f04",
+      "front": "Heterogametic sex in humans",
+      "back": "Male (XY)."
+    },
+    {
+      "id": "bio.general.t41.f05",
+      "front": "Heterogametic sex in birds",
+      "back": "Female (ZW)."
+    },
+    {
+      "id": "bio.general.t41.f06",
+      "front": "Who decides the child's sex in humans",
+      "back": "The father's sperm (X or Y)."
+    },
+    {
+      "id": "bio.general.t41.f07",
+      "front": "SRY gene",
+      "back": "Gene on Y that triggers testis development."
+    },
+    {
+      "id": "bio.general.t41.f08",
+      "front": "XX–X0 system",
+      "back": "Grasshoppers: females XX, males X0."
+    },
+    {
+      "id": "bio.general.t41.f09",
+      "front": "ZW–ZZ system",
+      "back": "Birds, butterflies: females ZW, males ZZ."
+    },
+    {
+      "id": "bio.general.t41.f10",
+      "front": "Temperature-dependent sex",
+      "back": "Many turtles and crocodiles."
+    },
+    {
+      "id": "bio.general.t41.f11",
+      "front": "Barr body",
+      "back": "Inactive X chromosome in a cell nucleus."
+    },
+    {
+      "id": "bio.general.t41.f12",
+      "front": "Number of Barr bodies",
+      "back": "Number of X chromosomes minus one."
+    },
+    {
+      "id": "bio.general.t41.f13",
+      "front": "Turner syndrome",
+      "back": "45,X; female; no Barr body."
+    },
+    {
+      "id": "bio.general.t41.f14",
+      "front": "Klinefelter syndrome",
+      "back": "47,XXY; male; one Barr body."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t41.e01",
+      "prompt": "A couple plans two children. What is the probability, in %, that both will be girls?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0.5 * 0.5 * 100",
+      "hints": [
+        "Each child is a girl with probability 1/2.",
+        "Births are independent."
+      ],
+      "solution": "1/2 × 1/2 = 1/4 = **25%**."
+    },
+    {
+      "id": "bio.general.t41.e02",
+      "prompt": "A couple already has two sons. What is the probability, in %, that their third child will be a daughter?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["Earlier births don't affect the next one."],
+      "solution": "Each child is independent: **50%**."
+    },
+    {
+      "id": "bio.general.t41.e03",
+      "prompt": "What is the probability, in %, that a family with three children has three boys? Round to one decimal.",
+      "answer": 12.5,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "0.5 * 0.5 * 0.5 * 100",
+      "hints": ["Multiply 1/2 three times."],
+      "solution": "(1/2)³ = 1/8 = **12.5%**."
+    },
+    {
+      "id": "bio.general.t41.e04",
+      "prompt": "How many Barr bodies are found in the body cells of a person with karyotype 48,XXXY?",
+      "answer": 2,
+      "unit": "",
+      "tolerance": 0,
+      "check": "3 - 1",
+      "hints": ["Barr bodies = X chromosomes − 1."],
+      "solution": "1. Three X chromosomes.\n2. 3 − 1 = **2** Barr bodies."
+    },
+    {
+      "id": "bio.general.t41.e05",
+      "prompt": "A grasshopper female has 2n = 24 (XX). How many chromosomes does a male have in the XX–X0 system?",
+      "answer": 23,
+      "unit": "",
+      "tolerance": 0,
+      "check": "24 - 1",
+      "hints": ["The male lacks one sex chromosome."],
+      "solution": "The male is X0, so 24 − 1 = **23** chromosomes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t41.q01",
+      "type": "single",
+      "prompt": "What is the karyotype of a normal human male?",
+      "options": [
+        {
+          "text": "46,XY",
+          "explanation": "Right."
+        },
+        {
+          "text": "46,XX",
+          "explanation": "That is female."
+        },
+        {
+          "text": "47,XXY",
+          "explanation": "That is Klinefelter syndrome."
+        },
+        {
+          "text": "45,X",
+          "explanation": "That is Turner syndrome."
+        }
+      ],
+      "answer": 0,
+      "explanation": "22 pairs of autosomes plus X and Y.",
+      "difficulty": 1,
+      "tags": ["karyotype"]
+    },
+    {
+      "id": "bio.general.t41.q02",
+      "type": "single",
+      "prompt": "Which sex is heterogametic in humans?",
+      "options": [
+        {
+          "text": "Male",
+          "explanation": "Right: X and Y sperm."
+        },
+        {
+          "text": "Female",
+          "explanation": "Eggs all carry X."
+        },
+        {
+          "text": "Both",
+          "explanation": "No."
+        },
+        {
+          "text": "Neither",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The heterogametic sex makes two types of gametes.",
+      "difficulty": 2,
+      "tags": ["heterogametic"]
+    },
+    {
+      "id": "bio.general.t41.q03",
+      "type": "matching",
+      "prompt": "Match each animal to its sex-determination system.",
+      "pairs": [
+        {
+          "left": "Human",
+          "right": "XX female, XY male"
+        },
+        {
+          "left": "Chicken",
+          "right": "ZW female, ZZ male"
+        },
+        {
+          "left": "Grasshopper",
+          "right": "XX female, X0 male"
+        },
+        {
+          "left": "Honeybee",
+          "right": "Haploid males, diploid females"
+        }
+      ],
+      "explanation": "Each group has its own system.",
+      "difficulty": 2,
+      "tags": ["systems"]
+    },
+    {
+      "id": "bio.general.t41.q04",
+      "type": "true_false",
+      "prompt": "In birds, the mother determines the sex of the chick.",
+      "answer": true,
+      "explanation": "True. Females are ZW and make Z or W eggs.",
+      "difficulty": 2,
+      "tags": ["birds"]
+    },
+    {
+      "id": "bio.general.t41.q05",
+      "type": "single",
+      "prompt": "What does the SRY gene do?",
+      "options": [
+        {
+          "text": "Triggers the development of testes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Inactivates one X chromosome",
+          "explanation": "That is X inactivation."
+        },
+        {
+          "text": "Causes haemophilia",
+          "explanation": "No."
+        },
+        {
+          "text": "Makes the egg",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It lies on the Y chromosome.",
+      "difficulty": 2,
+      "tags": ["SRY"]
+    },
+    {
+      "id": "bio.general.t41.q06",
+      "type": "numeric",
+      "prompt": "What is the probability, in %, that a couple's next child is a boy?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "explanation": "XX × XY gives 1 : 1.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t41.q07",
+      "type": "fill_blank",
+      "prompt": "An inactivated X chromosome seen in the nucleus of female cells is called a ___ body.",
+      "answer": ["Barr"],
+      "explanation": "Its number = X chromosomes − 1.",
+      "difficulty": 2,
+      "tags": ["Barr"]
+    },
+    {
+      "id": "bio.general.t41.q08",
+      "type": "matching",
+      "prompt": "Match each karyotype to its number of Barr bodies.",
+      "pairs": [
+        {
+          "left": "46,XX",
+          "right": "1"
+        },
+        {
+          "left": "45,X",
+          "right": "0"
+        },
+        {
+          "left": "47,XXX",
+          "right": "2"
+        },
+        {
+          "left": "47,XXY",
+          "right": "1"
+        }
+      ],
+      "explanation": "X count minus one.",
+      "difficulty": 3,
+      "tags": ["disorders"]
+    },
+    {
+      "id": "bio.general.t41.q09",
+      "type": "single",
+      "prompt": "A person with karyotype 47,XXY develops as which sex?",
+      "options": [
+        {
+          "text": "Male, because a Y is present",
+          "explanation": "Right."
+        },
+        {
+          "text": "Female, because there are two X",
+          "explanation": "The Y decides."
+        },
+        {
+          "text": "Neither",
+          "explanation": "No."
+        },
+        {
+          "text": "It depends on temperature",
+          "explanation": "Not in humans."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This is Klinefelter syndrome.",
+      "difficulty": 3,
+      "tags": ["disorders"]
+    },
+    {
+      "id": "bio.general.t41.q10",
+      "type": "single",
+      "prompt": "In which animals is sex determined by the incubation temperature of the eggs?",
+      "options": [
+        {
+          "text": "Many turtles and crocodiles",
+          "explanation": "Right."
+        },
+        {
+          "text": "Birds",
+          "explanation": "They use ZW–ZZ."
+        },
+        {
+          "text": "Mammals",
+          "explanation": "They use XX–XY."
+        },
+        {
+          "text": "Grasshoppers",
+          "explanation": "They use XX–X0."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This is environmental sex determination.",
+      "difficulty": 2,
+      "tags": ["environment"]
+    },
+    {
+      "id": "bio.general.t41.q11",
+      "type": "multiple",
+      "prompt": "Which are homogametic? Select all that apply.",
+      "options": [
+        {
+          "text": "A human female (XX)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A rooster (ZZ)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A human male (XY)",
+          "explanation": "No."
+        },
+        {
+          "text": "A hen (ZW)",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Homogametic = two identical sex chromosomes.",
+      "difficulty": 2,
+      "tags": ["homogametic"]
+    },
+    {
+      "id": "bio.general.t41.q12",
+      "type": "true_false",
+      "prompt": "Humans have 23 pairs of autosomes.",
+      "answer": false,
+      "explanation": "False. 22 pairs of autosomes plus 1 pair of sex chromosomes.",
+      "difficulty": 2,
+      "tags": ["autosomes"]
+    }
+  ],
+  "sources": ["Inheritance of sex. Homogametic and heterogametic sex."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 13 and 43, and MedlinePlus Genetics: sex chromosome conditions)",
+    "reviewedAt": "2026-12-07"
+  }
+}
