@@ -1,0 +1,345 @@
+{
+  "id": "bio.zoology.exam",
+  "kind": "exam",
+  "topicIds": [
+    "bio.zoology.t01",
+    "bio.zoology.t02",
+    "bio.zoology.t03",
+    "bio.zoology.t04",
+    "bio.zoology.t05",
+    "bio.zoology.t06",
+    "bio.zoology.t07",
+    "bio.zoology.t08",
+    "bio.zoology.t09",
+    "bio.zoology.t10",
+    "bio.zoology.t11",
+    "bio.zoology.t12",
+    "bio.zoology.t13"
+  ],
+  "questions": [
+    {
+      "id": "bio.zoology.exam.q01",
+      "type": "matching",
+      "prompt": "Match each animal to its body plan.",
+      "pairs": [
+        {
+          "left": "Hydra",
+          "right": "Radial symmetry, two cell layers"
+        },
+        {
+          "left": "Planaria",
+          "right": "Bilateral symmetry, no body cavity"
+        },
+        {
+          "left": "Earthworm",
+          "right": "Segmented body with a fluid-filled cavity"
+        },
+        {
+          "left": "Lancelet",
+          "right": "Notochord and dorsal nerve tube"
+        }
+      ],
+      "explanation": "Body plans grow more complex from coelenterates to chordates.",
+      "difficulty": 2,
+      "tags": ["symmetry", "body plan"]
+    },
+    {
+      "id": "bio.zoology.exam.q02",
+      "type": "matching",
+      "prompt": "Match each animal to its excretory organs.",
+      "pairs": [
+        {
+          "left": "Planaria",
+          "right": "Protonephridia with flame cells"
+        },
+        {
+          "left": "Earthworm",
+          "right": "Nephridia"
+        },
+        {
+          "left": "Cockchafer",
+          "right": "Malpighian tubules"
+        },
+        {
+          "left": "Crayfish",
+          "right": "Green glands"
+        },
+        {
+          "left": "Perch",
+          "right": "Ribbon-like kidneys"
+        }
+      ],
+      "explanation": "Each group has its own way of removing waste.",
+      "difficulty": 2,
+      "tags": ["excretion"]
+    },
+    {
+      "id": "bio.zoology.exam.q03",
+      "type": "ordering",
+      "prompt": "Order these animals by the number of heart chambers, from fewest to most.",
+      "items": ["Perch", "Frog", "Rabbit"],
+      "explanation": "Two chambers in fishes, three in amphibians, four in mammals.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.exam.q04",
+      "type": "multiple",
+      "prompt": "Which animals have a closed circulatory system? Select all that apply.",
+      "options": [
+        {
+          "text": "Earthworm",
+          "explanation": "Yes: blood stays in vessels."
+        },
+        {
+          "text": "Lancelet",
+          "explanation": "Yes, even without a heart."
+        },
+        {
+          "text": "Perch",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Crayfish",
+          "explanation": "No: arthropods have an open system."
+        },
+        {
+          "text": "Grape snail",
+          "explanation": "No: molluscs have an open system."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Ringed worms and chordates have closed systems; arthropods and most molluscs have open ones.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.exam.q05",
+      "type": "matching",
+      "prompt": "Match each animal to its breathing organs.",
+      "pairs": [
+        {
+          "left": "Grape snail",
+          "right": "A lung formed by the mantle cavity"
+        },
+        {
+          "left": "Cockchafer",
+          "right": "Tracheae"
+        },
+        {
+          "left": "Perch",
+          "right": "Gills"
+        },
+        {
+          "left": "Pigeon",
+          "right": "Lungs with air sacs"
+        }
+      ],
+      "explanation": "Breathing organs fit where and how each animal lives.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.exam.q06",
+      "type": "single",
+      "prompt": "Which animal has a diffuse nerve net with no brain?",
+      "options": [
+        {
+          "text": "Hydra",
+          "explanation": "Right."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "It has a head ganglion and ladder-like nerve cords."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "It has a ventral nerve cord with ganglia."
+        },
+        {
+          "text": "Lancelet",
+          "explanation": "It has a dorsal nerve tube."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Coelenterates have the simplest nervous system: a net of nerve cells.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.zoology.exam.q07",
+      "type": "multiple",
+      "prompt": "Which of these animals are hermaphrodites? Select all that apply.",
+      "options": [
+        {
+          "text": "Earthworm",
+          "explanation": "Yes: but two worms cross-fertilise."
+        },
+        {
+          "text": "Grape snail",
+          "explanation": "Yes: two snails fertilise each other."
+        },
+        {
+          "text": "Planaria",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Frog",
+          "explanation": "No: separate sexes."
+        },
+        {
+          "text": "Lancelet",
+          "explanation": "No: separate sexes."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Many invertebrates are hermaphrodites, but they usually still cross-fertilise.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.exam.q08",
+      "type": "single",
+      "prompt": "Which pair both develop through a larval stage and metamorphosis?",
+      "options": [
+        {
+          "text": "Cockchafer and frog",
+          "explanation": "Right: grub → pupa → beetle; tadpole → frog."
+        },
+        {
+          "text": "Lizard and pigeon",
+          "explanation": "Both have direct development."
+        },
+        {
+          "text": "Rabbit and lizard",
+          "explanation": "Both have direct development."
+        },
+        {
+          "text": "Earthworm and snail",
+          "explanation": "Young of both hatch looking like small adults."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Insects and amphibians are the classic examples of metamorphosis.",
+      "difficulty": 1,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.zoology.exam.q09",
+      "type": "true_false",
+      "prompt": "The earthworm, the pigeon and many birds grind their food in a muscular gizzard.",
+      "answer": true,
+      "explanation": "True. Animals with no teeth often grind food in a muscular gizzard.",
+      "difficulty": 2,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.exam.q10",
+      "type": "single",
+      "prompt": "Which animal has no body cavity, so its organs are surrounded by parenchyma?",
+      "options": [
+        {
+          "text": "Planaria",
+          "explanation": "Right: flatworms have no body cavity."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "It has a fluid-filled body cavity."
+        },
+        {
+          "text": "Crayfish",
+          "explanation": "It has a mixed body cavity."
+        },
+        {
+          "text": "Frog",
+          "explanation": "Vertebrates have a body cavity."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flatworms fill the space between organs with loose parenchyma.",
+      "difficulty": 2,
+      "tags": ["body cavity"]
+    },
+    {
+      "id": "bio.zoology.exam.q11",
+      "type": "multiple",
+      "prompt": "Which animals keep a constant body temperature? Select all that apply.",
+      "options": [
+        {
+          "text": "Pigeon",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Dolphin",
+          "explanation": "Yes: it is a mammal."
+        },
+        {
+          "text": "Shark",
+          "explanation": "No: fishes are cold-blooded."
+        },
+        {
+          "text": "Sand lizard",
+          "explanation": "No: reptiles are cold-blooded."
+        },
+        {
+          "text": "Frog",
+          "explanation": "No: amphibians are cold-blooded."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Only birds and mammals are warm-blooded.",
+      "difficulty": 1,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.zoology.exam.q12",
+      "type": "ordering",
+      "prompt": "Put these vertebrate classes in the order they appeared in evolution.",
+      "items": ["Fishes", "Amphibians", "Reptiles", "Birds"],
+      "explanation": "Fishes gave rise to amphibians, amphibians to reptiles, and reptiles to birds (mammals also arose from reptile-like ancestors, before birds).",
+      "difficulty": 3,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.exam.q13",
+      "type": "fill_blank",
+      "prompt": "The paramecium moves with many short hair-like organelles called ___.",
+      "answer": ["cilia", "cilium"],
+      "explanation": "Ciliates are named after their cilia.",
+      "difficulty": 1,
+      "tags": ["protozoa"]
+    },
+    {
+      "id": "bio.zoology.exam.q14",
+      "type": "single",
+      "prompt": "Which animal has an outer skeleton of chitin?",
+      "options": [
+        {
+          "text": "Crayfish",
+          "explanation": "Right: arthropods have a chitin exoskeleton."
+        },
+        {
+          "text": "Grape snail",
+          "explanation": "Its shell is mostly lime, made by the mantle."
+        },
+        {
+          "text": "Perch",
+          "explanation": "It has an internal bony skeleton."
+        },
+        {
+          "text": "Earthworm",
+          "explanation": "It has no hard skeleton."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A chitin exoskeleton is a hallmark of arthropods.",
+      "difficulty": 2,
+      "tags": ["skeleton"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 27 to 29)",
+    "reviewedAt": "2026-12-07"
+  }
+}
