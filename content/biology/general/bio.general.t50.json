@@ -1,0 +1,376 @@
+{
+  "id": "bio.general.t50",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c17",
+  "number": 50,
+  "title": "Darwin's theory and natural selection",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Before Darwin",
+        "body": "For a long time most naturalists believed species were **unchanging**. **Carl Linnaeus** classified living things and gave them two-word names, but thought species had stayed the same since creation.\n\n**Jean-Baptiste Lamarck** proposed the first full **theory of evolution** (1809). He argued that organisms change through the **use and disuse** of organs and that these **acquired characteristics** are inherited, along with an inner striving towards perfection. His idea that species change was right, but the mechanism was not: changes acquired during life (modifications) are not inherited."
+      },
+      {
+        "heading": "Darwin and his theory",
+        "body": "**Charles Darwin** sailed round the world on the **Beagle** (1831–1836). On the **Galápagos Islands** he saw finches and tortoises that differed from island to island. In **1859** he published **On the Origin of Species**. **Alfred Russel Wallace** reached the same idea independently.\n\nDarwin built his theory on observed facts:\n\n- organisms **vary**, and much of this variation is **hereditary** (Darwin called it indefinite variation, as opposed to definite, environment-caused variation);\n- organisms reproduce in **geometric progression**: even slow-breeding elephants, Darwin calculated, would leave about **19 million** descendants from one pair in some 750 years;\n- resources are **limited**, so populations stay roughly stable.\n\nSo far more individuals are born than can survive. The result is a **struggle for existence**."
+      },
+      {
+        "heading": "Struggle for existence",
+        "body": "Darwin used the term in a broad sense: the dependence of an organism on other organisms and on its surroundings, including its success in leaving offspring. He described three forms:\n\n- **intraspecific**: between members of the same species; the **most intense**, because they need exactly the same food, space and mates;\n- **interspecific**: between different species, such as predator and prey or competitors;\n- **with abiotic conditions**: frost, drought, heat and other unfavourable factors."
+      },
+      {
+        "heading": "Natural selection",
+        "body": "**Natural selection** is the survival and reproduction of the individuals best suited to their conditions (\"survival of the fittest\"). Those with useful hereditary variations leave **more offspring**, so these variations spread through the population, generation after generation.\n\nDarwin saw three **driving forces** of evolution: **hereditary variation**, the **struggle for existence** and **natural selection**. Their results are the **adaptations** of organisms and the **diversity** of species, which arise by **divergence** of traits.\n\nDarwin compared it with **artificial selection**, by which humans created breeds and varieties by choosing parents with the traits they wanted. Natural selection works the same way, but the \"chooser\" is the environment, and it favours traits useful to the organism, not to people.\n\nDarwin also described **sexual selection**: traits such as the peacock's tail spread because they help win mates."
+      },
+      {
+        "heading": "Forms of natural selection",
+        "body": "Modern biology distinguishes three forms:\n\n| Form | Acts when | Effect | Example |\n| --- | --- | --- | --- |\n| Stabilising | Conditions are stable | Keeps the average, removes extremes | Human birth weight |\n| Directional (driving) | Conditions change | Shifts the average one way | Dark peppered moths in sooty industrial areas |\n| Disruptive | Conditions favour two extremes | Splits the population into two forms | Beak sizes in some finches |\n\nIn the classic **peppered moth** case, soot darkened tree bark in 19th-century England, birds ate more light moths, and the dark form became common. When the air was cleaned, the light form returned."
+      }
+    ],
+    "keyPoints": [
+      "Lamarck proposed the first theory of evolution but wrongly thought acquired characteristics are inherited.",
+      "Darwin published On the Origin of Species in 1859 after the Beagle voyage.",
+      "Variation, heredity, geometric reproduction and limited resources lead to a struggle for existence.",
+      "Struggle for existence is intraspecific (most intense), interspecific, or with abiotic conditions.",
+      "Natural selection: individuals with useful hereditary traits survive and reproduce more.",
+      "Forms of selection: stabilising, directional (driving), disruptive."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t50.f01",
+      "front": "First theory of evolution",
+      "back": "Lamarck, 1809."
+    },
+    {
+      "id": "bio.general.t50.f02",
+      "front": "Lamarck's mistaken mechanism",
+      "back": "Inheritance of acquired characteristics (use and disuse)."
+    },
+    {
+      "id": "bio.general.t50.f03",
+      "front": "Darwin's ship",
+      "back": "The Beagle (1831–1836)."
+    },
+    {
+      "id": "bio.general.t50.f04",
+      "front": "On the Origin of Species",
+      "back": "Published by Darwin in 1859."
+    },
+    {
+      "id": "bio.general.t50.f05",
+      "front": "Co-discoverer of natural selection",
+      "back": "Alfred Russel Wallace."
+    },
+    {
+      "id": "bio.general.t50.f06",
+      "front": "Three driving forces of evolution (Darwin)",
+      "back": "Hereditary variation, struggle for existence, natural selection."
+    },
+    {
+      "id": "bio.general.t50.f07",
+      "front": "Most intense struggle",
+      "back": "Intraspecific: same species, same needs."
+    },
+    {
+      "id": "bio.general.t50.f08",
+      "front": "Natural selection",
+      "back": "Survival and reproduction of the best-suited individuals."
+    },
+    {
+      "id": "bio.general.t50.f09",
+      "front": "Artificial selection",
+      "back": "Humans choose parents to create breeds and varieties."
+    },
+    {
+      "id": "bio.general.t50.f10",
+      "front": "Stabilising selection",
+      "back": "Keeps the average; removes extremes."
+    },
+    {
+      "id": "bio.general.t50.f11",
+      "front": "Directional selection",
+      "back": "Shifts the average when conditions change."
+    },
+    {
+      "id": "bio.general.t50.f12",
+      "front": "Disruptive selection",
+      "back": "Favours two extremes; can split a population."
+    },
+    {
+      "id": "bio.general.t50.f13",
+      "front": "Peppered moth",
+      "back": "Classic example of directional selection."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t50.q01",
+      "type": "single",
+      "prompt": "Which idea of Lamarck's turned out to be wrong?",
+      "options": [
+        {
+          "text": "Acquired characteristics are inherited",
+          "explanation": "Right: modifications aren't inherited."
+        },
+        {
+          "text": "Species change over time",
+          "explanation": "That was correct."
+        },
+        {
+          "text": "Organisms are adapted to their environment",
+          "explanation": "That is true."
+        },
+        {
+          "text": "Living things can be classified",
+          "explanation": "That is true."
+        }
+      ],
+      "answer": 0,
+      "explanation": "His idea of evolution was right, his mechanism wrong.",
+      "difficulty": 2,
+      "tags": ["Lamarck"]
+    },
+    {
+      "id": "bio.general.t50.q02",
+      "type": "fill_blank",
+      "prompt": "Darwin published On the Origin of Species in the year ___.",
+      "answer": ["1859"],
+      "explanation": "After the Beagle voyage and decades of study.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t50.q03",
+      "type": "multiple",
+      "prompt": "Which facts lead to a struggle for existence? Select all that apply.",
+      "options": [
+        {
+          "text": "Organisms reproduce in geometric progression",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Resources are limited",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Every offspring survives",
+          "explanation": "No: most do not."
+        },
+        {
+          "text": "Populations grow without limit",
+          "explanation": "No: they stay roughly stable."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "More are born than can survive.",
+      "difficulty": 2,
+      "tags": ["premises"]
+    },
+    {
+      "id": "bio.general.t50.q04",
+      "type": "matching",
+      "prompt": "Match each example to the form of struggle for existence.",
+      "pairs": [
+        {
+          "left": "Two wolves fighting over prey",
+          "right": "Intraspecific"
+        },
+        {
+          "left": "A fox hunting hares",
+          "right": "Interspecific"
+        },
+        {
+          "left": "Plants dying in a drought",
+          "right": "With abiotic conditions"
+        }
+      ],
+      "explanation": "Same species, different species, non-living factors.",
+      "difficulty": 2,
+      "tags": ["struggle"]
+    },
+    {
+      "id": "bio.general.t50.q05",
+      "type": "single",
+      "prompt": "Why is intraspecific struggle the most intense?",
+      "options": [
+        {
+          "text": "Members of one species need exactly the same resources",
+          "explanation": "Right."
+        },
+        {
+          "text": "They are always predators of each other",
+          "explanation": "No."
+        },
+        {
+          "text": "Abiotic factors don't affect them",
+          "explanation": "They do."
+        },
+        {
+          "text": "They have different diets",
+          "explanation": "Opposite."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Same food, space and mates.",
+      "difficulty": 2,
+      "tags": ["struggle"]
+    },
+    {
+      "id": "bio.general.t50.q06",
+      "type": "true_false",
+      "prompt": "Natural selection acts on hereditary variation.",
+      "answer": true,
+      "explanation": "True. Only inherited traits can be passed to the next generation.",
+      "difficulty": 2,
+      "tags": ["selection"]
+    },
+    {
+      "id": "bio.general.t50.q07",
+      "type": "single",
+      "prompt": "How does artificial selection differ from natural selection?",
+      "options": [
+        {
+          "text": "Humans choose traits useful to people",
+          "explanation": "Right."
+        },
+        {
+          "text": "It doesn't need hereditary variation",
+          "explanation": "It does."
+        },
+        {
+          "text": "It works only on animals",
+          "explanation": "Also on plants."
+        },
+        {
+          "text": "It can't change populations",
+          "explanation": "It created all breeds."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Natural selection favours traits useful to the organism.",
+      "difficulty": 2,
+      "tags": ["artificial"]
+    },
+    {
+      "id": "bio.general.t50.q08",
+      "type": "matching",
+      "prompt": "Match each form of selection to an example.",
+      "pairs": [
+        {
+          "left": "Stabilising",
+          "right": "Very light and very heavy newborns survive less often"
+        },
+        {
+          "left": "Directional",
+          "right": "Dark moths spread on sooty trees"
+        },
+        {
+          "left": "Disruptive",
+          "right": "Small and large beaks are favoured, medium ones not"
+        }
+      ],
+      "explanation": "Average kept, shifted, or split.",
+      "difficulty": 3,
+      "tags": ["forms"]
+    },
+    {
+      "id": "bio.general.t50.q09",
+      "type": "single",
+      "prompt": "Which form of selection works when conditions stay the same for a long time?",
+      "options": [
+        {
+          "text": "Stabilising",
+          "explanation": "Right."
+        },
+        {
+          "text": "Directional",
+          "explanation": "It works when conditions change."
+        },
+        {
+          "text": "Disruptive",
+          "explanation": "It favours extremes."
+        },
+        {
+          "text": "Artificial",
+          "explanation": "Humans do that."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It removes deviations from the average.",
+      "difficulty": 2,
+      "tags": ["forms"]
+    },
+    {
+      "id": "bio.general.t50.q10",
+      "type": "ordering",
+      "prompt": "Put Darwin's chain of reasoning in order.",
+      "items": [
+        "More offspring are born than can survive",
+        "Struggle for existence",
+        "Individuals with useful variations survive and reproduce more",
+        "Useful traits spread; adaptations form"
+      ],
+      "explanation": "Overproduction, struggle, selection, adaptation.",
+      "difficulty": 2,
+      "tags": ["logic"]
+    },
+    {
+      "id": "bio.general.t50.q11",
+      "type": "single",
+      "prompt": "The peacock's large tail is best explained by which kind of selection?",
+      "options": [
+        {
+          "text": "Sexual selection",
+          "explanation": "Right: it helps win mates."
+        },
+        {
+          "text": "Stabilising selection",
+          "explanation": "No."
+        },
+        {
+          "text": "Artificial selection",
+          "explanation": "Humans didn't breed it."
+        },
+        {
+          "text": "Use and disuse",
+          "explanation": "That is Lamarck's idea."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A trait can spread because it helps reproduction.",
+      "difficulty": 2,
+      "tags": ["sexual"]
+    },
+    {
+      "id": "bio.general.t50.q12",
+      "type": "true_false",
+      "prompt": "Alfred Russel Wallace reached the idea of natural selection independently of Darwin.",
+      "answer": true,
+      "explanation": "True. Their papers were presented together in 1858.",
+      "difficulty": 2,
+      "tags": ["history"]
+    }
+  ],
+  "sources": [
+    "Darwin's evolutionary theory. Struggle for existence. Natural selection."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18 and 19, and Darwin, On the Origin of Species, chapters 3 and 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
