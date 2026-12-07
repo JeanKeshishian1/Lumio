@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { connection } from "next/server";
 
+import { AchievementCelebration } from "@/components/fun/AchievementCelebration";
 import { BadgeGrid } from "@/components/fun/BadgeGrid";
 import { LevelCard } from "@/components/fun/LevelCard";
 import { InstallCard } from "@/components/pwa/InstallCard";
@@ -27,6 +28,10 @@ export default async function MePage() {
 
       {achievements ? (
         <>
+          <AchievementCelebration
+            level={achievements.level.level}
+            badges={achievements.badges.filter((b) => b.earned)}
+          />
           <LevelCard xp={achievements.xp} level={achievements.level} />
           <BadgeGrid badges={achievements.badges} />
         </>
