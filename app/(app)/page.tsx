@@ -1,21 +1,52 @@
-import Link from "next/link";
-
 import { AchievementCelebration } from "@/components/fun/AchievementCelebration";
 import { LevelCard } from "@/components/fun/LevelCard";
+import { Lumi } from "@/components/fun/Lumi";
 import { StreakCard } from "@/components/fun/StreakCard";
-import { PageHeader } from "@/components/shell/PageHeader";
+import { ReviewDueCard } from "@/components/today/ReviewDueCard";
+import { UpNextCard } from "@/components/today/UpNextCard";
+import { lumiMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
+import { getReviewOverview } from "@/lib/learn/review";
+import { getSubjectTrees } from "@/lib/learn/state";
 import { getStreak } from "@/lib/learn/streak";
+import { getTodayHeader } from "@/lib/learn/today";
 
+/** Today, the home screen (docs/PLAN.md 3.8). */
 export default async function TodayPage() {
   // The streak first: it closes finished days, which badges read.
   const streak = await getStreak();
-  const achievements = await getAchievements();
+  const [achievements, header, trees, review] = await Promise.all([
+    getAchievements(),
+    getTodayHeader(),
+    getSubjectTrees(),
+    getReviewOverview(),
+  ]);
+  const mood = lumiMood(streak?.todayCounted ?? false, streak?.yesterday);
+
   return (
     <>
-      <PageHeader title="Today">
-        Your daily plan and reviews will live here.
-      </PageHeader>
+      <header className="flex items-center justify-between gap-4 pt-2">
+        <div className="flex flex-col gap-1">
+          <p className="text-muted text-sm font-semibold">{header.dateLabel}</p>
+          <h1 className="font-serif text-3xl font-semibold">
+            {header.greeting}
+          </h1>
+          {header.exams.length ? (
+            <ul className="mt-1 flex flex-wrap gap-2">
+              {header.exams.map((exam) => (
+                <li
+                  key={exam.subjectId}
+                  className="bg-accent-soft text-accent-strong rounded-full px-3 py-1 text-xs font-semibold"
+                >
+                  {exam.title} exam in {exam.days} day
+                  {exam.days === 1 ? "" : "s"}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </div>
+        <Lumi mood={mood} />
+      </header>
 
       {achievements ? (
         <AchievementCelebration
@@ -24,22 +55,16 @@ export default async function TodayPage() {
         />
       ) : null}
       {streak ? <StreakCard streak={streak} /> : null}
+
+      {trees.map((subject) => (
+        <UpNextCard key={subject.id} subject={subject} />
+      ))}
+
+      <ReviewDueCard questions={review.dueQuestions} cards={review.dueCards} />
+
       {achievements ? (
         <LevelCard xp={achievements.xp} level={achievements.level} />
       ) : null}
-
-      {/* A preview of the summary-card style the Today screen will use. */}
-      <section className="rounded-card bg-surface shadow-card flex flex-col gap-4 p-6">
-        <p className="text-muted text-sm font-semibold">Topics done</p>
-        <p className="font-serif text-6xl font-semibold">0</p>
-        <p>A calm start is still a start.</p>
-        <Link
-          href="/learn"
-          className="bg-accent text-accent-contrast inline-flex min-h-11 items-center justify-center rounded-full px-6 font-bold transition-transform active:scale-95"
-        >
-          Start learning
-        </Link>
-      </section>
     </>
   );
 }
