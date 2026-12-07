@@ -1,0 +1,491 @@
+{
+  "id": "chem.organic.t29",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c02",
+  "number": 29,
+  "title": "Alkenes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure and isomerism",
+        "body": "**Alkenes** are unsaturated hydrocarbons with **one C=C double bond** and the general formula **CₙH₂ₙ** (n ≥ 2). The two carbons of the double bond are **sp²**: they and the four atoms joined to them lie in **one plane**, with angles of about **120°**. The double bond is one **σ bond** plus one weaker **π bond**, which is where alkenes react. Rotation about the double bond is blocked.\n\nThe simplest alkene is **ethene** (ethylene) CH₂=CH₂, then **propene** CH₂=CH–CH₃ and the butenes. Ethene to butene are gases.\n\nAlkenes show four kinds of isomerism:\n\n- **chain**: but-1-ene and 2-methylpropene;\n- **position of the double bond**: but-1-ene CH₂=CH–CH₂–CH₃ and but-2-ene CH₃–CH=CH–CH₃;\n- **between classes**, with cycloalkanes (C₄H₈: butene and cyclobutane);\n- **cis–trans (geometric)**: in but-2-ene the two CH₃ groups can be on the same side (**cis**) or opposite sides (**trans**) of the double bond. This needs two different groups on each double-bond carbon.\n\n**Naming**: take the longest chain that contains the double bond, number it from the end **nearer the double bond**, and use the ending **-ene** with the number of its first carbon: CH₃–CH=CH–CH₂–CH₃ is **pent-2-ene**."
+      },
+      {
+        "heading": "How alkenes are made",
+        "body": "- **Cracking** and **dehydrogenation** of alkanes (industry): C₂H₆ → CH₂=CH₂ + H₂.\n- **Dehydration of alcohols**, heating with concentrated H₂SO₄ above 140 °C: C₂H₅OH → CH₂=CH₂ + H₂O.\n- **Dehydrohalogenation**, heating a haloalkane with an **alcoholic** solution of KOH: CH₃–CH₂Br + KOH → CH₂=CH₂ + KBr + H₂O.\n- **Dehalogenation** of a 1,2-dihaloalkane with zinc: CH₂Br–CH₂Br + Zn → CH₂=CH₂ + ZnBr₂.\n\nWhen there is a choice, hydrogen is removed mainly from the neighbouring carbon that has **fewer** hydrogens (**Zaitsev's rule**), so butan-2-ol gives mostly but-2-ene."
+      },
+      {
+        "heading": "Addition reactions",
+        "body": "The π bond breaks easily, so the typical reactions of alkenes are **additions**:\n\n- **Hydrogenation** (Ni, Pt): CH₂=CH₂ + H₂ → CH₃–CH₃.\n- **Halogenation**: CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br (1,2-dibromoethane). Alkenes quickly **decolourise bromine water**: this is a test for a multiple bond.\n- **Adding hydrogen halides**: CH₂=CH₂ + HBr → CH₃–CH₂Br.\n- **Hydration** (acid catalyst, heat, pressure): CH₂=CH₂ + H₂O → C₂H₅OH. This is how much ethanol is made.\n\nFor an unsymmetrical alkene, **Markovnikov's rule** says that the hydrogen of HX or H₂O adds to the double-bond carbon that **already has more hydrogens**: CH₂=CH–CH₃ + HBr → CH₃–CHBr–CH₃ (2-bromopropane)."
+      },
+      {
+        "heading": "Oxidation and polymerisation",
+        "body": "- **Combustion**: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O; alkenes burn with a brighter, smokier flame than alkanes.\n- **Mild oxidation** by cold, dilute potassium permanganate (**Wagner reaction**) gives a diol, and the purple colour disappears: 3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3HO–CH₂–CH₂–OH + 2MnO₂ + 2KOH. This is the second test for a double bond.\n- **Polymerisation**: many molecules join into a long chain, nCH₂=CH₂ → (–CH₂–CH₂–)ₙ (**polyethylene**). Propene gives **polypropylene**. The small molecule is the **monomer**, the repeating unit is the **structural unit**, and n is the **degree of polymerisation**.\n\nEthene is the most produced organic chemical. It is used to make polyethylene, ethanol, ethylene glycol and other chemicals. It is also a **plant hormone** that speeds up fruit ripening."
+      }
+    ],
+    "keyPoints": [
+      "Alkenes CₙH₂ₙ have one C=C (σ + π); the double-bond carbons are sp², planar, 120°.",
+      "Isomerism: chain, double-bond position, with cycloalkanes, and cis–trans; names end in -ene with the lowest number for the double bond.",
+      "Made by cracking/dehydrogenation, dehydrating alcohols (H₂SO₄, >140 °C), haloalkanes + alcoholic KOH, or dihaloalkanes + Zn.",
+      "Typical reactions are additions (H₂, Br₂, HX, H₂O); Markovnikov: H goes to the carbon with more H.",
+      "Bromine water and KMnO₄ solution are decolourised: tests for a double bond.",
+      "Alkenes polymerise: ethene → polyethylene, propene → polypropylene."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t29.f01",
+      "front": "General formula of alkenes",
+      "back": "CₙH₂ₙ."
+    },
+    {
+      "id": "chem.organic.t29.f02",
+      "front": "Hybridisation of double-bond carbons",
+      "back": "sp², planar, 120°."
+    },
+    {
+      "id": "chem.organic.t29.f03",
+      "front": "Make-up of a C=C bond",
+      "back": "One σ bond and one π bond."
+    },
+    {
+      "id": "chem.organic.t29.f04",
+      "front": "Cis–trans isomers of but-2-ene",
+      "back": "CH₃ groups on the same side (cis) or opposite sides (trans)."
+    },
+    {
+      "id": "chem.organic.t29.f05",
+      "front": "Interclass isomers of alkenes",
+      "back": "Cycloalkanes."
+    },
+    {
+      "id": "chem.organic.t29.f06",
+      "front": "Ethene from ethanol",
+      "back": "C₂H₅OH → C₂H₄ + H₂O (conc. H₂SO₄, >140 °C)."
+    },
+    {
+      "id": "chem.organic.t29.f07",
+      "front": "Ethene from bromoethane",
+      "back": "C₂H₅Br + KOH (alcoholic) → C₂H₄ + KBr + H₂O."
+    },
+    {
+      "id": "chem.organic.t29.f08",
+      "front": "Zaitsev's rule",
+      "back": "In elimination, H leaves mainly from the carbon with fewer H atoms."
+    },
+    {
+      "id": "chem.organic.t29.f09",
+      "front": "Markovnikov's rule",
+      "back": "In adding HX or H₂O, H goes to the double-bond carbon with more H."
+    },
+    {
+      "id": "chem.organic.t29.f10",
+      "front": "Propene + HBr",
+      "back": "2-bromopropane."
+    },
+    {
+      "id": "chem.organic.t29.f11",
+      "front": "Hydration of ethene",
+      "back": "CH₂=CH₂ + H₂O → C₂H₅OH."
+    },
+    {
+      "id": "chem.organic.t29.f12",
+      "front": "Tests for a C=C bond",
+      "back": "Decolourises bromine water and KMnO₄ solution."
+    },
+    {
+      "id": "chem.organic.t29.f13",
+      "front": "Wagner reaction",
+      "back": "Alkene + cold dilute KMnO₄ → diol (e.g. ethylene glycol)."
+    },
+    {
+      "id": "chem.organic.t29.f14",
+      "front": "Polyethylene",
+      "back": "(–CH₂–CH₂–)ₙ, made by polymerising ethene."
+    },
+    {
+      "id": "chem.organic.t29.f15",
+      "front": "Ethene in plants",
+      "back": "A hormone that speeds up fruit ripening."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t29.e01",
+      "prompt": "What mass of bromine reacts with 2.24 L of ethene (STP)? (M(Br₂) = 160 g/mol)",
+      "answer": 16,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.24 / 22.4 * 160",
+      "hints": ["CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br: 1 : 1."],
+      "solution": "n(C₂H₄) = 0.1 mol = n(Br₂); m = 0.1 × 160 = **16 g**."
+    },
+    {
+      "id": "chem.organic.t29.e02",
+      "prompt": "What volume of ethene (STP) can be made by dehydrating 9.2 g of ethanol? (M(C₂H₅OH) = 46 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "9.2 / 46 * 22.4",
+      "hints": ["C₂H₅OH → C₂H₄ + H₂O."],
+      "solution": "n = 0.2 mol; V = 0.2 × 22.4 = **4.48 L**."
+    },
+    {
+      "id": "chem.organic.t29.e03",
+      "prompt": "What mass of ethanol forms by hydration of 5.6 L of ethene (STP)? (M(C₂H₅OH) = 46 g/mol)",
+      "answer": 11.5,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 22.4 * 46",
+      "hints": ["CH₂=CH₂ + H₂O → C₂H₅OH."],
+      "solution": "n = 0.25 mol; m = 0.25 × 46 = **11.5 g**."
+    },
+    {
+      "id": "chem.organic.t29.e04",
+      "prompt": "What volume of hydrogen (STP) is needed to hydrogenate 8.4 g of propene? (M(C₃H₆) = 42 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "8.4 / 42 * 22.4",
+      "hints": ["C₃H₆ + H₂ → C₃H₈."],
+      "solution": "n = 0.2 mol; V = **4.48 L**."
+    },
+    {
+      "id": "chem.organic.t29.e05",
+      "prompt": "What mass of 1,2-dibromoethane forms from 5.6 g of ethene? (M: C₂H₄ 28, C₂H₄Br₂ 188 g/mol)",
+      "answer": 37.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 28 * 188",
+      "hints": ["C₂H₄ + Br₂ → C₂H₄Br₂."],
+      "solution": "n = 0.2 mol; m = 0.2 × 188 = **37.6 g**."
+    },
+    {
+      "id": "chem.organic.t29.e06",
+      "prompt": "0.7 g of an alkene exactly decolourises 16 g of bromine water containing 10% Br₂. How many carbon atoms are in the alkene? (M(Br₂) = 160 g/mol; Ar: C 12, H 1)",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "0.7 / (16 * 0.1 / 160) / 14",
+      "hints": [
+        "n(Br₂) = 16 × 0.1 / 160.",
+        "n(alkene) = n(Br₂); for CₙH₂ₙ, M = 14n."
+      ],
+      "solution": "1. m(Br₂) = 1.6 g, n = 0.01 mol = n(alkene).\n2. M = 0.7 / 0.01 = 70 g/mol.\n3. 14n = 70, n = **5**: C₅H₁₀, a pentene."
+    },
+    {
+      "id": "chem.organic.t29.e07",
+      "prompt": "What mass of polyethylene can be made from 112 L of ethene (STP), if all of it polymerises? (M(C₂H₄) = 28 g/mol)",
+      "answer": 140,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "112 / 22.4 * 28",
+      "hints": [
+        "Polymerisation adds nothing and removes nothing: the polymer's mass equals the monomer's."
+      ],
+      "solution": "n = 5 mol; m = 5 × 28 = **140 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t29.q01",
+      "type": "single",
+      "prompt": "What is the bond angle around the double-bond carbons of an alkene?",
+      "options": [
+        {
+          "text": "120°",
+          "explanation": "Right: sp², planar."
+        },
+        {
+          "text": "109.5°",
+          "explanation": "That is sp³."
+        },
+        {
+          "text": "180°",
+          "explanation": "That is sp."
+        },
+        {
+          "text": "90°",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The double-bond carbons and their four neighbours lie in one plane.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t29.q02",
+      "type": "true_false",
+      "prompt": "But-1-ene has cis and trans isomers.",
+      "answer": false,
+      "explanation": "False. Its first carbon carries two identical H atoms; but-2-ene does have cis and trans forms.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t29.q03",
+      "type": "single",
+      "prompt": "What is the name of CH₃–CH=CH–CH₂–CH₃?",
+      "options": [
+        {
+          "text": "Pent-2-ene",
+          "explanation": "Right: number from the end nearer the double bond."
+        },
+        {
+          "text": "Pent-3-ene",
+          "explanation": "Number from the other end to get the lower number."
+        },
+        {
+          "text": "Pentane",
+          "explanation": "Pentane has no double bond."
+        },
+        {
+          "text": "2-methylbut-2-ene",
+          "explanation": "The chain isn't branched."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The double bond starts at carbon 2.",
+      "difficulty": 2,
+      "tags": ["nomenclature"]
+    },
+    {
+      "id": "chem.organic.t29.q04",
+      "type": "multiple",
+      "prompt": "Which are isomers of but-1-ene? Select all that apply.",
+      "options": [
+        {
+          "text": "But-2-ene",
+          "explanation": "Yes: position isomer."
+        },
+        {
+          "text": "2-methylpropene",
+          "explanation": "Yes: chain isomer."
+        },
+        {
+          "text": "Cyclobutane",
+          "explanation": "Yes: interclass isomer."
+        },
+        {
+          "text": "Butane",
+          "explanation": "No: C₄H₁₀."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "All are C₄H₈.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t29.q05",
+      "type": "matching",
+      "prompt": "Match each starting material and reagent to its type of reaction giving ethene.",
+      "pairs": [
+        {
+          "left": "C₂H₅OH + conc. H₂SO₄, heat",
+          "right": "Dehydration"
+        },
+        {
+          "left": "C₂H₅Br + alcoholic KOH",
+          "right": "Dehydrohalogenation"
+        },
+        {
+          "left": "C₂H₆, catalyst, heat",
+          "right": "Dehydrogenation"
+        },
+        {
+          "left": "CH₂Br–CH₂Br + Zn",
+          "right": "Dehalogenation"
+        }
+      ],
+      "explanation": "Each removes a small molecule to form the double bond.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t29.q06",
+      "type": "single",
+      "prompt": "What is the main product of propene with hydrogen bromide?",
+      "options": [
+        {
+          "text": "2-bromopropane",
+          "explanation": "Right: Markovnikov's rule."
+        },
+        {
+          "text": "1-bromopropane",
+          "explanation": "H goes to the carbon with more H, so Br goes to the middle carbon."
+        },
+        {
+          "text": "1,2-dibromopropane",
+          "explanation": "That comes from Br₂."
+        },
+        {
+          "text": "Propane",
+          "explanation": "That comes from H₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "CH₂=CH–CH₃ + HBr → CH₃–CHBr–CH₃.",
+      "difficulty": 2,
+      "tags": ["Markovnikov"]
+    },
+    {
+      "id": "chem.organic.t29.q07",
+      "type": "single",
+      "prompt": "Which alcohol is the main product of hydration of propene?",
+      "options": [
+        {
+          "text": "Propan-2-ol",
+          "explanation": "Right: OH goes to the middle carbon."
+        },
+        {
+          "text": "Propan-1-ol",
+          "explanation": "That would break Markovnikov's rule."
+        },
+        {
+          "text": "Ethanol",
+          "explanation": "That comes from ethene."
+        },
+        {
+          "text": "Propane-1,2-diol",
+          "explanation": "That comes from mild oxidation with KMnO₄."
+        }
+      ],
+      "answer": 0,
+      "explanation": "H adds to CH₂, and OH to the CH carbon.",
+      "difficulty": 2,
+      "tags": ["Markovnikov"]
+    },
+    {
+      "id": "chem.organic.t29.q08",
+      "type": "multiple",
+      "prompt": "Which observations show that a hydrocarbon has a C=C bond? Select all that apply.",
+      "options": [
+        {
+          "text": "It decolourises bromine water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It decolourises potassium permanganate solution",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It burns",
+          "explanation": "No: all hydrocarbons burn."
+        },
+        {
+          "text": "It is a gas",
+          "explanation": "No: that says nothing about bonding."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Both reagents react with the π bond.",
+      "difficulty": 1,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t29.q09",
+      "type": "fill_blank",
+      "prompt": "Polymerisation of ethene gives ___.",
+      "answer": ["polyethylene", "polyethene", "polythene"],
+      "explanation": "nCH₂=CH₂ → (–CH₂–CH₂–)ₙ.",
+      "difficulty": 1,
+      "tags": ["polymers"]
+    },
+    {
+      "id": "chem.organic.t29.q10",
+      "type": "matching",
+      "prompt": "Match each reaction of ethene to its product.",
+      "pairs": [
+        {
+          "left": "+ H₂ (Ni)",
+          "right": "Ethane"
+        },
+        {
+          "left": "+ H₂O (acid, heat)",
+          "right": "Ethanol"
+        },
+        {
+          "left": "+ HBr",
+          "right": "Bromoethane"
+        },
+        {
+          "left": "+ KMnO₄ (cold, dilute)",
+          "right": "Ethylene glycol"
+        }
+      ],
+      "explanation": "Addition and mild oxidation both break the π bond.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t29.q11",
+      "type": "true_false",
+      "prompt": "Ethene is a plant hormone that speeds up fruit ripening.",
+      "answer": true,
+      "explanation": "True. Ripe fruit releases ethene, which ripens fruit near it.",
+      "difficulty": 1,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t29.q12",
+      "type": "single",
+      "prompt": "Dehydration of butan-2-ol gives mainly which alkene?",
+      "options": [
+        {
+          "text": "But-2-ene",
+          "explanation": "Right: Zaitsev's rule."
+        },
+        {
+          "text": "But-1-ene",
+          "explanation": "It forms, but as the minor product."
+        },
+        {
+          "text": "2-methylpropene",
+          "explanation": "That has a different skeleton."
+        },
+        {
+          "text": "Cyclobutane",
+          "explanation": "That isn't an alkene."
+        }
+      ],
+      "answer": 0,
+      "explanation": "H leaves from the neighbouring carbon that has fewer H atoms.",
+      "difficulty": 2,
+      "tags": ["Zaitsev"]
+    },
+    {
+      "id": "chem.organic.t29.q13",
+      "type": "numeric",
+      "prompt": "What volume of oxygen (STP) is needed to burn 2.24 L of ethene?",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.24 * 3",
+      "explanation": "C₂H₄ + 3O₂ → 2CO₂ + 2H₂O: V(O₂) = 3 × 2.24 = 6.72 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Alkenes, structure, isomerism, nomenclature. Preparing methods and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 7 and 8, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
