@@ -1,0 +1,118 @@
+{
+  "id": "chem.organic.c01.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.organic.t26", "chem.organic.t27"],
+  "questions": [
+    {
+      "id": "chem.organic.c01.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each term to its example among the alkanes.",
+      "pairs": [
+        {
+          "left": "Homologues",
+          "right": "Methane and ethane"
+        },
+        {
+          "left": "Isomers",
+          "right": "Butane and 2-methylpropane"
+        },
+        {
+          "left": "Alkyl group",
+          "right": "CH₃– (methyl)"
+        }
+      ],
+      "explanation": "Homologues differ by CH₂; isomers share a formula but differ in structure.",
+      "difficulty": 2,
+      "tags": ["structure", "alkanes"]
+    },
+    {
+      "id": "chem.organic.c01.pair1.q02",
+      "type": "single",
+      "prompt": "Which statement about the carbon atoms in propane is true?",
+      "options": [
+        {
+          "text": "All three are sp³ with angles near 109.5°",
+          "explanation": "Right."
+        },
+        {
+          "text": "The middle carbon is sp²",
+          "explanation": "There are no double bonds in propane."
+        },
+        {
+          "text": "The carbon chain is perfectly straight",
+          "explanation": "It is zig-zag, because of the tetrahedral angles."
+        },
+        {
+          "text": "They are joined by π bonds",
+          "explanation": "Alkanes have only σ bonds."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Every carbon in an alkane is sp³ and forms four σ bonds.",
+      "difficulty": 2,
+      "tags": ["hybridisation", "alkanes"]
+    },
+    {
+      "id": "chem.organic.c01.pair1.q03",
+      "type": "multiple",
+      "prompt": "Which pairs are isomers? Select all that apply.",
+      "options": [
+        {
+          "text": "Pentane and 2,2-dimethylpropane",
+          "explanation": "Yes: both C₅H₁₂."
+        },
+        {
+          "text": "Ethanol and dimethyl ether",
+          "explanation": "Yes: both C₂H₆O."
+        },
+        {
+          "text": "Ethane and propane",
+          "explanation": "No: they are homologues."
+        },
+        {
+          "text": "Methane and chloromethane",
+          "explanation": "No: different compositions."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Isomers have the same molecular formula.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.c01.pair1.q04",
+      "type": "true_false",
+      "prompt": "Chlorination of methane in light is a free-radical substitution reaction.",
+      "answer": true,
+      "explanation": "True. Light splits Cl₂ into radicals, which replace H atoms.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.c01.pair1.q05",
+      "type": "numeric",
+      "prompt": "An alkane has a density relative to air of about 1.52. What is its molar mass, to the nearest whole number? (M(air) = 29 g/mol)",
+      "answer": 44,
+      "unit": "g/mol",
+      "tolerance": 0.5,
+      "check": "1.52 * 29",
+      "explanation": "M = 1.52 × 29 ≈ 44 g/mol: 14n + 2 = 44 gives n = 3, propane.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.organic.c01.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "The theory of chemical structure of organic compounds was proposed by A. M. ___ in 1861.",
+      "answer": ["Butlerov"],
+      "explanation": "Its central idea is that properties depend on structure as well as composition.",
+      "difficulty": 1,
+      "tags": ["structure theory"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 20, and OpenStax Organic Chemistry, chapters 3 and 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
