@@ -1,0 +1,187 @@
+{
+  "id": "bio.general.c20.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t58", "bio.general.t59"],
+  "questions": [
+    {
+      "id": "bio.general.c20.chapter.q01",
+      "type": "single",
+      "prompt": "Nodule bacteria on bean roots are an example of mutualism. Which cycle of the biosphere do they also drive?",
+      "options": [
+        {
+          "text": "The nitrogen cycle",
+          "explanation": "Right: they fix N₂ from the air."
+        },
+        {
+          "text": "The water cycle",
+          "explanation": "No."
+        },
+        {
+          "text": "The carbon cycle only",
+          "explanation": "Their key role is nitrogen."
+        },
+        {
+          "text": "None",
+          "explanation": "They are vital to it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The plant gets nitrogen; the bacteria get sugars.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q02",
+      "type": "single",
+      "prompt": "Lichens on bare rock slowly break it down and help form soil. Which function of living matter is this?",
+      "options": [
+        {
+          "text": "Destructive",
+          "explanation": "Right."
+        },
+        {
+          "text": "Concentration",
+          "explanation": "That is gathering elements."
+        },
+        {
+          "text": "Gas",
+          "explanation": "That is changing the air."
+        },
+        {
+          "text": "Energy",
+          "explanation": "That is capturing sunlight."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Lichens are pioneers of primary succession.",
+      "difficulty": 2,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which relationships benefit one partner and harm the other? Select all that apply.",
+      "options": [
+        {
+          "text": "Predation",
+          "explanation": "Yes: + / −."
+        },
+        {
+          "text": "Parasitism",
+          "explanation": "Yes: + / −."
+        },
+        {
+          "text": "Mutualism",
+          "explanation": "No: + / +."
+        },
+        {
+          "text": "Commensalism",
+          "explanation": "No: + / 0."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "The difference is whether the victim is killed quickly.",
+      "difficulty": 2,
+      "tags": ["relationships"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q04",
+      "type": "matching",
+      "prompt": "Match each example to the relationship.",
+      "pairs": [
+        {
+          "left": "Remora riding on a shark",
+          "right": "Commensalism"
+        },
+        {
+          "left": "Spruce shading out grasses",
+          "right": "Amensalism"
+        },
+        {
+          "left": "Squirrel and moose in one forest",
+          "right": "Neutralism"
+        }
+      ],
+      "explanation": "+ / 0, 0 / −, 0 / 0.",
+      "difficulty": 2,
+      "tags": ["relationships"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q05",
+      "type": "single",
+      "prompt": "Phytoplankton release much of the oxygen we breathe. Which function of living matter is this?",
+      "options": [
+        {
+          "text": "Gas",
+          "explanation": "Right."
+        },
+        {
+          "text": "Destructive",
+          "explanation": "No."
+        },
+        {
+          "text": "Concentration",
+          "explanation": "No."
+        },
+        {
+          "text": "Redox only",
+          "explanation": "The gas function fits best."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Organisms shape the air's composition.",
+      "difficulty": 2,
+      "tags": ["gas"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q06",
+      "type": "true_false",
+      "prompt": "Competition for the same limited resource benefits both species.",
+      "answer": false,
+      "explanation": "False. Both lose something (− / −).",
+      "difficulty": 2,
+      "tags": ["competition"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q07",
+      "type": "single",
+      "prompt": "Coal formed from ancient plants is which of Vernadsky's types of matter?",
+      "options": [
+        {
+          "text": "Biogenic",
+          "explanation": "Right."
+        },
+        {
+          "text": "Living",
+          "explanation": "It is no longer alive."
+        },
+        {
+          "text": "Inert",
+          "explanation": "It was made by organisms."
+        },
+        {
+          "text": "Bio-inert",
+          "explanation": "That is soil or silt."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Made by organisms, now not living.",
+      "difficulty": 2,
+      "tags": ["matter"]
+    },
+    {
+      "id": "bio.general.c20.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "Fungi that live on tree roots and help them absorb water and minerals form ___.",
+      "answer": ["mycorrhiza", "mycorrhizae", "mycorrhizas"],
+      "explanation": "A mutualism common in forests.",
+      "difficulty": 2,
+      "tags": ["mutualism"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 44, 45 and 46, and Vernadsky, The Biosphere)",
+    "reviewedAt": "2026-12-07"
+  }
+}
