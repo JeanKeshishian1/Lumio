@@ -408,7 +408,7 @@
   "sources": ["Cell inclusions."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 3 and 4, and OpenStax Anatomy and Physiology 2e, chapters 3 and 5)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Lipofuscin, Aleurone and Raphide articles)",
     "reviewedAt": "2026-12-07"
   }
 }

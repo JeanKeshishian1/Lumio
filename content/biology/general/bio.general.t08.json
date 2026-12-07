@@ -36,7 +36,7 @@
       },
       {
         "heading": "How cells are studied",
-        "body": "- The **light microscope** shows cells, nuclei, chloroplasts and large vacuoles; stains make structures visible. Its limit is about **0.2 µm**.\n- The **electron microscope** magnifies up to about a million times and showed the fine structure of membranes, ribosomes, the ER and the Golgi apparatus.\n- **Centrifugation** (cell fractionation) spins broken cells at increasing speeds to separate nuclei, mitochondria and ribosomes by size and density, so each can be studied on its own."
+        "body": "- The **light microscope** shows cells, nuclei, chloroplasts and large vacuoles; stains make structures visible. Its limit is about **0.2 µm**.\n- The **electron microscope** magnifies hundreds of thousands of times and showed the fine structure of membranes, ribosomes, the ER and the Golgi apparatus.\n- **Centrifugation** (cell fractionation) spins broken cells at increasing speeds to separate nuclei, mitochondria and ribosomes by size and density, so each can be studied on its own."
       }
     ],
     "keyPoints": [
@@ -408,7 +408,7 @@
   "sources": ["Cell structure."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 4.1, 4.3 and 4.4)",
     "reviewedAt": "2026-12-07"
   }
 }

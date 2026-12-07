@@ -24,7 +24,7 @@
       },
       {
         "heading": "How sex is inherited in humans",
-        "body": "- P: ♀ XX × ♂ XY\n- G: X; X and Y\n- Offspring: **XX** (girls) and **XY** (boys) in a **1 : 1** ratio.\n\nSo the **father's sperm decides** the child's sex, and each child has a **50%** chance of being a boy, regardless of earlier children. (In reality slightly more boys are born, about 105 boys per 100 girls.)\n\nOn the Y chromosome lies the **SRY gene** (sex-determining region of Y). Around the 7th week of development it switches on the formation of **testes**, whose hormones (testosterone) then direct male development. Without SRY, the embryo develops as a female. So the **presence of a Y** chromosome, not the number of X chromosomes, decides male sex in humans."
+        "body": "- P: ♀ XX × ♂ XY\n- G: X; X and Y\n- Offspring: **XX** (girls) and **XY** (boys) in a **1 : 1** ratio.\n\nSo the **father's sperm decides** the child's sex, and each child has a **50%** chance of being a boy, regardless of earlier children. (In reality slightly more boys are born, about 105 boys per 100 girls.)\n\nOn the Y chromosome lies the **SRY gene** (sex-determining region of Y). At about 6–8 weeks of development it switches on the formation of **testes**, whose hormones (testosterone) then direct male development. Without SRY, the embryo develops as a female. So the **presence of a Y** chromosome, not the number of X chromosomes, decides male sex in humans."
       },
       {
         "heading": "Types of sex determination",
@@ -429,7 +429,7 @@
   "sources": ["Inheritance of sex. Homogametic and heterogametic sex."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 13 and 43, and MedlinePlus Genetics: sex chromosome conditions)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's X chromosome, Testis-determining factor and Barr body articles)",
     "reviewedAt": "2026-12-07"
   }
 }

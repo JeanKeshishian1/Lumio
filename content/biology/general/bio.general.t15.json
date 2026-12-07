@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "What chromosomes are made of",
-        "body": "**Chromosomes** are the carriers of the genes. Chemically, each is made of **DNA** and **proteins**, mainly **histones** (together roughly equal shares by mass), with a little RNA. Each chromosome contains **one very long DNA molecule** (before it is copied).\n\nThe DNA of a single human cell, laid end to end, would be about **2 metres** long, yet it fits in a nucleus a few micrometres across. This is possible because it is **packed in several levels**:\n\n1. the **double helix**, about 2 nm wide;\n2. DNA wound almost twice around a bead of **eight histone proteins**, forming a **nucleosome**; a chain of nucleosomes looks like **beads on a string** (about 11 nm);\n3. the string coils into a thicker **fibre** (about 30 nm);\n4. the fibre forms **loops** attached to a protein scaffold;\n5. during division the loops coil further into the compact **metaphase chromosome**, thousands of times shorter than the stretched DNA."
+        "body": "**Chromosomes** are the carriers of the genes. Chemically, each is made of **DNA** and **proteins**, mainly **histones** (together roughly equal shares by mass), with a little RNA. Each chromosome contains **one very long DNA molecule** (before it is copied).\n\nThe DNA of a single human cell, laid end to end, would be about **2 metres** long, yet it fits in a nucleus a few micrometres across. This is possible because it is **packed in several levels**:\n\n1. the **double helix**, about 2 nm wide;\n2. DNA wound almost twice around a bead of **eight histone proteins**, forming a **nucleosome**; a chain of nucleosomes looks like **beads on a string** (about 10 nm);\n3. the string coils into a thicker **fibre** (about 30 nm);\n4. the fibre forms **loops** attached to a protein scaffold;\n5. during division the loops coil further into the compact **metaphase chromosome**, thousands of times shorter than the stretched DNA."
       },
       {
         "heading": "The metaphase chromosome",
@@ -63,7 +63,7 @@
     {
       "id": "bio.general.t15.f03",
       "front": "Beads on a string",
-      "back": "A chain of nucleosomes, about 11 nm thick."
+      "back": "A chain of nucleosomes, about 10 nm thick."
     },
     {
       "id": "bio.general.t15.f04",
@@ -410,7 +410,7 @@
   "sources": ["Chromosome structure."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10, 13 and 14)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 14.2, Nature Scitable on DNA packaging and Wikipedia's Centromere article)",
     "reviewedAt": "2026-12-07"
   }
 }

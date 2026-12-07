@@ -397,7 +397,7 @@
   "sources": ["Phagocytosis and pinocytosis."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 5, and OpenStax Anatomy and Physiology 2e, chapter 21)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the Nobel Prize summary of Mechnikov's work, the ASU Embryo Project on Mechnikov and Wikipedia's Pinocytosis article)",
     "reviewedAt": "2026-12-07"
   }
 }

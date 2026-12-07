@@ -431,7 +431,7 @@
   "sources": ["Sex-linked inheritance."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and MedlinePlus Genetics: X-linked recessive inheritance, haemophilia, colour vision deficiency)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.2, and Wikipedia's Drosophila melanogaster and Color blindness articles)",
     "reviewedAt": "2026-12-07"
   }
 }

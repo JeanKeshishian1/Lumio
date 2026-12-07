@@ -28,7 +28,7 @@
       },
       {
         "heading": "Lysosomes",
-        "body": "**Lysosomes**, discovered by Christian de Duve (1955), are small **single-membrane vesicles** filled with about **50 digestive (hydrolytic) enzymes** that break down proteins, nucleic acids, carbohydrates and lipids. They are made by the Golgi apparatus.\n\nThey carry out:\n\n- **digestion** of material taken in by phagocytosis and pinocytosis;\n- **autophagy**: breaking down the cell's own worn-out organelles and reusing their parts;\n- **autolysis**: destroying whole cells or tissues when needed, as when a **tadpole's tail** is absorbed during metamorphosis.\n\nThe membrane protects the rest of the cell from these enzymes."
+        "body": "**Lysosomes**, discovered by Christian de Duve in the 1950s, are small **single-membrane vesicles** filled with **more than 50 digestive (hydrolytic) enzymes** that break down proteins, nucleic acids, carbohydrates and lipids. They are made by the Golgi apparatus.\n\nThey carry out:\n\n- **digestion** of material taken in by phagocytosis and pinocytosis;\n- **autophagy**: breaking down the cell's own worn-out organelles and reusing their parts;\n- **autolysis**: destroying whole cells or tissues when needed, as when a **tadpole's tail** is absorbed during metamorphosis.\n\nThe membrane protects the rest of the cell from these enzymes."
       },
       {
         "heading": "Mitochondria",
@@ -41,7 +41,7 @@
       },
       {
         "heading": "Plastids",
-        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 4–10 µm long. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and leaves turn yellow in autumn or fruits ripen (chloroplasts → chromoplasts).",
+        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 3–10 µm across. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and leaves turn yellow in autumn or fruits ripen (chloroplasts → chromoplasts).",
         "figure": {
           "file": "bio.general.t11.chloroplast.svg",
           "alt": "A chloroplast cut lengthwise. Inside a double membrane, flat sacs called thylakoids are stacked into grana, which are joined by single membranes and surrounded by the fluid stroma. The chloroplast has its own DNA.",
@@ -413,7 +413,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 8)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 4.3 and 4.4, Wikipedia's Lysosome and Chloroplast articles, Encyclopedia.com on Keith Porter and a Journal of Cell Biology paper on lysosomes in tadpole tail resorption)",
     "reviewedAt": "2026-12-07"
   }
 }

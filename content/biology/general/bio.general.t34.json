@@ -434,7 +434,7 @@
   "sources": ["Monohybrid cross. First and second laws of Mendel."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Mendel's 1866 paper in translation)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.1, and Wikipedia's Gregor Mendel article)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -25,7 +25,7 @@
       },
       {
         "heading": "The players",
-        "body": "**Ribosomes** are made of **rRNA and proteins** and have two subunits. Eukaryotic ribosomes are **80S** (subunits 60S and 40S); bacterial ribosomes are **70S** (50S and 30S). The large subunit has three sites for tRNA: the **A site** (aminoacyl, where a new tRNA enters), the **P site** (peptidyl, holding the growing chain) and the **E site** (exit).\n\n**tRNA** is a small RNA folded into a **cloverleaf** shape. It has two key ends:\n\n- the **anticodon**, three bases that pair with a codon in the mRNA;\n- the **acceptor end** (3′ end, CCA), where the amino acid is attached.\n\n**Activation of amino acids.** Each amino acid is attached to its own tRNA by a specific enzyme, an **aminoacyl-tRNA synthetase**, using energy from **ATP**. There are 20 such enzymes, one per amino acid. Their accuracy is what makes the code work: the ribosome checks only the codon-anticodon pairing, not the amino acid itself."
+        "body": "**Ribosomes** are made of **rRNA and proteins** and have two subunits. Eukaryotic ribosomes are **80S** (subunits 60S and 40S); bacterial ribosomes are **70S** (50S and 30S). The large subunit has three sites for tRNA: the **A site** (aminoacyl, where a new tRNA enters), the **P site** (peptidyl, holding the growing chain) and the **E site** (exit).\n\n**tRNA** is a small RNA folded into a **cloverleaf** shape. It has two key ends:\n\n- the **anticodon**, three bases that pair with a codon in the mRNA;\n- the **acceptor end** (3′ end, CCA), where the amino acid is attached.\n\n**Activation of amino acids.** Each amino acid is attached to its own tRNA by a specific enzyme, an **aminoacyl-tRNA synthetase**, using energy from **ATP**. There is at least one such enzyme for each of the 20 amino acids. Their accuracy is what makes the code work: the ribosome checks only the codon-anticodon pairing, not the amino acid itself."
       },
       {
         "heading": "Three stages",
@@ -38,7 +38,7 @@
       },
       {
         "heading": "After translation",
-        "body": "One mRNA is usually read by many ribosomes at once, one behind another. Such a group is a **polysome** (polyribosome), and it makes many copies of the protein quickly.\n\nThe new chain then **folds** into its 3D shape, often helped by **chaperone** proteins. Many proteins are also modified: the first methionine may be removed, sugars or phosphate groups added, or the chain cut. Proteins made on the rough ER go on to the Golgi apparatus for processing and sorting.\n\nSome **antibiotics** work by blocking bacterial 70S ribosomes (for example tetracycline and streptomycin) without harming our 80S ribosomes much."
+        "body": "One mRNA is usually read by many ribosomes at once, one behind another. Such a group is a **polysome** (polyribosome), and it makes many copies of the protein quickly.\n\nThe new chain then **folds** into its 3D shape, often helped by **chaperone** proteins. Many proteins are also modified: the first methionine may be removed, sugars or phosphate groups added, or the chain cut. Proteins made on the rough ER go on to the Golgi apparatus for processing and sorting.\n\nSome **antibiotics** work by blocking bacterial 70S ribosomes (for example tetracycline and chloramphenicol) without harming our 80S ribosomes much."
       }
     ],
     "keyPoints": [
@@ -384,7 +384,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "Examples: tetracycline and streptomycin.",
+      "explanation": "Examples: tetracycline and chloramphenicol.",
       "difficulty": 3,
       "tags": ["antibiotics"]
     }
@@ -392,7 +392,7 @@
   "sources": ["Translation."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 15, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 15.5)",
     "reviewedAt": "2026-12-07"
   }
 }

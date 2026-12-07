@@ -33,7 +33,7 @@
       },
       {
         "heading": "Spermatogenesis in humans",
-        "body": "Sperm form in the walls of the **seminiferous tubules** of the testes. **Sertoli cells** in the tubule wall support and nourish the developing cells, and **Leydig cells** between the tubules make **testosterone**.\n\nSpermatogenesis begins at **puberty** and continues **throughout life**, producing millions of sperm a day. One cycle from spermatogonium to sperm takes about **two months** (roughly 64–74 days). Mature sperm finish maturing and are stored in the **epididymis**."
+        "body": "Sperm form in the walls of the **seminiferous tubules** of the testes. **Sertoli cells** in the tubule wall support and nourish the developing cells, and **Leydig cells** between the tubules make **testosterone**.\n\nSpermatogenesis begins at **puberty** and continues **throughout life**, producing hundreds of millions of sperm a day. One cycle from spermatogonium to sperm takes about **two and a half months** (72–74 days). Mature sperm finish maturing and are stored in the **epididymis**."
       },
       {
         "heading": "Oogenesis in humans",
@@ -44,7 +44,7 @@
       "Gametogenesis = spermatogenesis (testes) + oogenesis (ovaries).",
       "Periods: multiplication (mitosis, 2n2c), growth (2n4c), maturation (meiosis); males also have formation.",
       "One primary spermatocyte → four sperm; one primary oocyte → one egg + polar bodies.",
-      "Spermatogenesis happens in seminiferous tubules, from puberty for life, about two months per cycle.",
+      "Spermatogenesis happens in seminiferous tubules, from puberty for life, about two and a half months per cycle.",
       "Human oocytes stop in prophase I before birth and finish meiosis I just before ovulation.",
       "The ovulated oocyte waits at metaphase II; meiosis II finishes only at fertilisation."
     ]
@@ -345,8 +345,8 @@
       "prompt": "About how long does one cycle of human spermatogenesis take?",
       "options": [
         {
-          "text": "About two months",
-          "explanation": "Right: roughly 64–74 days."
+          "text": "About two and a half months",
+          "explanation": "Right: about 72–74 days."
         },
         {
           "text": "One day",
@@ -370,7 +370,7 @@
   "sources": ["Gametogenesis."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 27)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Spermatogenesis and Oogenesis articles)",
     "reviewedAt": "2026-12-07"
   }
 }

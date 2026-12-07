@@ -28,7 +28,7 @@
       },
       {
         "heading": "Natural and artificial",
-        "body": "**Natural** parthenogenesis happens on its own in the species listed above.\n\n**Artificial** parthenogenesis is triggered by scientists using chemicals, heat, cold, electric shocks or pricking the egg with a needle. The Russian zoologist **A. A. Tikhomirov** activated **silkworm** eggs this way in **1886**, and J. Loeb later did the same with sea urchin eggs. B. L. Astaurov used the method to breed all-female (or all-male) lines of silkworms, valued because females give more silk.\n\nRelated forms:\n\n- **Gynogenesis**: a sperm enters and activates the egg, but its nucleus **doesn't fuse** and breaks down, so the embryo has only maternal genes. Found in some fish, such as the silver crucian carp.\n- **Androgenesis**: the egg's own nucleus is lost or destroyed, and the embryo develops from the **sperm nucleus** in the egg's cytoplasm; it is mainly produced artificially.\n\nIn plants, **apomixis** is the formation of seeds without fertilisation (for example, in dandelions). Don't confuse it with **parthenocarpy**, the formation of **seedless fruit** without fertilisation (seedless bananas, some cucumbers)."
+        "body": "**Natural** parthenogenesis happens on its own in the species listed above.\n\n**Artificial** parthenogenesis is triggered by scientists using chemicals, heat, cold, electric shocks or pricking the egg with a needle. The Russian zoologist **A. A. Tikhomirov** activated **silkworm** eggs this way in **1886**, and J. Loeb later did the same with sea urchin eggs. From the 1930s B. L. Astaurov developed heat treatments of silkworm eggs that give parthenogenetic offspring, and methods to control the sex of silkworms, valued because males give more silk.\n\nRelated forms:\n\n- **Gynogenesis**: a sperm enters and activates the egg, but its nucleus **doesn't fuse** and breaks down, so the embryo has only maternal genes. Found in some fish, such as the Amazon molly, and in some salamanders.\n- **Androgenesis**: the egg's own nucleus is lost or destroyed, and the embryo develops from the **sperm nucleus** in the egg's cytoplasm; it is mainly produced artificially.\n\nIn plants, **apomixis** is the formation of seeds without fertilisation (for example, in dandelions). Don't confuse it with **parthenocarpy**, the formation of **seedless fruit** without fertilisation (seedless bananas, some cucumbers)."
       },
       {
         "heading": "Biological significance",
@@ -366,7 +366,7 @@
   "sources": ["Parthenogenesis."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and Encyclopaedia Britannica: parthenogenesis)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 43.1, Wikipedia's Parthenogenesis and Aleksandr Tikhomirov articles and Encyclopedia.com on B. L. Astaurov)",
     "reviewedAt": "2026-12-07"
   }
 }

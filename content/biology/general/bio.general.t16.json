@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "Four chromosome rules",
-        "body": "Studies of chromosomes in many species showed that they follow four general rules.\n\n**1. Constancy of number.** The body cells of every species have a **fixed number** of chromosomes, the same in all its individuals: humans **46**, chimpanzees 48, dogs 78, pea 14, maize 20, fruit fly 8. The number doesn't show how complex an organism is: a crayfish has over 200, while a horse roundworm has only 2.\n\n**2. Pairing.** In body (**somatic**) cells, chromosomes come in **pairs of homologous chromosomes**. The two homologues are alike in **size, shape and centromere position** and carry the **same genes in the same order** (though possibly different versions, or alleles, of them). One homologue comes from the **mother**, the other from the **father**.\n\n**3. Individuality.** Each pair of homologues differs from every other pair in size, shape and the genes it carries. Non-homologous chromosomes are not interchangeable.\n\n**4. Continuity.** Chromosomes **don't arise anew**: each comes from a pre-existing chromosome when its DNA is **copied** before division. This keeps the genetic information unbroken from cell to cell and from parents to offspring."
+        "body": "Studies of chromosomes in many species showed that they follow four general rules.\n\n**1. Constancy of number.** The body cells of every species have a **fixed number** of chromosomes, the same in all its individuals: humans **46**, chimpanzees 48, dogs 78, pea 14, maize 20, fruit fly 8. The number doesn't show how complex an organism is: a dog has more than a human, and one horse roundworm species has only 2.\n\n**2. Pairing.** In body (**somatic**) cells, chromosomes come in **pairs of homologous chromosomes**. The two homologues are alike in **size, shape and centromere position** and carry the **same genes in the same order** (though possibly different versions, or alleles, of them). One homologue comes from the **mother**, the other from the **father**.\n\n**3. Individuality.** Each pair of homologues differs from every other pair in size, shape and the genes it carries. Non-homologous chromosomes are not interchangeable.\n\n**4. Continuity.** Chromosomes **don't arise anew**: each comes from a pre-existing chromosome when its DNA is **copied** before division. This keeps the genetic information unbroken from cell to cell and from parents to offspring."
       },
       {
         "heading": "Diploid and haploid sets",
@@ -173,7 +173,7 @@
       "type": "true_false",
       "prompt": "Species with more chromosomes are always more complex.",
       "answer": false,
-      "explanation": "False. A crayfish has over 200; humans have 46.",
+      "explanation": "False. A dog has 78 chromosomes and a human 46.",
       "difficulty": 2,
       "tags": ["constancy"]
     },
@@ -381,7 +381,7 @@
   "sources": ["Chromosome rules."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10, 11 and 13)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's List of organisms by chromosome count and Parascaris univalens articles)",
     "reviewedAt": "2026-12-07"
   }
 }

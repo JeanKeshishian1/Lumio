@@ -37,7 +37,7 @@
       },
       {
         "heading": "RNA",
-        "body": "**RNA** (ribonucleic acid) contains **ribose** and the bases **A, G, C and U**: **uracil replaces thymine** and pairs with A. RNA is usually a **single chain** and much shorter than DNA. It is made on a DNA template (**transcription**) in the nucleus and works mostly in the cytoplasm. There are three main types:\n\n| Type | Share of cell RNA | Function |\n|---|---|---|\n| **mRNA** (messenger) | a few % | Carries the copy of a gene from DNA to the ribosomes |\n| **tRNA** (transfer) | about 10% | Smallest; brings amino acids to the ribosome; cloverleaf shape with an **anticodon** |\n| **rRNA** (ribosomal) | about 80% | With proteins, builds **ribosomes** |\n\nIn some viruses (influenza, HIV) RNA, not DNA, carries the genetic information.\n\n**ATP** (adenosine triphosphate) is also a nucleotide: adenine, ribose and **three phosphate groups**. Splitting off the last phosphate (ATP → ADP + phosphate) releases energy (roughly 30–40 kJ per mole), so ATP is the cell's universal **energy currency**."
+        "body": "**RNA** (ribonucleic acid) contains **ribose** and the bases **A, G, C and U**: **uracil replaces thymine** and pairs with A. RNA is usually a **single chain** and much shorter than DNA. It is made on a DNA template (**transcription**) in the nucleus and works mostly in the cytoplasm. There are three main types:\n\n| Type | Share of cell RNA | Function |\n|---|---|---|\n| **mRNA** (messenger) | a few % | Carries the copy of a gene from DNA to the ribosomes |\n| **tRNA** (transfer) | about 10–15% | Smallest; brings amino acids to the ribosome; cloverleaf shape with an **anticodon** |\n| **rRNA** (ribosomal) | about 80% | With proteins, builds **ribosomes** |\n\nIn some viruses (influenza, HIV) RNA, not DNA, carries the genetic information.\n\n**ATP** (adenosine triphosphate) is also a nucleotide: adenine, ribose and **three phosphate groups**. Splitting off the last phosphate (ATP → ADP + phosphate) releases energy (roughly 30–40 kJ per mole), so ATP is the cell's universal **energy currency**."
       },
       {
         "heading": "DNA and RNA compared",
@@ -473,7 +473,7 @@
   "sources": ["Nucleic acids. DNA and RNA. Structure and functions."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 3 and 14; every calculation re-solved)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 14.2, the Science History Institute on Friedrich Miescher and BioNumbers on the share of tRNA)",
     "reviewedAt": "2026-12-07"
   }
 }

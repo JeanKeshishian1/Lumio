@@ -190,7 +190,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 5)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t07-t09; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -392,7 +392,7 @@
   "sources": ["Meiosis, biological significance."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 11, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 21)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 11.1, and an OpenStax-based open textbook (Introductory Biology, OCLA) on independent assortment)",
     "reviewedAt": "2026-12-07"
   }
 }

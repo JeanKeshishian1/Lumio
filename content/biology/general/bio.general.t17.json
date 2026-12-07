@@ -404,7 +404,7 @@
   "sources": ["Genetic code and its characteristics."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 15, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the NLM Profiles in Science feature on deciphering the genetic code and Wikipedia's Genetic code and Vertebrate mitochondrial code articles)",
     "reviewedAt": "2026-12-07"
   }
 }

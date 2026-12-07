@@ -415,7 +415,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 3)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 3.2, 3.3 and 3.4, and Wikipedia's Metabolic water article)",
     "reviewedAt": "2026-12-07"
   }
 }

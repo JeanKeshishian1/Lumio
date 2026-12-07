@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Structure: the fluid mosaic model",
-        "body": "The **cell membrane** (plasma membrane, plasmalemma) surrounds every cell. It is very thin, about **7–10 nm**, and visible only with an electron microscope. The accepted picture of its structure is the **fluid mosaic model** (Singer and Nicolson, 1972):\n\n- The base is a **bilayer of phospholipids**. Their **hydrophilic heads** face the water outside and inside the cell; their **hydrophobic tails** point inwards, forming an oily core that water-soluble substances can't easily cross.\n- **Proteins** are set into the bilayer like tiles in a mosaic: **integral** (transmembrane) proteins pass right through it, while **peripheral** proteins sit on its surface.\n- In animal cells, **cholesterol** between the phospholipids controls how fluid the membrane is.\n- On the outer surface, short **carbohydrate chains** attached to proteins and lipids (glycoproteins, glycolipids) form the **glycocalyx**.\n\nThe membrane is **fluid**: lipids and many proteins drift sideways within the layer, and small breaks reseal by themselves.",
+        "body": "The **cell membrane** (plasma membrane, plasmalemma) surrounds every cell. It is very thin, about **5–10 nm**, and visible only with an electron microscope. The accepted picture of its structure is the **fluid mosaic model** (Singer and Nicolson, 1972):\n\n- The base is a **bilayer of phospholipids**. Their **hydrophilic heads** face the water outside and inside the cell; their **hydrophobic tails** point inwards, forming an oily core that water-soluble substances can't easily cross.\n- **Proteins** are set into the bilayer like tiles in a mosaic: **integral** (transmembrane) proteins pass right through it, while **peripheral** proteins sit on its surface.\n- In animal cells, **cholesterol** between the phospholipids controls how fluid the membrane is.\n- On the outer surface, short **carbohydrate chains** attached to proteins and lipids (glycoproteins, glycolipids) form the **glycocalyx**.\n\nThe membrane is **fluid**: lipids and many proteins drift sideways within the layer, and small breaks reseal by themselves.",
         "figure": {
           "file": "bio.general.t09.membrane.svg",
           "alt": "A patch of cell membrane cut through, with the outside of the cell at the top. Two layers of phospholipids face each other: round water-loving heads on the outside surfaces and pairs of water-fearing tails pointing inwards. An integral protein passes right through the bilayer; a peripheral protein sits on the inner surface; cholesterol lies among the tails; and short carbohydrate chains on the outer surface form the glycocalyx.",
@@ -42,7 +42,7 @@
     ],
     "keyPoints": [
       "Fluid mosaic model: a phospholipid bilayer with integral and peripheral proteins, cholesterol (animals) and a glycocalyx.",
-      "Hydrophilic heads face outwards, hydrophobic tails inwards; the membrane is 7–10 nm thick and fluid.",
+      "Hydrophilic heads face outwards, hydrophobic tails inwards; the membrane is 5–10 nm thick and fluid.",
       "Functions: barrier, selective permeability, transport, receptors, cell contacts, enzymes, membrane potential.",
       "Passive transport (diffusion, facilitated diffusion, osmosis) goes down the gradient and needs no ATP.",
       "Hypotonic solutions swell cells, hypertonic ones shrink them; 0.9% NaCl is isotonic for human cells.",
@@ -58,7 +58,7 @@
     {
       "id": "bio.general.t09.f02",
       "front": "Thickness of the cell membrane",
-      "back": "About 7–10 nm."
+      "back": "About 5–10 nm."
     },
     {
       "id": "bio.general.t09.f03",
@@ -338,8 +338,8 @@
       "type": "ordering",
       "prompt": "Put these in order from thinnest to thickest.",
       "items": [
-        "Cell membrane (7–10 nm)",
-        "Bacterium (1–10 µm)",
+        "Cell membrane (5–10 nm)",
+        "Bacterium (about 0.1–5 µm)",
         "Human cell (10–100 µm)"
       ],
       "explanation": "The membrane is a thousand times thinner than a cell.",
@@ -404,7 +404,7 @@
   "sources": ["Cell membrane. Structure and functions."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 5)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 5.1, 5.2 and 5.3)",
     "reviewedAt": "2026-12-07"
   }
 }

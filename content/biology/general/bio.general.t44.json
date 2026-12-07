@@ -405,7 +405,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Griffiths, Introduction to Genetic Analysis, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.2, and Wikipedia's Dominance (genetics), Andalusian chicken and Roan (color) articles)",
     "reviewedAt": "2026-12-07"
   }
 }

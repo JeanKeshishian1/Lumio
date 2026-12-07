@@ -13,7 +13,7 @@
     "sections": [
       {
         "heading": "Elements of living things",
-        "body": "About **80 chemical elements** have been found in living organisms, and **every one of them also occurs in non-living nature**: there are no special \"living\" elements. This is evidence that living and non-living nature share a common basis. What differs is the **proportions**: living things are rich in a few light elements.\n\nBy their amount in the cell, elements are grouped as:\n\n- **Macroelements**, present in large amounts. Four of them, **oxygen, carbon, hydrogen and nitrogen**, make up about **98%** of the mass of a cell (in the human body roughly O 65%, C 18%, H 10%, N 3%). They are the main elements of all organic compounds. The others, **P, S, K, Na, Ca, Mg, Cl and Fe**, together make up most of the remaining 2%. (Some references count iron as a trace element, since the body holds only a few grams.)\n- **Microelements (trace elements)**, needed in tiny amounts: **Zn, Cu, I, F, Mn, Co, Mo, B** and others.\n- **Ultramicroelements**, found in even smaller traces (for example Au, Ag, Hg, Ra); the role of many is still unclear.\n\nA trace element is not less important because it is scarce: lacking **iodine** causes thyroid disease (goitre), lacking **iron** causes anaemia."
+        "body": "Dozens of chemical elements have been found in living organisms (at least 60 can be detected in the human body), and **every one of them also occurs in non-living nature**: there are no special \"living\" elements. This is evidence that living and non-living nature share a common basis. What differs is the **proportions**: living things are rich in a few light elements.\n\nBy their amount in the cell, elements are grouped as:\n\n- **Macroelements**, present in large amounts. Four of them, **oxygen, carbon, hydrogen and nitrogen**, make up **over 95%** of the mass of living things (in the human body O 65%, C 18.5%, H 9.5%, N 2.6%; school books often round this to 98% of a cell). They are the main elements of all organic compounds. The others, **P, S, K, Na, Ca, Mg, Cl and Fe**, make up most of the rest. (Some references count iron as a trace element, since the body holds only a few grams.)\n- **Microelements (trace elements)**, needed in tiny amounts: **Zn, Cu, I, F, Mn, Co, Mo, B** and others.\n- **Ultramicroelements**, found in even smaller traces (for example Au, Ag, Hg, Ra); the role of many is still unclear.\n\nA trace element is not less important because it is scarce: lacking **iodine** causes thyroid disease (goitre), lacking **iron** causes anaemia."
       },
       {
         "heading": "What the elements do",
@@ -21,7 +21,7 @@
       },
       {
         "heading": "Water",
-        "body": "**Water** is the most abundant substance in a cell, usually **70–80%** of its mass. Young and active tissues hold more (an embryo over 90%, the brain about 85%); bone and tooth enamel much less.\n\nA water molecule is **polar**: the oxygen end is slightly negative and the hydrogen ends slightly positive. Neighbouring molecules join by **hydrogen bonds**. This explains its key properties:\n\n- **A universal solvent.** Ions and polar molecules (salts, sugars, amino acids) dissolve: they are **hydrophilic**. Non-polar substances (fats, oils) don't: they are **hydrophobic**.\n- **The medium and a reactant.** Most reactions of the cell happen in water, and water takes part in **hydrolysis** and in **photosynthesis**, where it is split to release oxygen.\n- **Transport**: blood, lymph and plant sap carry dissolved substances; **cohesion** between molecules lets water rise in plant vessels.\n- **High heat capacity** keeps temperatures steady, and evaporation of sweat or from leaves takes away a lot of heat, which **cools** the body.\n- **Shape and support**: water pressure inside plant cells (**turgor**) keeps them firm.\n- **Ice is less dense than water**, so it floats and insulates the water below it in winter."
+        "body": "**Water** is the most abundant substance in a cell, usually **70–80%** of its mass. Young and active tissues, such as an embryo or the brain, hold more; bone and tooth enamel much less.\n\nA water molecule is **polar**: the oxygen end is slightly negative and the hydrogen ends slightly positive. Neighbouring molecules join by **hydrogen bonds**. This explains its key properties:\n\n- **A universal solvent.** Ions and polar molecules (salts, sugars, amino acids) dissolve: they are **hydrophilic**. Non-polar substances (fats, oils) don't: they are **hydrophobic**.\n- **The medium and a reactant.** Most reactions of the cell happen in water, and water takes part in **hydrolysis** and in **photosynthesis**, where it is split to release oxygen.\n- **Transport**: blood, lymph and plant sap carry dissolved substances; **cohesion** between molecules lets water rise in plant vessels.\n- **High heat capacity** keeps temperatures steady, and evaporation of sweat or from leaves takes away a lot of heat, which **cools** the body.\n- **Shape and support**: water pressure inside plant cells (**turgor**) keeps them firm.\n- **Ice is less dense than water**, so it floats and insulates the water below it in winter."
       },
       {
         "heading": "Mineral salts",
@@ -30,7 +30,7 @@
     ],
     "keyPoints": [
       "About 80 elements occur in living things; none is unique to life.",
-      "O, C, H and N make up about 98% of a cell's mass; P, S, K, Na, Ca, Mg, Cl and Fe are the other macroelements.",
+      "O, C, H and N make up over 95% of living mass; P, S, K, Na, Ca, Mg, Cl and Fe are the other macroelements.",
       "Trace elements (Zn, Cu, I, F, Mn, Co...) are needed in tiny amounts but are vital: iodine for thyroid hormones, iron for haemoglobin.",
       "Water (70–80% of cell mass) is polar and hydrogen-bonded: a solvent, reaction medium, reactant, transport medium and temperature buffer.",
       "Salts work as ions: K⁺ inside and Na⁺ outside cells give the membrane potential; phosphate and bicarbonate buffers hold the pH.",
@@ -40,7 +40,7 @@
   "flashcards": [
     {
       "id": "bio.general.t01.f01",
-      "front": "Four elements that make up ~98% of a cell",
+      "front": "Four elements that make up over 95% of living mass",
       "back": "Oxygen, carbon, hydrogen, nitrogen."
     },
     {
@@ -119,7 +119,7 @@
     {
       "id": "bio.general.t01.q01",
       "type": "single",
-      "prompt": "Which four elements make up about 98% of a cell's mass?",
+      "prompt": "Which four elements make up over 95% of a cell's mass?",
       "options": [
         {
           "text": "O, C, H, N",
@@ -279,11 +279,11 @@
         },
         {
           "text": "Brain",
-          "explanation": "About 85% water."
+          "explanation": "Rich in water."
         },
         {
           "text": "Embryo",
-          "explanation": "Over 90%."
+          "explanation": "Very rich in water."
         },
         {
           "text": "Blood",
@@ -399,7 +399,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 2 and 3, and OpenStax Anatomy and Physiology 2e, chapter 26)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 2.2 and 3.2, Britannica on the chemistry of the cell and Wikipedia's Composition of the human body and Metabolic water articles)",
     "reviewedAt": "2026-12-07"
   }
 }

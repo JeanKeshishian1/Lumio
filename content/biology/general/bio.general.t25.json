@@ -411,7 +411,7 @@
   "sources": ["Germ cells. Ovum and sperm cell. Structure."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 27)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Spermatozoon and Egg cell articles and the University of Minnesota's open textbook on the egg as a single cell)",
     "reviewedAt": "2026-12-07"
   }
 }

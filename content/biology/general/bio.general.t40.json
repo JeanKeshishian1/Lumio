@@ -33,7 +33,7 @@
       },
       {
         "heading": "Morgan's law and gene maps",
-        "body": "**Morgan's law** (law of linked inheritance): *genes located on the same chromosome are inherited together (linked).* Linkage is **broken by crossing over**, and the **farther apart** two genes lie, the **more often** crossing over separates them.\n\nThe **recombination frequency** is the share of recombinant offspring:\n\n**recombination frequency (%) = recombinants / all offspring × 100**\n\nIt is used as a measure of distance: **1% recombination = 1 centimorgan (cM)**, also called a morganid. In Morgan's flies, B and V were about **17 cM** apart. The frequency can't exceed **50%**: genes far apart behave as if unlinked.\n\nUsing such distances, Morgan's student **A. Sturtevant** drew the first **genetic map** in 1913, showing the order of genes along a chromosome. If A–B = 12 cM, B–C = 5 cM and A–C = 17 cM, then B lies between A and C."
+        "body": "**Morgan's law** (law of linked inheritance): *genes located on the same chromosome are inherited together (linked).* Linkage is **broken by crossing over**, and the **farther apart** two genes lie, the **more often** crossing over separates them.\n\nThe **recombination frequency** is the share of recombinant offspring:\n\n**recombination frequency (%) = recombinants / all offspring × 100**\n\nIt is used as a measure of distance: **1% recombination = 1 centimorgan (cM)**, also called a morganid. In Morgan's flies, B and V were about **17 cM** apart. The frequency can't exceed **50%**: genes far apart behave as if unlinked.\n\nUsing such distances, Morgan's student **A. Sturtevant** published the first **genetic map** in 1913, showing the order of genes along a chromosome. If A–B = 12 cM, B–C = 5 cM and A–C = 17 cM, then B lies between A and C."
       },
       {
         "heading": "Chromosome theory of heredity",
@@ -357,7 +357,7 @@
     {
       "id": "bio.general.t40.q09",
       "type": "fill_blank",
-      "prompt": "The first genetic map was drawn in 1913 by Morgan's student Alfred ___.",
+      "prompt": "The first genetic map was published in 1913 by Morgan's student Alfred ___.",
       "answer": ["Sturtevant"],
       "explanation": "He used recombination frequencies as distances.",
       "difficulty": 2,
@@ -430,7 +430,7 @@
   "sources": ["Linked inheritance. Morgan’s law."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and Griffiths, Introduction to Genetic Analysis, chapter 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Genetic linkage, Alfred Sturtevant and Drosophila melanogaster articles and Penn State's open biology text on linked genes in Drosophila)",
     "reviewedAt": "2026-12-07"
   }
 }
