@@ -1,0 +1,417 @@
+{
+  "id": "bio.general.t47",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c16",
+  "number": 47,
+  "title": "Recombinative variation",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What recombinative variation is",
+        "body": "**Recombinative** (combinative) **variation** is **hereditary** variation that arises from **new combinations of existing genes**. The genes themselves don't change, as they do in mutations; they are **reshuffled**, so offspring get genotypes that neither parent had.\n\nIt is the reason brothers and sisters differ from each other and from their parents. Only **identical twins**, who come from one zygote, share the same genotype.\n\nIn sexually reproducing organisms it is the **main source** of the genetic diversity seen in every generation."
+      },
+      {
+        "heading": "Three sources",
+        "body": "**Crossing over** in **prophase I** of meiosis. Homologous chromosomes exchange segments, so a chromosome that goes into a gamete carries a **mix** of maternal and paternal alleles. It recombines **linked** genes.\n\n**Independent assortment** of homologous chromosomes in **anaphase I** of meiosis. Each pair is shared out independently, so a gamete gets a random mix of chromosomes from the two grandparents. For **n** pairs, one person can form **2ⁿ** kinds of gametes. In humans 2²³ is about **8.4 million**, even without crossing over.\n\n**Random fertilisation**: any of a father's sperm can meet any of a mother's eggs. Two people can therefore combine their gametes in about 8.4 million × 8.4 million, roughly **70 trillion**, ways, before crossing over is even counted.\n\nThe first two act in **meiosis**; the third acts at **fertilisation**."
+      },
+      {
+        "heading": "In other organisms",
+        "body": "Bacteria don't have meiosis, but they also recombine genes, by passing DNA between cells:\n\n- **conjugation**: transfer of DNA through a bridge between two cells;\n- **transformation**: uptake of free DNA from the surroundings (shown by F. Griffith with pneumococci in 1928);\n- **transduction**: transfer of DNA by viruses (bacteriophages).\n\nThis is how antibiotic resistance can spread quickly between bacteria."
+      },
+      {
+        "heading": "Significance",
+        "body": "- It creates **endless variety** of genotypes from a limited set of alleles, giving natural selection material to work on and helping populations **adapt** to changing conditions.\n- It explains new combinations of traits in crosses, such as the yellow-wrinkled and green-round peas of Mendel's dihybrid F2.\n- Breeders use it on purpose: by **crossing** (hybridisation) different varieties or breeds they combine useful traits of both parents in one organism, then select the best offspring.\n\nRecombination combines existing alleles in new ways; the alleles themselves first arose through mutation, which is the subject of the next topic."
+      }
+    ],
+    "keyPoints": [
+      "Recombinative variation is hereditary: new combinations of existing genes, with no change in the genes themselves.",
+      "Source 1: crossing over in prophase I recombines linked genes.",
+      "Source 2: independent assortment in anaphase I gives 2ⁿ gamete types (about 8.4 million in humans).",
+      "Source 3: random fertilisation multiplies the combinations (about 70 trillion for one couple).",
+      "Bacteria recombine genes by conjugation, transformation and transduction.",
+      "It fuels natural selection and is used in breeding by crossing; only identical twins share a genotype."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t47.f01",
+      "front": "Recombinative variation",
+      "back": "Hereditary variation from new combinations of existing genes."
+    },
+    {
+      "id": "bio.general.t47.f02",
+      "front": "Three sources of recombination",
+      "back": "Crossing over, independent assortment, random fertilisation."
+    },
+    {
+      "id": "bio.general.t47.f03",
+      "front": "Crossing over happens in",
+      "back": "Prophase I of meiosis."
+    },
+    {
+      "id": "bio.general.t47.f04",
+      "front": "Independent assortment happens in",
+      "back": "Anaphase I of meiosis."
+    },
+    {
+      "id": "bio.general.t47.f05",
+      "front": "Gamete types from n chromosome pairs",
+      "back": "2ⁿ."
+    },
+    {
+      "id": "bio.general.t47.f06",
+      "front": "Human gamete combinations (no crossing over)",
+      "back": "2²³ ≈ 8.4 million."
+    },
+    {
+      "id": "bio.general.t47.f07",
+      "front": "Zygote combinations for one couple",
+      "back": "About 70 trillion."
+    },
+    {
+      "id": "bio.general.t47.f08",
+      "front": "Only people with the same genotype",
+      "back": "Identical twins."
+    },
+    {
+      "id": "bio.general.t47.f09",
+      "front": "Bacterial conjugation",
+      "back": "DNA transfer through a bridge between cells."
+    },
+    {
+      "id": "bio.general.t47.f10",
+      "front": "Transformation",
+      "back": "Uptake of free DNA (Griffith, 1928)."
+    },
+    {
+      "id": "bio.general.t47.f11",
+      "front": "Transduction",
+      "back": "DNA transfer by viruses."
+    },
+    {
+      "id": "bio.general.t47.f12",
+      "front": "Use in breeding",
+      "back": "Crossing varieties to combine useful traits."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t47.e01",
+      "prompt": "An organism has 2n = 8. Ignoring crossing over, how many kinds of gametes can it form?",
+      "answer": 16,
+      "unit": "kinds",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2",
+      "hints": ["n = 4 chromosome pairs.", "Use 2ⁿ."],
+      "solution": "2⁴ = **16** kinds."
+    },
+    {
+      "id": "bio.general.t47.e02",
+      "prompt": "For an organism with 2n = 6, how many different zygote combinations can two parents produce, ignoring crossing over?",
+      "answer": 64,
+      "unit": "combinations",
+      "tolerance": 0,
+      "check": "(2 * 2 * 2) * (2 * 2 * 2)",
+      "hints": [
+        "Each parent forms 2³ kinds of gametes.",
+        "Multiply the two numbers."
+      ],
+      "solution": "1. Each parent: 2³ = 8 kinds.\n2. 8 × 8 = **64** combinations."
+    },
+    {
+      "id": "bio.general.t47.e03",
+      "prompt": "A pea has 2n = 14. How many kinds of gametes can it form by independent assortment alone?",
+      "answer": 128,
+      "unit": "kinds",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2 * 2 * 2 * 2",
+      "hints": ["n = 7."],
+      "solution": "2⁷ = **128** kinds."
+    },
+    {
+      "id": "bio.general.t47.e04",
+      "prompt": "Humans form about 8,388,608 kinds of gametes by independent assortment (2²³). Rounded, how many millions is that? Give one decimal.",
+      "answer": 8.4,
+      "unit": "million",
+      "tolerance": 0.05,
+      "check": "8388608 / 1000000",
+      "hints": ["Divide by 1,000,000."],
+      "solution": "8,388,608 / 1,000,000 ≈ **8.4 million**."
+    },
+    {
+      "id": "bio.general.t47.e05",
+      "prompt": "A dihybrid AaBb (genes on different chromosomes) forms gametes. What percentage of its gametes are recombinant types Ab or aB if it got AB from one parent and ab from the other?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["Independent assortment gives AB, Ab, aB and ab equally."],
+      "solution": "1. Each gamete type = 25%.\n2. Ab + aB = **50%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t47.q01",
+      "type": "single",
+      "prompt": "What is recombinative variation?",
+      "options": [
+        {
+          "text": "Hereditary variation from new combinations of existing genes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Non-hereditary changes due to environment",
+          "explanation": "That is modification."
+        },
+        {
+          "text": "Changes in the DNA sequence",
+          "explanation": "That is mutation."
+        },
+        {
+          "text": "Variation in one organism over its life",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Genes are reshuffled, not changed.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t47.q02",
+      "type": "multiple",
+      "prompt": "Which are sources of recombinative variation? Select all that apply.",
+      "options": [
+        {
+          "text": "Crossing over",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Independent assortment in meiosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Random fertilisation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Tanning in the sun",
+          "explanation": "No: that is a modification."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Two act in meiosis, one at fertilisation.",
+      "difficulty": 2,
+      "tags": ["sources"]
+    },
+    {
+      "id": "bio.general.t47.q03",
+      "type": "matching",
+      "prompt": "Match each source to when it acts.",
+      "pairs": [
+        {
+          "left": "Crossing over",
+          "right": "Prophase I"
+        },
+        {
+          "left": "Independent assortment",
+          "right": "Anaphase I"
+        },
+        {
+          "left": "Random meeting of gametes",
+          "right": "Fertilisation"
+        }
+      ],
+      "explanation": "Each adds a layer of variety.",
+      "difficulty": 2,
+      "tags": ["timing"]
+    },
+    {
+      "id": "bio.general.t47.q04",
+      "type": "numeric",
+      "prompt": "An organism has 3 pairs of chromosomes. How many kinds of gametes can it form without crossing over?",
+      "answer": 8,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 * 2 * 2",
+      "explanation": "2³ = 8.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t47.q05",
+      "type": "true_false",
+      "prompt": "In recombinative variation, the genes themselves are changed.",
+      "answer": false,
+      "explanation": "False. Existing genes are recombined; changes in genes are mutations.",
+      "difficulty": 2,
+      "tags": ["genes"]
+    },
+    {
+      "id": "bio.general.t47.q06",
+      "type": "single",
+      "prompt": "Who shares exactly the same genotype?",
+      "options": [
+        {
+          "text": "Identical twins",
+          "explanation": "Right."
+        },
+        {
+          "text": "Siblings of the same sex",
+          "explanation": "They differ by recombination."
+        },
+        {
+          "text": "Fraternal twins",
+          "explanation": "They come from two zygotes."
+        },
+        {
+          "text": "A parent and child",
+          "explanation": "The child gets half of each parent."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They come from one zygote.",
+      "difficulty": 2,
+      "tags": ["twins"]
+    },
+    {
+      "id": "bio.general.t47.q07",
+      "type": "matching",
+      "prompt": "Match each bacterial process to its description.",
+      "pairs": [
+        {
+          "left": "Conjugation",
+          "right": "DNA passes through a bridge between cells"
+        },
+        {
+          "left": "Transformation",
+          "right": "A cell takes up free DNA"
+        },
+        {
+          "left": "Transduction",
+          "right": "A virus carries DNA between cells"
+        }
+      ],
+      "explanation": "These spread genes such as antibiotic resistance.",
+      "difficulty": 3,
+      "tags": ["bacteria"]
+    },
+    {
+      "id": "bio.general.t47.q08",
+      "type": "fill_blank",
+      "prompt": "Breeders combine useful traits of two varieties by ___ them and selecting the best offspring.",
+      "answer": ["crossing", "hybridising", "hybridizing"],
+      "explanation": "This uses recombinative variation.",
+      "difficulty": 2,
+      "tags": ["breeding"]
+    },
+    {
+      "id": "bio.general.t47.q09",
+      "type": "single",
+      "prompt": "Why is recombinative variation important for evolution?",
+      "options": [
+        {
+          "text": "It gives natural selection many different genotypes to act on",
+          "explanation": "Right."
+        },
+        {
+          "text": "It creates new alleles",
+          "explanation": "Mutations do that."
+        },
+        {
+          "text": "It changes the environment",
+          "explanation": "No."
+        },
+        {
+          "text": "It keeps offspring identical",
+          "explanation": "Opposite."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Variety helps populations adapt.",
+      "difficulty": 3,
+      "tags": ["significance"]
+    },
+    {
+      "id": "bio.general.t47.q10",
+      "type": "single",
+      "prompt": "About how many kinds of gametes can one human form by independent assortment alone?",
+      "options": [
+        {
+          "text": "About 8.4 million",
+          "explanation": "Right: 2²³."
+        },
+        {
+          "text": "46",
+          "explanation": "That is the chromosome number."
+        },
+        {
+          "text": "23",
+          "explanation": "That is n."
+        },
+        {
+          "text": "About 70 trillion",
+          "explanation": "That is zygote combinations for a couple."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Crossing over adds even more.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t47.q11",
+      "type": "true_false",
+      "prompt": "Yellow wrinkled peas in Mendel's dihybrid F2 are an example of recombinative variation.",
+      "answer": true,
+      "explanation": "True. They combine traits from the two parental lines.",
+      "difficulty": 2,
+      "tags": ["Mendel"]
+    },
+    {
+      "id": "bio.general.t47.q12",
+      "type": "single",
+      "prompt": "Which source of recombination can separate linked genes?",
+      "options": [
+        {
+          "text": "Crossing over",
+          "explanation": "Right."
+        },
+        {
+          "text": "Independent assortment",
+          "explanation": "It acts on genes on different chromosomes."
+        },
+        {
+          "text": "Random fertilisation",
+          "explanation": "It doesn't break linkage."
+        },
+        {
+          "text": "Mitosis",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Homologues exchange segments.",
+      "difficulty": 2,
+      "tags": ["crossing over"]
+    }
+  ],
+  "sources": ["Recombinative variation."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 13 and 22)",
+    "reviewedAt": "2026-12-07"
+  }
+}
