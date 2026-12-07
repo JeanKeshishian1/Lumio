@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290">
+  <!-- One nephron, much simplified and straightened out. -->
+  <!-- Blood vessels into and out of the glomerulus -->
+  <path class="tube" d="M8 46H60"/>
+  <path class="tube-rose" d="M8 46H60"/>
+  <path class="tube" d="M8 94H60"/>
+  <path class="tube-rose" d="M8 94H60"/>
+  <!-- Tubule: capsule outlet, twisted tubule, loop of Henle, back up to the collecting duct -->
+  <path class="tube" d="M98 92C122 62 132 112 152 82C172 52 186 106 204 98L212 116V236Q212 256 228 256Q244 256 244 236V136C252 106 270 134 284 106C294 86 306 92 318 98"/>
+  <path class="tube-butter" d="M98 92C122 62 132 112 152 82C172 52 186 106 204 98L212 116V236Q212 256 228 256Q244 256 244 236V136C252 106 270 134 284 106C294 86 306 92 318 98"/>
+  <path class="tube" d="M324 28V282"/>
+  <path class="tube-butter" d="M324 28V282"/>
+  <!-- Capsule (open towards the vessels) and glomerulus -->
+  <path class="butter" d="M54 40A38 38 0 1 1 54 100L62 92A27 27 0 1 0 62 48Z"/>
+  <circle class="rose thin" cx="70" cy="62" r="8"/>
+  <circle class="rose thin" cx="84" cy="70" r="8"/>
+  <circle class="rose thin" cx="72" cy="78" r="8"/>
+  <circle class="rose thin" cx="58" cy="70" r="7"/>
+  <path class="rose thin" d="M46 46H62L66 56M46 94H62L66 84"/>
+  <!-- Reabsorption arrows back into the blood -->
+  <g class="mint-ink bold">
+    <path d="M136 108V128M174 106V126"/>
+  </g>
+  <path class="mint-ink ink" d="M131 126L141 126L136 134Z"/>
+  <path class="mint-ink ink" d="M169 124L179 124L174 132Z"/>
+  <!-- Labels -->
+  <text class="small" x="28" y="30" text-anchor="middle">Blood in</text>
+  <text class="small" x="28" y="122" text-anchor="middle">Blood out</text>
+  <path class="lead" d="M76 62L100 22"/>
+  <text class="small" x="102" y="18">Glomerulus</text>
+  <path class="lead" d="M104 54L150 40"/>
+  <text class="small" x="154" y="40">Capsule</text>
+  <text class="small" x="96" y="152">2 Reabsorption:</text>
+  <text class="small plain" x="96" y="167">water, glucose,</text>
+  <text class="small plain" x="96" y="182">salts to blood</text>
+  <text class="small" x="10" y="152">1 Filtration</text>
+  <text class="small plain" x="10" y="167">into the</text>
+  <text class="small plain" x="10" y="182">capsule</text>
+  <path class="lead" d="M206 200L170 216"/>
+  <text class="small" x="166" y="222" text-anchor="end">Loop of Henle</text>
+  <text class="small" x="312" y="22" text-anchor="end">Collecting duct</text>
+  <text class="small muted" x="312" y="278" text-anchor="end">urine</text>
+</svg>
