@@ -1,0 +1,442 @@
+{
+  "id": "bio.general.t37",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c13",
+  "number": 37,
+  "title": "Multiple alleles: ABO blood groups",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Multiple alleles",
+        "body": "So far each gene had **two** alleles (A and a). But mutations can change a gene in several ways, so a gene can exist in **three or more** allelic forms in a population. This is **multiple allelism**, and the set of alleles is called a **series of multiple alleles**.\n\nKey point: a population may have many alleles, but **each diploid individual carries only two** of them, one on each homologous chromosome, and each gamete carries one.\n\nThe number of possible genotypes grows quickly: with **n** alleles there are **n(n + 1)/2** genotypes. Three alleles give 6 genotypes, four give 10.\n\nExamples:\n\n- **Rabbit coat colour**: four alleles with a dominance series: full colour (agouti) > chinchilla > Himalayan > albino.\n- **Eye colour** in the fruit fly *Drosophila*: a long series from red to white.\n- Human **ABO blood groups**: three alleles."
+      },
+      {
+        "heading": "The ABO blood group system",
+        "body": "The ABO groups were discovered by **Karl Landsteiner** in **1900–1901** (Nobel Prize 1930). They depend on **antigens** (A and B) on the surface of **red blood cells**. The plasma contains **antibodies** (agglutinins) against the antigens that the person **lacks**.\n\nThe gene (on chromosome 9) has **three alleles**:\n\n- **Iᴬ** gives antigen A;\n- **Iᴮ** gives antigen B;\n- **i** (also written I⁰) gives no antigen.\n\n**Iᴬ** and **Iᴮ** are both **dominant over i**, and **codominant** with each other: in a person with both, **both** antigens are made.\n\n| Group | Genotypes | Antigens on red cells | Antibodies in plasma |\n| --- | --- | --- | --- |\n| O (I) | ii | None | Anti-A and anti-B |\n| A (II) | IᴬIᴬ, Iᴬi | A | Anti-B |\n| B (III) | IᴮIᴮ, Iᴮi | B | Anti-A |\n| AB (IV) | IᴬIᴮ | A and B | None |\n\nThree alleles give **6 genotypes** but only **4 phenotypes**. Groups O and AB each have a single genotype; groups A and B have two."
+      },
+      {
+        "heading": "Blood transfusion",
+        "body": "If red cells with an antigen meet plasma with the matching antibody, they clump together (**agglutination**) and break down, which can be fatal. So in transfusion the **donor's red cell antigens** must not meet the **recipient's antibodies**.\n\n- Group **O** red cells have no A or B antigens, so in an emergency they can be given to anyone: O is the **universal donor**.\n- Group **AB** people have no anti-A or anti-B antibodies, so they can receive red cells of any ABO group: AB is the **universal recipient**.\n\nToday, blood of the **same group** (and same Rh) is given whenever possible, after a compatibility test."
+      },
+      {
+        "heading": "Inheritance problems",
+        "body": "Because children get one allele from each parent, ABO groups follow Mendel's laws. Two parents of group A who are both **Iᴬi** can have a group **O** child (ii) with probability 1/4. Parents **A (Iᴬi) × B (Iᴮi)** can have children of **all four groups**, each with probability 1/4.\n\nA parent with group **AB** can't have a group **O** child, and a group **O** parent can't have an **AB** child. Such rules were once used to **exclude** a man as a possible father; they can rule paternity out, but never prove it. DNA tests are used today."
+      }
+    ],
+    "keyPoints": [
+      "Multiple alleles: three or more alleles of a gene in a population; each individual carries only two.",
+      "n alleles give n(n + 1)/2 genotypes (3 alleles → 6).",
+      "ABO gene: alleles Iᴬ, Iᴮ, i; Iᴬ and Iᴮ are codominant and both dominant over i.",
+      "Groups: O = ii, A = IᴬIᴬ/Iᴬi, B = IᴮIᴮ/Iᴮi, AB = IᴬIᴮ; 6 genotypes, 4 phenotypes.",
+      "Red cells carry the antigens; plasma carries antibodies against missing antigens.",
+      "O is the universal donor of red cells, AB the universal recipient; same-group blood is preferred."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t37.f01",
+      "front": "Multiple alleles",
+      "back": "Three or more alleles of one gene in a population."
+    },
+    {
+      "id": "bio.general.t37.f02",
+      "front": "Alleles per individual (multiple allelism)",
+      "back": "Only two."
+    },
+    {
+      "id": "bio.general.t37.f03",
+      "front": "Genotypes from n alleles",
+      "back": "n(n + 1)/2."
+    },
+    {
+      "id": "bio.general.t37.f04",
+      "front": "Rabbit coat colour series",
+      "back": "Agouti > chinchilla > Himalayan > albino."
+    },
+    {
+      "id": "bio.general.t37.f05",
+      "front": "Discoverer of ABO groups",
+      "back": "Karl Landsteiner, 1900–1901."
+    },
+    {
+      "id": "bio.general.t37.f06",
+      "front": "ABO alleles",
+      "back": "Iᴬ, Iᴮ, i."
+    },
+    {
+      "id": "bio.general.t37.f07",
+      "front": "Relationship of Iᴬ and Iᴮ",
+      "back": "Codominant."
+    },
+    {
+      "id": "bio.general.t37.f08",
+      "front": "Genotype of group O",
+      "back": "ii."
+    },
+    {
+      "id": "bio.general.t37.f09",
+      "front": "Genotype of group AB",
+      "back": "IᴬIᴮ."
+    },
+    {
+      "id": "bio.general.t37.f10",
+      "front": "Group A antibodies",
+      "back": "Anti-B."
+    },
+    {
+      "id": "bio.general.t37.f11",
+      "front": "Group O antibodies",
+      "back": "Anti-A and anti-B."
+    },
+    {
+      "id": "bio.general.t37.f12",
+      "front": "Universal donor",
+      "back": "Group O (red cells)."
+    },
+    {
+      "id": "bio.general.t37.f13",
+      "front": "Universal recipient",
+      "back": "Group AB."
+    },
+    {
+      "id": "bio.general.t37.f14",
+      "front": "Agglutination",
+      "back": "Clumping of red cells when antigen meets its antibody."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t37.e01",
+      "prompt": "Both parents have group A and are heterozygous (Iᴬi × Iᴬi). What is the probability, in %, that their child has group O?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "hints": ["Group O = ii.", "Each parent passes i with probability 1/2."],
+      "solution": "1. P(ii) = 1/2 × 1/2 = 1/4.\n2. **25%**."
+    },
+    {
+      "id": "bio.general.t37.e02",
+      "prompt": "A father with group AB and a mother with group O have a child. What is the probability, in %, that the child has group AB?",
+      "answer": 0,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0",
+      "hints": ["The mother can only pass i."],
+      "solution": "1. IᴬIᴮ × ii gives Iᴬi (A) or Iᴮi (B).\n2. No child can be AB: **0%**."
+    },
+    {
+      "id": "bio.general.t37.e03",
+      "prompt": "Parents with groups A (Iᴬi) and B (Iᴮi) have 8 children. How many are expected to have group AB?",
+      "answer": 2,
+      "unit": "children",
+      "tolerance": 0,
+      "check": "8 / 4",
+      "hints": ["Draw the Punnett square: Iᴬ, i × Iᴮ, i."],
+      "solution": "1. Offspring: 1 IᴬIᴮ : 1 Iᴬi : 1 Iᴮi : 1 ii.\n2. AB = 1/4 of 8 = **2**."
+    },
+    {
+      "id": "bio.general.t37.e04",
+      "prompt": "How many different genotypes are possible for a gene with 4 alleles?",
+      "answer": 10,
+      "unit": "genotypes",
+      "tolerance": 0,
+      "check": "4 * (4 + 1) / 2",
+      "hints": ["Use n(n + 1)/2."],
+      "solution": "1. n = 4.\n2. 4 × 5 / 2 = **10** genotypes."
+    },
+    {
+      "id": "bio.general.t37.e05",
+      "prompt": "A group A mother (IᴬIᴬ) and a group B father (Iᴮi) have a child. What is the probability, in %, that the child has group A?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": ["The mother always gives Iᴬ.", "The father gives Iᴮ or i."],
+      "solution": "1. Children are IᴬIᴮ (AB) or Iᴬi (A), 1 : 1.\n2. Group A = **50%**."
+    },
+    {
+      "id": "bio.general.t37.e06",
+      "prompt": "Two group B parents (Iᴮi × Iᴮi) have 12 children. How many are expected to have group B?",
+      "answer": 9,
+      "unit": "children",
+      "tolerance": 0,
+      "check": "12 * 3 / 4",
+      "hints": ["Iᴮ is dominant over i.", "Group B = IᴮIᴮ or Iᴮi."],
+      "solution": "1. 3/4 of children have at least one Iᴮ.\n2. 12 × 3/4 = **9**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t37.q01",
+      "type": "single",
+      "prompt": "How many alleles of the ABO gene can one person carry?",
+      "options": [
+        {
+          "text": "Two",
+          "explanation": "Right."
+        },
+        {
+          "text": "Three",
+          "explanation": "Three exist in the population, but each person has two."
+        },
+        {
+          "text": "One",
+          "explanation": "Body cells are diploid."
+        },
+        {
+          "text": "Four",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One on each homologous chromosome.",
+      "difficulty": 1,
+      "tags": ["multiple alleles"]
+    },
+    {
+      "id": "bio.general.t37.q02",
+      "type": "matching",
+      "prompt": "Match each blood group to its genotype.",
+      "pairs": [
+        {
+          "left": "O",
+          "right": "ii"
+        },
+        {
+          "left": "AB",
+          "right": "IᴬIᴮ"
+        },
+        {
+          "left": "A",
+          "right": "IᴬIᴬ or Iᴬi"
+        },
+        {
+          "left": "B",
+          "right": "IᴮIᴮ or Iᴮi"
+        }
+      ],
+      "explanation": "O and AB have one genotype each.",
+      "difficulty": 2,
+      "tags": ["ABO"]
+    },
+    {
+      "id": "bio.general.t37.q03",
+      "type": "single",
+      "prompt": "Why does a person with IᴬIᴮ have group AB?",
+      "options": [
+        {
+          "text": "Iᴬ and Iᴮ are codominant, so both antigens are made",
+          "explanation": "Right."
+        },
+        {
+          "text": "Iᴬ is dominant over Iᴮ",
+          "explanation": "Then the group would be A."
+        },
+        {
+          "text": "The alleles blend into a new antigen",
+          "explanation": "Both normal antigens are present."
+        },
+        {
+          "text": "i is missing",
+          "explanation": "That doesn't explain both antigens."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both alleles are fully expressed.",
+      "difficulty": 2,
+      "tags": ["codominance"]
+    },
+    {
+      "id": "bio.general.t37.q04",
+      "type": "matching",
+      "prompt": "Match each blood group to the antibodies in its plasma.",
+      "pairs": [
+        {
+          "left": "O",
+          "right": "Anti-A and anti-B"
+        },
+        {
+          "left": "A",
+          "right": "Anti-B"
+        },
+        {
+          "left": "B",
+          "right": "Anti-A"
+        },
+        {
+          "left": "AB",
+          "right": "None"
+        }
+      ],
+      "explanation": "Antibodies target the antigens a person lacks.",
+      "difficulty": 3,
+      "tags": ["antibodies"]
+    },
+    {
+      "id": "bio.general.t37.q05",
+      "type": "single",
+      "prompt": "Which group is the universal donor of red cells?",
+      "options": [
+        {
+          "text": "O",
+          "explanation": "Right: no A or B antigens."
+        },
+        {
+          "text": "AB",
+          "explanation": "AB is the universal recipient."
+        },
+        {
+          "text": "A",
+          "explanation": "A cells would be attacked by anti-A."
+        },
+        {
+          "text": "B",
+          "explanation": "B cells would be attacked by anti-B."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Same-group blood is still preferred.",
+      "difficulty": 2,
+      "tags": ["transfusion"]
+    },
+    {
+      "id": "bio.general.t37.q06",
+      "type": "true_false",
+      "prompt": "A parent with group AB can have a child with group O.",
+      "answer": false,
+      "explanation": "False. An AB parent always passes Iᴬ or Iᴮ.",
+      "difficulty": 2,
+      "tags": ["inheritance"]
+    },
+    {
+      "id": "bio.general.t37.q07",
+      "type": "numeric",
+      "prompt": "Iᴬi × Iᴮi: what percentage of children are expected to have group O?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "explanation": "ii needs i from both: 1/2 × 1/2 = 25%.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t37.q08",
+      "type": "fill_blank",
+      "prompt": "The ABO blood groups were discovered by Karl ___.",
+      "answer": ["Landsteiner"],
+      "explanation": "In 1900–1901.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t37.q09",
+      "type": "single",
+      "prompt": "How many genotypes and phenotypes does the ABO system have?",
+      "options": [
+        {
+          "text": "6 genotypes, 4 phenotypes",
+          "explanation": "Right."
+        },
+        {
+          "text": "4 genotypes, 4 phenotypes",
+          "explanation": "A and B each have two genotypes."
+        },
+        {
+          "text": "3 genotypes, 3 phenotypes",
+          "explanation": "No."
+        },
+        {
+          "text": "9 genotypes, 4 phenotypes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "3 alleles: 3 × 4 / 2 = 6 genotypes.",
+      "difficulty": 3,
+      "tags": ["genotypes"]
+    },
+    {
+      "id": "bio.general.t37.q10",
+      "type": "single",
+      "prompt": "A child has group AB and the mother has group A. Which man can be excluded as the father?",
+      "options": [
+        {
+          "text": "A man with group O",
+          "explanation": "Right: he can't pass Iᴮ."
+        },
+        {
+          "text": "A man with group B",
+          "explanation": "He could pass Iᴮ."
+        },
+        {
+          "text": "A man with group AB",
+          "explanation": "He could pass Iᴮ."
+        },
+        {
+          "text": "None can be excluded",
+          "explanation": "Group O can."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The child's Iᴮ must come from the father.",
+      "difficulty": 3,
+      "tags": ["paternity"]
+    },
+    {
+      "id": "bio.general.t37.q11",
+      "type": "multiple",
+      "prompt": "Which traits are controlled by multiple alleles? Select all that apply.",
+      "options": [
+        {
+          "text": "ABO blood groups",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rabbit coat colour",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fruit fly eye colour",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mendel's pea seed colour",
+          "explanation": "No: two alleles."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Each has a series of three or more alleles.",
+      "difficulty": 2,
+      "tags": ["multiple alleles"]
+    },
+    {
+      "id": "bio.general.t37.q12",
+      "type": "true_false",
+      "prompt": "ABO antigens are found on the surface of red blood cells.",
+      "answer": true,
+      "explanation": "True. The antibodies are in the plasma.",
+      "difficulty": 2,
+      "tags": ["antigens"]
+    }
+  ],
+  "sources": ["Multiple alleles. ABO blood groups."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, OpenStax Anatomy and Physiology 2e, chapter 18, and NCBI Bookshelf: Dean, Blood Groups and Red Cell Antigens)",
+    "reviewedAt": "2026-12-07"
+  }
+}
