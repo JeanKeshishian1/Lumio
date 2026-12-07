@@ -1,0 +1,387 @@
+{
+  "id": "bio.zoology.t10",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c04",
+  "number": 10,
+  "title": "Amphibians",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Amphibians",
+        "body": "**Amphibians** were the first vertebrates to come onto land, but they still depend on water: their skin must stay moist, and most breed in water. The name means \"double life\". There are over 8,000 species in three orders:\n\n- **tailless**: frogs and toads;\n- **tailed**: newts and salamanders;\n- **legless**: caecilians, worm-like burrowers of the tropics.\n\nThey are **cold-blooded**: their body temperature follows the surroundings. In winter frogs hibernate in mud at the bottom of ponds; in a hot, dry summer they hide.\n\nThe **pond frog** is a typical example. Its body has a flat head, a trunk and two pairs of five-part limbs, with no visible neck. The long hind legs, with webbed toes, push off for jumping and swimming. The eyes and nostrils sit on top of the head, so the frog can breathe and look out while almost submerged. The eyes have movable eyelids, and behind each eye is an **eardrum**."
+      },
+      {
+        "heading": "Skin, skeleton and breathing",
+        "body": "The **skin** is bare, thin and kept moist by **mucous glands**. Many blood vessels lie under it, so it takes part in breathing; in some species the mucus is poisonous.\n\nThe **skeleton** includes the skull, a short spine with only one neck vertebra (so the head barely turns), the limb girdles and limbs. Frogs have no ribs.\n\nAdult amphibians breathe with simple, sac-like **lungs** and through their **skin**. With no ribs to expand the chest, the frog pumps air in by raising and lowering the floor of its mouth. Under water, and during winter hibernation, it breathes through its skin alone."
+      },
+      {
+        "heading": "Circulation and other systems",
+        "body": "The **heart has three chambers**: two **atria** and one **ventricle**. There are now **two circulations**:\n\n- the *pulmonary* circulation carries blood to the lungs and skin to take up oxygen;\n- the *systemic* circulation carries it to the body.\n\nOxygen-rich blood from the lungs enters the left atrium and oxygen-poor blood from the body the right atrium; both meet in the single ventricle, so **mixed blood** goes to most of the body. The head and brain get the most oxygen-rich blood.\n\nFrogs eat insects, worms and snails, catching them with a **sticky tongue** attached at the front of the mouth. Food passes to the stomach and intestine, which open into a **cloaca**, as do the kidneys and reproductive organs. The brain has larger forebrain hemispheres than a fish's, but a small cerebellum, matching their simple movements."
+      },
+      {
+        "heading": "Reproduction and development",
+        "body": "In spring frogs gather in ponds. The female lays **spawn** (clumps of eggs in jelly) in the water, and the male covers it with sperm: **fertilisation is external**.\n\nA **tadpole** hatches. It is very like a fish: it lives in water, swims with a tail fin, breathes with **gills**, has a **two-chambered heart**, one circulation and a lateral line. Over a few months it goes through **metamorphosis**: the hind legs grow first, then the front legs, lungs develop, the gills disappear and the tail is absorbed. The young frog then leaves the water.\n\nThis development shows that amphibians evolved from ancient **lobe-finned fishes**. Frogs and toads are useful because they eat many insect pests and slugs."
+      }
+    ],
+    "keyPoints": [
+      "Amphibians live on land and in water; they need moist skin and most breed in water.",
+      "They are cold-blooded and hibernate in winter.",
+      "Adults breathe with simple lungs and through the skin; tadpoles breathe with gills.",
+      "Three-chambered heart (2 atria, 1 ventricle), two circulations, mixed blood in the ventricle.",
+      "External fertilisation; the fish-like tadpole changes into a frog by metamorphosis."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t10.f01",
+      "front": "Three orders of amphibians",
+      "back": "Tailless (frogs, toads), tailed (newts, salamanders), legless (caecilians)."
+    },
+    {
+      "id": "bio.zoology.t10.f02",
+      "front": "Why amphibians need water",
+      "back": "Their skin must stay moist and most breed in water."
+    },
+    {
+      "id": "bio.zoology.t10.f03",
+      "front": "Amphibian skin",
+      "back": "Bare, thin and moist, with mucous glands; helps in breathing."
+    },
+    {
+      "id": "bio.zoology.t10.f04",
+      "front": "Neck vertebrae of a frog",
+      "back": "Only one."
+    },
+    {
+      "id": "bio.zoology.t10.f05",
+      "front": "How a frog fills its lungs",
+      "back": "By pumping with the floor of its mouth (it has no ribs)."
+    },
+    {
+      "id": "bio.zoology.t10.f06",
+      "front": "Frog heart",
+      "back": "Three chambers: two atria and one ventricle."
+    },
+    {
+      "id": "bio.zoology.t10.f07",
+      "front": "Frog circulation",
+      "back": "Two circulations, with mixed blood in the ventricle."
+    },
+    {
+      "id": "bio.zoology.t10.f08",
+      "front": "Cloaca",
+      "back": "The chamber where the gut, kidneys and reproductive organs open."
+    },
+    {
+      "id": "bio.zoology.t10.f09",
+      "front": "How a frog catches insects",
+      "back": "With a sticky tongue attached at the front of the mouth."
+    },
+    {
+      "id": "bio.zoology.t10.f10",
+      "front": "Frog spawn",
+      "back": "Clumps of eggs in jelly, fertilised externally in water."
+    },
+    {
+      "id": "bio.zoology.t10.f11",
+      "front": "Tadpole features like a fish",
+      "back": "Gills, tail fin, two-chambered heart, one circulation, lateral line."
+    },
+    {
+      "id": "bio.zoology.t10.f12",
+      "front": "Order of leg growth in a tadpole",
+      "back": "Hind legs first, then front legs."
+    },
+    {
+      "id": "bio.zoology.t10.f13",
+      "front": "Ancestors of amphibians",
+      "back": "Ancient lobe-finned fishes."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t10.q01",
+      "type": "multiple",
+      "prompt": "Why do amphibians depend on water? Select all that apply.",
+      "options": [
+        {
+          "text": "Their skin must stay moist",
+          "explanation": "Yes: dry skin can't breathe."
+        },
+        {
+          "text": "Most of them lay eggs in water",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Their larvae breathe with gills",
+          "explanation": "Yes: tadpoles live in water."
+        },
+        {
+          "text": "They have no lungs at all",
+          "explanation": "No: adults do have lungs."
+        },
+        {
+          "text": "They are warm-blooded",
+          "explanation": "No: they are cold-blooded."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Moist skin, water-laid eggs and aquatic larvae tie amphibians to water.",
+      "difficulty": 1,
+      "tags": ["general"]
+    },
+    {
+      "id": "bio.zoology.t10.q02",
+      "type": "single",
+      "prompt": "Which animal is a tailed amphibian?",
+      "options": [
+        {
+          "text": "Newt",
+          "explanation": "Right."
+        },
+        {
+          "text": "Toad",
+          "explanation": "Toads are tailless amphibians."
+        },
+        {
+          "text": "Lizard",
+          "explanation": "Lizards are reptiles."
+        },
+        {
+          "text": "Tadpole",
+          "explanation": "A tadpole is a frog larva, not a separate order."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Newts and salamanders keep their tails as adults.",
+      "difficulty": 1,
+      "tags": ["general"]
+    },
+    {
+      "id": "bio.zoology.t10.q03",
+      "type": "single",
+      "prompt": "How does a frog breathe while hibernating at the bottom of a pond?",
+      "options": [
+        {
+          "text": "Through its skin",
+          "explanation": "Right."
+        },
+        {
+          "text": "With gills",
+          "explanation": "Adult frogs have no gills."
+        },
+        {
+          "text": "With its lungs, surfacing every few minutes",
+          "explanation": "It stays under the ice all winter."
+        },
+        {
+          "text": "It doesn't need oxygen in winter",
+          "explanation": "It needs a little, taken through the skin."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In cold water its needs are low, and skin breathing is enough.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t10.q04",
+      "type": "true_false",
+      "prompt": "A frog fills its lungs by moving its ribs, like a lizard.",
+      "answer": false,
+      "explanation": "False. Frogs have no ribs; they pump air with the floor of the mouth.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t10.q05",
+      "type": "single",
+      "prompt": "What kind of blood does most of a frog's body receive?",
+      "options": [
+        {
+          "text": "Mixed blood",
+          "explanation": "Right: both kinds meet in the single ventricle."
+        },
+        {
+          "text": "Only oxygen-rich blood",
+          "explanation": "That needs a four-chambered heart."
+        },
+        {
+          "text": "Only oxygen-poor blood",
+          "explanation": "Oxygen-poor blood goes mainly to the lungs and skin."
+        },
+        {
+          "text": "Blood without red cells",
+          "explanation": "Frog blood has red cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The head and brain get the most oxygen-rich blood.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t10.q06",
+      "type": "matching",
+      "prompt": "Match each feature to the tadpole or the adult frog.",
+      "pairs": [
+        {
+          "left": "Gills",
+          "right": "Tadpole"
+        },
+        {
+          "left": "Two-chambered heart",
+          "right": "Tadpole"
+        },
+        {
+          "left": "Lateral line",
+          "right": "Tadpole"
+        },
+        {
+          "left": "Lungs",
+          "right": "Adult frog"
+        },
+        {
+          "left": "Three-chambered heart",
+          "right": "Adult frog"
+        }
+      ],
+      "explanation": "The tadpole is built like a fish; metamorphosis gives it lungs and a three-chambered heart.",
+      "difficulty": 2,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.zoology.t10.q07",
+      "type": "ordering",
+      "prompt": "Put the stages of a frog's development in order.",
+      "items": [
+        "Fertilised egg in spawn",
+        "Tadpole with gills",
+        "Tadpole with hind legs",
+        "Tadpole with four legs",
+        "Young frog"
+      ],
+      "explanation": "The hind legs appear before the front legs, and the tail is absorbed at the end.",
+      "difficulty": 1,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.zoology.t10.q08",
+      "type": "fill_blank",
+      "prompt": "The frog heart has two atria and ___ ventricle.",
+      "answer": ["one", "1", "a single"],
+      "explanation": "Three chambers in all.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t10.q09",
+      "type": "single",
+      "prompt": "How does a frog catch flying insects?",
+      "options": [
+        {
+          "text": "It flicks out a sticky tongue attached at the front of its mouth",
+          "explanation": "Right."
+        },
+        {
+          "text": "It filters them from water",
+          "explanation": "That is the lancelet's way."
+        },
+        {
+          "text": "It grabs them with its front legs",
+          "explanation": "The tongue does the work."
+        },
+        {
+          "text": "It stings them",
+          "explanation": "Frogs have no sting."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The tongue is fixed at the front, so it can be thrown far out.",
+      "difficulty": 1,
+      "tags": ["feeding"]
+    },
+    {
+      "id": "bio.zoology.t10.q10",
+      "type": "true_false",
+      "prompt": "Frogs have external fertilisation.",
+      "answer": true,
+      "explanation": "True. The female lays spawn in water and the male covers it with sperm.",
+      "difficulty": 1,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t10.q11",
+      "type": "single",
+      "prompt": "What does the fish-like tadpole tell us about amphibians?",
+      "options": [
+        {
+          "text": "They evolved from fishes",
+          "explanation": "Right: from ancient lobe-finned fishes."
+        },
+        {
+          "text": "They evolved from reptiles",
+          "explanation": "Reptiles came after amphibians."
+        },
+        {
+          "text": "They are a kind of fish",
+          "explanation": "Adults are clearly not fish."
+        },
+        {
+          "text": "Nothing; it is a coincidence",
+          "explanation": "Development often reflects ancestry."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The young stage repeats features of the ancestors.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.t10.q12",
+      "type": "single",
+      "prompt": "Why is the frog's cerebellum small?",
+      "options": [
+        {
+          "text": "Its movements are simple and not very varied",
+          "explanation": "Right."
+        },
+        {
+          "text": "It doesn't need vision",
+          "explanation": "Vision is handled by the midbrain, and frogs see well."
+        },
+        {
+          "text": "It has no brain",
+          "explanation": "Frogs have a brain."
+        },
+        {
+          "text": "It lives only in water",
+          "explanation": "Frogs live on land too."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The cerebellum coordinates movement; it is larger in fast, agile swimmers and fliers.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    }
+  ],
+  "sources": ["Class Amphibians."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.3, and AmphibiaWeb species counts)",
+    "reviewedAt": "2026-12-07"
+  }
+}
