@@ -1,0 +1,406 @@
+{
+  "id": "bio.general.t18",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c06",
+  "number": 18,
+  "title": "Transcription",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What transcription is",
+        "body": "**Transcription** is the synthesis of **RNA** on a **DNA template**. It is the first step of gene expression: DNA → RNA → protein. All three main kinds of RNA (**mRNA, tRNA and rRNA**) are made this way.\n\nIn eukaryotes transcription happens in the **nucleus** (and in mitochondria and chloroplasts, which have their own DNA). In prokaryotes it happens in the **cytoplasm**, and ribosomes can start translating an mRNA while it is still being made.\n\nOnly **one strand** of the DNA is copied for a given gene. It is called the **template** (antisense) strand. The other one, the **coding** (sense) strand, has the same sequence as the RNA, except that it has **T where RNA has U**."
+      },
+      {
+        "heading": "RNA polymerase and base pairing",
+        "body": "Transcription is carried out by the enzyme **RNA polymerase**. Unlike DNA polymerase, it **needs no primer**: it can start a new chain on its own. It unwinds a short stretch of DNA, about 10–20 base pairs, called the **transcription bubble**.\n\nRibonucleotides are added by **complementary base pairing** with the template strand:\n\n| DNA template | RNA |\n| --- | --- |\n| A | U |\n| T | A |\n| G | C |\n| C | G |\n\nThe template is read from its **3′ end to its 5′ end**, so the RNA grows from **5′ to 3′**, like all nucleic acid synthesis. For example, a template 3′-TAC-5′ gives the mRNA codon 5′-AUG-3′.\n\nBacteria have **one** kind of RNA polymerase. Eukaryotes have three in the nucleus: **RNA polymerase I** makes most rRNA, **II** makes **mRNA**, and **III** makes **tRNA** and the small 5S rRNA."
+      },
+      {
+        "heading": "Three stages",
+        "body": "1. **Initiation.** RNA polymerase binds to the **promoter**, a DNA sequence just before the gene that marks where to start and which strand to read. In bacteria a **sigma factor** helps it find the promoter. In eukaryotes the polymerase needs **transcription factors**, and many promoters contain a **TATA box**.\n2. **Elongation.** The polymerase moves along the template, unwinding DNA ahead and letting it rewind behind, and adds nucleotides to the 3′ end of the growing RNA.\n3. **Termination.** At a **terminator** sequence the polymerase stops, and the RNA and the enzyme are released.\n\nThe stretch of DNA from the promoter to the terminator is a **transcription unit**."
+      },
+      {
+        "heading": "Processing of eukaryotic mRNA",
+        "body": "In eukaryotes the first product is **pre-mRNA** (also called primary transcript or hnRNA). Before leaving the nucleus it is **processed**:\n\n- **5′ cap**: a modified guanine (7-methylguanosine) is added to the 5′ end. It protects the mRNA and helps the ribosome attach.\n- **Poly-A tail**: about 200 **adenine** nucleotides are added to the 3′ end. It protects the mRNA from breakdown and helps its export.\n- **Splicing**: non-coding **introns** are cut out and the coding **exons** are joined together. This is done by the **spliceosome**, made of small nuclear RNAs and proteins (snRNPs).\n\nBy **alternative splicing**, one gene can give several different mRNAs and proteins, depending on which exons are kept. The mature mRNA then leaves through the **nuclear pores** to the ribosomes. Bacterial genes have no introns, and their mRNA needs no such processing."
+      }
+    ],
+    "keyPoints": [
+      "Transcription makes RNA on a DNA template: the first step of gene expression.",
+      "RNA polymerase reads the template strand 3′→5′ and builds RNA 5′→3′; it needs no primer.",
+      "Pairing: DNA A→U, T→A, G→C, C→G. The coding strand matches the RNA but with T for U.",
+      "Stages: initiation at the promoter, elongation, termination at the terminator.",
+      "Eukaryotes have RNA polymerase I (rRNA), II (mRNA) and III (tRNA, 5S rRNA); bacteria have one.",
+      "Eukaryotic pre-mRNA gets a 5′ cap and poly-A tail, and splicing removes introns and joins exons."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t18.f01",
+      "front": "Transcription",
+      "back": "Synthesis of RNA on a DNA template."
+    },
+    {
+      "id": "bio.general.t18.f02",
+      "front": "Where (eukaryotes)",
+      "back": "In the nucleus (also mitochondria and chloroplasts)."
+    },
+    {
+      "id": "bio.general.t18.f03",
+      "front": "Template strand",
+      "back": "The DNA strand that is read; complementary to the RNA."
+    },
+    {
+      "id": "bio.general.t18.f04",
+      "front": "Coding strand",
+      "back": "Same sequence as the RNA, with T instead of U."
+    },
+    {
+      "id": "bio.general.t18.f05",
+      "front": "Enzyme of transcription",
+      "back": "RNA polymerase (needs no primer)."
+    },
+    {
+      "id": "bio.general.t18.f06",
+      "front": "Direction of RNA synthesis",
+      "back": "5′ → 3′ (template read 3′ → 5′)."
+    },
+    {
+      "id": "bio.general.t18.f07",
+      "front": "DNA A pairs in RNA with...",
+      "back": "U (uracil)."
+    },
+    {
+      "id": "bio.general.t18.f08",
+      "front": "Promoter",
+      "back": "DNA sequence where RNA polymerase binds and starts."
+    },
+    {
+      "id": "bio.general.t18.f09",
+      "front": "Terminator",
+      "back": "DNA sequence where transcription stops."
+    },
+    {
+      "id": "bio.general.t18.f10",
+      "front": "RNA polymerase II",
+      "back": "Makes mRNA in eukaryotes."
+    },
+    {
+      "id": "bio.general.t18.f11",
+      "front": "5′ cap",
+      "back": "Modified guanine added to the 5′ end of pre-mRNA."
+    },
+    {
+      "id": "bio.general.t18.f12",
+      "front": "Poly-A tail",
+      "back": "About 200 adenines added to the 3′ end."
+    },
+    {
+      "id": "bio.general.t18.f13",
+      "front": "Splicing",
+      "back": "Removal of introns and joining of exons."
+    },
+    {
+      "id": "bio.general.t18.f14",
+      "front": "Alternative splicing",
+      "back": "One gene gives several mRNAs by keeping different exons."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t18.q01",
+      "type": "single",
+      "prompt": "What is transcription?",
+      "options": [
+        {
+          "text": "Synthesis of RNA on a DNA template",
+          "explanation": "Right."
+        },
+        {
+          "text": "Synthesis of protein on an mRNA template",
+          "explanation": "That is translation."
+        },
+        {
+          "text": "Copying of DNA before division",
+          "explanation": "That is replication."
+        },
+        {
+          "text": "Synthesis of DNA on an RNA template",
+          "explanation": "That is reverse transcription."
+        }
+      ],
+      "answer": 0,
+      "explanation": "DNA → RNA.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t18.q02",
+      "type": "single",
+      "prompt": "Which enzyme carries out transcription?",
+      "options": [
+        {
+          "text": "RNA polymerase",
+          "explanation": "Right."
+        },
+        {
+          "text": "DNA polymerase",
+          "explanation": "It replicates DNA."
+        },
+        {
+          "text": "Helicase",
+          "explanation": "It unwinds DNA in replication."
+        },
+        {
+          "text": "Ligase",
+          "explanation": "It joins DNA fragments."
+        }
+      ],
+      "answer": 0,
+      "explanation": "RNA polymerase also unwinds the DNA itself.",
+      "difficulty": 1,
+      "tags": ["enzyme"]
+    },
+    {
+      "id": "bio.general.t18.q03",
+      "type": "fill_blank",
+      "prompt": "A DNA template strand 3′-TACGGA-5′ is transcribed into the RNA 5′-___-3′.",
+      "answer": ["AUGCCU"],
+      "explanation": "T→A, A→U, C→G, G→C, so TACGGA gives AUGCCU.",
+      "difficulty": 2,
+      "tags": ["pairing"]
+    },
+    {
+      "id": "bio.general.t18.q04",
+      "type": "true_false",
+      "prompt": "Like DNA polymerase, RNA polymerase needs a primer to start.",
+      "answer": false,
+      "explanation": "False. RNA polymerase can start a new chain on its own.",
+      "difficulty": 2,
+      "tags": ["primer"]
+    },
+    {
+      "id": "bio.general.t18.q05",
+      "type": "single",
+      "prompt": "In which direction does the RNA chain grow?",
+      "options": [
+        {
+          "text": "5′ to 3′",
+          "explanation": "Right."
+        },
+        {
+          "text": "3′ to 5′",
+          "explanation": "That is the direction the template is read."
+        },
+        {
+          "text": "Both directions",
+          "explanation": "No."
+        },
+        {
+          "text": "It depends on the gene",
+          "explanation": "Always 5′ to 3′."
+        }
+      ],
+      "answer": 0,
+      "explanation": "New nucleotides are added to the 3′ end.",
+      "difficulty": 2,
+      "tags": ["direction"]
+    },
+    {
+      "id": "bio.general.t18.q06",
+      "type": "ordering",
+      "prompt": "Put the stages of transcription in order.",
+      "items": [
+        "RNA polymerase binds the promoter",
+        "DNA unwinds and RNA synthesis starts",
+        "The RNA chain grows",
+        "Polymerase reaches the terminator and releases the RNA"
+      ],
+      "explanation": "Initiation, elongation, termination.",
+      "difficulty": 2,
+      "tags": ["stages"]
+    },
+    {
+      "id": "bio.general.t18.q07",
+      "type": "matching",
+      "prompt": "Match each eukaryotic RNA polymerase to its main product.",
+      "pairs": [
+        {
+          "left": "RNA polymerase I",
+          "right": "Most rRNA"
+        },
+        {
+          "left": "RNA polymerase II",
+          "right": "mRNA"
+        },
+        {
+          "left": "RNA polymerase III",
+          "right": "tRNA and 5S rRNA"
+        }
+      ],
+      "explanation": "Bacteria use a single RNA polymerase for all.",
+      "difficulty": 3,
+      "tags": ["polymerases"]
+    },
+    {
+      "id": "bio.general.t18.q08",
+      "type": "single",
+      "prompt": "What is a promoter?",
+      "options": [
+        {
+          "text": "The DNA sequence where RNA polymerase binds to start transcription",
+          "explanation": "Right."
+        },
+        {
+          "text": "The sequence where transcription ends",
+          "explanation": "That is the terminator."
+        },
+        {
+          "text": "A coding part of a gene",
+          "explanation": "That is an exon."
+        },
+        {
+          "text": "A protein that cuts introns",
+          "explanation": "That is the spliceosome's job."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It also decides which strand is read.",
+      "difficulty": 2,
+      "tags": ["promoter"]
+    },
+    {
+      "id": "bio.general.t18.q09",
+      "type": "multiple",
+      "prompt": "Which changes happen to eukaryotic pre-mRNA before it leaves the nucleus? Select all that apply.",
+      "options": [
+        {
+          "text": "A 5′ cap is added",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A poly-A tail is added",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Introns are removed",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Exons are removed",
+          "explanation": "No: exons are kept and joined."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Together these are called RNA processing.",
+      "difficulty": 2,
+      "tags": ["processing"]
+    },
+    {
+      "id": "bio.general.t18.q10",
+      "type": "matching",
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        {
+          "left": "Exon",
+          "right": "Coding part kept in mature mRNA"
+        },
+        {
+          "left": "Intron",
+          "right": "Non-coding part cut out"
+        },
+        {
+          "left": "Spliceosome",
+          "right": "Complex that carries out splicing"
+        },
+        {
+          "left": "Poly-A tail",
+          "right": "String of adenines at the 3′ end"
+        }
+      ],
+      "explanation": "Exons are expressed, introns are intervening.",
+      "difficulty": 2,
+      "tags": ["processing"]
+    },
+    {
+      "id": "bio.general.t18.q11",
+      "type": "true_false",
+      "prompt": "In bacteria, translation can begin before transcription of the mRNA is finished.",
+      "answer": true,
+      "explanation": "True. Bacteria have no nucleus, so ribosomes can attach to mRNA while it is still being made.",
+      "difficulty": 2,
+      "tags": ["prokaryotes"]
+    },
+    {
+      "id": "bio.general.t18.q12",
+      "type": "single",
+      "prompt": "How can one gene give rise to several different proteins?",
+      "options": [
+        {
+          "text": "By alternative splicing",
+          "explanation": "Right: different exons are kept."
+        },
+        {
+          "text": "By adding several caps",
+          "explanation": "Only one cap is added."
+        },
+        {
+          "text": "By reading both DNA strands at once",
+          "explanation": "Only the template strand is read."
+        },
+        {
+          "text": "By changing the genetic code",
+          "explanation": "The code doesn't change."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Different combinations of exons give different mRNAs.",
+      "difficulty": 3,
+      "tags": ["alternative splicing"]
+    },
+    {
+      "id": "bio.general.t18.q13",
+      "type": "single",
+      "prompt": "The coding strand of a gene reads 5′-ATGTTC-3′. What is the mRNA?",
+      "options": [
+        {
+          "text": "5′-AUGUUC-3′",
+          "explanation": "Right: the same as the coding strand with U for T."
+        },
+        {
+          "text": "5′-UACAAG-3′",
+          "explanation": "That is complementary to the coding strand, which is wrong."
+        },
+        {
+          "text": "5′-ATGTTC-3′",
+          "explanation": "RNA has U, not T."
+        },
+        {
+          "text": "5′-GAACAU-3′",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "mRNA is complementary to the template strand, so it matches the coding strand.",
+      "difficulty": 3,
+      "tags": ["strands"]
+    }
+  ],
+  "sources": ["Transcription."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 15, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
