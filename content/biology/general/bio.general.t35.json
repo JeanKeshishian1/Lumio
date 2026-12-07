@@ -1,0 +1,415 @@
+{
+  "id": "bio.general.t35",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c12",
+  "number": 35,
+  "title": "Test cross",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The problem",
+        "body": "With complete dominance, a plant with yellow seeds can be **AA** or **Aa**: both look the same. The phenotype doesn't reveal the genotype. But breeders and geneticists often need to know whether an organism is **homozygous** (a pure line that breeds true) or **heterozygous** (which will give some recessive offspring).\n\nMendel solved this with a **test cross** (analysing cross)."
+      },
+      {
+        "heading": "What a test cross is",
+        "body": "A **test cross** is a cross of an organism with the **dominant phenotype** and **unknown genotype** with an organism that is **homozygous recessive** (aa).\n\nThe recessive parent can make only gametes with **a**, so it doesn't hide anything. Whatever allele the tested parent gives shows directly in the offspring's phenotype. The offspring therefore \"read out\" the gametes of the tested parent.\n\n**Case 1: the tested organism is AA.**\n\n- P: AA × aa\n- G: A; a\n- Offspring: all **Aa**, all with the **dominant** trait (**uniform**).\n\n**Case 2: the tested organism is Aa.**\n\n- P: Aa × aa\n- G: A, a; a\n- Offspring: **1 Aa : 1 aa**, so half dominant and half recessive (**1 : 1**).\n\n| Offspring of the test cross | Genotype of the tested parent |\n| --- | --- |\n| All dominant | AA (homozygous) |\n| 1 dominant : 1 recessive | Aa (heterozygous) |\n\nEven **one** recessive offspring proves that the tested parent is heterozygous. To be confident that it is homozygous, many offspring must be checked, since a heterozygote could give only dominant offspring by chance in a small litter."
+      },
+      {
+        "heading": "Test cross and backcross",
+        "body": "A **backcross** is a cross of a hybrid with one of its parents (or an organism of the parent's genotype). A test cross is a special backcross, with the **recessive** parent.\n\nThe 1 : 1 result of Aa × aa was also strong evidence for Mendel's idea that a hybrid forms **two types of gametes in equal numbers** (A and a), the purity of gametes.\n\nThe same method works for more genes. A dihybrid AaBb crossed with aabb gives four phenotypes in the ratio **1 : 1 : 1 : 1** if the genes are inherited independently. This will matter for the dihybrid cross and for linked genes."
+      },
+      {
+        "heading": "Uses",
+        "body": "- **Breeding**: checking that a valuable animal or plant is homozygous before using it to found a pure line, for example a black bull (B_) crossed with red cows (bb).\n- **Genetics research**: finding out how many types of gametes an organism forms and in what proportions, which is used to map genes.\n- In humans, test crosses can't be done, but **family trees** play a similar role: a recessive child shows that both parents carry the allele."
+      }
+    ],
+    "keyPoints": [
+      "A test cross crosses a dominant-phenotype organism of unknown genotype with a homozygous recessive (aa).",
+      "All offspring dominant → the tested parent is AA; 1 : 1 dominant : recessive → it is Aa.",
+      "The recessive parent hides nothing, so offspring reveal the tested parent's gametes.",
+      "One recessive offspring proves heterozygosity; proving homozygosity needs many offspring.",
+      "A test cross is a type of backcross; AaBb × aabb gives 1 : 1 : 1 : 1 for independent genes.",
+      "Used in breeding to confirm pure lines and in research to count gamete types."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t35.f01",
+      "front": "Test cross",
+      "back": "Crossing a dominant-phenotype individual with a homozygous recessive."
+    },
+    {
+      "id": "bio.general.t35.f02",
+      "front": "Why use aa in a test cross",
+      "back": "It gives only recessive alleles, so it hides nothing."
+    },
+    {
+      "id": "bio.general.t35.f03",
+      "front": "AA × aa offspring",
+      "back": "All Aa, all dominant."
+    },
+    {
+      "id": "bio.general.t35.f04",
+      "front": "Aa × aa offspring",
+      "back": "1 Aa : 1 aa (1 : 1)."
+    },
+    {
+      "id": "bio.general.t35.f05",
+      "front": "Test cross result: all dominant",
+      "back": "Tested parent is homozygous (AA)."
+    },
+    {
+      "id": "bio.general.t35.f06",
+      "front": "Test cross result: 1 : 1",
+      "back": "Tested parent is heterozygous (Aa)."
+    },
+    {
+      "id": "bio.general.t35.f07",
+      "front": "Backcross",
+      "back": "Crossing a hybrid with one of its parents."
+    },
+    {
+      "id": "bio.general.t35.f08",
+      "front": "AaBb × aabb (independent genes)",
+      "back": "1 : 1 : 1 : 1."
+    },
+    {
+      "id": "bio.general.t35.f09",
+      "front": "Use of test crosses in breeding",
+      "back": "Confirming that an animal or plant is a pure line."
+    },
+    {
+      "id": "bio.general.t35.f10",
+      "front": "Human equivalent of test crosses",
+      "back": "Family tree (pedigree) analysis."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t35.e01",
+      "prompt": "A tall pea (T_) is crossed with a dwarf pea (tt). Of 120 offspring, 58 are dwarf. What percentage of offspring are dwarf? Round to one decimal.",
+      "answer": 48.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "58 / 120 * 100",
+      "hints": ["Percentage = dwarf / total × 100."],
+      "solution": "1. 58 / 120 = 0.483.\n2. **48.3%**, close to 50%, so the tall parent is Tt."
+    },
+    {
+      "id": "bio.general.t35.e02",
+      "prompt": "A heterozygous black guinea pig (Bb) is test-crossed with a white one (bb). It has 12 young. How many are expected to be white?",
+      "answer": 6,
+      "unit": "young",
+      "tolerance": 0,
+      "check": "12 / 2",
+      "hints": ["Bb × bb gives 1 Bb : 1 bb."],
+      "solution": "1. Half of the offspring are bb.\n2. 12 / 2 = **6** white young."
+    },
+    {
+      "id": "bio.general.t35.e03",
+      "prompt": "A homozygous red-flowered plant (RR) is test-crossed with a white one (rr) and gives 80 seedlings. How many have white flowers?",
+      "answer": 0,
+      "unit": "seedlings",
+      "tolerance": 0,
+      "check": "80 * 0",
+      "hints": ["RR gives only R gametes."],
+      "solution": "1. RR × rr gives only Rr.\n2. All are red, so **0** white."
+    },
+    {
+      "id": "bio.general.t35.e04",
+      "prompt": "A dihybrid AaBb is test-crossed with aabb, and the genes are inherited independently. Of 400 offspring, how many are expected to be aabb?",
+      "answer": 100,
+      "unit": "offspring",
+      "tolerance": 0,
+      "check": "400 / 4",
+      "hints": [
+        "AaBb makes 4 gamete types in equal numbers: AB, Ab, aB, ab.",
+        "Each meets ab."
+      ],
+      "solution": "1. Offspring are 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb.\n2. aabb = 1/4 of 400 = **100**."
+    },
+    {
+      "id": "bio.general.t35.e05",
+      "prompt": "In a test cross Aa × aa, what is the probability, in %, that two offspring in a row both show the dominant trait?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0.5 * 0.5 * 100",
+      "hints": [
+        "Each offspring is dominant with probability 1/2.",
+        "Multiply independent probabilities."
+      ],
+      "solution": "1. P(dominant) = 1/2 each time.\n2. 1/2 × 1/2 = 1/4 = **25%**. This is why small litters can mislead."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t35.q01",
+      "type": "single",
+      "prompt": "In a test cross, the organism being tested is crossed with which organism?",
+      "options": [
+        {
+          "text": "A homozygous recessive (aa)",
+          "explanation": "Right."
+        },
+        {
+          "text": "A homozygous dominant (AA)",
+          "explanation": "That would hide the tested alleles."
+        },
+        {
+          "text": "A heterozygote (Aa)",
+          "explanation": "That would complicate the result."
+        },
+        {
+          "text": "Itself",
+          "explanation": "That is self-crossing."
+        }
+      ],
+      "answer": 0,
+      "explanation": "aa gives only a, so it hides nothing.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t35.q02",
+      "type": "matching",
+      "prompt": "Match each test cross result to the tested parent's genotype.",
+      "pairs": [
+        {
+          "left": "All offspring dominant",
+          "right": "AA"
+        },
+        {
+          "left": "Half dominant, half recessive",
+          "right": "Aa"
+        },
+        {
+          "left": "All offspring recessive",
+          "right": "aa (no test needed)"
+        }
+      ],
+      "explanation": "Recessive phenotypes always show their genotype.",
+      "difficulty": 2,
+      "tags": ["results"]
+    },
+    {
+      "id": "bio.general.t35.q03",
+      "type": "single",
+      "prompt": "What ratio does Aa × aa give in the offspring?",
+      "options": [
+        {
+          "text": "1 : 1",
+          "explanation": "Right."
+        },
+        {
+          "text": "3 : 1",
+          "explanation": "That is Aa × Aa."
+        },
+        {
+          "text": "1 : 2 : 1",
+          "explanation": "That is the F2 genotype ratio."
+        },
+        {
+          "text": "All dominant",
+          "explanation": "That is AA × aa."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Half Aa, half aa.",
+      "difficulty": 2,
+      "tags": ["ratio"]
+    },
+    {
+      "id": "bio.general.t35.q04",
+      "type": "true_false",
+      "prompt": "If a test cross gives even one recessive offspring, the tested parent must be heterozygous.",
+      "answer": true,
+      "explanation": "True. A recessive offspring needs an a from each parent.",
+      "difficulty": 2,
+      "tags": ["interpretation"]
+    },
+    {
+      "id": "bio.general.t35.q05",
+      "type": "single",
+      "prompt": "A black dog test-crossed with a white dog has 3 puppies, all black. What can you conclude?",
+      "options": [
+        {
+          "text": "It is probably BB, but more puppies are needed to be sure",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is certainly BB",
+          "explanation": "A Bb dog could give 3 black puppies by chance (1/8)."
+        },
+        {
+          "text": "It is certainly Bb",
+          "explanation": "No white puppy appeared."
+        },
+        {
+          "text": "The test failed",
+          "explanation": "It just gave limited data."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Proving homozygosity needs many offspring.",
+      "difficulty": 3,
+      "tags": ["interpretation"]
+    },
+    {
+      "id": "bio.general.t35.q06",
+      "type": "numeric",
+      "prompt": "Aa × aa gives 60 offspring. About how many show the recessive trait?",
+      "answer": 30,
+      "unit": "",
+      "tolerance": 0,
+      "check": "60 / 2",
+      "explanation": "Half of 60 = 30.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t35.q07",
+      "type": "fill_blank",
+      "prompt": "A cross of a hybrid with one of its parents is called a ___.",
+      "answer": ["backcross", "back cross"],
+      "explanation": "A test cross is a backcross with the recessive parent.",
+      "difficulty": 2,
+      "tags": ["backcross"]
+    },
+    {
+      "id": "bio.general.t35.q08",
+      "type": "single",
+      "prompt": "Why can't a geneticist tell AA from Aa by looking at a pea plant?",
+      "options": [
+        {
+          "text": "With complete dominance both show the same phenotype",
+          "explanation": "Right."
+        },
+        {
+          "text": "AA plants are always smaller",
+          "explanation": "No."
+        },
+        {
+          "text": "Aa plants have no seeds",
+          "explanation": "No."
+        },
+        {
+          "text": "Peas have no visible traits",
+          "explanation": "They do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That is why a test cross is needed.",
+      "difficulty": 2,
+      "tags": ["purpose"]
+    },
+    {
+      "id": "bio.general.t35.q09",
+      "type": "multiple",
+      "prompt": "What is a test cross used for? Select all that apply.",
+      "options": [
+        {
+          "text": "Finding out if a breeding animal is homozygous",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Counting the gamete types an organism forms",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Producing a 3 : 1 ratio",
+          "explanation": "No."
+        },
+        {
+          "text": "Checking a pure line in plant breeding",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "It reveals the tested parent's gametes.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "bio.general.t35.q10",
+      "type": "single",
+      "prompt": "AaBb × aabb with independent genes gives which phenotype ratio?",
+      "options": [
+        {
+          "text": "1 : 1 : 1 : 1",
+          "explanation": "Right."
+        },
+        {
+          "text": "9 : 3 : 3 : 1",
+          "explanation": "That is AaBb × AaBb."
+        },
+        {
+          "text": "3 : 1",
+          "explanation": "That is a monohybrid F2."
+        },
+        {
+          "text": "1 : 2 : 1",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Four gamete types in equal numbers.",
+      "difficulty": 3,
+      "tags": ["dihybrid"]
+    },
+    {
+      "id": "bio.general.t35.q11",
+      "type": "true_false",
+      "prompt": "Test crosses are used to find genotypes in human families.",
+      "answer": false,
+      "explanation": "False. Humans can't be crossed for study; family trees are used instead.",
+      "difficulty": 2,
+      "tags": ["humans"]
+    },
+    {
+      "id": "bio.general.t35.q12",
+      "type": "single",
+      "prompt": "Which of Mendel's ideas does the 1 : 1 result of Aa × aa support?",
+      "options": [
+        {
+          "text": "A hybrid makes two gamete types in equal numbers",
+          "explanation": "Right."
+        },
+        {
+          "text": "Alleles blend in hybrids",
+          "explanation": "They don't."
+        },
+        {
+          "text": "Genes are linked",
+          "explanation": "That is Morgan's work."
+        },
+        {
+          "text": "Dominant alleles are more common",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This is the purity of gametes.",
+      "difficulty": 2,
+      "tags": ["purity"]
+    }
+  ],
+  "sources": ["Test cross."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12)",
+    "reviewedAt": "2026-12-07"
+  }
+}
