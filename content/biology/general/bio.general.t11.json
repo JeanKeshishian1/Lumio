@@ -32,11 +32,21 @@
       },
       {
         "heading": "Mitochondria",
-        "body": "**Mitochondria** are the cell's **\"power stations\"**: they carry out **aerobic respiration** and make most of the cell's **ATP**. They are usually rod-shaped, about 0.5–1 µm wide, and their number reflects a cell's energy needs (from a few to thousands; many in muscle and liver cells).\n\nA mitochondrion has **two membranes**:\n\n- a smooth **outer membrane**;\n- an **inner membrane** folded into **cristae**, which greatly increases its surface. The enzymes of the electron transport chain and **ATP synthase** are built into it;\n- inside is the **matrix**, holding enzymes of the oxidation of organic substances, plus the mitochondrion's own **circular DNA** and **ribosomes**.\n\nMitochondria **divide by fission** on their own and are passed to the next generation through the **egg's cytoplasm**, so they are inherited from the mother."
+        "body": "**Mitochondria** are the cell's **\"power stations\"**: they carry out **aerobic respiration** and make most of the cell's **ATP**. They are usually rod-shaped, about 0.5–1 µm wide, and their number reflects a cell's energy needs (from a few to thousands; many in muscle and liver cells).\n\nA mitochondrion has **two membranes**:\n\n- a smooth **outer membrane**;\n- an **inner membrane** folded into **cristae**, which greatly increases its surface. The enzymes of the electron transport chain and **ATP synthase** are built into it;\n- inside is the **matrix**, holding enzymes of the oxidation of organic substances, plus the mitochondrion's own **circular DNA** and **ribosomes**.\n\nMitochondria **divide by fission** on their own and are passed to the next generation through the **egg's cytoplasm**, so they are inherited from the mother.",
+        "figure": {
+          "file": "bio.general.t11.mitochondrion.svg",
+          "alt": "A mitochondrion cut lengthwise. A smooth outer membrane surrounds an inner membrane folded into many cristae that reach into the matrix. The matrix holds the mitochondrion’s own circular DNA and ribosomes.",
+          "caption": "A mitochondrion: the folded inner membrane (cristae) gives a large surface for making ATP."
+        }
       },
       {
         "heading": "Plastids",
-        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 4–10 µm long. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and leaves turn yellow in autumn or fruits ripen (chloroplasts → chromoplasts)."
+        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 4–10 µm long. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and leaves turn yellow in autumn or fruits ripen (chloroplasts → chromoplasts).",
+        "figure": {
+          "file": "bio.general.t11.chloroplast.svg",
+          "alt": "A chloroplast cut lengthwise. Inside a double membrane, flat sacs called thylakoids are stacked into grana, which are joined by single membranes and surrounded by the fluid stroma. The chloroplast has its own DNA.",
+          "caption": "A chloroplast: thylakoids stacked into grana, in the stroma."
+        }
       }
     ],
     "keyPoints": [

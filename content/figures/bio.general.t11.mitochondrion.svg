@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210">
+  <!-- A mitochondrion cut lengthwise. -->
+  <ellipse class="peach" cx="165" cy="104" rx="140" ry="72"/>
+  <ellipse class="butter" cx="165" cy="104" rx="130" ry="62"/>
+  <path class="peach" d="M64 63V106Q70 114 76 106V63"/>
+  <path class="peach no-line" d="M65 61H75V65H65Z"/>
+  <path class="peach" d="M92 156V102Q98 94 104 102V156"/>
+  <path class="peach no-line" d="M93 155H103V159H93Z"/>
+  <path class="peach" d="M120 46V106Q126 114 132 106V46"/>
+  <path class="peach no-line" d="M121 44H131V48H121Z"/>
+  <path class="peach" d="M148 165V102Q154 94 160 102V165"/>
+  <path class="peach no-line" d="M149 164H159V168H149Z"/>
+  <path class="peach" d="M176 44V106Q182 114 188 106V44"/>
+  <path class="peach no-line" d="M177 42H187V46H177Z"/>
+  <path class="peach" d="M204 161V102Q210 94 216 102V161"/>
+  <path class="peach no-line" d="M205 160H215V164H205Z"/>
+  <path class="peach" d="M232 54V106Q238 114 244 106V54"/>
+  <path class="peach no-line" d="M233 52H243V56H233Z"/>
+  <path class="peach" d="M260 142V102Q266 94 272 102V142"/>
+  <path class="peach no-line" d="M261 141H271V145H261Z"/>
+  <circle class="lilac-ink" cx="184" cy="148" r="8"/>
+  <circle class="ink no-line" cx="140" cy="82" r="2.5"/>
+  <circle class="ink no-line" cx="196" cy="126" r="2.5"/>
+  <circle class="ink no-line" cx="236" cy="80" r="2.5"/>
+  <circle class="ink no-line" cx="96" cy="94" r="2.5"/>
+  <circle class="ink no-line" cx="258" cy="120" r="2.5"/>
+  <path class="lead" d="M60 50L40 20"/>
+  <text class="small" x="8" y="16">Outer membrane</text>
+  <path class="lead" d="M238 52L262 20"/>
+  <text class="small" x="334" y="16" text-anchor="end">Inner membrane</text>
+  <path class="lead" d="M212 140L200 192"/>
+  <text class="small" x="200" y="204" text-anchor="middle">Crista</text>
+  <path class="lead" d="M290 112L310 150"/>
+  <text class="small" x="334" y="164" text-anchor="end">Matrix</text>
+  <path class="lead" d="M178 154L74 190"/>
+  <text class="small" x="8" y="204">Own circular DNA</text>
+  <path class="lead" d="M260 124L284 196"/>
+  <text class="small" x="334" y="204" text-anchor="end">Ribosomes</text>
+</svg>
