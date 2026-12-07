@@ -1,0 +1,137 @@
+{
+  "id": "bio.general.c19.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t55", "bio.general.t56"],
+  "questions": [
+    {
+      "id": "bio.general.c19.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Aromorphosis",
+          "right": "A change that raises the level of organisation"
+        },
+        {
+          "left": "Idioadaptation",
+          "right": "An adaptation to particular conditions"
+        },
+        {
+          "left": "Limiting factor",
+          "right": "The factor furthest from the optimum"
+        },
+        {
+          "left": "Stenobiont",
+          "right": "An organism with a narrow range of tolerance"
+        }
+      ],
+      "explanation": "Two evolution terms, two ecology terms.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c19.pair1.q02",
+      "type": "single",
+      "prompt": "Warm-bloodedness let birds and mammals stay active in the cold. In evolution, warm-bloodedness is...",
+      "options": [
+        {
+          "text": "An aromorphosis",
+          "explanation": "Right: it raised the level of organisation."
+        },
+        {
+          "text": "An idioadaptation",
+          "explanation": "It is a general improvement, not a narrow one."
+        },
+        {
+          "text": "Degeneration",
+          "explanation": "No."
+        },
+        {
+          "text": "A biotic factor",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It made the whole body work more intensively.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c19.pair1.q03",
+      "type": "true_false",
+      "prompt": "Parasites live in an environment made of other organisms.",
+      "answer": true,
+      "explanation": "True. And many of them show general degeneration.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c19.pair1.q04",
+      "type": "single",
+      "prompt": "Desert cacti have leaves turned into spines. Which is correct?",
+      "options": [
+        {
+          "text": "It is an idioadaptation to dry conditions",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is an aromorphosis",
+          "explanation": "It doesn't raise organisation."
+        },
+        {
+          "text": "It is degeneration from parasitism",
+          "explanation": "Cacti aren't parasites."
+        },
+        {
+          "text": "It is an anthropogenic factor",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cacti are xerophytes.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c19.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which are biotic factors for a hare? Select all that apply.",
+      "options": [
+        {
+          "text": "Foxes hunting it",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Other hares competing for food",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Parasitic worms",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Snow depth",
+          "explanation": "No: abiotic."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Biotic means living.",
+      "difficulty": 2,
+      "tags": ["factors"]
+    },
+    {
+      "id": "bio.general.c19.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "A group with falling numbers, a shrinking range and fewer species is in biological ___.",
+      "answer": ["regress"],
+      "explanation": "It risks extinction.",
+      "difficulty": 2,
+      "tags": ["progress"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 29, 44, 45 and 46, and Odum, Fundamentals of Ecology)",
+    "reviewedAt": "2026-12-07"
+  }
+}
