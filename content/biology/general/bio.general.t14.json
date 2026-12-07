@@ -1,0 +1,408 @@
+{
+  "id": "bio.general.t14",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c05",
+  "number": 14,
+  "title": "Cell nucleus",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The nucleus: control centre of the cell",
+        "body": "The **nucleus**, first described by **Robert Brown** in 1831, is the largest structure in most eukaryotic cells, usually round or oval and about **5–10 µm** across. It has two main jobs:\n\n1. **storing hereditary information** in DNA and passing it on: DNA is copied before division, and each daughter cell gets a full set;\n2. **controlling the cell's activities**, by making RNA (transcription) that directs which proteins the cell builds.\n\nAn experiment shows its importance: if an **amoeba is cut in two**, the half with the nucleus heals, feeds and divides, while the half without it soon dies.\n\nMost cells have **one** nucleus. Some have **many** (skeletal muscle fibres); a paramecium has a large and a small one. A few cells **lose** their nucleus as they mature, such as human **red blood cells** and plant **sieve tubes**; they can't divide and live for a limited time.\n\nThe nucleus has four parts: the **nuclear envelope**, the **karyoplasm**, the **nucleolus** and the **chromatin**."
+      },
+      {
+        "heading": "Nuclear envelope",
+        "body": "The **nuclear envelope** consists of **two membranes** with a narrow space between them. The **outer membrane** is continuous with the **endoplasmic reticulum** and carries ribosomes.\n\nThe envelope is crossed by many **nuclear pores**, each lined with a complex of proteins that controls traffic. Through the pores, **mRNA, tRNA and ribosome subunits** leave the nucleus, and **proteins** (enzymes for DNA copying, histones) and nucleotides enter it. The envelope thus separates DNA from the cytoplasm while keeping the two in constant exchange.\n\nDuring cell division the envelope breaks up and later re-forms around each new set of chromosomes."
+      },
+      {
+        "heading": "Karyoplasm and nucleolus",
+        "body": "The **karyoplasm** (nucleoplasm, nuclear sap) is the gel-like contents of the nucleus: water, ions, nucleotides, enzymes and other proteins, in which the chromatin and nucleolus lie.\n\nThe **nucleolus** is a dense, round body **without a membrane**; a nucleus may have one or several. It forms around particular regions of certain chromosomes (**nucleolar organisers**) that carry the genes for **ribosomal RNA**. In the nucleolus, **rRNA is made** and joined with proteins into **ribosome subunits**, which then leave through the pores. Cells that make a lot of protein have large nucleoli.\n\nThe nucleolus **disappears** at the start of cell division and **reappears** at its end."
+      },
+      {
+        "heading": "Chromatin",
+        "body": "**Chromatin** is the material of the chromosomes in a non-dividing cell: **DNA wound around proteins called histones**, plus some RNA and other proteins. Its name means \"coloured substance\" because it stains strongly with dyes.\n\n- **Euchromatin** is loosely packed and stains lightly. Its genes are **active**: they can be read to make RNA.\n- **Heterochromatin** is tightly packed and stains darkly. Its genes are mostly **inactive**.\n\nWhen a cell prepares to divide, the chromatin **condenses** (coils up tightly) into compact, visible **chromosomes**, which makes it possible to share the DNA out exactly. After division it unwinds again. So chromatin and chromosomes are the same material in two states."
+      }
+    ],
+    "keyPoints": [
+      "The nucleus stores hereditary information and controls the cell through the RNA it makes.",
+      "An amoeba half without a nucleus dies; mature red blood cells and sieve tubes have no nucleus and can't divide.",
+      "The nuclear envelope is a double membrane with pores; the outer membrane joins the ER.",
+      "Karyoplasm (nuclear sap) fills the nucleus; the nucleolus makes rRNA and ribosome subunits.",
+      "Chromatin is DNA + histone proteins: loose euchromatin is active, condensed heterochromatin inactive.",
+      "Chromatin condenses into chromosomes before division and unwinds afterwards."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t14.f01",
+      "front": "Who described the nucleus",
+      "back": "Robert Brown, 1831."
+    },
+    {
+      "id": "bio.general.t14.f02",
+      "front": "Two main jobs of the nucleus",
+      "back": "Storing and passing on hereditary information; controlling the cell."
+    },
+    {
+      "id": "bio.general.t14.f03",
+      "front": "Four parts of the nucleus",
+      "back": "Nuclear envelope, karyoplasm, nucleolus, chromatin."
+    },
+    {
+      "id": "bio.general.t14.f04",
+      "front": "Nuclear envelope",
+      "back": "Double membrane with pores; outer membrane joins the ER."
+    },
+    {
+      "id": "bio.general.t14.f05",
+      "front": "What passes through nuclear pores",
+      "back": "Out: mRNA, tRNA, ribosome subunits. In: proteins, nucleotides."
+    },
+    {
+      "id": "bio.general.t14.f06",
+      "front": "Karyoplasm",
+      "back": "Nuclear sap: the gel-like contents of the nucleus."
+    },
+    {
+      "id": "bio.general.t14.f07",
+      "front": "Nucleolus",
+      "back": "Membrane-less body that makes rRNA and ribosome subunits."
+    },
+    {
+      "id": "bio.general.t14.f08",
+      "front": "Nucleolus during division",
+      "back": "Disappears at the start, reappears at the end."
+    },
+    {
+      "id": "bio.general.t14.f09",
+      "front": "Chromatin",
+      "back": "DNA wound around histone proteins."
+    },
+    {
+      "id": "bio.general.t14.f10",
+      "front": "Euchromatin",
+      "back": "Loose, light-staining, active genes."
+    },
+    {
+      "id": "bio.general.t14.f11",
+      "front": "Heterochromatin",
+      "back": "Condensed, dark-staining, mostly inactive."
+    },
+    {
+      "id": "bio.general.t14.f12",
+      "front": "Chromatin vs chromosomes",
+      "back": "Same material: loose between divisions, condensed during division."
+    },
+    {
+      "id": "bio.general.t14.f13",
+      "front": "Cells without a nucleus",
+      "back": "Mature red blood cells, plant sieve tubes."
+    },
+    {
+      "id": "bio.general.t14.f14",
+      "front": "Amoeba cut in two",
+      "back": "Only the half with the nucleus survives."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t14.q01",
+      "type": "matching",
+      "prompt": "Match each part of the nucleus to its job.",
+      "pairs": [
+        {
+          "left": "Nuclear envelope",
+          "right": "Separates DNA from cytoplasm"
+        },
+        {
+          "left": "Nuclear pores",
+          "right": "Let RNA out and proteins in"
+        },
+        {
+          "left": "Nucleolus",
+          "right": "Makes ribosome subunits"
+        },
+        {
+          "left": "Chromatin",
+          "right": "Carries the genes"
+        }
+      ],
+      "explanation": "Each part has its own role.",
+      "difficulty": 2,
+      "tags": ["parts"]
+    },
+    {
+      "id": "bio.general.t14.q02",
+      "type": "single",
+      "prompt": "An amoeba is cut into two halves, one with the nucleus. What happens?",
+      "options": [
+        {
+          "text": "Only the half with the nucleus survives and divides",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both halves survive",
+          "explanation": "Without a nucleus the cell can't renew its proteins."
+        },
+        {
+          "text": "Both halves die at once",
+          "explanation": "The nucleated half heals."
+        },
+        {
+          "text": "The half without a nucleus grows a new one",
+          "explanation": "Nuclei only come from nuclei."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The nucleus controls the cell's life.",
+      "difficulty": 2,
+      "tags": ["experiment"]
+    },
+    {
+      "id": "bio.general.t14.q03",
+      "type": "true_false",
+      "prompt": "The outer membrane of the nuclear envelope is continuous with the endoplasmic reticulum.",
+      "answer": true,
+      "explanation": "True. It even carries ribosomes.",
+      "difficulty": 2,
+      "tags": ["envelope"]
+    },
+    {
+      "id": "bio.general.t14.q04",
+      "type": "multiple",
+      "prompt": "What passes out of the nucleus through the pores? Select all that apply.",
+      "options": [
+        {
+          "text": "mRNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "tRNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ribosome subunits",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chromosomes",
+          "explanation": "No: DNA stays inside."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "DNA stays in the nucleus; its RNA copies go out.",
+      "difficulty": 2,
+      "tags": ["pores"]
+    },
+    {
+      "id": "bio.general.t14.q05",
+      "type": "fill_blank",
+      "prompt": "The dense body in the nucleus where ribosome subunits are assembled is the ___.",
+      "answer": ["nucleolus"],
+      "explanation": "It has no membrane.",
+      "difficulty": 1,
+      "tags": ["nucleolus"]
+    },
+    {
+      "id": "bio.general.t14.q06",
+      "type": "single",
+      "prompt": "Which cells have especially large nucleoli?",
+      "options": [
+        {
+          "text": "Cells making a lot of protein",
+          "explanation": "Right: they need many ribosomes."
+        },
+        {
+          "text": "Dead cells",
+          "explanation": "No."
+        },
+        {
+          "text": "Red blood cells",
+          "explanation": "They have no nucleus."
+        },
+        {
+          "text": "Cells that never divide",
+          "explanation": "Not the deciding factor."
+        }
+      ],
+      "answer": 0,
+      "explanation": "More protein synthesis needs more ribosomes.",
+      "difficulty": 2,
+      "tags": ["nucleolus"]
+    },
+    {
+      "id": "bio.general.t14.q07",
+      "type": "single",
+      "prompt": "What is chromatin made of?",
+      "options": [
+        {
+          "text": "DNA wound around histone proteins",
+          "explanation": "Right."
+        },
+        {
+          "text": "RNA only",
+          "explanation": "Mostly DNA and protein."
+        },
+        {
+          "text": "Lipids",
+          "explanation": "No."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Histones help pack the long DNA molecule.",
+      "difficulty": 2,
+      "tags": ["chromatin"]
+    },
+    {
+      "id": "bio.general.t14.q08",
+      "type": "matching",
+      "prompt": "Match each kind of chromatin to its features.",
+      "pairs": [
+        {
+          "left": "Euchromatin",
+          "right": "Loose, light-staining, active"
+        },
+        {
+          "left": "Heterochromatin",
+          "right": "Condensed, dark-staining, inactive"
+        },
+        {
+          "left": "Chromosome",
+          "right": "Fully condensed, during division"
+        }
+      ],
+      "explanation": "Packing decides whether genes can be read.",
+      "difficulty": 3,
+      "tags": ["chromatin"]
+    },
+    {
+      "id": "bio.general.t14.q09",
+      "type": "true_false",
+      "prompt": "Chromatin and chromosomes are different substances.",
+      "answer": false,
+      "explanation": "False. They are the same DNA-protein material, loose or condensed.",
+      "difficulty": 2,
+      "tags": ["chromatin"]
+    },
+    {
+      "id": "bio.general.t14.q10",
+      "type": "ordering",
+      "prompt": "Put the changes to the nucleus in order as a cell divides.",
+      "items": [
+        "Chromatin condenses into chromosomes",
+        "Nucleolus and envelope disappear",
+        "Chromosomes are shared out",
+        "Envelope and nucleolus re-form; chromatin unwinds"
+      ],
+      "explanation": "The nucleus breaks down and is rebuilt in each daughter cell.",
+      "difficulty": 2,
+      "tags": ["division"]
+    },
+    {
+      "id": "bio.general.t14.q11",
+      "type": "single",
+      "prompt": "Why can't mature human red blood cells divide?",
+      "options": [
+        {
+          "text": "They have no nucleus",
+          "explanation": "Right."
+        },
+        {
+          "text": "They are too large",
+          "explanation": "No."
+        },
+        {
+          "text": "They have a cell wall",
+          "explanation": "No."
+        },
+        {
+          "text": "They have too many mitochondria",
+          "explanation": "They have none."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without DNA, they can't copy themselves; they live about 120 days.",
+      "difficulty": 2,
+      "tags": ["no nucleus"]
+    },
+    {
+      "id": "bio.general.t14.q12",
+      "type": "single",
+      "prompt": "How does the nucleus control what a cell does?",
+      "options": [
+        {
+          "text": "By making RNA that directs protein synthesis",
+          "explanation": "Right."
+        },
+        {
+          "text": "By making ATP",
+          "explanation": "That is mitochondria."
+        },
+        {
+          "text": "By digesting proteins",
+          "explanation": "That is lysosomes."
+        },
+        {
+          "text": "By photosynthesis",
+          "explanation": "That is chloroplasts."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Proteins (enzymes) run the cell's chemistry.",
+      "difficulty": 1,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.general.t14.q13",
+      "type": "multiple",
+      "prompt": "Which cells have more than one nucleus? Select all that apply.",
+      "options": [
+        {
+          "text": "Skeletal muscle fibres",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Paramecium",
+          "explanation": "Yes: a large and a small one."
+        },
+        {
+          "text": "Mature red blood cells",
+          "explanation": "No: none."
+        },
+        {
+          "text": "A typical skin cell",
+          "explanation": "No: one."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Most cells have exactly one nucleus.",
+      "difficulty": 2,
+      "tags": ["number"]
+    }
+  ],
+  "sources": [
+    "Cell nucleus (nuclear membrane, karyoplasm, nucleolus, chromatin)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 10)",
+    "reviewedAt": "2026-12-07"
+  }
+}
