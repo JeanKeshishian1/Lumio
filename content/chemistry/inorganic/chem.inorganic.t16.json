@@ -1,0 +1,479 @@
+{
+  "id": "chem.inorganic.t16",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c02",
+  "number": 16,
+  "title": "Sulfur and its compounds",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Sulfur: occurrence and properties",
+        "body": "Sulfur occurs **native** (as the element) and in minerals: **sulfides** such as pyrite FeS₂, galena PbS, zinc blende ZnS and cinnabar HgS, and **sulfates** such as gypsum CaSO₄·2H₂O. It is also part of proteins.\n\nSulfur is a yellow, brittle solid made of S₈ ring molecules. It does not dissolve in water and is not wetted by it, so sulfur powder floats. Its **allotropes** are rhombic sulfur (stable at room temperature), monoclinic sulfur and rubbery plastic sulfur.\n\nSulfur can be made from hydrogen sulfide: 2H₂S + SO₂ → 3S + 2H₂O.\n\nWith oxidation states from −2 to +6, sulfur can be both an oxidising and a reducing agent:\n\n- **oxidising agent** (S⁰ → S⁻²) with metals and hydrogen: Fe + S → FeS (on heating); Hg + S → HgS, even at room temperature, so sulfur powder is used to collect spilled mercury; H₂ + S → H₂S;\n- **reducing agent** (S⁰ → S⁺⁴) with oxygen and strong oxidisers: S + O₂ → SO₂ (blue flame); S + 2H₂SO₄(conc.) → 3SO₂ + 2H₂O;\n- in hot alkali it is both at once: 3S + 6NaOH → 2Na₂S + Na₂SO₃ + 3H₂O."
+      },
+      {
+        "heading": "Hydrogen sulfide",
+        "body": "**Hydrogen sulfide**, H₂S, is a colourless, very poisonous gas that smells of rotten eggs. It forms when proteins rot and occurs in volcanic gases and some mineral springs. In water it is a weak acid, giving sulfides (Na₂S) and hydrogensulfides (NaHS).\n\nSulfur in H₂S is at its lowest state (−2), so H₂S is only a **reducing agent**. It burns: 2H₂S + 3O₂ → 2SO₂ + 2H₂O in excess oxygen, or 2H₂S + O₂ → 2S + 2H₂O when oxygen is short.\n\nSulfide ions are detected with lead or copper salts, which give **black** precipitates: Pb²⁺ + S²⁻ → PbS↓."
+      },
+      {
+        "heading": "Sulfur dioxide and sulfurous acid",
+        "body": "**Sulfur dioxide**, SO₂, is a colourless gas with a choking smell. It is an **acidic oxide**: SO₂ + H₂O ⇌ H₂SO₃ (weak, unstable sulfurous acid, whose salts are sulfites). With sulfur at +4, SO₂ is:\n\n- mainly a **reducing agent**: 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅ catalyst); it decolourises bromine water: SO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr;\n- an **oxidising agent** towards strong reducers: SO₂ + 2H₂S → 3S + 2H₂O.\n\nSO₂ bleaches wool and silk and preserves dried fruit and wine. Released from burning fuels, it causes **acid rain**."
+      },
+      {
+        "heading": "Sulfuric acid",
+        "body": "Sulfuric acid is made by the **contact process**: pyrite or sulfur is burned to SO₂; SO₂ is oxidised to SO₃ over a **V₂O₅** catalyst at about 450 °C; SO₃ is absorbed in concentrated sulfuric acid, giving oleum, which is diluted. (Absorbing SO₃ in water would make an acid mist.)\n\n**Dilute** H₂SO₄ is a typical strong dibasic acid: it reacts with metals before hydrogen (Zn + H₂SO₄ → ZnSO₄ + H₂↑), basic oxides, bases and salts, and gives two kinds of salt: sulfates and hydrogensulfates.\n\n**Concentrated** H₂SO₄ is special:\n\n- it is a strong **oxidiser**, reacting even with copper: Cu + 2H₂SO₄ → CuSO₄ + SO₂↑ + 2H₂O. Instead of hydrogen, SO₂ (or S, H₂S) forms. It does not attack iron and aluminium in the cold (**passivation**), so it is carried in steel tanks;\n- it takes up water strongly: it dries gases and **chars** sugar and paper: C₁₂H₂₂O₁₁ → 12C + 11H₂O.\n\nMixing it with water gives off much heat, so always **pour the acid into water**, never water into acid.\n\nSulfate ions are detected with barium chloride: Ba²⁺ + SO₄²⁻ → BaSO₄↓, a white precipitate that does not dissolve in acids."
+      }
+    ],
+    "keyPoints": [
+      "Sulfur (−2 to +6) is an oxidiser with metals and hydrogen and a reducer with oxygen.",
+      "H₂S is a poisonous, rotten-egg-smelling reducer; sulfides give black PbS with lead salts.",
+      "SO₂ is an acidic oxide and mainly a reducer; it bleaches and causes acid rain.",
+      "Contact process: S/FeS₂ → SO₂ → SO₃ (V₂O₅) → absorbed in concentrated H₂SO₄.",
+      "Concentrated H₂SO₄ oxidises Cu (giving SO₂), passivates Fe and Al, and dehydrates sugar; add acid to water.",
+      "Sulfate test: BaCl₂ gives white BaSO₄, insoluble in acids."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t16.f01",
+      "front": "Sulfur minerals",
+      "back": "Pyrite FeS₂, galena PbS, zinc blende ZnS, cinnabar HgS, gypsum CaSO₄·2H₂O."
+    },
+    {
+      "id": "chem.inorganic.t16.f02",
+      "front": "Allotropes of sulfur",
+      "back": "Rhombic (stable), monoclinic, plastic."
+    },
+    {
+      "id": "chem.inorganic.t16.f03",
+      "front": "Why sulfur is used on spilled mercury",
+      "back": "Hg + S → HgS at room temperature."
+    },
+    {
+      "id": "chem.inorganic.t16.f04",
+      "front": "Sulfur as oxidising agent",
+      "back": "Fe + S → FeS; H₂ + S → H₂S"
+    },
+    {
+      "id": "chem.inorganic.t16.f05",
+      "front": "Sulfur as reducing agent",
+      "back": "S + O₂ → SO₂"
+    },
+    {
+      "id": "chem.inorganic.t16.f06",
+      "front": "Hydrogen sulfide",
+      "back": "Poisonous gas with a rotten-egg smell; a weak acid and a reducer."
+    },
+    {
+      "id": "chem.inorganic.t16.f07",
+      "front": "Test for sulfide ions",
+      "back": "Lead or copper salts give a black precipitate."
+    },
+    {
+      "id": "chem.inorganic.t16.f08",
+      "front": "SO₂ in water",
+      "back": "SO₂ + H₂O ⇌ H₂SO₃ (sulfurous acid)"
+    },
+    {
+      "id": "chem.inorganic.t16.f09",
+      "front": "SO₂ with bromine water",
+      "back": "Decolourises it: SO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr"
+    },
+    {
+      "id": "chem.inorganic.t16.f10",
+      "front": "Catalyst of the contact process",
+      "back": "V₂O₅ (vanadium(V) oxide)."
+    },
+    {
+      "id": "chem.inorganic.t16.f11",
+      "front": "Why SO₃ is absorbed in conc. H₂SO₄, not water",
+      "back": "Water would form an acid mist."
+    },
+    {
+      "id": "chem.inorganic.t16.f12",
+      "front": "Copper with concentrated H₂SO₄",
+      "back": "Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O"
+    },
+    {
+      "id": "chem.inorganic.t16.f13",
+      "front": "Passivation",
+      "back": "Cold concentrated H₂SO₄ doesn't attack Fe or Al."
+    },
+    {
+      "id": "chem.inorganic.t16.f14",
+      "front": "Diluting sulfuric acid safely",
+      "back": "Pour the acid into water, never water into acid."
+    },
+    {
+      "id": "chem.inorganic.t16.f15",
+      "front": "Test for sulfate ions",
+      "back": "BaCl₂ gives white BaSO₄, insoluble in acids."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t16.e01",
+      "prompt": "5.6 g of iron is heated with excess sulfur. What mass of iron(II) sulfide forms? (Ar: Fe 56, S 32)",
+      "answer": 8.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 56 * 88",
+      "hints": ["Fe + S → FeS; M(FeS) = 88 g/mol."],
+      "solution": "n(Fe) = 0.1 mol = n(FeS); m = 0.1 × 88 = **8.8 g**."
+    },
+    {
+      "id": "chem.inorganic.t16.e02",
+      "prompt": "What volume of sulfur dioxide (STP) forms when 3.2 g of sulfur burns?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "3.2 / 32 * 22.4",
+      "hints": ["S + O₂ → SO₂."],
+      "solution": "n(S) = 0.1 mol = n(SO₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t16.e03",
+      "prompt": "What mass of sulfuric acid can be made from 12 g of pyrite, FeS₂, if all the sulfur ends up in the acid? (M: FeS₂ 120, H₂SO₄ 98 g/mol)",
+      "answer": 19.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "12 / 120 * 2 * 98",
+      "hints": ["Each FeS₂ contains 2 S atoms, and each S gives one H₂SO₄."],
+      "solution": "1. n(FeS₂) = 0.1 mol, so n(S) = 0.2 mol.\n2. n(H₂SO₄) = 0.2 mol.\n3. m = 0.2 × 98 = **19.6 g**."
+    },
+    {
+      "id": "chem.inorganic.t16.e04",
+      "prompt": "6.4 g of copper dissolves in hot concentrated sulfuric acid. What volume of sulfur dioxide (STP) is released? (Ar(Cu) = 64)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.4 / 64 * 22.4",
+      "hints": ["Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O."],
+      "solution": "n(Cu) = 0.1 mol = n(SO₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t16.e05",
+      "prompt": "Excess barium chloride is added to 200 g of 9.8% sulfuric acid. What mass of barium sulfate precipitates? (M: H₂SO₄ 98, BaSO₄ 233 g/mol)",
+      "answer": 46.6,
+      "unit": "g",
+      "tolerance": 0.1,
+      "check": "200 * 0.098 / 98 * 233",
+      "hints": ["m(H₂SO₄) = 9.8% of 200 g.", "H₂SO₄ + BaCl₂ → BaSO₄↓ + 2HCl."],
+      "solution": "1. m(H₂SO₄) = 19.6 g = 0.2 mol.\n2. n(BaSO₄) = 0.2 mol.\n3. m = 0.2 × 233 = **46.6 g**."
+    },
+    {
+      "id": "chem.inorganic.t16.e06",
+      "prompt": "What is the mass fraction of sulfur in pyrite, FeS₂? (Ar: Fe 56, S 32)",
+      "answer": 53.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "64 / 120 * 100",
+      "hints": ["M(FeS₂) = 56 + 2 × 32 = 120."],
+      "solution": "ω(S) = 64 / 120 × 100% ≈ **53.3%**."
+    },
+    {
+      "id": "chem.inorganic.t16.e07",
+      "prompt": "What volume of hydrogen sulfide (STP) reacts completely with 2.24 L of sulfur dioxide?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.24 * 2",
+      "hints": ["SO₂ + 2H₂S → 3S + 2H₂O."],
+      "solution": "V(H₂S) = 2 × V(SO₂) = **4.48 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t16.q01",
+      "type": "single",
+      "prompt": "In which reaction is sulfur an oxidising agent?",
+      "options": [
+        {
+          "text": "Fe + S → FeS",
+          "explanation": "Right: S goes from 0 to −2."
+        },
+        {
+          "text": "S + O₂ → SO₂",
+          "explanation": "Here sulfur is oxidised to +4."
+        },
+        {
+          "text": "S + 2H₂SO₄ → 3SO₂ + 2H₂O",
+          "explanation": "Here elemental sulfur is oxidised."
+        },
+        {
+          "text": "S + 3F₂ → SF₆",
+          "explanation": "Here sulfur is oxidised to +6."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Sulfur gains electrons from metals and hydrogen.",
+      "difficulty": 2,
+      "tags": ["sulfur", "redox"]
+    },
+    {
+      "id": "chem.inorganic.t16.q02",
+      "type": "true_false",
+      "prompt": "Sulfur powder is sprinkled on spilled mercury because they react even at room temperature.",
+      "answer": true,
+      "explanation": "True. Hg + S → HgS binds the toxic mercury.",
+      "difficulty": 1,
+      "tags": ["sulfur"]
+    },
+    {
+      "id": "chem.inorganic.t16.q03",
+      "type": "matching",
+      "prompt": "Match each substance to the oxidation state of sulfur in it.",
+      "pairs": [
+        {
+          "left": "H₂S",
+          "right": "−2"
+        },
+        {
+          "left": "S₈",
+          "right": "0"
+        },
+        {
+          "left": "SO₂",
+          "right": "+4"
+        },
+        {
+          "left": "H₂SO₄",
+          "right": "+6"
+        }
+      ],
+      "explanation": "Sulfur ranges from −2 to +6.",
+      "difficulty": 2,
+      "tags": ["oxidation states"]
+    },
+    {
+      "id": "chem.inorganic.t16.q04",
+      "type": "single",
+      "prompt": "Why can hydrogen sulfide act only as a reducing agent?",
+      "options": [
+        {
+          "text": "Its sulfur is in the lowest state, −2",
+          "explanation": "Right: it can only lose electrons."
+        },
+        {
+          "text": "It is a gas",
+          "explanation": "State doesn't decide redox behaviour."
+        },
+        {
+          "text": "It is a strong acid",
+          "explanation": "H₂S is a weak acid."
+        },
+        {
+          "text": "It contains hydrogen",
+          "explanation": "The sulfur's state is the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An element in its lowest oxidation state can only be oxidised.",
+      "difficulty": 2,
+      "tags": ["hydrogen sulfide"]
+    },
+    {
+      "id": "chem.inorganic.t16.q05",
+      "type": "single",
+      "prompt": "What is seen when hydrogen sulfide is passed into lead(II) nitrate solution?",
+      "options": [
+        {
+          "text": "A black precipitate",
+          "explanation": "Right: PbS."
+        },
+        {
+          "text": "A white precipitate",
+          "explanation": "BaSO₄ and AgCl are white; PbS is black."
+        },
+        {
+          "text": "A blue colour",
+          "explanation": "That is iodine with starch."
+        },
+        {
+          "text": "Nothing",
+          "explanation": "PbS precipitates."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Pb²⁺ + S²⁻ → PbS↓ (black).",
+      "difficulty": 1,
+      "tags": ["hydrogen sulfide"]
+    },
+    {
+      "id": "chem.inorganic.t16.q06",
+      "type": "multiple",
+      "prompt": "Which statements about sulfur dioxide are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "It is an acidic oxide",
+          "explanation": "Yes: it gives H₂SO₃ with water."
+        },
+        {
+          "text": "It decolourises bromine water",
+          "explanation": "Yes: it reduces Br₂."
+        },
+        {
+          "text": "It contributes to acid rain",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It has no smell",
+          "explanation": "No: it has a sharp, choking smell."
+        },
+        {
+          "text": "It can only be an oxidising agent",
+          "explanation": "No: it is mainly a reducing agent."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "With S at +4, SO₂ can be oxidised or reduced, but mostly acts as a reducer.",
+      "difficulty": 2,
+      "tags": ["sulfur dioxide"]
+    },
+    {
+      "id": "chem.inorganic.t16.q07",
+      "type": "ordering",
+      "prompt": "Put the steps of the contact process in order.",
+      "items": [
+        "Burning pyrite or sulfur to SO₂",
+        "Oxidising SO₂ to SO₃ over V₂O₅",
+        "Absorbing SO₃ in concentrated H₂SO₄ (oleum)",
+        "Diluting oleum to sulfuric acid"
+      ],
+      "explanation": "SO₂ → SO₃ → oleum → H₂SO₄.",
+      "difficulty": 2,
+      "tags": ["contact process"]
+    },
+    {
+      "id": "chem.inorganic.t16.q08",
+      "type": "fill_blank",
+      "prompt": "The catalyst used to oxidise SO₂ to SO₃ in the contact process is ___.",
+      "answer": ["V2O5", "V₂O₅", "vanadium(V) oxide", "vanadium pentoxide"],
+      "explanation": "Vanadium(V) oxide, at about 450 °C.",
+      "difficulty": 1,
+      "tags": ["contact process"]
+    },
+    {
+      "id": "chem.inorganic.t16.q09",
+      "type": "single",
+      "prompt": "What gas forms when copper reacts with hot concentrated sulfuric acid?",
+      "options": [
+        {
+          "text": "Sulfur dioxide",
+          "explanation": "Right: Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O."
+        },
+        {
+          "text": "Hydrogen",
+          "explanation": "Copper is after hydrogen; the acid's sulfur is reduced instead."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "No oxygen forms."
+        },
+        {
+          "text": "No gas; copper doesn't react",
+          "explanation": "Concentrated H₂SO₄ is a strong enough oxidiser."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Concentrated sulfuric acid oxidises through its sulfur (+6 → +4).",
+      "difficulty": 2,
+      "tags": ["sulfuric acid"]
+    },
+    {
+      "id": "chem.inorganic.t16.q10",
+      "type": "true_false",
+      "prompt": "Concentrated sulfuric acid can be stored in steel tanks because it passivates iron in the cold.",
+      "answer": true,
+      "explanation": "True. A protective film stops the reaction.",
+      "difficulty": 2,
+      "tags": ["sulfuric acid"]
+    },
+    {
+      "id": "chem.inorganic.t16.q11",
+      "type": "single",
+      "prompt": "How should concentrated sulfuric acid be diluted?",
+      "options": [
+        {
+          "text": "Pour the acid slowly into water while stirring",
+          "explanation": "Right."
+        },
+        {
+          "text": "Pour water into the acid",
+          "explanation": "The heat could make the water boil and spit acid."
+        },
+        {
+          "text": "Mix them quickly in equal volumes",
+          "explanation": "Always add acid slowly to water."
+        },
+        {
+          "text": "Heat the acid first",
+          "explanation": "That makes it more dangerous."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mixing releases a lot of heat; adding acid to water keeps it under control.",
+      "difficulty": 1,
+      "tags": ["safety"]
+    },
+    {
+      "id": "chem.inorganic.t16.q12",
+      "type": "single",
+      "prompt": "Which reagent detects sulfate ions?",
+      "options": [
+        {
+          "text": "Barium chloride",
+          "explanation": "Right: white BaSO₄, insoluble in acids."
+        },
+        {
+          "text": "Silver nitrate",
+          "explanation": "That detects halide ions."
+        },
+        {
+          "text": "Lead nitrate",
+          "explanation": "That is used for sulfide ions."
+        },
+        {
+          "text": "Litmus",
+          "explanation": "That shows acidity only."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ba²⁺ + SO₄²⁻ → BaSO₄↓.",
+      "difficulty": 1,
+      "tags": ["sulfate test"]
+    },
+    {
+      "id": "chem.inorganic.t16.q13",
+      "type": "numeric",
+      "prompt": "What volume of sulfur dioxide (STP) forms when 0.2 mol of hydrogen sulfide burns in excess oxygen?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "0.2 * 22.4",
+      "explanation": "2H₂S + 3O₂ → 2SO₂ + 2H₂O: n(SO₂) = n(H₂S) = 0.2 mol = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Sulfur, preparing methods, chemical properties. Compounds of sulfur."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.10; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
