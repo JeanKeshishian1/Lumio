@@ -108,7 +108,7 @@ app/            routes and layouts; globals.css holds the theme tokens
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Lumio can be added to the home screen
 components/     UI components (ui/ has primitives such as ProgressBar and GoalRing; learn/
-                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, Lumi, streak, level and badges; today/ the Today cards; pomodoro/ the focus timer; shell/ has the tab bar, side rail and page
+                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, Lumi, streak, level and badges; today/ the Today cards; pomodoro/ the focus timer; progress/ the Progress cards and charts; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration, the install card and the reminders card)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
@@ -120,7 +120,7 @@ scripts/        dev scripts (content:check, vapid:keys)
 lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
-                days, spaced review, streak and freezes, reminder times, study schedule and daily goal, the focus timer, XP, levels and badges, Today's greeting and
+                days, spaced review, streak and freezes, reminder times, study schedule and daily goal, the focus timer, activity and mistakes summaries, XP, levels and badges, Today's greeting and
                 Lumi's mood)
 lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes, exams and review items
 lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
