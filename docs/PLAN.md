@@ -191,6 +191,15 @@ The final flags are set during content generation.
 Note: on iPhone, web push only works once the app is added to the Home Screen
 (iOS 16.4+). Onboarding walks the learner through installing first.
 
+Push plumbing (row 22): Web Push is implemented with WebCrypto only
+(`lib/push/webpush.ts`: RFC 8291 aes128gcm encryption, checked against the RFC's
+example, and RFC 8292 VAPID), so it runs on Workers with no dependency. Keys come
+from `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` and `VAPID_SUBJECT` (generate with
+`npm run vapid:keys`). Each device that allows notifications is a row in
+`push_subscriptions`; devices the push service reports gone are deleted. The
+Reminders card on Me turns them on, sends a test and turns them off; on iPhone
+in Safari it explains installing first.
+
 ### 3.6 Streak and freezes
 - **Day** = calendar day in the learner's time zone (stored IANA zone, e.g. `Europe/Oslo`).
 - A day **counts** when at least one of these happens: read a topic explanation
@@ -432,7 +441,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `streak_state` | current, longest, last_closed (local date), freeze_month, freezes_used |
 | `xp_events` | source, amount, created_at |
 | `badges` | badge_id, earned_at |
-| `push_subscriptions` | endpoint, keys, created_at |
+| `push_subscriptions` | endpoint (PK), p256dh, auth, device_label, created_at, last_sent_at |
 | `scheduled_reminders` | id, send_at (UTC), local_date, task ref, sent_at, opened_at, skipped |
 | `pomodoro_sessions` | started_at, minutes, completed |
 
