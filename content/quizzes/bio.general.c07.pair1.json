@@ -1,0 +1,128 @@
+{
+  "id": "bio.general.c07.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t19", "bio.general.t20"],
+  "questions": [
+    {
+      "id": "bio.general.c07.pair1.q01",
+      "type": "ordering",
+      "prompt": "Put the steps from gene to protein in order.",
+      "items": [
+        "Transcription in the nucleus",
+        "mRNA leaves through a nuclear pore",
+        "Small ribosomal subunit binds mRNA",
+        "tRNAs bring amino acids codon by codon",
+        "Stop codon ends the chain"
+      ],
+      "explanation": "Translation follows transcription and mRNA export.",
+      "difficulty": 2,
+      "tags": ["flow"]
+    },
+    {
+      "id": "bio.general.c07.pair1.q02",
+      "type": "single",
+      "prompt": "In which phase of the cell cycle does the cell grow and make most of its proteins?",
+      "options": [
+        {
+          "text": "G1",
+          "explanation": "Right."
+        },
+        {
+          "text": "Anaphase",
+          "explanation": "Mitosis is too short for that."
+        },
+        {
+          "text": "S",
+          "explanation": "S is mainly for DNA replication."
+        },
+        {
+          "text": "Cytokinesis",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "G1 is the main growth phase; translation is very active then.",
+      "difficulty": 2,
+      "tags": ["translation", "cycle"]
+    },
+    {
+      "id": "bio.general.c07.pair1.q03",
+      "type": "true_false",
+      "prompt": "In amitosis, a spindle separates the chromosomes equally.",
+      "answer": false,
+      "explanation": "False. Amitosis has no spindle, and DNA is shared unequally.",
+      "difficulty": 2,
+      "tags": ["amitosis"]
+    },
+    {
+      "id": "bio.general.c07.pair1.q04",
+      "type": "matching",
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        {
+          "left": "Anticodon",
+          "right": "Three tRNA bases pairing with a codon"
+        },
+        {
+          "left": "Polysome",
+          "right": "Many ribosomes on one mRNA"
+        },
+        {
+          "left": "S phase",
+          "right": "DNA replication"
+        },
+        {
+          "left": "G0",
+          "right": "Resting state outside the cycle"
+        }
+      ],
+      "explanation": "Two terms from translation, two from the cell cycle.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c07.pair1.q05",
+      "type": "numeric",
+      "prompt": "How many tRNA molecules deliver amino acids to make a polypeptide of 80 amino acids?",
+      "answer": 80,
+      "unit": "",
+      "tolerance": 0,
+      "check": "80",
+      "explanation": "One tRNA brings each amino acid, including the first methionine.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c07.pair1.q06",
+      "type": "single",
+      "prompt": "Which enzyme makes sure each tRNA carries the right amino acid?",
+      "options": [
+        {
+          "text": "Aminoacyl-tRNA synthetase",
+          "explanation": "Right."
+        },
+        {
+          "text": "RNA polymerase",
+          "explanation": "It makes RNA."
+        },
+        {
+          "text": "Release factor",
+          "explanation": "It is a protein factor for termination."
+        },
+        {
+          "text": "Helicase",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The ribosome checks only codon-anticodon pairing.",
+      "difficulty": 3,
+      "tags": ["translation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10 and 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}

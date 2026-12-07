@@ -1,0 +1,209 @@
+{
+  "id": "bio.general.c07.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t19", "bio.general.t20", "bio.general.t21"],
+  "questions": [
+    {
+      "id": "bio.general.c07.chapter.q01",
+      "type": "single",
+      "prompt": "Which result is the main point of mitosis?",
+      "options": [
+        {
+          "text": "Two cells with the same chromosome set as the parent",
+          "explanation": "Right."
+        },
+        {
+          "text": "Four haploid cells",
+          "explanation": "That is meiosis."
+        },
+        {
+          "text": "A cell with more DNA",
+          "explanation": "No."
+        },
+        {
+          "text": "A protein from mRNA",
+          "explanation": "That is translation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "2n → 2n, genetically identical.",
+      "difficulty": 2,
+      "tags": ["mitosis"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each stage to the genetic formula of a human cell.",
+      "pairs": [
+        {
+          "left": "G1",
+          "right": "2n2c"
+        },
+        {
+          "left": "G2 and metaphase",
+          "right": "2n4c"
+        },
+        {
+          "left": "Anaphase",
+          "right": "4n4c"
+        }
+      ],
+      "explanation": "c doubles in S; n doubles when chromatids separate in anaphase.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q03",
+      "type": "ordering",
+      "prompt": "Put these events of one cell cycle in order.",
+      "items": [
+        "DNA replication",
+        "Chromosomes condense",
+        "Chromosomes line up at the equator",
+        "Sister chromatids move apart",
+        "Cytoplasm divides"
+      ],
+      "explanation": "S phase, prophase, metaphase, anaphase, cytokinesis.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q04",
+      "type": "true_false",
+      "prompt": "Ribosomes read mRNA from its 3′ end to its 5′ end.",
+      "answer": false,
+      "explanation": "False. mRNA is read 5′ → 3′.",
+      "difficulty": 2,
+      "tags": ["translation"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q05",
+      "type": "multiple",
+      "prompt": "Which processes need microtubules? Select all that apply.",
+      "options": [
+        {
+          "text": "Moving chromosomes in anaphase",
+          "explanation": "Yes: the spindle is made of microtubules."
+        },
+        {
+          "text": "Forming peptide bonds",
+          "explanation": "No: rRNA does that."
+        },
+        {
+          "text": "Separating chromatids in mitosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Amitosis",
+          "explanation": "No: there is no spindle."
+        }
+      ],
+      "answer": [0, 2],
+      "explanation": "The spindle is the microtubule machine of indirect division.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q06",
+      "type": "single",
+      "prompt": "How does a plant cell divide its cytoplasm?",
+      "options": [
+        {
+          "text": "By forming a cell plate",
+          "explanation": "Right."
+        },
+        {
+          "text": "By a cleavage furrow",
+          "explanation": "That is animal cells."
+        },
+        {
+          "text": "By amitosis",
+          "explanation": "That is division of the nucleus."
+        },
+        {
+          "text": "It never divides its cytoplasm",
+          "explanation": "It does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The cell wall prevents pinching.",
+      "difficulty": 2,
+      "tags": ["cytokinesis"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q07",
+      "type": "fill_blank",
+      "prompt": "During translation, the ribosome moves along the mRNA by one ___ at a time.",
+      "answer": ["codon", "triplet"],
+      "explanation": "Three nucleotides per step.",
+      "difficulty": 2,
+      "tags": ["translation"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q08",
+      "type": "numeric",
+      "prompt": "A cell with 2n = 8 (fruit fly) is in anaphase of mitosis. How many chromosomes does it contain?",
+      "answer": 16,
+      "unit": "",
+      "tolerance": 0,
+      "check": "8 * 2",
+      "explanation": "Separated chromatids count as chromosomes: 4n = 16.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q09",
+      "type": "single",
+      "prompt": "Which cell is most likely to divide by amitosis?",
+      "options": [
+        {
+          "text": "An ageing or tumour cell",
+          "explanation": "Right."
+        },
+        {
+          "text": "A skin stem cell",
+          "explanation": "It divides by mitosis."
+        },
+        {
+          "text": "A cell making sperm",
+          "explanation": "It uses meiosis."
+        },
+        {
+          "text": "A zygote",
+          "explanation": "It divides by mitosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Amitosis is seen in specialised, ageing or damaged cells.",
+      "difficulty": 3,
+      "tags": ["amitosis"]
+    },
+    {
+      "id": "bio.general.c07.chapter.q10",
+      "type": "matching",
+      "prompt": "Match each process to where it mainly happens in a eukaryotic cell.",
+      "pairs": [
+        {
+          "left": "Translation",
+          "right": "Ribosomes in the cytoplasm"
+        },
+        {
+          "left": "Transcription",
+          "right": "Nucleus"
+        },
+        {
+          "left": "Chromosome line-up in mitosis",
+          "right": "Equator of the spindle"
+        }
+      ],
+      "explanation": "Each process has its own place.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10 and 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}
