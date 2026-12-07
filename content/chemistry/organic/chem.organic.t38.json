@@ -25,7 +25,12 @@
       },
       {
         "heading": "Structure of glucose",
-        "body": "**Glucose**, C₆H₁₂O₆ (grape sugar), is a colourless crystalline solid that dissolves well in water and tastes sweet.\n\nIts molecule has **two kinds of functional group**, so glucose is an **aldehyde alcohol**:\n\n- **five hydroxyl groups** (–OH), like a polyhydric alcohol;\n- **one aldehyde group** (–CHO) at carbon 1.\n\nIn the open-chain form: CH₂OH–(CHOH)₄–CHO.\n\nIn solution, most glucose molecules close into a **six-membered ring**: the –OH on carbon 5 adds to the C=O of carbon 1. Depending on where the new –OH on carbon 1 points, the ring is **α-glucose** (–OH below the ring) or **β-glucose** (–OH above). The ring and chain forms constantly turn into each other, so the solution still gives aldehyde reactions.\n\n**Fructose** (fruit sugar) has the same formula C₆H₁₂O₆ but a **keto group** (C=O inside the chain) instead of –CHO, so it is an **isomer** of glucose. It is the sweetest natural sugar."
+        "body": "**Glucose**, C₆H₁₂O₆ (grape sugar), is a colourless crystalline solid that dissolves well in water and tastes sweet.\n\nIts molecule has **two kinds of functional group**, so glucose is an **aldehyde alcohol**:\n\n- **five hydroxyl groups** (–OH), like a polyhydric alcohol;\n- **one aldehyde group** (–CHO) at carbon 1.\n\nIn the open-chain form: CH₂OH–(CHOH)₄–CHO.\n\nIn solution, most glucose molecules close into a **six-membered ring**: the –OH on carbon 5 adds to the C=O of carbon 1. Depending on where the new –OH on carbon 1 points, the ring is **α-glucose** (–OH below the ring) or **β-glucose** (–OH above). The ring and chain forms constantly turn into each other, so the solution still gives aldehyde reactions.\n\n**Fructose** (fruit sugar) has the same formula C₆H₁₂O₆ but a **keto group** (C=O inside the chain) instead of –CHO, so it is an **isomer** of glucose. It is the sweetest natural sugar.",
+        "figure": {
+          "file": "chem.organic.t38.glucose.svg",
+          "alt": "Glucose in two forms. On the left, the open chain: an aldehyde group CHO at carbon 1, then four carbons each carrying H and OH, and CH₂OH at carbon 6. On the right, the six-membered α-glucose ring formed when the oxygen on carbon 5 joins carbon 1: five carbons and one oxygen in the ring, CH₂OH above the ring at carbon 5, and the OH on carbon 1 below the ring.",
+          "caption": "The chain closes into a ring: the –OH on carbon 5 adds to carbon 1. In α-glucose the new –OH on carbon 1 points down."
+        }
       },
       {
         "heading": "Chemical properties of glucose",

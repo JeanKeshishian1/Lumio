@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220">
+  <!-- Glucose: open chain (left) and the alpha ring form (right, Haworth drawing). -->
+  <!-- Open chain: carbon 1 at the top -->
+  <path d="M60 46V182M38 74H50M70 74H82M38 102H50M70 102H82M38 130H50M70 130H82M38 158H50M70 158H82"/>
+  <circle class="surface no-line" cx="60" cy="74" r="9"/>
+  <circle class="surface no-line" cx="60" cy="102" r="9"/>
+  <circle class="surface no-line" cx="60" cy="130" r="9"/>
+  <circle class="surface no-line" cx="60" cy="158" r="9"/>
+  <text class="small" x="60" y="40" text-anchor="middle">CHO</text>
+  <text class="small" x="60" y="79" text-anchor="middle">C</text>
+  <text class="small" x="60" y="107" text-anchor="middle">C</text>
+  <text class="small" x="60" y="135" text-anchor="middle">C</text>
+  <text class="small" x="60" y="163" text-anchor="middle">C</text>
+  <text class="small" x="60" y="198" text-anchor="middle">CH₂OH</text>
+  <text class="small" x="34" y="79" text-anchor="end">H</text><text class="small" x="86" y="79">OH</text>
+  <text class="small" x="34" y="107" text-anchor="end">HO</text><text class="small" x="86" y="107">H</text>
+  <text class="small" x="34" y="135" text-anchor="end">H</text><text class="small" x="86" y="135">OH</text>
+  <text class="small" x="34" y="163" text-anchor="end">H</text><text class="small" x="86" y="163">OH</text>
+  <text class="small muted" x="8" y="40">1</text>
+  <text class="small muted" x="8" y="198">6</text>
+  <!-- Arrow -->
+  <path class="bold" d="M108 112H136"/>
+  <path class="ink no-line" d="M134 106L144 112L134 118Z"/>
+  <!-- Ring (Haworth): O at the back right, carbon 1 on the right -->
+  <path class="surface" d="M206 86L256 86L292 112L262 140L204 140L176 112Z"/>
+  <path class="bold" d="M262 140L204 140"/>
+  <circle class="surface no-line" cx="256" cy="86" r="9"/>
+  <text class="small" x="256" y="91" text-anchor="middle">O</text>
+  <!-- Groups above and below the ring -->
+  <path d="M206 86V62M292 112V136M262 140V164M204 140V116M176 112V136"/>
+  <text class="small" x="206" y="56" text-anchor="middle">CH₂OH</text>
+  <text class="small" x="292" y="152" text-anchor="middle">OH</text>
+  <text class="small" x="262" y="180" text-anchor="middle">OH</text>
+  <text class="small" x="204" y="110" text-anchor="middle">OH</text>
+  <text class="small" x="176" y="152" text-anchor="middle">OH</text>
+  <text class="small muted" x="300" y="108">1</text>
+  <text class="small muted" x="266" y="134">2</text>
+  <text class="small muted" x="190" y="136" text-anchor="end">3</text>
+  <text class="small muted" x="168" y="108" text-anchor="end">4</text>
+  <text class="small muted" x="196" y="80" text-anchor="end">5</text>
+  <!-- Captions -->
+  <text x="60" y="216" text-anchor="middle">Open chain</text>
+  <text x="236" y="216" text-anchor="middle">α-Glucose ring</text>
+</svg>
