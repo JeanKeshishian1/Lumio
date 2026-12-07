@@ -1,0 +1,383 @@
+{
+  "id": "bio.general.t58",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c20",
+  "number": 58,
+  "title": "The biosphere",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What the biosphere is",
+        "body": "The **biosphere** is the shell of the Earth inhabited by living organisms and changed by their activity. The word was coined by the geologist **Eduard Suess** (1875). The full theory of the biosphere was developed by the Russian scientist **V. I. Vernadsky** in his book *The Biosphere* (1926), who showed that life is a powerful **geological force**.\n\nThe biosphere is the **largest ecosystem** on Earth: all the planet's ecosystems together."
+      },
+      {
+        "heading": "Boundaries",
+        "body": "The biosphere covers parts of three other shells:\n\n- the lower **atmosphere**, up to about **20–25 km**, where the **ozone layer** blocks most of the Sun's harmful ultraviolet radiation; above it life is impossible;\n- the whole **hydrosphere**, down to the deepest ocean trench, about **11 km**;\n- the upper **lithosphere**, down to a few kilometres, where bacteria still live in underground water and oil deposits.\n\nLife is densest where the three meet: at the surface of land, in the soil and in the upper, sunlit layer of water."
+      },
+      {
+        "heading": "Vernadsky's types of matter",
+        "body": "Vernadsky divided the substance of the biosphere into:\n\n| Type | What it is | Examples |\n| --- | --- | --- |\n| Living matter | All living organisms together | Plants, animals, fungi, microbes |\n| Biogenic matter | Made by organisms, now not living | Coal, oil, peat, chalk, limestone |\n| Inert (non-living) matter | Formed without organisms | Rocks of volcanic origin, many gases |\n| Bio-inert matter | Made jointly by organisms and non-living processes | Soil, silt, natural waters |\n\n**Living matter** makes up only a tiny fraction of the biosphere's mass, yet it shapes the composition of the air, water and soil."
+      },
+      {
+        "heading": "Functions of living matter",
+        "body": "- **Energy** function: producers capture **solar energy** by photosynthesis and pass it along food chains.\n- **Gas** function: organisms change the composition of the air. Photosynthesis released the **oxygen** of the atmosphere (and so the ozone layer); respiration releases CO₂; bacteria fix and release nitrogen.\n- **Concentration** function: organisms gather certain elements from their surroundings: calcium in shells and bones, silicon in diatoms, iodine in kelp.\n- **Redox** function: bacteria oxidise and reduce iron, sulfur, nitrogen and other substances.\n- **Destructive** function: decomposers break down dead matter, and organisms help weather rocks into soil."
+      },
+      {
+        "heading": "Cycles of matter and human impact",
+        "body": "Atoms move in **biogeochemical cycles** between living things and the non-living world, driven by the Sun:\n\n- **carbon**: CO₂ is taken in by photosynthesis and returned by respiration, decay and burning;\n- **nitrogen**: nitrogen-fixing bacteria, including those in the root nodules of legumes, turn N₂ into compounds plants can use, and denitrifying bacteria return N₂ to the air;\n- **water**: evaporation, transpiration and rain.\n\nToday humans are the strongest force changing the biosphere: burning fossil fuels raises CO₂ and the **greenhouse effect**, chemicals thin the **ozone layer**, and forests and species disappear. Vernadsky predicted that the biosphere would become the **noosphere**, the \"sphere of reason\", in which human thought shapes the planet. That puts the responsibility for protecting it, through nature reserves, Red Books of endangered species and cleaner technologies, on people."
+      }
+    ],
+    "keyPoints": [
+      "The biosphere is the shell of the Earth inhabited and shaped by life (Suess; theory by Vernadsky, 1926).",
+      "It spans the lower atmosphere (to the ozone layer, 20–25 km), the whole hydrosphere and the upper lithosphere.",
+      "Vernadsky's types of matter: living, biogenic, inert and bio-inert.",
+      "Functions of living matter: energy, gas, concentration, redox, destructive.",
+      "Carbon, nitrogen and water cycle through the biosphere, driven by solar energy.",
+      "Humans now strongly change the biosphere; Vernadsky's noosphere is the sphere of reason."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t58.f01",
+      "front": "Biosphere",
+      "back": "The shell of the Earth inhabited and shaped by living organisms."
+    },
+    {
+      "id": "bio.general.t58.f02",
+      "front": "Founder of the theory of the biosphere",
+      "back": "V. I. Vernadsky (The Biosphere, 1926)."
+    },
+    {
+      "id": "bio.general.t58.f03",
+      "front": "Upper boundary of the biosphere",
+      "back": "The ozone layer, about 20–25 km up."
+    },
+    {
+      "id": "bio.general.t58.f04",
+      "front": "Lower boundary in the ocean",
+      "back": "The deepest trench, about 11 km."
+    },
+    {
+      "id": "bio.general.t58.f05",
+      "front": "Living matter",
+      "back": "All living organisms together."
+    },
+    {
+      "id": "bio.general.t58.f06",
+      "front": "Biogenic matter",
+      "back": "Made by organisms: coal, oil, peat, limestone."
+    },
+    {
+      "id": "bio.general.t58.f07",
+      "front": "Bio-inert matter",
+      "back": "Made by organisms and non-living processes together: soil, silt."
+    },
+    {
+      "id": "bio.general.t58.f08",
+      "front": "Gas function",
+      "back": "Organisms change the air: O₂ from photosynthesis, CO₂ from respiration."
+    },
+    {
+      "id": "bio.general.t58.f09",
+      "front": "Concentration function",
+      "back": "Organisms gather elements, such as iodine in kelp."
+    },
+    {
+      "id": "bio.general.t58.f10",
+      "front": "Nitrogen fixation",
+      "back": "Bacteria turn N₂ into compounds plants can use."
+    },
+    {
+      "id": "bio.general.t58.f11",
+      "front": "Noosphere",
+      "back": "Vernadsky's 'sphere of reason' shaped by human thought."
+    },
+    {
+      "id": "bio.general.t58.f12",
+      "front": "Source of the atmosphere's oxygen",
+      "back": "Photosynthesis."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t58.q01",
+      "type": "single",
+      "prompt": "What is the biosphere?",
+      "options": [
+        {
+          "text": "The shell of the Earth inhabited and shaped by living organisms",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only the atmosphere",
+          "explanation": "It includes water and land too."
+        },
+        {
+          "text": "One forest ecosystem",
+          "explanation": "It is all ecosystems together."
+        },
+        {
+          "text": "The Earth's core",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is the largest ecosystem.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t58.q02",
+      "type": "fill_blank",
+      "prompt": "The theory of the biosphere was developed by V. I. ___.",
+      "answer": ["Vernadsky", "Vernadskii", "Vernadskiy"],
+      "explanation": "In The Biosphere (1926).",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t58.q03",
+      "type": "single",
+      "prompt": "What sets the upper boundary of the biosphere?",
+      "options": [
+        {
+          "text": "The ozone layer",
+          "explanation": "Right: above it UV radiation is too strong."
+        },
+        {
+          "text": "The clouds",
+          "explanation": "Life exists above them."
+        },
+        {
+          "text": "The top of Mount Everest",
+          "explanation": "Spores and bacteria are found higher."
+        },
+        {
+          "text": "The Moon",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "About 20–25 km up.",
+      "difficulty": 2,
+      "tags": ["boundaries"]
+    },
+    {
+      "id": "bio.general.t58.q04",
+      "type": "multiple",
+      "prompt": "Which shells does the biosphere include? Select all that apply.",
+      "options": [
+        {
+          "text": "The lower atmosphere",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The whole hydrosphere",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The upper lithosphere",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The Earth's mantle",
+          "explanation": "No: too deep and hot."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Life is densest where they meet.",
+      "difficulty": 2,
+      "tags": ["boundaries"]
+    },
+    {
+      "id": "bio.general.t58.q05",
+      "type": "matching",
+      "prompt": "Match each example to Vernadsky's type of matter.",
+      "pairs": [
+        {
+          "left": "A bird",
+          "right": "Living matter"
+        },
+        {
+          "left": "Coal",
+          "right": "Biogenic matter"
+        },
+        {
+          "left": "Soil",
+          "right": "Bio-inert matter"
+        },
+        {
+          "left": "Volcanic basalt",
+          "right": "Inert matter"
+        }
+      ],
+      "explanation": "By the role of organisms in forming them.",
+      "difficulty": 2,
+      "tags": ["matter"]
+    },
+    {
+      "id": "bio.general.t58.q06",
+      "type": "matching",
+      "prompt": "Match each example to the function of living matter.",
+      "pairs": [
+        {
+          "left": "Kelp gathering iodine",
+          "right": "Concentration"
+        },
+        {
+          "left": "Plants releasing oxygen",
+          "right": "Gas"
+        },
+        {
+          "left": "Plants capturing sunlight",
+          "right": "Energy"
+        },
+        {
+          "left": "Fungi breaking down dead wood",
+          "right": "Destructive"
+        }
+      ],
+      "explanation": "Living matter is a geological force.",
+      "difficulty": 3,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.general.t58.q07",
+      "type": "true_false",
+      "prompt": "The oxygen in the Earth's atmosphere was produced by living organisms.",
+      "answer": true,
+      "explanation": "True. Photosynthesis released it, which also allowed the ozone layer to form.",
+      "difficulty": 2,
+      "tags": ["oxygen"]
+    },
+    {
+      "id": "bio.general.t58.q08",
+      "type": "single",
+      "prompt": "Which organisms make atmospheric nitrogen available to plants?",
+      "options": [
+        {
+          "text": "Nitrogen-fixing bacteria",
+          "explanation": "Right, including nodule bacteria of legumes."
+        },
+        {
+          "text": "Green plants themselves",
+          "explanation": "They can't use N₂."
+        },
+        {
+          "text": "Herbivores",
+          "explanation": "No."
+        },
+        {
+          "text": "Fungi that decay wood",
+          "explanation": "Not by fixing N₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They turn N₂ into ammonium compounds.",
+      "difficulty": 2,
+      "tags": ["nitrogen"]
+    },
+    {
+      "id": "bio.general.t58.q09",
+      "type": "single",
+      "prompt": "Which process removes CO₂ from the air in the carbon cycle?",
+      "options": [
+        {
+          "text": "Photosynthesis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Respiration",
+          "explanation": "It releases CO₂."
+        },
+        {
+          "text": "Burning fuel",
+          "explanation": "It releases CO₂."
+        },
+        {
+          "text": "Decay",
+          "explanation": "It releases CO₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Producers build CO₂ into organic matter.",
+      "difficulty": 2,
+      "tags": ["carbon"]
+    },
+    {
+      "id": "bio.general.t58.q10",
+      "type": "single",
+      "prompt": "What did Vernadsky mean by the noosphere?",
+      "options": [
+        {
+          "text": "The biosphere shaped by human reason",
+          "explanation": "Right."
+        },
+        {
+          "text": "The ozone layer",
+          "explanation": "No."
+        },
+        {
+          "text": "The deep ocean",
+          "explanation": "No."
+        },
+        {
+          "text": "The sphere of fossil fuels",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Noos is Greek for mind.",
+      "difficulty": 2,
+      "tags": ["noosphere"]
+    },
+    {
+      "id": "bio.general.t58.q11",
+      "type": "multiple",
+      "prompt": "Which are human impacts on the biosphere? Select all that apply.",
+      "options": [
+        {
+          "text": "A stronger greenhouse effect from burning fossil fuels",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Thinning of the ozone layer by chemicals",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Loss of forests and species",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Photosynthesis by phytoplankton",
+          "explanation": "No: that is natural."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Hence reserves and Red Books.",
+      "difficulty": 2,
+      "tags": ["impact"]
+    },
+    {
+      "id": "bio.general.t58.q12",
+      "type": "true_false",
+      "prompt": "Living matter makes up most of the mass of the biosphere.",
+      "answer": false,
+      "explanation": "False. Its mass is tiny, but its effect on the planet is huge.",
+      "difficulty": 2,
+      "tags": ["mass"]
+    }
+  ],
+  "sources": ["Biosphere. Structure and functions."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 44 and 46, and Vernadsky, The Biosphere)",
+    "reviewedAt": "2026-12-07"
+  }
+}
