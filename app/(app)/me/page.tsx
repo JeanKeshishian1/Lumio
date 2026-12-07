@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { connection } from "next/server";
 
+import { BadgeGrid } from "@/components/fun/BadgeGrid";
+import { LevelCard } from "@/components/fun/LevelCard";
 import { InstallCard } from "@/components/pwa/InstallCard";
-import { ComingSoon } from "@/components/shell/ComingSoon";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { signOut } from "@/app/sign-in/actions";
+import { getAchievements } from "@/lib/learn/achievements";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Me · Lumio" };
@@ -17,14 +19,18 @@ export default async function MePage() {
   const supabase = await createClient();
   const { data } = supabase ? await supabase.auth.getClaims() : { data: null };
   const email = data?.claims?.email;
+  const achievements = await getAchievements();
 
   return (
     <>
       <PageHeader title="Me">Your badges, level and settings.</PageHeader>
 
-      <ComingSoon>
-        Your level, XP and badges will collect here as you learn.
-      </ComingSoon>
+      {achievements ? (
+        <>
+          <LevelCard xp={achievements.xp} level={achievements.level} />
+          <BadgeGrid badges={achievements.badges} />
+        </>
+      ) : null}
 
       <InstallCard />
 
