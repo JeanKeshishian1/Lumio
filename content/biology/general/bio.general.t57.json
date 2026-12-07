@@ -1,0 +1,418 @@
+{
+  "id": "bio.general.t57",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c19",
+  "number": 57,
+  "title": "Ecosystems",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What an ecosystem is",
+        "body": "An **ecosystem** is a community of living organisms together with their **non-living environment**, joined by a **flow of energy** and a **cycle of matter**. The term was introduced by **A. Tansley** in 1935. A pond, a forest, a meadow and an aquarium are ecosystems of different sizes.\n\nV. N. **Sukachev** introduced the related term **biogeocenosis**: an ecosystem on a uniform piece of land with one plant community, such as a pine forest or a birch grove.\n\nThe living part of an ecosystem is the **biocenosis** (community); the non-living part is the **biotope** (habitat): soil, water, air, climate and minerals."
+      },
+      {
+        "heading": "Producers, consumers and decomposers",
+        "body": "Every ecosystem contains three functional groups:\n\n| Group | What they do | Examples |\n| --- | --- | --- |\n| Producers | Make organic matter from inorganic matter, using light or chemical energy | Green plants, algae, cyanobacteria, chemosynthetic bacteria |\n| Consumers | Eat ready-made organic matter | First order: herbivores; second order: carnivores that eat herbivores; and so on |\n| Decomposers | Break dead remains down to minerals | Bacteria, fungi |\n\nDecomposers return minerals to the soil and water, where producers use them again. This closes the **cycle of matter**."
+      },
+      {
+        "heading": "Food chains and webs",
+        "body": "A **food chain** is a series of organisms in which each one is food for the next: grass → grasshopper → frog → snake → hawk. Each link is a **trophic level**.\n\n- **Grazing** chains start with living plants.\n- **Detrital** chains start with dead remains (leaf litter → earthworm → mole...).\n\nMost animals eat more than one kind of food, so chains link up into a **food web**. A rich web makes an ecosystem more **stable**: if one food becomes scarce, consumers switch to another."
+      },
+      {
+        "heading": "Energy flow and ecological pyramids",
+        "body": "Matter **cycles**, but energy flows **one way**: from the Sun, through producers and consumers, and out as **heat**. At each step most energy is used for life processes and lost as heat. Only about **10%** passes to the next trophic level (**Lindeman's 10% rule**). That is why food chains rarely have more than **4–5 links**.\n\nThe loss is shown by **ecological pyramids**:\n\n- the **pyramid of energy** always narrows upward;\n- the **pyramid of biomass** usually narrows too, but in the sea it can be upside down, because fast-dividing phytoplankton is eaten as quickly as it grows;\n- the **pyramid of numbers** can also be upside down: one tree feeds thousands of insects.\n\nExample: if the plants in a meadow store 10,000 kJ, herbivores get about 1,000 kJ and carnivores about 100 kJ."
+      },
+      {
+        "heading": "Stability and change",
+        "body": "Ecosystems **regulate themselves**: predator and prey numbers rise and fall in balance. The more species and links an ecosystem has, the more stable it is.\n\nEcosystems also change over time. **Succession** is the gradual replacement of one community by another, for example a lake slowly filling in and turning into a bog and then a forest. **Primary** succession starts on bare ground (rock, a new volcanic island); **secondary** succession follows a fire or a cleared field.\n\n**Agroecosystems** (fields, orchards) are made by people. They have few species, short food chains and weak self-regulation, so they need constant human care: ploughing, fertilisers, weeding and pest control. Left alone, a field is taken over by wild plants."
+      }
+    ],
+    "keyPoints": [
+      "An ecosystem is a community plus its non-living environment, joined by energy flow and the cycle of matter (Tansley, 1935).",
+      "Producers make organic matter; consumers eat it; decomposers return minerals.",
+      "Food chains (grazing and detrital) link up into food webs.",
+      "Energy flows one way; about 10% passes to each next trophic level.",
+      "The energy pyramid always narrows upward; numbers and biomass pyramids can be inverted.",
+      "Succession replaces communities over time; agroecosystems need human care."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t57.f01",
+      "front": "Ecosystem",
+      "back": "Community of organisms + non-living environment, joined by energy flow and matter cycling."
+    },
+    {
+      "id": "bio.general.t57.f02",
+      "front": "Who introduced 'ecosystem'",
+      "back": "A. Tansley, 1935."
+    },
+    {
+      "id": "bio.general.t57.f03",
+      "front": "Biogeocenosis",
+      "back": "Sukachev's term: an ecosystem on a uniform area of land."
+    },
+    {
+      "id": "bio.general.t57.f04",
+      "front": "Producers",
+      "back": "Autotrophs that make organic matter."
+    },
+    {
+      "id": "bio.general.t57.f05",
+      "front": "Consumers",
+      "back": "Heterotrophs that eat organic matter."
+    },
+    {
+      "id": "bio.general.t57.f06",
+      "front": "Decomposers",
+      "back": "Bacteria and fungi that break remains down to minerals."
+    },
+    {
+      "id": "bio.general.t57.f07",
+      "front": "Trophic level",
+      "back": "A link's position in a food chain."
+    },
+    {
+      "id": "bio.general.t57.f08",
+      "front": "Detrital chain",
+      "back": "Food chain that starts with dead remains."
+    },
+    {
+      "id": "bio.general.t57.f09",
+      "front": "10% rule",
+      "back": "About 10% of energy passes to the next trophic level (Lindeman)."
+    },
+    {
+      "id": "bio.general.t57.f10",
+      "front": "Pyramid that is never inverted",
+      "back": "The pyramid of energy."
+    },
+    {
+      "id": "bio.general.t57.f11",
+      "front": "Succession",
+      "back": "Gradual replacement of one community by another."
+    },
+    {
+      "id": "bio.general.t57.f12",
+      "front": "Agroecosystem",
+      "back": "Human-made ecosystem with few species and weak self-regulation."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t57.e01",
+      "prompt": "Producers in an ecosystem store 10,000 kJ. Using the 10% rule, how much energy reaches second-order consumers?",
+      "answer": 100,
+      "unit": "kJ",
+      "tolerance": 0,
+      "check": "10000 * 0.1 * 0.1",
+      "hints": [
+        "First-order consumers get 10% of 10,000.",
+        "Second-order get 10% of that."
+      ],
+      "solution": "1. Herbivores: 10% of 10,000 = 1,000 kJ.\n2. Carnivores: 10% of 1,000 = **100 kJ**."
+    },
+    {
+      "id": "bio.general.t57.e02",
+      "prompt": "In the chain plants → rodents → eagle, how many kilograms of plants are needed for an eagle to gain 5 kg?",
+      "answer": 500,
+      "unit": "kg",
+      "tolerance": 0,
+      "check": "5 * 10 * 10",
+      "hints": ["Work backwards: multiply by 10 at each step."],
+      "solution": "1. Rodents: 5 × 10 = 50 kg.\n2. Plants: 50 × 10 = **500 kg**."
+    },
+    {
+      "id": "bio.general.t57.e03",
+      "prompt": "In the chain grass → grasshopper → frog → snake → hawk, how many kilograms of grass are needed for the hawk to gain 1 kg?",
+      "answer": 10000,
+      "unit": "kg",
+      "tolerance": 0,
+      "check": "1 * 10 * 10 * 10 * 10",
+      "hints": ["There are four steps from grass to hawk."],
+      "solution": "1 × 10⁴ = **10,000 kg** (10 tonnes) of grass."
+    },
+    {
+      "id": "bio.general.t57.e04",
+      "prompt": "Plants in a meadow store 20,000 kJ and herbivores get 1,800 kJ from them. What percentage of the energy was passed on?",
+      "answer": 9,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "1800 / 20000 * 100",
+      "hints": [
+        "Efficiency = energy at the next level / energy at this level × 100."
+      ],
+      "solution": "1,800 / 20,000 × 100 = **9%**, close to the 10% rule."
+    },
+    {
+      "id": "bio.general.t57.e05",
+      "prompt": "In the chain plankton → fish → dolphin, how many tonnes of plankton are needed to grow a 300 kg dolphin?",
+      "answer": 30,
+      "unit": "t",
+      "tolerance": 0,
+      "check": "300 * 10 * 10 / 1000",
+      "hints": [
+        "Fish: 300 × 10 kg.",
+        "Plankton: × 10 again, then convert kg to tonnes."
+      ],
+      "solution": "1. Fish: 3,000 kg.\n2. Plankton: 30,000 kg = **30 t**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t57.q01",
+      "type": "single",
+      "prompt": "What is an ecosystem?",
+      "options": [
+        {
+          "text": "A community of organisms together with its non-living environment",
+          "explanation": "Right."
+        },
+        {
+          "text": "All individuals of one species in an area",
+          "explanation": "That is a population."
+        },
+        {
+          "text": "Only the plants of an area",
+          "explanation": "No."
+        },
+        {
+          "text": "Only the soil and climate",
+          "explanation": "That is the biotope."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Joined by energy flow and matter cycling.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t57.q02",
+      "type": "matching",
+      "prompt": "Match each organism to its role in an ecosystem.",
+      "pairs": [
+        {
+          "left": "Oak tree",
+          "right": "Producer"
+        },
+        {
+          "left": "Deer",
+          "right": "First-order consumer"
+        },
+        {
+          "left": "Wolf",
+          "right": "Second-order consumer"
+        },
+        {
+          "left": "Soil bacteria",
+          "right": "Decomposer"
+        }
+      ],
+      "explanation": "Makers, eaters, recyclers.",
+      "difficulty": 2,
+      "tags": ["groups"]
+    },
+    {
+      "id": "bio.general.t57.q03",
+      "type": "single",
+      "prompt": "What would happen in an ecosystem without decomposers?",
+      "options": [
+        {
+          "text": "Dead remains would pile up and minerals wouldn't return to producers",
+          "explanation": "Right."
+        },
+        {
+          "text": "Producers would grow faster",
+          "explanation": "They would run out of minerals."
+        },
+        {
+          "text": "Nothing would change",
+          "explanation": "The cycle of matter would break."
+        },
+        {
+          "text": "Energy would cycle back to the Sun",
+          "explanation": "Energy never cycles."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They close the cycle of matter.",
+      "difficulty": 2,
+      "tags": ["decomposers"]
+    },
+    {
+      "id": "bio.general.t57.q04",
+      "type": "ordering",
+      "prompt": "Put this food chain in order, starting with the producer.",
+      "items": ["Grass", "Grasshopper", "Frog", "Snake", "Hawk"],
+      "explanation": "Each is food for the next.",
+      "difficulty": 1,
+      "tags": ["chain"]
+    },
+    {
+      "id": "bio.general.t57.q05",
+      "type": "numeric",
+      "prompt": "Herbivores in an ecosystem receive 5,000 kJ. About how much energy reaches the carnivores that eat them?",
+      "answer": 500,
+      "unit": "kJ",
+      "tolerance": 0,
+      "check": "5000 * 0.1",
+      "explanation": "10% of 5,000 = 500 kJ.",
+      "difficulty": 2,
+      "tags": ["10%"]
+    },
+    {
+      "id": "bio.general.t57.q06",
+      "type": "true_false",
+      "prompt": "Energy cycles in an ecosystem the same way matter does.",
+      "answer": false,
+      "explanation": "False. Matter cycles; energy flows one way and leaves as heat.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.t57.q07",
+      "type": "single",
+      "prompt": "Why do food chains rarely have more than 4–5 links?",
+      "options": [
+        {
+          "text": "About 90% of energy is lost at each step",
+          "explanation": "Right."
+        },
+        {
+          "text": "Animals can't eat each other more than four times",
+          "explanation": "No."
+        },
+        {
+          "text": "Decomposers stop them",
+          "explanation": "No."
+        },
+        {
+          "text": "Producers are too few",
+          "explanation": "They are the most numerous."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Too little energy remains for higher levels.",
+      "difficulty": 2,
+      "tags": ["chain length"]
+    },
+    {
+      "id": "bio.general.t57.q08",
+      "type": "single",
+      "prompt": "Which ecological pyramid can never be upside down?",
+      "options": [
+        {
+          "text": "The pyramid of energy",
+          "explanation": "Right."
+        },
+        {
+          "text": "The pyramid of numbers",
+          "explanation": "One tree can feed thousands of insects."
+        },
+        {
+          "text": "The pyramid of biomass",
+          "explanation": "It can be inverted in the sea."
+        },
+        {
+          "text": "All can be inverted",
+          "explanation": "Not energy."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each level always has less energy than the one below.",
+      "difficulty": 3,
+      "tags": ["pyramids"]
+    },
+    {
+      "id": "bio.general.t57.q09",
+      "type": "fill_blank",
+      "prompt": "A food chain that begins with dead leaves and remains is called a ___ chain.",
+      "answer": ["detrital", "decomposition", "detritus"],
+      "explanation": "Grazing chains start with living plants.",
+      "difficulty": 2,
+      "tags": ["chains"]
+    },
+    {
+      "id": "bio.general.t57.q10",
+      "type": "single",
+      "prompt": "A lake slowly fills in, becomes a bog and later a forest. What is this?",
+      "options": [
+        {
+          "text": "Succession",
+          "explanation": "Right."
+        },
+        {
+          "text": "A food chain",
+          "explanation": "No."
+        },
+        {
+          "text": "Degeneration",
+          "explanation": "That is an evolutionary path."
+        },
+        {
+          "text": "A population wave",
+          "explanation": "That is a change in numbers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One community replaces another over time.",
+      "difficulty": 2,
+      "tags": ["succession"]
+    },
+    {
+      "id": "bio.general.t57.q11",
+      "type": "multiple",
+      "prompt": "How does a wheat field differ from a natural meadow? Select all that apply.",
+      "options": [
+        {
+          "text": "It has far fewer species",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It can't regulate itself well",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It needs human care to last",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It has no producers",
+          "explanation": "Wheat is the producer."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Agroecosystems are simple and unstable.",
+      "difficulty": 2,
+      "tags": ["agro"]
+    },
+    {
+      "id": "bio.general.t57.q12",
+      "type": "true_false",
+      "prompt": "An ecosystem with many species and food links is usually more stable than one with few.",
+      "answer": true,
+      "explanation": "True. Consumers can switch food when one source fails.",
+      "difficulty": 2,
+      "tags": ["stability"]
+    }
+  ],
+  "sources": ["Ecological systems, their composition."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 45 and 46, and Odum, Fundamentals of Ecology, chapters 2 and 3)",
+    "reviewedAt": "2026-12-07"
+  }
+}
