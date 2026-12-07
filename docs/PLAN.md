@@ -241,6 +241,11 @@ Inspired by the warm "summary card" reference:
 - Review card: "N items due" with "Start review".
 - Daily goal ring (from exam countdown), XP bar and level.
 - Next reminder time, exam countdown chip.
+- Built so far (`app/(app)/page.tsx`): date and greeting on the learner's clock,
+  Lumi in the mood of the day (`lib/domain/today.ts`), exam countdown chips from
+  the profile's exam dates, streak card, an "up next" card per subject (both run in
+  parallel), review due card and the level card. The daily goal ring arrives with
+  the study schedule (row 24), the next reminder time with reminders (row 23).
 
 ### 3.9 Practical tools
 - **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
