@@ -96,6 +96,14 @@ const FIGURE_PAIRS: [string, string, number][] = [
   ...FIG_INKS.map((i): [string, string, number] => [`fig-${i}`, "surface", 3]),
 ];
 
+/** Streak art: graphics (WCAG 1.4.11, 3:1) against what they sit on. */
+const ART_PAIRS: [string, string][] = [
+  ["flame", "flame-glow"],
+  ["flame", "surface"],
+  ["ice", "surface"],
+  ["ice", "ice-soft"],
+];
+
 const MODES: Mode[] = ["light", "dark"];
 const HUES = Array.from({ length: 360 }, (_, h) => h);
 
@@ -124,6 +132,15 @@ describe("theme tokens", () => {
     for (const [fg, bg, min] of FIGURE_PAIRS) {
       const ratio = contrastRatio(color(fg, "light", 0), color(bg, "light", 0));
       if (ratio < min) failures.push(`${fg} on ${bg}: ${ratio.toFixed(2)}`);
+    }
+    expect(failures).toEqual([]);
+  });
+
+  it.each(MODES)("keeps streak art visible (%s)", (mode) => {
+    const failures: string[] = [];
+    for (const [fg, bg] of ART_PAIRS) {
+      const ratio = contrastRatio(color(fg, mode, 0), color(bg, mode, 0));
+      if (ratio < 3) failures.push(`${fg} on ${bg}: ${ratio.toFixed(2)}`);
     }
     expect(failures).toEqual([]);
   });
