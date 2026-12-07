@@ -1,0 +1,133 @@
+{
+  "id": "bio.general.c05.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t13", "bio.general.t14"],
+  "questions": [
+    {
+      "id": "bio.general.c05.pair1.q01",
+      "type": "single",
+      "prompt": "Which of these is an organelle rather than an inclusion?",
+      "options": [
+        {
+          "text": "Nucleolus",
+          "explanation": "Right: a permanent structure with a job."
+        },
+        {
+          "text": "Glycogen granule",
+          "explanation": "A storage inclusion."
+        },
+        {
+          "text": "Fat droplet",
+          "explanation": "A storage inclusion."
+        },
+        {
+          "text": "Calcium oxalate crystal",
+          "explanation": "An excretory inclusion."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The nucleolus makes ribosome subunits.",
+      "difficulty": 2,
+      "tags": ["inclusions", "nucleus"]
+    },
+    {
+      "id": "bio.general.c05.pair1.q02",
+      "type": "true_false",
+      "prompt": "Inclusions are found in the cytoplasm, while chromatin is found in the nucleus.",
+      "answer": true,
+      "explanation": "True. Chromatin lies in the karyoplasm.",
+      "difficulty": 2,
+      "tags": ["nucleus"]
+    },
+    {
+      "id": "bio.general.c05.pair1.q03",
+      "type": "matching",
+      "prompt": "Match each structure to where it is found.",
+      "pairs": [
+        {
+          "left": "Starch grains",
+          "right": "Leucoplasts of plant cells"
+        },
+        {
+          "left": "Nucleolus",
+          "right": "Inside the nucleus"
+        },
+        {
+          "left": "Nuclear pores",
+          "right": "In the nuclear envelope"
+        }
+      ],
+      "explanation": "Different compartments hold different things.",
+      "difficulty": 2,
+      "tags": ["location"]
+    },
+    {
+      "id": "bio.general.c05.pair1.q04",
+      "type": "single",
+      "prompt": "A pancreas cell is full of zymogen granules. Which nuclear structure would you expect to be large in it?",
+      "options": [
+        {
+          "text": "The nucleolus, to supply many ribosomes",
+          "explanation": "Right: lots of enzyme protein is made."
+        },
+        {
+          "text": "Heterochromatin",
+          "explanation": "That is inactive DNA."
+        },
+        {
+          "text": "Telomeres",
+          "explanation": "Not related."
+        },
+        {
+          "text": "None: the nucleus shrinks",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Secretory cells need many ribosomes.",
+      "difficulty": 3,
+      "tags": ["ribosomes"]
+    },
+    {
+      "id": "bio.general.c05.pair1.q05",
+      "type": "multiple",
+      "prompt": "Mature human red blood cells lack a nucleus. What follows from this? Select all that apply.",
+      "options": [
+        {
+          "text": "They can't divide",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They live a limited time",
+          "explanation": "Yes: about 120 days."
+        },
+        {
+          "text": "They make no new proteins",
+          "explanation": "Yes: no new mRNA."
+        },
+        {
+          "text": "They have more DNA than other cells",
+          "explanation": "No: none."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Without a nucleus, a cell can't renew itself.",
+      "difficulty": 2,
+      "tags": ["red blood cells"]
+    },
+    {
+      "id": "bio.general.c05.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "Loosely packed, active chromatin is called ___.",
+      "answer": ["euchromatin"],
+      "explanation": "Condensed, inactive chromatin is heterochromatin.",
+      "difficulty": 2,
+      "tags": ["chromatin"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4, 10 and 13)",
+    "reviewedAt": "2026-12-07"
+  }
+}
