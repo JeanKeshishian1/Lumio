@@ -24,7 +24,7 @@
       },
       {
         "heading": "Modification variation",
-        "body": "**Modifications** are changes in the phenotype caused by **environmental factors** (temperature, light, food, water, soil, exercise), **without any change in the genes**.\n\nExamples:\n\n- **Arrowhead** (*Sagittaria*): on one plant, leaves under water are long and ribbon-like, floating leaves are oval, and leaves in the air are arrow-shaped.\n- **Himalayan rabbit**: the fur is white on most of the body but **black** on the ears, nose, paws and tail, where the body is cooler. If white fur is shaved and kept cold, it grows back black. The enzyme for black pigment works only at low temperature.\n- **Dandelions** grown in the mountains are short with a strong root; the same plant in the lowlands grows tall.\n- **Hydrangea** flowers are blue in acid soil and pink in alkaline soil.\n- In humans: **tanning** in sun, **muscle growth** with exercise, body weight with diet.\n\nThe norm of reaction is the range within which a trait can vary under different conditions, and the **genotype** sets it. The norm can be:\n\n- **narrow** for qualitative traits, such as eye colour, blood group, or the number of fingers;\n- **wide** for quantitative traits, such as body weight, height, milk yield or crop yield.\n\nWhat is inherited is not the trait itself but the **norm of reaction**: the ability to respond to conditions in a certain way."
+        "body": "**Modifications** are changes in the phenotype caused by **environmental factors** (temperature, light, food, water, soil, exercise), **without any change in the genes**.\n\nExamples:\n\n- **Arrowhead** (*Sagittaria*): on one plant, leaves under water are long and ribbon-like, while leaves held up in the air are arrow-shaped.\n- **Himalayan rabbit**: the fur is white on most of the body but **black** on the ears, nose, paws and tail, where the body is cooler. If white fur is shaved and kept cold, it grows back black. The enzyme that makes the dark pigment doesn't work at normal body temperature, only in cooler skin.\n- **Dandelions**: in G. Bonnier's classic experiment, parts of one dandelion plant grown high in the mountains and in the lowlands came out looking very different.\n- **Hydrangea** flowers are blue in acid soil and pink in alkaline soil.\n- In humans: **tanning** in sun, **muscle growth** with exercise, body weight with diet.\n\nThe norm of reaction is the range within which a trait can vary under different conditions, and the **genotype** sets it. The norm can be:\n\n- **narrow** for qualitative traits, such as eye colour, blood group, or the number of fingers;\n- **wide** for quantitative traits, such as body weight, height, milk yield or crop yield.\n\nWhat is inherited is not the trait itself but the **norm of reaction**: the ability to respond to conditions in a certain way."
       },
       {
         "heading": "Features of modifications",
@@ -204,7 +204,7 @@
       "prompt": "A Himalayan rabbit's shaved back is kept cold, and the fur grows back black. Why?",
       "options": [
         {
-          "text": "The pigment enzyme works only at low temperature",
+          "text": "The pigment enzyme works only in cooler skin",
           "explanation": "Right."
         },
         {
@@ -420,7 +420,7 @@
   "sources": ["Modification variation."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12 and 19, and Griffiths, Introduction to Genetic Analysis, chapter 1)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Sagittaria sagittifolia and Acromelanism articles, Wonder of Science on the Himalayan rabbit, the RHS on hydrangea colour and Botany online (Hamburg) on Bonnier's dandelion experiment)",
     "reviewedAt": "2026-12-07"
   }
 }

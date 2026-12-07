@@ -412,7 +412,7 @@
   "sources": ["Ecological systems, their composition."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 45 and 46, and Odum, Fundamentals of Ecology, chapters 2 and 3)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Arthur Tansley and Ten percent law articles and LibreTexts Biology on ecological pyramids)",
     "reviewedAt": "2026-12-07"
   }
 }

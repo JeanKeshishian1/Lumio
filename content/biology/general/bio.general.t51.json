@@ -411,7 +411,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18, 19 and 45)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 18.2, Memorial University's page on the human chromosome 2 fusion and ScienceBlogs on John Ray's species definition)",
     "reviewedAt": "2026-12-07"
   }
 }

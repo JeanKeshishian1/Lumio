@@ -411,7 +411,7 @@
   "sources": ["Recombinative variation."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 13 and 22)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 11.1, and OpenStax Microbiology, section 11.6)",
     "reviewedAt": "2026-12-07"
   }
 }

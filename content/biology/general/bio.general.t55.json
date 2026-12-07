@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Biological progress and regress",
-        "body": "The Russian biologist **A. N. Severtsov** described the directions of evolution. A group is in **biological progress** when it does well: the number of individuals grows, its **range** widens and it splits into more and more species and subgroups. Insects, flowering plants and rodents are in biological progress today.\n\nA group is in **biological regress** when the opposite happens: fewer individuals, a shrinking range and fewer species, ending in the risk of **extinction**. Horsetails and club mosses, once huge forests, are in regress; so are many species pushed back by humans.\n\nSevertsov and **I. I. Schmalhausen** showed that biological progress can be reached by three main **paths**: **aromorphosis**, **idioadaptation** and **general degeneration**."
+        "body": "The Russian biologist **A. N. Severtsov** described the directions of evolution. A group is in **biological progress** when it does well: the number of individuals grows, its **range** widens and it splits into more and more species and subgroups. Insects, flowering plants and rodents are in biological progress today.\n\nA group is in **biological regress** when the opposite happens: fewer individuals, a shrinking range and fewer species, ending in the risk of **extinction**. Horsetails and club mosses, once huge forests, are in regress; so are many species pushed back by humans.\n\nSevertsov showed (1925) that biological progress can be reached by three main **paths**: **aromorphosis**, **idioadaptation** and **general degeneration**. His student **I. I. Schmalhausen** developed these ideas further."
       },
       {
         "heading": "Aromorphoses",
@@ -37,7 +37,7 @@
     ],
     "keyPoints": [
       "Biological progress: more individuals, a wider range, more species. Biological regress: the opposite, towards extinction.",
-      "Severtsov and Schmalhausen described three paths to progress: aromorphosis, idioadaptation, general degeneration.",
+      "Severtsov described three paths to progress: aromorphosis, idioadaptation, general degeneration.",
       "Aromorphosis: a major change that raises the level of organisation (lungs, four-chambered heart, seed, flower).",
       "Idioadaptation: a specific adaptation without raising organisation (flounder shape, bird beaks).",
       "General degeneration: simplification with parasitic or sedentary life (tapeworm, dodder, sea squirt).",
@@ -103,7 +103,7 @@
     {
       "id": "bio.general.t55.f12",
       "front": "Who described the paths",
-      "back": "A. N. Severtsov and I. I. Schmalhausen."
+      "back": "A. N. Severtsov; I. I. Schmalhausen developed the ideas further."
     }
   ],
   "exercises": [],
@@ -252,7 +252,7 @@
       "type": "fill_blank",
       "prompt": "The concepts of biological progress and regress were developed by A. N. ___.",
       "answer": ["Severtsov", "Severtzov"],
-      "explanation": "Together with Schmalhausen.",
+      "explanation": "Severtsov described them in the 1920s.",
       "difficulty": 2,
       "tags": ["people"]
     },
@@ -367,7 +367,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 25, 26 and 29, and Severtsov's and Schmalhausen's descriptions of the paths of evolution)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Encyclopedia.com on A. N. Severtsov and a Sociostudies journal article on aromorphosis)",
     "reviewedAt": "2026-12-07"
   }
 }

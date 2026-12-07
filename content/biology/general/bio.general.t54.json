@@ -384,7 +384,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18 and 20, and Campbell Biology, chapter 22)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 18.1, UCMP Berkeley on Archaeopteryx, Encyclopedia.com on Kovalevsky and the ASU Embryo Project on von Baer and Haeckel)",
     "reviewedAt": "2026-12-07"
   }
 }

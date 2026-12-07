@@ -370,7 +370,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18 and 19, and Darwin, On the Origin of Species, chapters 3 and 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 18.1 and 19.3, Darwin's Origin of Species (6th edition, 1872) and Wikipedia's Stabilizing selection article)",
     "reviewedAt": "2026-12-07"
   }
 }

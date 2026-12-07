@@ -25,7 +25,7 @@
       },
       {
         "heading": "Functions of living matter",
-        "body": "- **Energy** function: producers capture **solar energy** by photosynthesis and pass it along food chains.\n- **Gas** function: organisms change the composition of the air. Photosynthesis released the **oxygen** of the atmosphere (and so the ozone layer); respiration releases CO₂; bacteria fix and release nitrogen.\n- **Concentration** function: organisms gather certain elements from their surroundings: calcium in shells and bones, silicon in diatoms, iodine in kelp.\n- **Redox** function: bacteria oxidise and reduce iron, sulfur, nitrogen and other substances.\n- **Destructive** function: decomposers break down dead matter, and organisms help weather rocks into soil."
+        "body": "Following Vernadsky, school textbooks group the work of living matter into several functions:\n\n- **Energy** function: producers capture **solar energy** by photosynthesis and pass it along food chains.\n- **Gas** function: organisms change the composition of the air. Photosynthesis released the **oxygen** of the atmosphere (and so the ozone layer); respiration releases CO₂; bacteria fix and release nitrogen.\n- **Concentration** function: organisms gather certain elements from their surroundings: calcium in shells and bones, silicon in diatoms, iodine in kelp.\n- **Redox** function: bacteria oxidise and reduce iron, sulfur, nitrogen and other substances.\n- **Destructive** function: decomposers break down dead matter, and organisms help weather rocks into soil."
       },
       {
         "heading": "Cycles of matter and human impact",
@@ -377,7 +377,7 @@
   "sources": ["Biosphere. Structure and functions."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 44 and 46, and Vernadsky, The Biosphere)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Britannica on the ozone layer, Wikipedia's Biosphere article, a Web Ecology paper on Vernadsky's Biosphere and Vernadsky's 1945 The Biosphere and the Noosphere; the grouping into five functions follows school textbooks and was not found in an English source)",
     "reviewedAt": "2026-12-07"
   }
 }
