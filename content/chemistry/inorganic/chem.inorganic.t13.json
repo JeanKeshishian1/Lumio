@@ -1,0 +1,470 @@
+{
+  "id": "chem.inorganic.t13",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c01",
+  "number": 13,
+  "title": "Hydrogen, water and hydrogen peroxide",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric",
+    "multi_step"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Hydrogen",
+        "body": "**Hydrogen** is the most abundant element in the universe and the lightest gas (M = 2 g/mol). It is colourless and odourless and barely dissolves in water. It has three isotopes: protium ¹H, deuterium ²H (D) and radioactive tritium ³H (T).\n\n**Preparation:**\n\n- in the lab: zinc with hydrochloric or dilute sulfuric acid, Zn + 2HCl → ZnCl₂ + H₂↑ (for example in a Kipp apparatus);\n- active metals with water: 2Na + 2H₂O → 2NaOH + H₂↑;\n- in industry: from methane and steam over a nickel catalyst, CH₄ + H₂O → CO + 3H₂, and by electrolysis of water.\n\n**Chemical properties.** Hydrogen is mainly a **reducing agent**:\n\n- 2H₂ + O₂ → 2H₂O. A 2 : 1 mixture of hydrogen and oxygen explodes when lit (**detonating gas**), so hydrogen is always tested for purity before it is lit;\n- H₂ + Cl₂ → 2HCl (explosively in light); N₂ + 3H₂ ⇌ 2NH₃;\n- it reduces metals from their oxides: CuO + H₂ → Cu + H₂O.\n\nWith the most active metals it acts as an **oxidising agent**, giving **hydrides** in which hydrogen is −1: 2Na + H₂ → 2NaH.\n\nHydrogen is used to make ammonia and hydrochloric acid, to harden vegetable oils into margarine, to obtain metals such as tungsten, and as a clean fuel."
+      },
+      {
+        "heading": "Water",
+        "body": "The water molecule is **polar** and bent (angle about 104.5°). **Hydrogen bonds** between molecules give water an unusually high boiling point (100 °C) and make it densest at 4 °C, so ice floats. Water is the most important solvent.\n\n**Chemical properties:**\n\n- with active metals: 2K + 2H₂O → 2KOH + H₂↑; red-hot iron reacts with steam: 3Fe + 4H₂O → Fe₃O₄ + 4H₂;\n- with oxides of active metals: CaO + H₂O → Ca(OH)₂;\n- with most acidic oxides: SO₃ + H₂O → H₂SO₄;\n- it is split by electrolysis: 2H₂O → 2H₂ + O₂;\n- it forms **crystal hydrates**, such as blue CuSO₄·5H₂O (copper sulfate pentahydrate).\n\n**Water hardness** comes from dissolved Ca²⁺ and Mg²⁺ salts. **Temporary** hardness (hydrogencarbonates) is removed by boiling: Ca(HCO₃)₂ → CaCO₃↓ + H₂O + CO₂↑, which leaves scale in kettles. **Permanent** hardness (sulfates, chlorides) is removed with washing soda: CaSO₄ + Na₂CO₃ → CaCO₃↓ + Na₂SO₄."
+      },
+      {
+        "heading": "Hydrogen peroxide",
+        "body": "**Hydrogen peroxide**, H₂O₂ (H–O–O–H), is a colourless liquid. Its oxygen has the oxidation state **−1**, between O₂ (0) and H₂O (−2). A 3% solution is used as an antiseptic and for bleaching. It can be made in the lab from barium peroxide: BaO₂ + H₂SO₄ → BaSO₄↓ + H₂O₂.\n\nIt **decomposes**, slowly by itself and quickly with a catalyst such as MnO₂ or the enzyme **catalase** (which is why it foams on a cut):\n\n2H₂O₂ → 2H₂O + O₂↑\n\nBecause oxygen is in a middle state, H₂O₂ can be **both an oxidising and a reducing agent**:\n\n- *oxidising agent* (O⁻¹ → O⁻²): PbS + 4H₂O₂ → PbSO₄ + 4H₂O, which turns black lead sulfide white and is used to restore old paintings; it also frees iodine from iodides: 2KI + H₂O₂ + H₂SO₄ → I₂ + K₂SO₄ + 2H₂O;\n- *reducing agent* (O⁻¹ → O⁰) with strong oxidisers: 2KMnO₄ + 5H₂O₂ + 3H₂SO₄ → 2MnSO₄ + K₂SO₄ + 5O₂↑ + 8H₂O."
+      }
+    ],
+    "keyPoints": [
+      "Hydrogen is made from Zn + HCl in the lab and from methane or water electrolysis in industry.",
+      "Hydrogen is mainly a reducing agent (burns, reduces CuO); with active metals it forms hydrides (H is −1).",
+      "A 2 : 1 hydrogen–oxygen mixture explodes, so hydrogen is tested for purity before lighting.",
+      "Water reacts with active metals, basic oxides of active metals and acidic oxides; hardness is temporary (boiling) or permanent (Na₂CO₃).",
+      "In H₂O₂ oxygen is −1, so it is both an oxidising and a reducing agent; it decomposes to H₂O and O₂."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t13.f01",
+      "front": "Isotopes of hydrogen",
+      "back": "Protium ¹H, deuterium ²H, tritium ³H."
+    },
+    {
+      "id": "chem.inorganic.t13.f02",
+      "front": "Lab preparation of hydrogen",
+      "back": "Zn + 2HCl → ZnCl₂ + H₂"
+    },
+    {
+      "id": "chem.inorganic.t13.f03",
+      "front": "Industrial hydrogen from methane",
+      "back": "CH₄ + H₂O → CO + 3H₂ (Ni catalyst)"
+    },
+    {
+      "id": "chem.inorganic.t13.f04",
+      "front": "Detonating gas",
+      "back": "A 2 : 1 mixture of H₂ and O₂ that explodes when lit."
+    },
+    {
+      "id": "chem.inorganic.t13.f05",
+      "front": "Hydrogen reducing a metal oxide",
+      "back": "CuO + H₂ → Cu + H₂O"
+    },
+    {
+      "id": "chem.inorganic.t13.f06",
+      "front": "Hydride",
+      "back": "A compound of hydrogen with an active metal, H is −1 (NaH, CaH₂)."
+    },
+    {
+      "id": "chem.inorganic.t13.f07",
+      "front": "Why water boils at 100 °C",
+      "back": "Hydrogen bonds between its polar molecules."
+    },
+    {
+      "id": "chem.inorganic.t13.f08",
+      "front": "Temperature of water's maximum density",
+      "back": "4 °C"
+    },
+    {
+      "id": "chem.inorganic.t13.f09",
+      "front": "Crystal hydrate example",
+      "back": "CuSO₄·5H₂O (blue copper sulfate pentahydrate)."
+    },
+    {
+      "id": "chem.inorganic.t13.f10",
+      "front": "Temporary hardness",
+      "back": "Ca and Mg hydrogencarbonates; removed by boiling."
+    },
+    {
+      "id": "chem.inorganic.t13.f11",
+      "front": "Permanent hardness",
+      "back": "Ca and Mg sulfates and chlorides; removed with Na₂CO₃."
+    },
+    {
+      "id": "chem.inorganic.t13.f12",
+      "front": "Oxidation state of O in H₂O₂",
+      "back": "−1"
+    },
+    {
+      "id": "chem.inorganic.t13.f13",
+      "front": "Decomposition of H₂O₂",
+      "back": "2H₂O₂ → 2H₂O + O₂ (MnO₂ or catalase speeds it up)"
+    },
+    {
+      "id": "chem.inorganic.t13.f14",
+      "front": "H₂O₂ as oxidising agent",
+      "back": "PbS + 4H₂O₂ → PbSO₄ + 4H₂O"
+    },
+    {
+      "id": "chem.inorganic.t13.f15",
+      "front": "H₂O₂ as reducing agent",
+      "back": "With KMnO₄ it is oxidised to O₂."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t13.e01",
+      "prompt": "13 g of zinc reacts with excess hydrochloric acid. What volume of hydrogen forms at STP? (Ar(Zn) = 65)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "13 / 65 * 22.4",
+      "hints": ["Zn + 2HCl → ZnCl₂ + H₂: 1 mol Zn gives 1 mol H₂."],
+      "solution": "n(Zn) = 13 / 65 = 0.2 mol = n(H₂); V = 0.2 × 22.4 = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t13.e02",
+      "prompt": "What mass of copper is obtained when copper(II) oxide is reduced by 2.24 L of hydrogen (STP)? (Ar(Cu) = 64)",
+      "answer": 6.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.24 / 22.4 * 64",
+      "hints": ["CuO + H₂ → Cu + H₂O."],
+      "solution": "n(H₂) = 0.1 mol = n(Cu); m = 0.1 × 64 = **6.4 g**."
+    },
+    {
+      "id": "chem.inorganic.t13.e03",
+      "prompt": "What volume of oxygen (STP) is released when 68 g of hydrogen peroxide decomposes completely? (M(H₂O₂) = 34 g/mol)",
+      "answer": 22.4,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "68 / 34 / 2 * 22.4",
+      "hints": ["2H₂O₂ → 2H₂O + O₂: 2 mol H₂O₂ give 1 mol O₂."],
+      "solution": "n(H₂O₂) = 68 / 34 = 2 mol; n(O₂) = 1 mol; V = **22.4 L**."
+    },
+    {
+      "id": "chem.inorganic.t13.e04",
+      "prompt": "What mass of oxygen is released when 200 g of a 3.4% hydrogen peroxide solution decomposes completely? (M: H₂O₂ 34, O₂ 32 g/mol)",
+      "answer": 3.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "200 * 0.034 / 34 / 2 * 32",
+      "hints": ["First find the mass of H₂O₂: 3.4% of 200 g."],
+      "solution": "1. m(H₂O₂) = 0.034 × 200 = 6.8 g = 0.2 mol.\n2. n(O₂) = 0.1 mol.\n3. m = 0.1 × 32 = **3.2 g**."
+    },
+    {
+      "id": "chem.inorganic.t13.e05",
+      "prompt": "4 L of hydrogen and 4 L of oxygen are mixed and exploded. After cooling to room temperature (water is liquid), what volume of gas is left?",
+      "answer": 2,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4 - 4 / 2",
+      "hints": ["2H₂ + O₂ → 2H₂O: 4 L of H₂ uses 2 L of O₂."],
+      "solution": "4 L H₂ reacts with 2 L O₂, so 4 − 2 = **2 L of oxygen** is left over."
+    },
+    {
+      "id": "chem.inorganic.t13.e06",
+      "prompt": "What is the mass fraction of water in copper sulfate pentahydrate, CuSO₄·5H₂O? (M(CuSO₄·5H₂O) = 250 g/mol)",
+      "answer": 36,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "5 * 18 / 250 * 100",
+      "hints": ["5 molecules of water weigh 5 × 18 = 90."],
+      "solution": "ω(H₂O) = 90 / 250 × 100% = **36%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t13.q01",
+      "type": "single",
+      "prompt": "How is hydrogen usually made in the school lab?",
+      "options": [
+        {
+          "text": "Zinc with hydrochloric acid",
+          "explanation": "Right: Zn + 2HCl → ZnCl₂ + H₂."
+        },
+        {
+          "text": "Copper with hydrochloric acid",
+          "explanation": "Copper is after hydrogen and doesn't react."
+        },
+        {
+          "text": "Heating potassium permanganate",
+          "explanation": "That gives oxygen."
+        },
+        {
+          "text": "Methane with steam",
+          "explanation": "That is an industrial method."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An active metal before hydrogen displaces it from a dilute acid.",
+      "difficulty": 1,
+      "tags": ["hydrogen"]
+    },
+    {
+      "id": "chem.inorganic.t13.q02",
+      "type": "single",
+      "prompt": "In which reaction is hydrogen an oxidising agent?",
+      "options": [
+        {
+          "text": "2Na + H₂ → 2NaH",
+          "explanation": "Right: H goes from 0 to −1."
+        },
+        {
+          "text": "CuO + H₂ → Cu + H₂O",
+          "explanation": "Here hydrogen is a reducing agent."
+        },
+        {
+          "text": "2H₂ + O₂ → 2H₂O",
+          "explanation": "Here hydrogen is a reducing agent."
+        },
+        {
+          "text": "H₂ + Cl₂ → 2HCl",
+          "explanation": "Here hydrogen is a reducing agent."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only with active metals does hydrogen gain electrons, forming hydrides.",
+      "difficulty": 2,
+      "tags": ["hydrogen", "redox"]
+    },
+    {
+      "id": "chem.inorganic.t13.q03",
+      "type": "true_false",
+      "prompt": "Hydrogen must be tested for purity before it is lit, because a mixture with oxygen explodes.",
+      "answer": true,
+      "explanation": "True. A 2 : 1 H₂ : O₂ mixture (detonating gas) explodes violently.",
+      "difficulty": 1,
+      "tags": ["hydrogen", "safety"]
+    },
+    {
+      "id": "chem.inorganic.t13.q04",
+      "type": "matching",
+      "prompt": "Match each isotope of hydrogen to its mass number.",
+      "pairs": [
+        {
+          "left": "Protium",
+          "right": "1"
+        },
+        {
+          "left": "Deuterium",
+          "right": "2"
+        },
+        {
+          "left": "Tritium",
+          "right": "3"
+        }
+      ],
+      "explanation": "All have 1 proton; they differ by 0, 1 or 2 neutrons.",
+      "difficulty": 2,
+      "tags": ["hydrogen"]
+    },
+    {
+      "id": "chem.inorganic.t13.q05",
+      "type": "multiple",
+      "prompt": "Which substances react with water at room temperature? Select all that apply.",
+      "options": [
+        {
+          "text": "Potassium",
+          "explanation": "Yes: 2K + 2H₂O → 2KOH + H₂."
+        },
+        {
+          "text": "Calcium oxide",
+          "explanation": "Yes: CaO + H₂O → Ca(OH)₂."
+        },
+        {
+          "text": "Sulfur trioxide",
+          "explanation": "Yes: SO₃ + H₂O → H₂SO₄."
+        },
+        {
+          "text": "Copper",
+          "explanation": "No: copper doesn't react with water."
+        },
+        {
+          "text": "Silicon dioxide",
+          "explanation": "No: SiO₂ is insoluble and doesn't react."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Active metals, oxides of active metals and most acidic oxides react with water.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "chem.inorganic.t13.q06",
+      "type": "single",
+      "prompt": "Why does ice float on water?",
+      "options": [
+        {
+          "text": "Hydrogen bonds hold ice in an open structure, so it is less dense",
+          "explanation": "Right."
+        },
+        {
+          "text": "Ice contains trapped air",
+          "explanation": "The reason is its molecular structure."
+        },
+        {
+          "text": "Ice is made of heavier molecules",
+          "explanation": "Ice and water are the same molecule."
+        },
+        {
+          "text": "Water is densest at 0 °C",
+          "explanation": "Water is densest at 4 °C."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In ice, each molecule is hydrogen-bonded in an open lattice, which takes more space than the liquid.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "chem.inorganic.t13.q07",
+      "type": "single",
+      "prompt": "Which kind of water hardness is removed by boiling?",
+      "options": [
+        {
+          "text": "Temporary, caused by Ca and Mg hydrogencarbonates",
+          "explanation": "Right: Ca(HCO₃)₂ → CaCO₃↓ + H₂O + CO₂↑."
+        },
+        {
+          "text": "Permanent, caused by sulfates",
+          "explanation": "Sulfates don't decompose on boiling."
+        },
+        {
+          "text": "Permanent, caused by chlorides",
+          "explanation": "Chlorides don't decompose on boiling."
+        },
+        {
+          "text": "Both kinds",
+          "explanation": "Only temporary hardness."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Boiling turns soluble hydrogencarbonates into insoluble carbonate scale.",
+      "difficulty": 2,
+      "tags": ["water", "hardness"]
+    },
+    {
+      "id": "chem.inorganic.t13.q08",
+      "type": "fill_blank",
+      "prompt": "In hydrogen peroxide, H₂O₂, the oxidation state of oxygen is ___.",
+      "answer": ["-1", "−1"],
+      "explanation": "Two H at +1 balance two O, so each O is −1.",
+      "difficulty": 1,
+      "tags": ["peroxide"]
+    },
+    {
+      "id": "chem.inorganic.t13.q09",
+      "type": "single",
+      "prompt": "Why can hydrogen peroxide act both as an oxidising and as a reducing agent?",
+      "options": [
+        {
+          "text": "Its oxygen (−1) can be reduced to −2 or oxidised to 0",
+          "explanation": "Right."
+        },
+        {
+          "text": "It contains hydrogen, which is always a reducing agent",
+          "explanation": "The key is the oxygen's middle state."
+        },
+        {
+          "text": "It is a strong acid",
+          "explanation": "H₂O₂ is a very weak acid."
+        },
+        {
+          "text": "It contains an O=O double bond",
+          "explanation": "The O–O bond is single."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An element in a middle oxidation state can go either up or down.",
+      "difficulty": 2,
+      "tags": ["peroxide", "redox"]
+    },
+    {
+      "id": "chem.inorganic.t13.q10",
+      "type": "true_false",
+      "prompt": "Hydrogen peroxide foams on a cut because the enzyme catalase in blood decomposes it into water and oxygen.",
+      "answer": true,
+      "explanation": "True. 2H₂O₂ → 2H₂O + O₂; the oxygen bubbles make the foam.",
+      "difficulty": 2,
+      "tags": ["peroxide"]
+    },
+    {
+      "id": "chem.inorganic.t13.q11",
+      "type": "numeric",
+      "prompt": "What volume of oxygen (STP) is released by complete decomposition of 0.4 mol of hydrogen peroxide?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "0.4 / 2 * 22.4",
+      "explanation": "2H₂O₂ → 2H₂O + O₂: 0.4 mol gives 0.2 mol O₂ = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["peroxide"]
+    },
+    {
+      "id": "chem.inorganic.t13.q12",
+      "type": "multi_step",
+      "prompt": "Hydrogen from 6.5 g of zinc and excess hydrochloric acid is passed over hot copper(II) oxide. (Ar: Zn 65, Cu 64)",
+      "steps": [
+        {
+          "prompt": "How many moles of hydrogen form?",
+          "answer": 0.1,
+          "unit": "mol",
+          "tolerance": 0.001,
+          "check": "6.5 / 65"
+        },
+        {
+          "prompt": "What mass of copper can it produce?",
+          "answer": 6.4,
+          "unit": "g",
+          "tolerance": 0.05,
+          "check": "6.5 / 65 * 64"
+        }
+      ],
+      "explanation": "1. n(H₂) = n(Zn) = 6.5 / 65 = 0.1 mol.\n2. CuO + H₂ → Cu + H₂O, so n(Cu) = 0.1 mol = 6.4 g.",
+      "difficulty": 3,
+      "tags": ["hydrogen"]
+    },
+    {
+      "id": "chem.inorganic.t13.q13",
+      "type": "single",
+      "prompt": "Which is NOT a use of hydrogen?",
+      "options": [
+        {
+          "text": "Extinguishing fires",
+          "explanation": "Right: hydrogen burns, so it can't put out fires."
+        },
+        {
+          "text": "Making ammonia",
+          "explanation": "It is a major use."
+        },
+        {
+          "text": "Making margarine from vegetable oils",
+          "explanation": "Hydrogenation is a real use."
+        },
+        {
+          "text": "Obtaining tungsten from its oxide",
+          "explanation": "Hydrogen reduces WO₃ to W."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen is flammable; it is used as a fuel, not to put out fires.",
+      "difficulty": 1,
+      "tags": ["hydrogen"]
+    }
+  ],
+  "sources": [
+    "Hydrogen, water, hydrogen peroxide. Preparing methods, physical and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, sections 18.5 and 18.9; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
