@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310">
+  <!-- Airways and lungs from the front: the body's right lung is on the left of the picture. -->
+  <!-- Lungs -->
+  <path class="rose" d="M146 64Q100 62 72 130Q50 190 54 278Q100 296 154 282Q160 180 154 110Z"/>
+  <path class="rose" d="M194 64Q240 62 268 130Q290 190 286 278Q244 296 204 288L200 252Q222 240 210 214Q198 200 188 196Q184 140 186 110Z"/>
+  <!-- Fissures: two on the right lung (three lobes), one on the left (two lobes) -->
+  <path class="thin dash" d="M150 150L60 236M64 164L118 186"/>
+  <path class="thin dash" d="M194 140L282 230"/>
+  <!-- Bronchial tree -->
+  <g class="bold">
+    <path d="M170 128L134 158L104 196M134 158L120 226M104 196L84 210M104 196L96 240M120 226L106 262M120 226L136 260"/>
+    <path d="M170 128L206 158L236 196M206 158L222 226M236 196L256 210M236 196L246 240M222 226L236 262M222 226L206 256"/>
+  </g>
+  <g class="thin">
+    <path d="M84 210L74 204M84 210L78 222M96 240L84 246M96 240L100 252M106 262L96 270M136 260L142 272"/>
+    <path d="M256 210L266 204M256 210L262 222M246 240L258 246M246 240L242 252M236 262L246 270"/>
+  </g>
+  <!-- Trachea with cartilage rings, and larynx -->
+  <path class="surface" d="M160 30H180V128H160Z"/>
+  <path class="thin" d="M160 42H180M160 54H180M160 66H180M160 78H180M160 90H180M160 102H180M160 114H180"/>
+  <path class="peach" d="M150 6H190L186 30H154Z"/>
+  <!-- Labels -->
+  <path class="lead" d="M150 18L118 18"/>
+  <text class="small" x="114" y="22" text-anchor="end">Larynx</text>
+  <path class="lead" d="M158 60L118 60"/>
+  <text class="small" x="114" y="56" text-anchor="end">Trachea</text>
+  <text class="small muted" x="114" y="70" text-anchor="end">(cartilage rings)</text>
+  <path class="lead" d="M128 150L140 154"/>
+  <text class="small" x="96" y="152" text-anchor="middle">Bronchus</text>
+  <path class="lead" d="M244 248L250 286"/>
+  <text class="small" x="250" y="302" text-anchor="middle">Bronchioles</text>
+  <text x="104" y="108" text-anchor="middle">Right lung</text>
+  <text class="small plain" x="104" y="124" text-anchor="middle">3 lobes</text>
+  <text x="238" y="108" text-anchor="middle">Left lung</text>
+  <text class="small plain" x="238" y="124" text-anchor="middle">2 lobes</text>
+</svg>
