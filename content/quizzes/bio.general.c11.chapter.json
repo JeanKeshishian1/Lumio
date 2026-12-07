@@ -1,0 +1,214 @@
+{
+  "id": "bio.general.c11.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t31", "bio.general.t32", "bio.general.t33"],
+  "questions": [
+    {
+      "id": "bio.general.c11.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each pattern to its type of inheritance.",
+      "pairs": [
+        {
+          "left": "Affected mother passes it to all children; affected father to none",
+          "right": "Mitochondrial"
+        },
+        {
+          "left": "Mostly men affected; carrier mothers",
+          "right": "X-linked recessive"
+        },
+        {
+          "left": "Healthy parents, affected child of either sex",
+          "right": "Autosomal recessive"
+        }
+      ],
+      "explanation": "Each pattern points to one type.",
+      "difficulty": 3,
+      "tags": ["inheritance"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q02",
+      "type": "single",
+      "prompt": "Human height shows continuous variation. What does this suggest?",
+      "options": [
+        {
+          "text": "It is controlled by many genes plus the environment",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is controlled by one dominant gene",
+          "explanation": "That would give discrete classes."
+        },
+        {
+          "text": "It is inherited through mitochondria",
+          "explanation": "No."
+        },
+        {
+          "text": "It is Y-linked",
+          "explanation": "Women vary in height too."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Polygenic traits form a smooth range.",
+      "difficulty": 2,
+      "tags": ["polygenic"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q03",
+      "type": "true_false",
+      "prompt": "A colour-blind woman must have a colour-blind father.",
+      "answer": true,
+      "explanation": "True. She has two recessive X alleles, and one came from her father, whose single X shows it.",
+      "difficulty": 2,
+      "tags": ["X-linked"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q04",
+      "type": "single",
+      "prompt": "Which term means the complete genetic material of a haploid chromosome set?",
+      "options": [
+        {
+          "text": "Genome",
+          "explanation": "Right."
+        },
+        {
+          "text": "Genotype",
+          "explanation": "That is all genes of an individual."
+        },
+        {
+          "text": "Phenotype",
+          "explanation": "That is traits."
+        },
+        {
+          "text": "Karyotype",
+          "explanation": "That is the chromosome set by number and shape."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The human genome has about 3 billion base pairs.",
+      "difficulty": 2,
+      "tags": ["terms"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q05",
+      "type": "fill_blank",
+      "prompt": "The place of a gene on a chromosome is called its ___.",
+      "answer": ["locus"],
+      "explanation": "Alleles of a gene share the same locus.",
+      "difficulty": 2,
+      "tags": ["terms"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q06",
+      "type": "single",
+      "prompt": "Mitochondria of the embryo come almost entirely from which cell?",
+      "options": [
+        {
+          "text": "The egg",
+          "explanation": "Right."
+        },
+        {
+          "text": "The sperm",
+          "explanation": "Its mitochondria are not passed on."
+        },
+        {
+          "text": "The polar body",
+          "explanation": "It is discarded."
+        },
+        {
+          "text": "Both gametes equally",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That is why mitochondrial inheritance is maternal.",
+      "difficulty": 3,
+      "tags": ["development", "inheritance"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q07",
+      "type": "ordering",
+      "prompt": "Put these events of human development in order.",
+      "items": [
+        "Fertilisation in the oviduct",
+        "Cleavage",
+        "Implantation in the uterus",
+        "Embryo becomes a fetus",
+        "Birth"
+      ],
+      "explanation": "Implantation happens around day 6–7; the fetal stage starts at week 9.",
+      "difficulty": 2,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q08",
+      "type": "numeric",
+      "prompt": "A carrier woman (XᴴXʰ) and a healthy man (XᴴY) have sons. What percentage of the sons are expected to have haemophilia?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "explanation": "Each son gets one of the mother's two X chromosomes: 50%.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q09",
+      "type": "multiple",
+      "prompt": "Which are autosomal recessive conditions? Select all that apply.",
+      "options": [
+        {
+          "text": "Albinism",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Phenylketonuria",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Huntington's disease",
+          "explanation": "No: autosomal dominant."
+        },
+        {
+          "text": "Cystic fibrosis",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Affected children are often born to two carriers.",
+      "difficulty": 2,
+      "tags": ["autosomal"]
+    },
+    {
+      "id": "bio.general.c11.chapter.q10",
+      "type": "single",
+      "prompt": "Which animal develops directly, without a larval stage?",
+      "options": [
+        {
+          "text": "Lizard",
+          "explanation": "Right."
+        },
+        {
+          "text": "Frog",
+          "explanation": "It has a tadpole."
+        },
+        {
+          "text": "Butterfly",
+          "explanation": "It has a caterpillar and pupa."
+        },
+        {
+          "text": "Housefly",
+          "explanation": "It has a maggot and pupa."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reptiles, birds and mammals develop directly.",
+      "difficulty": 2,
+      "tags": ["metamorphosis"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12, 13 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
