@@ -1,3 +1,4 @@
+import { OfflineBanner } from "@/components/pwa/OfflineBanner";
 import { AppNav } from "@/components/shell/AppNav";
 
 /**
@@ -22,6 +23,7 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
         {children}
       </main>
       <AppNav />
+      <OfflineBanner />
     </div>
   );
 }
