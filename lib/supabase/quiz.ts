@@ -4,6 +4,7 @@ import { lastAnsweredWrong } from "@/lib/domain/mistakes";
 
 import type { Json } from "./database.types";
 import { signedIn } from "./progress";
+import { recordReviewAnswers } from "./review";
 import { createClient } from "./server";
 
 export type GradedAnswer = {
@@ -12,7 +13,10 @@ export type GradedAnswer = {
   correct: boolean;
 };
 
-/** Saves a finished quiz and its answers for the signed-in learner. */
+/**
+ * Saves a finished quiz and its answers for the signed-in learner, then
+ * moves spaced review along (mistakes anywhere, every answer on review).
+ */
 export async function saveQuizAttempt(attempt: {
   kind: AttemptKind;
   scopeId: string;
@@ -50,9 +54,11 @@ export async function saveQuizAttempt(attempt: {
   if (answers.error) {
     throw new Error(`Saving the answers failed: ${answers.error.message}`);
   }
+  await recordReviewAnswers(attempt.answers, attempt.kind === "review");
 }
 
-type AttemptKind = "topic" | "pair" | "chapter" | "section" | "mock" | "quick";
+type AttemptKind =
+  "topic" | "pair" | "chapter" | "section" | "mock" | "quick" | "review";
 
 /** Scopes (bank, section or subject IDs) of the quizzes passed, by kind. */
 async function getPassedScopes(kinds: AttemptKind[]): Promise<Set<string>> {

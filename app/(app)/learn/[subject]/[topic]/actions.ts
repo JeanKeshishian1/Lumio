@@ -17,6 +17,7 @@ import {
   tickSteps,
 } from "@/lib/supabase/progress";
 import { saveQuizAttempt } from "@/lib/supabase/quiz";
+import { addFlashcards } from "@/lib/supabase/review";
 
 /** Ticks one explanation section ("Got it"). */
 export async function tickSection(formData: FormData): Promise<void> {
@@ -42,7 +43,10 @@ export async function finishFlashcards(topicId: string): Promise<void> {
   formData.set("topic", topicId);
   const topic = await readTopic(formData);
   await tickSteps(topic.topicId, [FLASHCARDS_STEP]);
+  // The cards join spaced review, due tomorrow (PLAN 3.4).
+  await addFlashcards(topic.cardIds);
   revalidate(topic.topicId);
+  revalidatePath("/review");
 }
 
 /** The practice exercises are finished: marks the exercises step done. */
@@ -99,7 +103,11 @@ async function readTopic(formData: FormData) {
   const topicId = String(formData.get("topic") ?? "");
   const topic = getTopicEntry(topicId) ? await loadTopic(topicId) : undefined;
   if (!topic) throw new Error("Unknown topic.");
-  return { topicId, sections: topic.explanation.sections.length };
+  return {
+    topicId,
+    sections: topic.explanation.sections.length,
+    cardIds: topic.flashcards.map((card) => card.id),
+  };
 }
 
 function revalidate(topicId: string) {

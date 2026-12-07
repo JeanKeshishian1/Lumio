@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
 
-import { answerCard, firstTryCount, isDeckFinished, startDeck } from "./deck";
+import {
+  answerCard,
+  deckResults,
+  firstTryCount,
+  isDeckFinished,
+  startDeck,
+} from "./deck";
 
 describe("flashcard deck", () => {
   it("puts away cards marked Got it", () => {
@@ -29,5 +35,18 @@ describe("flashcard deck", () => {
   it("ignores answers once finished", () => {
     const deck = startDeck([]);
     expect(answerCard(deck, "got")).toBe(deck);
+  });
+});
+
+describe("deckResults", () => {
+  it("knows a card only when it was got on the first try", () => {
+    let deck = startDeck(["a", "b"]);
+    deck = answerCard(deck, "again");
+    deck = answerCard(deck, "got");
+    deck = answerCard(deck, "got");
+    expect(deckResults(deck)).toEqual([
+      { cardId: "b", knew: true },
+      { cardId: "a", knew: false },
+    ]);
   });
 });
