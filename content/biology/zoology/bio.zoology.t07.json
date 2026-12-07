@@ -1,0 +1,407 @@
+{
+  "id": "bio.zoology.t07",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c03",
+  "number": 7,
+  "title": "Arthropods: insects and crustaceans",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Arthropods",
+        "body": "**Arthropods** are the largest group of animals: more than three quarters of all known animal species. Their main features are:\n\n- a **segmented body** grouped into parts (head, thorax, abdomen, or a cephalothorax and abdomen);\n- **jointed limbs** (the name means \"jointed foot\");\n- a hard **exoskeleton** of **chitin**. It protects the body and anchors the muscles, but it cannot stretch, so the animal grows by **moulting**: it sheds the old cover and grows before the new one hardens;\n- an **open circulatory system** with a heart on the back (dorsal side);\n- a nervous system with a brain (supraoesophageal ganglion) and a **ventral nerve cord**.\n\nThe main classes are **crustaceans**, **arachnids** (spiders, ticks; 4 pairs of legs and no antennae) and **insects**."
+      },
+      {
+        "heading": "Crustaceans: the crayfish",
+        "body": "The **crayfish** lives in clean fresh water and hides under stones by day. Its body has a **cephalothorax**, covered by a shield (carapace), and a segmented **abdomen**. Its chitin cover is strengthened with lime.\n\n- The head carries **two pairs of antennae** (touch and smell) and two **compound eyes** on movable stalks.\n- The cephalothorax carries mouthparts and **five pairs of walking legs**; the first pair ends in large **claws**.\n- Under the abdomen are small swimming legs; the broad **tail fan** lets the crayfish dart backwards.\n\nIt breathes with **gills** at the bases of the legs. The heart pumps colourless blood into an open system. Waste is removed by **green glands** at the base of the antennae. The crayfish is omnivorous and also eats dead animals, which helps clean the water. The female carries her eggs, and later the young, under her abdomen. Crayfish need clean water, so they are a sign of a healthy river."
+      },
+      {
+        "heading": "Insects: body plan",
+        "body": "**Insects** are the largest class of animals, with over a million described species. An example is the **cockchafer** (May beetle). The insect body has three parts:\n\n- **head**: one pair of **antennae**, compound eyes and mouthparts;\n- **thorax**: **three pairs of legs** and usually **two pairs of wings**. In beetles the front wings are hard **wing cases** (elytra) that protect the thin hind wings used for flight;\n- **abdomen**: no legs, with small breathing holes (**spiracles**).\n\nMouthparts suit the food: **chewing** (beetles, grasshoppers), **piercing-sucking** (mosquitoes, aphids), **sucking** with a coiled tube (butterflies) or **lapping** (house fly).\n\nInsects breathe through **tracheae**, branching air tubes that carry air straight to the tissues, so their blood plays little part in carrying oxygen. They excrete through **Malpighian tubules** in the gut."
+      },
+      {
+        "heading": "Development of insects",
+        "body": "Insects develop with **metamorphosis**:\n\n- **Complete metamorphosis**: egg → larva → **pupa** → adult. The larva looks nothing like the adult. Beetles, butterflies, flies and bees develop this way. The cockchafer larva lives in the soil for several years and eats plant roots, so it is a pest.\n- **Incomplete metamorphosis**: egg → **nymph** → adult, with no pupa. The nymph looks like a small wingless adult. Grasshoppers, cockroaches, dragonflies and bugs develop this way.\n\nInsects pollinate flowering plants, make honey and silk, and feed many other animals; some are crop pests or carry diseases (mosquitoes carry malaria)."
+      }
+    ],
+    "keyPoints": [
+      "Arthropods: segmented body, jointed limbs, chitin exoskeleton, moulting, open circulation, ventral nerve cord.",
+      "Crayfish: cephalothorax and abdomen, 2 pairs of antennae, 5 pairs of walking legs, gills, green glands.",
+      "Insects: head, thorax, abdomen; 1 pair of antennae, 3 pairs of legs, usually 2 pairs of wings.",
+      "Insects breathe with tracheae and excrete with Malpighian tubules.",
+      "Complete metamorphosis has a pupa (beetles, butterflies, flies); incomplete has none (grasshoppers, dragonflies)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t07.f01",
+      "front": "Three key features of arthropods",
+      "back": "Segmented body, jointed limbs, chitin exoskeleton."
+    },
+    {
+      "id": "bio.zoology.t07.f02",
+      "front": "Moulting",
+      "back": "Shedding the hard exoskeleton so the animal can grow."
+    },
+    {
+      "id": "bio.zoology.t07.f03",
+      "front": "Arthropod circulatory system",
+      "back": "Open, with a heart on the dorsal side."
+    },
+    {
+      "id": "bio.zoology.t07.f04",
+      "front": "Crayfish body parts",
+      "back": "Cephalothorax and abdomen."
+    },
+    {
+      "id": "bio.zoology.t07.f05",
+      "front": "Crayfish antennae",
+      "back": "Two pairs."
+    },
+    {
+      "id": "bio.zoology.t07.f06",
+      "front": "Crayfish walking legs",
+      "back": "Five pairs; the first pair has claws."
+    },
+    {
+      "id": "bio.zoology.t07.f07",
+      "front": "How the crayfish breathes",
+      "back": "With gills at the bases of its legs."
+    },
+    {
+      "id": "bio.zoology.t07.f08",
+      "front": "Crayfish excretory organs",
+      "back": "Green glands at the base of the antennae."
+    },
+    {
+      "id": "bio.zoology.t07.f09",
+      "front": "Insect body parts",
+      "back": "Head, thorax, abdomen."
+    },
+    {
+      "id": "bio.zoology.t07.f10",
+      "front": "Insect legs and antennae",
+      "back": "Three pairs of legs, one pair of antennae."
+    },
+    {
+      "id": "bio.zoology.t07.f11",
+      "front": "Elytra",
+      "back": "The hard front wings of beetles that protect the hind wings."
+    },
+    {
+      "id": "bio.zoology.t07.f12",
+      "front": "Insect breathing organs",
+      "back": "Tracheae, opening through spiracles."
+    },
+    {
+      "id": "bio.zoology.t07.f13",
+      "front": "Malpighian tubules",
+      "back": "Excretory organs of insects."
+    },
+    {
+      "id": "bio.zoology.t07.f14",
+      "front": "Complete metamorphosis",
+      "back": "Egg → larva → pupa → adult."
+    },
+    {
+      "id": "bio.zoology.t07.f15",
+      "front": "Incomplete metamorphosis",
+      "back": "Egg → nymph → adult (no pupa)."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t07.q01",
+      "type": "multiple",
+      "prompt": "Which features do all arthropods share? Select all that apply.",
+      "options": [
+        {
+          "text": "Jointed limbs",
+          "explanation": "Yes: it gives the group its name."
+        },
+        {
+          "text": "An exoskeleton containing chitin",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A segmented body",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Three pairs of legs",
+          "explanation": "No: only insects have three pairs."
+        },
+        {
+          "text": "Wings",
+          "explanation": "No: most insects have wings, but crustaceans and spiders don't."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Jointed limbs, a chitin exoskeleton and a segmented body are shared by all arthropods.",
+      "difficulty": 1,
+      "tags": ["arthropods"]
+    },
+    {
+      "id": "bio.zoology.t07.q02",
+      "type": "single",
+      "prompt": "Why must arthropods moult?",
+      "options": [
+        {
+          "text": "The hard exoskeleton can't stretch as the body grows",
+          "explanation": "Right."
+        },
+        {
+          "text": "To get rid of parasites",
+          "explanation": "That isn't the reason for moulting."
+        },
+        {
+          "text": "To change colour for the season",
+          "explanation": "Moulting is about growth."
+        },
+        {
+          "text": "To replace lost legs only",
+          "explanation": "Lost legs can regrow at moults, but the reason is growth."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The animal sheds the old cover and grows before the new one hardens.",
+      "difficulty": 1,
+      "tags": ["arthropods"]
+    },
+    {
+      "id": "bio.zoology.t07.q03",
+      "type": "true_false",
+      "prompt": "Arthropods have a closed circulatory system like earthworms.",
+      "answer": false,
+      "explanation": "False. Arthropods have an open circulatory system; the heart pumps blood into the body cavity.",
+      "difficulty": 1,
+      "tags": ["arthropods"]
+    },
+    {
+      "id": "bio.zoology.t07.q04",
+      "type": "single",
+      "prompt": "How does the crayfish breathe?",
+      "options": [
+        {
+          "text": "With gills",
+          "explanation": "Right: they sit at the bases of its legs."
+        },
+        {
+          "text": "With tracheae",
+          "explanation": "Those are insects' breathing organs."
+        },
+        {
+          "text": "With lungs",
+          "explanation": "Crayfish are aquatic and have gills."
+        },
+        {
+          "text": "Through the skin only",
+          "explanation": "Crayfish have gills."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water flows over the gills under the carapace.",
+      "difficulty": 1,
+      "tags": ["crayfish"]
+    },
+    {
+      "id": "bio.zoology.t07.q05",
+      "type": "matching",
+      "prompt": "Match each feature to the crayfish or the cockchafer.",
+      "pairs": [
+        {
+          "left": "Two pairs of antennae",
+          "right": "Crayfish"
+        },
+        {
+          "left": "Five pairs of walking legs",
+          "right": "Crayfish"
+        },
+        {
+          "left": "Three pairs of legs",
+          "right": "Cockchafer"
+        },
+        {
+          "left": "Hard wing cases",
+          "right": "Cockchafer"
+        },
+        {
+          "left": "Green glands",
+          "right": "Crayfish"
+        },
+        {
+          "left": "Malpighian tubules",
+          "right": "Cockchafer"
+        }
+      ],
+      "explanation": "The crayfish is a crustacean; the cockchafer is an insect (a beetle).",
+      "difficulty": 2,
+      "tags": ["crayfish", "insects"]
+    },
+    {
+      "id": "bio.zoology.t07.q06",
+      "type": "fill_blank",
+      "prompt": "The insect body has three parts: head, ___ and abdomen.",
+      "answer": ["thorax"],
+      "explanation": "Legs and wings are attached to the thorax.",
+      "difficulty": 1,
+      "tags": ["insects"]
+    },
+    {
+      "id": "bio.zoology.t07.q07",
+      "type": "single",
+      "prompt": "How do insects deliver oxygen to their tissues?",
+      "options": [
+        {
+          "text": "Through tracheae, branching air tubes",
+          "explanation": "Right: air reaches the tissues directly."
+        },
+        {
+          "text": "Through gills in the abdomen",
+          "explanation": "Adult land insects have no gills."
+        },
+        {
+          "text": "Through lungs in the thorax",
+          "explanation": "Insects have no lungs."
+        },
+        {
+          "text": "Through red blood carrying haemoglobin",
+          "explanation": "Insect blood plays little part in carrying oxygen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Spiracles open into tracheae, which branch into the tissues.",
+      "difficulty": 2,
+      "tags": ["insects"]
+    },
+    {
+      "id": "bio.zoology.t07.q08",
+      "type": "matching",
+      "prompt": "Match each insect to its type of mouthparts.",
+      "pairs": [
+        {
+          "left": "Grasshopper",
+          "right": "Chewing"
+        },
+        {
+          "left": "Mosquito",
+          "right": "Piercing-sucking"
+        },
+        {
+          "left": "Butterfly",
+          "right": "Sucking (coiled tube)"
+        },
+        {
+          "left": "House fly",
+          "right": "Lapping"
+        }
+      ],
+      "explanation": "Mouthparts are shaped by what the insect eats.",
+      "difficulty": 2,
+      "tags": ["insects"]
+    },
+    {
+      "id": "bio.zoology.t07.q09",
+      "type": "ordering",
+      "prompt": "Put the stages of a beetle's development in order.",
+      "items": ["Egg", "Larva", "Pupa", "Adult"],
+      "explanation": "Beetles develop with complete metamorphosis.",
+      "difficulty": 1,
+      "tags": ["metamorphosis"]
+    },
+    {
+      "id": "bio.zoology.t07.q10",
+      "type": "multiple",
+      "prompt": "Which insects develop with incomplete metamorphosis (no pupa)? Select all that apply.",
+      "options": [
+        {
+          "text": "Grasshopper",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Dragonfly",
+          "explanation": "Yes: its nymph lives in water."
+        },
+        {
+          "text": "Cockroach",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Butterfly",
+          "explanation": "No: it has a pupa (chrysalis)."
+        },
+        {
+          "text": "Housefly",
+          "explanation": "No: it has a pupa."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "In incomplete metamorphosis a nymph grows into the adult through moults, with no pupa.",
+      "difficulty": 2,
+      "tags": ["metamorphosis"]
+    },
+    {
+      "id": "bio.zoology.t07.q11",
+      "type": "true_false",
+      "prompt": "Cockchafer larvae live in the soil and damage plant roots.",
+      "answer": true,
+      "explanation": "True. The larvae feed on roots for several years before pupating.",
+      "difficulty": 2,
+      "tags": ["insects"]
+    },
+    {
+      "id": "bio.zoology.t07.q12",
+      "type": "single",
+      "prompt": "An animal has 4 pairs of walking legs and no antennae. Which class does it belong to?",
+      "options": [
+        {
+          "text": "Arachnids",
+          "explanation": "Right: spiders and ticks."
+        },
+        {
+          "text": "Insects",
+          "explanation": "Insects have 3 pairs of legs and 1 pair of antennae."
+        },
+        {
+          "text": "Crustaceans",
+          "explanation": "Crustaceans have 2 pairs of antennae."
+        },
+        {
+          "text": "Ringed worms",
+          "explanation": "Worms have no jointed legs."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Four pairs of legs and no antennae mark the arachnids.",
+      "difficulty": 2,
+      "tags": ["arthropods"]
+    },
+    {
+      "id": "bio.zoology.t07.q13",
+      "type": "true_false",
+      "prompt": "Crayfish live only in clean water, so finding them is a sign of a healthy river.",
+      "answer": true,
+      "explanation": "True. Crayfish are sensitive to pollution and need oxygen-rich water.",
+      "difficulty": 1,
+      "tags": ["crayfish"]
+    }
+  ],
+  "sources": ["Type of arthropods. Insects and crustaceans."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 28, and Britannica on crayfish and cockchafer)",
+    "reviewedAt": "2026-12-07"
+  }
+}
