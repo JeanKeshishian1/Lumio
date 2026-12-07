@@ -1,0 +1,218 @@
+{
+  "id": "bio.general.c10.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t28", "bio.general.t29", "bio.general.t30"],
+  "questions": [
+    {
+      "id": "bio.general.c10.chapter.q01",
+      "type": "single",
+      "prompt": "How does parthenogenesis differ from normal fertilisation?",
+      "options": [
+        {
+          "text": "The egg develops without a sperm nucleus joining it",
+          "explanation": "Right."
+        },
+        {
+          "text": "Two eggs fuse",
+          "explanation": "No."
+        },
+        {
+          "text": "The sperm develops alone",
+          "explanation": "That is androgenesis, mostly artificial."
+        },
+        {
+          "text": "It uses body cells, not gametes",
+          "explanation": "It uses an egg."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only the mother's genes are passed on.",
+      "difficulty": 2,
+      "tags": ["parthenogenesis"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each organism to how its offspring arise.",
+      "pairs": [
+        {
+          "left": "Human",
+          "right": "Fertilisation with monospermy"
+        },
+        {
+          "left": "Hen",
+          "right": "Physiological polyspermy"
+        },
+        {
+          "left": "Honeybee drone",
+          "right": "Haploid parthenogenesis"
+        },
+        {
+          "left": "Silver crucian carp",
+          "right": "Gynogenesis"
+        }
+      ],
+      "explanation": "Each is a textbook example.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q03",
+      "type": "true_false",
+      "prompt": "Offspring from parthenogenesis carry genes from both parents.",
+      "answer": false,
+      "explanation": "False. Only the mother contributes genes.",
+      "difficulty": 2,
+      "tags": ["parthenogenesis"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q04",
+      "type": "ordering",
+      "prompt": "Put these events in the order they happen in a woman's life and in fertilisation.",
+      "items": [
+        "Oogonia multiply before birth",
+        "An oocyte finishes meiosis I",
+        "Ovulation",
+        "A sperm enters the egg",
+        "Meiosis II ends and pronuclei unite"
+      ],
+      "explanation": "Oogenesis ends only at fertilisation.",
+      "difficulty": 2,
+      "tags": ["sequence"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q05",
+      "type": "single",
+      "prompt": "Which statement compares the products of spermatogenesis and oogenesis correctly?",
+      "options": [
+        {
+          "text": "One spermatocyte gives four sperm; one oocyte gives one egg",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both give four gametes",
+          "explanation": "Oogenesis gives one."
+        },
+        {
+          "text": "Both give one gamete",
+          "explanation": "Spermatogenesis gives four."
+        },
+        {
+          "text": "One oocyte gives four eggs",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Unequal divisions make polar bodies.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q06",
+      "type": "numeric",
+      "prompt": "A zygote formed normally in a species where gametes carry 12 chromosomes. How many chromosomes does it have?",
+      "answer": 24,
+      "unit": "",
+      "tolerance": 0,
+      "check": "12 + 12",
+      "explanation": "n + n = 2n = 24.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q07",
+      "type": "multiple",
+      "prompt": "Which are results of fertilisation but not of parthenogenesis? Select all that apply.",
+      "options": [
+        {
+          "text": "Combining genes of two parents",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Activation of the egg",
+          "explanation": "No: both activate the egg."
+        },
+        {
+          "text": "Sex set by the sperm's X or Y",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Development of an embryo",
+          "explanation": "No: both lead to an embryo."
+        }
+      ],
+      "answer": [0, 2],
+      "explanation": "Parthenogenesis still activates the egg, just without sperm genes.",
+      "difficulty": 3,
+      "tags": ["significance"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q08",
+      "type": "single",
+      "prompt": "Why does maternal age raise the risk of chromosome errors more than paternal age?",
+      "options": [
+        {
+          "text": "Oocytes stay paused in meiosis I for decades",
+          "explanation": "Right."
+        },
+        {
+          "text": "Sperm are formed before birth",
+          "explanation": "Sperm are made throughout life."
+        },
+        {
+          "text": "Women make more polar bodies with age",
+          "explanation": "No."
+        },
+        {
+          "text": "Eggs have no centrioles",
+          "explanation": "Not the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Long arrest makes non-disjunction more likely.",
+      "difficulty": 2,
+      "tags": ["age"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q09",
+      "type": "fill_blank",
+      "prompt": "After the sperm enters, the egg's ___ reaction hardens the zona pellucida.",
+      "answer": ["cortical"],
+      "explanation": "It is the block to polyspermy.",
+      "difficulty": 2,
+      "tags": ["fertilisation"]
+    },
+    {
+      "id": "bio.general.c10.chapter.q10",
+      "type": "single",
+      "prompt": "Aphids switch from parthenogenesis to sexual reproduction in autumn. What does this give them?",
+      "options": [
+        {
+          "text": "Genetic variation before hard conditions",
+          "explanation": "Right."
+        },
+        {
+          "text": "Faster growth in winter",
+          "explanation": "No."
+        },
+        {
+          "text": "Identical offspring",
+          "explanation": "That is parthenogenesis."
+        },
+        {
+          "text": "More males all year",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Variation helps the species survive change.",
+      "difficulty": 2,
+      "tags": ["parthenogenesis"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and Encyclopaedia Britannica)",
+    "reviewedAt": "2026-12-07"
+  }
+}

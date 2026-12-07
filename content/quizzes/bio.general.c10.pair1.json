@@ -1,0 +1,140 @@
+{
+  "id": "bio.general.c10.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t28", "bio.general.t29"],
+  "questions": [
+    {
+      "id": "bio.general.c10.pair1.q01",
+      "type": "single",
+      "prompt": "Which event links oogenesis and fertilisation?",
+      "options": [
+        {
+          "text": "Meiosis II of the egg is completed only after sperm entry",
+          "explanation": "Right."
+        },
+        {
+          "text": "Spermatogonia divide in the oviduct",
+          "explanation": "No."
+        },
+        {
+          "text": "Polar bodies are fertilised",
+          "explanation": "No."
+        },
+        {
+          "text": "Fertilisation starts the growth period",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The egg waits at metaphase II until a sperm enters.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c10.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each structure to its role.",
+      "pairs": [
+        {
+          "left": "Acrosome",
+          "right": "Digests a path through the egg's coats"
+        },
+        {
+          "left": "Cortical granules",
+          "right": "Block other sperm"
+        },
+        {
+          "left": "Polar body",
+          "right": "Discards a chromosome set in oogenesis"
+        },
+        {
+          "left": "Sertoli cell",
+          "right": "Nourishes developing sperm"
+        }
+      ],
+      "explanation": "Two from the gametes' making, two from fertilisation.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c10.pair1.q03",
+      "type": "true_false",
+      "prompt": "Because many sperm are lost on the way, men produce far more gametes than women.",
+      "answer": true,
+      "explanation": "True. Millions of sperm versus a few hundred ovulated eggs.",
+      "difficulty": 2,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "bio.general.c10.pair1.q04",
+      "type": "numeric",
+      "prompt": "How many chromosomes does a human second polar body have?",
+      "answer": 23,
+      "unit": "",
+      "tolerance": 0,
+      "check": "46 / 2",
+      "explanation": "It forms in meiosis II and is haploid.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c10.pair1.q05",
+      "type": "single",
+      "prompt": "Which cell determines the sex of a human child?",
+      "options": [
+        {
+          "text": "The sperm",
+          "explanation": "Right: it carries X or Y."
+        },
+        {
+          "text": "The egg",
+          "explanation": "It always carries X."
+        },
+        {
+          "text": "The polar body",
+          "explanation": "It is discarded."
+        },
+        {
+          "text": "The zygote's mitochondria",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "X sperm gives a girl, Y sperm a boy.",
+      "difficulty": 3,
+      "tags": ["sex"]
+    },
+    {
+      "id": "bio.general.c10.pair1.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "Oogenesis has no formation period",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fertilisation restores the diploid number",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Several human sperm normally fuse with the egg nucleus",
+          "explanation": "No: monospermy."
+        },
+        {
+          "text": "Spermatogenesis needs a temperature below body temperature",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Only one sperm fertilises a human egg.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and Encyclopaedia Britannica)",
+    "reviewedAt": "2026-12-07"
+  }
+}
