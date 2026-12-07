@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 286">
+  <!-- Four kinds of chromosomal mutation shown on lettered chromosome segments. -->
+  <text class="small" x="8" y="50">Normal</text>
+  <rect class="lilac" x="120" y="18" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="35" text-anchor="middle">A</text>
+  <rect class="lilac" x="148" y="18" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="35" text-anchor="middle">B</text>
+  <rect class="lilac" x="176" y="18" width="28" height="24" rx="6"/>
+  <text class="small" x="190" y="35" text-anchor="middle">C</text>
+  <rect class="lilac" x="204" y="18" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="35" text-anchor="middle">D</text>
+  <rect class="lilac" x="232" y="18" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="35" text-anchor="middle">E</text>
+  <rect class="lilac" x="260" y="18" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="35" text-anchor="middle">F</text>
+  <rect class="sky" x="120" y="48" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="65" text-anchor="middle">K</text>
+  <rect class="sky" x="148" y="48" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="65" text-anchor="middle">L</text>
+  <rect class="sky" x="176" y="48" width="28" height="24" rx="6"/>
+  <text class="small" x="190" y="65" text-anchor="middle">M</text>
+  <rect class="sky" x="204" y="48" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="65" text-anchor="middle">N</text>
+  <rect class="sky" x="232" y="48" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="65" text-anchor="middle">O</text>
+  <rect class="sky" x="260" y="48" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="65" text-anchor="middle">P</text>
+  <text class="small" x="8" y="109">Deletion</text>
+  <rect class="lilac" x="120" y="92" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="109" text-anchor="middle">A</text>
+  <rect class="lilac" x="148" y="92" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="109" text-anchor="middle">B</text>
+  <rect class="thin dash" x="176" y="92" width="28" height="24" rx="6"/>
+  <rect class="lilac" x="204" y="92" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="109" text-anchor="middle">D</text>
+  <rect class="lilac" x="232" y="92" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="109" text-anchor="middle">E</text>
+  <rect class="lilac" x="260" y="92" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="109" text-anchor="middle">F</text>
+  <text class="small" x="8" y="151">Duplication</text>
+  <rect class="lilac" x="120" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="151" text-anchor="middle">A</text>
+  <rect class="lilac" x="148" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="151" text-anchor="middle">B</text>
+  <rect class="butter" x="176" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="190" y="151" text-anchor="middle">C</text>
+  <rect class="butter" x="204" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="151" text-anchor="middle">C</text>
+  <rect class="lilac" x="232" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="151" text-anchor="middle">D</text>
+  <rect class="lilac" x="260" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="151" text-anchor="middle">E</text>
+  <rect class="lilac" x="288" y="134" width="28" height="24" rx="6"/>
+  <text class="small" x="302" y="151" text-anchor="middle">F</text>
+  <text class="small" x="8" y="193">Inversion</text>
+  <rect class="lilac" x="120" y="176" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="193" text-anchor="middle">A</text>
+  <rect class="butter" x="148" y="176" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="193" text-anchor="middle">D</text>
+  <rect class="butter" x="176" y="176" width="28" height="24" rx="6"/>
+  <text class="small" x="190" y="193" text-anchor="middle">C</text>
+  <rect class="butter" x="204" y="176" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="193" text-anchor="middle">B</text>
+  <rect class="lilac" x="232" y="176" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="193" text-anchor="middle">E</text>
+  <rect class="lilac" x="260" y="176" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="193" text-anchor="middle">F</text>
+  <text class="small" x="8" y="250">Translocation</text>
+  <rect class="lilac" x="120" y="218" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="235" text-anchor="middle">A</text>
+  <rect class="lilac" x="148" y="218" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="235" text-anchor="middle">B</text>
+  <rect class="lilac" x="176" y="218" width="28" height="24" rx="6"/>
+  <text class="small" x="190" y="235" text-anchor="middle">C</text>
+  <rect class="lilac" x="204" y="218" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="235" text-anchor="middle">D</text>
+  <rect class="sky" x="232" y="218" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="235" text-anchor="middle">O</text>
+  <rect class="sky" x="260" y="218" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="235" text-anchor="middle">P</text>
+  <rect class="sky" x="120" y="248" width="28" height="24" rx="6"/>
+  <text class="small" x="134" y="265" text-anchor="middle">K</text>
+  <rect class="sky" x="148" y="248" width="28" height="24" rx="6"/>
+  <text class="small" x="162" y="265" text-anchor="middle">L</text>
+  <rect class="sky" x="176" y="248" width="28" height="24" rx="6"/>
+  <text class="small" x="190" y="265" text-anchor="middle">M</text>
+  <rect class="sky" x="204" y="248" width="28" height="24" rx="6"/>
+  <text class="small" x="218" y="265" text-anchor="middle">N</text>
+  <rect class="lilac" x="232" y="248" width="28" height="24" rx="6"/>
+  <text class="small" x="246" y="265" text-anchor="middle">E</text>
+  <rect class="lilac" x="260" y="248" width="28" height="24" rx="6"/>
+  <text class="small" x="274" y="265" text-anchor="middle">F</text>
+</svg>
