@@ -1,0 +1,336 @@
+{
+  "id": "chem.inorganic.exam",
+  "kind": "exam",
+  "topicIds": [
+    "chem.inorganic.t13",
+    "chem.inorganic.t14",
+    "chem.inorganic.t15",
+    "chem.inorganic.t16",
+    "chem.inorganic.t17",
+    "chem.inorganic.t18",
+    "chem.inorganic.t19",
+    "chem.inorganic.t20",
+    "chem.inorganic.t21",
+    "chem.inorganic.t22",
+    "chem.inorganic.t23",
+    "chem.inorganic.t24",
+    "chem.inorganic.t25"
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.exam.q01",
+      "type": "matching",
+      "prompt": "Match each gas to a test or property that identifies it.",
+      "pairs": [
+        {
+          "left": "Hydrogen",
+          "right": "Reduces hot black CuO to red copper"
+        },
+        {
+          "left": "Oxygen",
+          "right": "Relights a glowing splint"
+        },
+        {
+          "left": "Carbon dioxide",
+          "right": "Turns lime water milky"
+        },
+        {
+          "left": "Ammonia",
+          "right": "Turns moist red litmus blue"
+        },
+        {
+          "left": "Chlorine",
+          "right": "Its solution in water bleaches dyes"
+        }
+      ],
+      "explanation": "Each common gas has a simple laboratory test.",
+      "difficulty": 2,
+      "tags": ["gases"]
+    },
+    {
+      "id": "chem.inorganic.exam.q02",
+      "type": "single",
+      "prompt": "Why can hydrogen peroxide act both as an oxidising and as a reducing agent?",
+      "options": [
+        {
+          "text": "Its oxygen is −1, between 0 and −2",
+          "explanation": "Right: it can be oxidised to O₂ or reduced to H₂O."
+        },
+        {
+          "text": "Its hydrogen is −1",
+          "explanation": "Hydrogen is +1 in H₂O₂."
+        },
+        {
+          "text": "It contains a metal",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "It is a strong acid",
+          "explanation": "It is a very weak acid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An element in an intermediate oxidation state can go up or down.",
+      "difficulty": 2,
+      "tags": ["hydrogen peroxide"]
+    },
+    {
+      "id": "chem.inorganic.exam.q03",
+      "type": "ordering",
+      "prompt": "Order the halogens by oxidising strength, from strongest to weakest.",
+      "items": ["F₂", "Cl₂", "Br₂", "I₂"],
+      "explanation": "Oxidising power falls down group VIIA, so each halogen displaces the ones below it.",
+      "difficulty": 2,
+      "tags": ["halogens"]
+    },
+    {
+      "id": "chem.inorganic.exam.q04",
+      "type": "matching",
+      "prompt": "Match each acid to a typical property.",
+      "pairs": [
+        {
+          "left": "Concentrated H₂SO₄",
+          "right": "Chars sugar by removing water"
+        },
+        {
+          "left": "HNO₃",
+          "right": "Never releases hydrogen with metals"
+        },
+        {
+          "left": "H₃PO₄",
+          "right": "Tribasic acid, forms three series of salts"
+        },
+        {
+          "left": "H₂CO₃",
+          "right": "Weak, unstable, breaks down to CO₂ and water"
+        }
+      ],
+      "explanation": "Each oxoacid of the non-metals has its own character.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.exam.q05",
+      "type": "multiple",
+      "prompt": "Which of these oxides are acidic? Select all that apply.",
+      "options": [
+        {
+          "text": "SO₃",
+          "explanation": "Yes: gives H₂SO₄."
+        },
+        {
+          "text": "P₂O₅",
+          "explanation": "Yes: gives H₃PO₄."
+        },
+        {
+          "text": "SiO₂",
+          "explanation": "Yes, though it doesn't react with water."
+        },
+        {
+          "text": "CaO",
+          "explanation": "No: basic."
+        },
+        {
+          "text": "Al₂O₃",
+          "explanation": "No: amphoteric."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Non-metal oxides in high oxidation states are acidic; metal oxides are basic or amphoteric.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.exam.q06",
+      "type": "single",
+      "prompt": "How is ammonia made industrially?",
+      "options": [
+        {
+          "text": "N₂ + 3H₂ ⇌ 2NH₃ with an iron catalyst, high pressure and moderate temperature",
+          "explanation": "Right: the Haber process."
+        },
+        {
+          "text": "By heating ammonium chloride with lime",
+          "explanation": "That is the laboratory method."
+        },
+        {
+          "text": "By electrolysis of nitric acid",
+          "explanation": "No."
+        },
+        {
+          "text": "By burning nitrogen in air",
+          "explanation": "That gives NO, and only at very high temperature."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The Haber process fixes atmospheric nitrogen for fertilisers.",
+      "difficulty": 2,
+      "tags": ["nitrogen"]
+    },
+    {
+      "id": "chem.inorganic.exam.q07",
+      "type": "true_false",
+      "prompt": "Diamond, graphite, red phosphorus, white phosphorus and ozone are all allotropes.",
+      "answer": true,
+      "explanation": "True. Each is a different form of one element: carbon, phosphorus or oxygen.",
+      "difficulty": 2,
+      "tags": ["allotropes"]
+    },
+    {
+      "id": "chem.inorganic.exam.q08",
+      "type": "single",
+      "prompt": "In which compound can sulfur act only as a reducing agent?",
+      "options": [
+        {
+          "text": "H₂S",
+          "explanation": "Right: sulfur is −2, its lowest state."
+        },
+        {
+          "text": "SO₂",
+          "explanation": "Sulfur is +4 and can go up or down."
+        },
+        {
+          "text": "H₂SO₄",
+          "explanation": "Sulfur is +6 and can only be reduced."
+        },
+        {
+          "text": "S",
+          "explanation": "Elemental sulfur can be oxidised or reduced."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The lowest oxidation state can only rise, so H₂S is a reducer.",
+      "difficulty": 2,
+      "tags": ["sulfur"]
+    },
+    {
+      "id": "chem.inorganic.exam.q09",
+      "type": "matching",
+      "prompt": "Match each metal to the way it is produced.",
+      "pairs": [
+        {
+          "left": "Sodium",
+          "right": "Electrolysis of molten NaCl"
+        },
+        {
+          "left": "Aluminium",
+          "right": "Electrolysis of Al₂O₃ in molten cryolite"
+        },
+        {
+          "left": "Iron",
+          "right": "Reduction of ore by CO in a blast furnace"
+        },
+        {
+          "left": "Chromium",
+          "right": "Aluminothermy"
+        }
+      ],
+      "explanation": "The more active the metal, the harder it is to reduce its ions.",
+      "difficulty": 2,
+      "tags": ["metals"]
+    },
+    {
+      "id": "chem.inorganic.exam.q10",
+      "type": "multiple",
+      "prompt": "Which pairs react? Select all that apply.",
+      "options": [
+        {
+          "text": "Fe + CuSO₄",
+          "explanation": "Yes: iron is more active than copper."
+        },
+        {
+          "text": "Al + NaOH solution",
+          "explanation": "Yes: aluminium is amphoteric."
+        },
+        {
+          "text": "Mg + CO₂ (burning)",
+          "explanation": "Yes: 2Mg + CO₂ → 2MgO + C."
+        },
+        {
+          "text": "Cu + HCl",
+          "explanation": "No: copper is after hydrogen."
+        },
+        {
+          "text": "Fe + cold concentrated HNO₃",
+          "explanation": "No: iron is passivated."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The activity series, amphoterism and passivation decide what reacts.",
+      "difficulty": 2,
+      "tags": ["metals"]
+    },
+    {
+      "id": "chem.inorganic.exam.q11",
+      "type": "multiple",
+      "prompt": "Which of these are used as fertilisers? Select all that apply.",
+      "options": [
+        {
+          "text": "Ca(H₂PO₄)₂ (superphosphate)",
+          "explanation": "Yes: a phosphate fertiliser."
+        },
+        {
+          "text": "NH₄H₂PO₄ (ammophos)",
+          "explanation": "Yes: supplies nitrogen and phosphorus."
+        },
+        {
+          "text": "KNO₃ (saltpetre)",
+          "explanation": "Yes: a nitrate fertiliser that also supplies potassium."
+        },
+        {
+          "text": "NaClO",
+          "explanation": "No: it is bleach."
+        },
+        {
+          "text": "SiO₂",
+          "explanation": "No: sand is insoluble and supplies no nutrient."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Nitrogen, phosphorus and potassium are the main nutrients that fertilisers add to soil.",
+      "difficulty": 2,
+      "tags": ["fertilisers"]
+    },
+    {
+      "id": "chem.inorganic.exam.q12",
+      "type": "numeric",
+      "prompt": "What volume of oxygen (STP) is released when 6.8 g of hydrogen peroxide fully decomposes? (M(H₂O₂) = 34 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.8 / 34 / 2 * 22.4",
+      "explanation": "2H₂O₂ → 2H₂O + O₂: n(H₂O₂) = 0.2 mol, n(O₂) = 0.1 mol, V = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.inorganic.exam.q13",
+      "type": "numeric",
+      "prompt": "What mass of ammonia is needed to make 26.4 g of ammonium sulfate? (M: (NH₄)₂SO₄ 132, NH₃ 17 g/mol)",
+      "answer": 6.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "26.4 / 132 * 2 * 17",
+      "explanation": "2NH₃ + H₂SO₄ → (NH₄)₂SO₄: n(salt) = 0.2 mol, n(NH₃) = 0.4 mol, m = 6.8 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.inorganic.exam.q14",
+      "type": "numeric",
+      "prompt": "What volume of CO₂ (STP) is released when 21.2 g of sodium carbonate reacts with excess hydrochloric acid? (M(Na₂CO₃) = 106 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "21.2 / 106 * 22.4",
+      "explanation": "Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O: n = 0.2 mol, V = 4.48 L.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 15 to 19)",
+    "reviewedAt": "2026-12-07"
+  }
+}

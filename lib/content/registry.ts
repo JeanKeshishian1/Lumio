@@ -163,4 +163,6 @@ export const quizBankFiles: Record<string, Loader> = {
     import("@/content/quizzes/chem.inorganic.c04.pair2.json"),
   "chem.inorganic.c04.chapter": () =>
     import("@/content/quizzes/chem.inorganic.c04.chapter.json"),
+  "chem.inorganic.exam": () =>
+    import("@/content/quizzes/chem.inorganic.exam.json"),
 };
