@@ -1,0 +1,213 @@
+{
+  "id": "bio.general.c13.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t37", "bio.general.t38", "bio.general.t39"],
+  "questions": [
+    {
+      "id": "bio.general.c13.chapter.q01",
+      "type": "single",
+      "prompt": "Blood group and Rh factor genes lie on different chromosomes (9 and 1). How are they inherited?",
+      "options": [
+        {
+          "text": "Independently, following Mendel's third law",
+          "explanation": "Right."
+        },
+        {
+          "text": "Always together",
+          "explanation": "That would mean linkage."
+        },
+        {
+          "text": "Only through the mother",
+          "explanation": "That is cytoplasmic inheritance."
+        },
+        {
+          "text": "Only Rh is inherited",
+          "explanation": "Both are."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Genes on different chromosome pairs assort independently.",
+      "difficulty": 2,
+      "tags": ["dihybrid"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q02",
+      "type": "numeric",
+      "prompt": "Two parents are both Iᴬi Dd. What percentage of their children are expected to be group A and Rh+? Round to one decimal.",
+      "answer": 56.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "0.75 * 0.75 * 100",
+      "explanation": "P(A) = 3/4 and P(Rh+) = 3/4: 9/16 = 56.25%.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q03",
+      "type": "matching",
+      "prompt": "Match each cross to its expected phenotype ratio.",
+      "pairs": [
+        {
+          "left": "AaBb × AaBb",
+          "right": "9 : 3 : 3 : 1"
+        },
+        {
+          "left": "AaBb × aabb",
+          "right": "1 : 1 : 1 : 1"
+        },
+        {
+          "left": "Iᴬi × Iᴮi",
+          "right": "1 AB : 1 A : 1 B : 1 O"
+        }
+      ],
+      "explanation": "Two are dihybrid; the third is multiple alleles.",
+      "difficulty": 3,
+      "tags": ["ratios"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q04",
+      "type": "true_false",
+      "prompt": "The 9 : 3 : 3 : 1 ratio results from two 3 : 1 ratios combined.",
+      "answer": true,
+      "explanation": "True: (3 : 1) × (3 : 1).",
+      "difficulty": 2,
+      "tags": ["dihybrid"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q05",
+      "type": "single",
+      "prompt": "What prevents an Rh− mother from becoming sensitised after giving birth to an Rh+ baby?",
+      "options": [
+        {
+          "text": "Anti-D immunoglobulin within 72 hours",
+          "explanation": "Right."
+        },
+        {
+          "text": "A transfusion of Rh+ blood",
+          "explanation": "That would sensitise her."
+        },
+        {
+          "text": "Antibiotics",
+          "explanation": "No."
+        },
+        {
+          "text": "Nothing can prevent it",
+          "explanation": "It is preventable."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It removes fetal Rh+ cells before her immune system reacts.",
+      "difficulty": 2,
+      "tags": ["Rh"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "AaBb forms four types of gametes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Group O has no A or B antigens",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rh− people are born with anti-D",
+          "explanation": "No."
+        },
+        {
+          "text": "Three ABO alleles give six genotypes",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Anti-D forms only after exposure.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q07",
+      "type": "single",
+      "prompt": "Parents have groups A and B, and their first child is group O. What are the parents' genotypes?",
+      "options": [
+        {
+          "text": "Iᴬi and Iᴮi",
+          "explanation": "Right."
+        },
+        {
+          "text": "IᴬIᴬ and IᴮIᴮ",
+          "explanation": "They could only have AB children."
+        },
+        {
+          "text": "IᴬIᴮ and ii",
+          "explanation": "Those are groups AB and O."
+        },
+        {
+          "text": "Iᴬi and IᴮIᴮ",
+          "explanation": "The child couldn't be ii."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each parent passed on i.",
+      "difficulty": 3,
+      "tags": ["ABO"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "An organism heterozygous for 3 independent genes forms ___ types of gametes.",
+      "answer": ["8", "eight"],
+      "explanation": "2³ = 8.",
+      "difficulty": 2,
+      "tags": ["dihybrid"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q09",
+      "type": "single",
+      "prompt": "What makes ABO a system of multiple alleles?",
+      "options": [
+        {
+          "text": "The gene has three alleles in the population",
+          "explanation": "Right."
+        },
+        {
+          "text": "A person carries three alleles",
+          "explanation": "Each person has two."
+        },
+        {
+          "text": "It involves two genes",
+          "explanation": "It is one gene."
+        },
+        {
+          "text": "It is X-linked",
+          "explanation": "It is on chromosome 9."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Iᴬ, Iᴮ and i.",
+      "difficulty": 2,
+      "tags": ["multiple alleles"]
+    },
+    {
+      "id": "bio.general.c13.chapter.q10",
+      "type": "ordering",
+      "prompt": "Put the steps of Mendel's dihybrid experiment in order.",
+      "items": [
+        "Cross yellow-round AABB with green-wrinkled aabb",
+        "Get uniform AaBb F1",
+        "F1 forms four gamete types",
+        "Count F2: about 9 : 3 : 3 : 1"
+      ],
+      "explanation": "Independent assortment gives four gamete types.",
+      "difficulty": 2,
+      "tags": ["dihybrid"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and OpenStax Anatomy and Physiology 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
