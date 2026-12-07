@@ -1,0 +1,482 @@
+{
+  "id": "chem.organic.t32",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c03",
+  "number": 32,
+  "title": "Aromatic hydrocarbons: benzene",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The structure of benzene",
+        "body": "**Aromatic hydrocarbons** (arenes) contain a **benzene ring**. Benzene and its homologues have the general formula **CₙH₂ₙ₋₆** (n ≥ 6).\n\n**Benzene**, C₆H₆, was first drawn by **Kekulé** (1865) as a ring of six carbons with alternating single and double bonds. But benzene doesn't behave like an alkene, and all its C–C bonds turned out to be **the same length** (0.139 nm, between a single bond at 0.154 nm and a double at 0.134 nm). The modern picture:\n\n- all six carbons are **sp²**; the molecule is a **flat regular hexagon** with 120° angles;\n- each carbon has one unhybridised p orbital; the six p electrons form **one shared π cloud** above and below the ring (the **aromatic sextet**);\n- this is drawn as a hexagon with a **circle** inside.\n\nThis delocalisation makes benzene unusually **stable**: it prefers **substitution**, which keeps the ring, over addition, which destroys it.\n\nBenzene is a colourless liquid with a typical smell, boiling at 80 °C, insoluble in water, and **toxic and carcinogenic**. It burns with a very smoky flame."
+      },
+      {
+        "heading": "Homologues, isomers and preparation",
+        "body": "Replacing H by alkyl groups gives **homologues**: **toluene** (methylbenzene) C₆H₅–CH₃, then C₈H₁₀, which can be ethylbenzene or one of three **dimethylbenzenes (xylenes)**. The C₆H₅– group is called **phenyl**.\n\nA ring with **two** substituents has three position isomers:\n\n| Position | Prefix | Example |\n|---|---|---|\n| 1,2 | **ortho-** (o-) | o-xylene |\n| 1,3 | **meta-** (m-) | m-xylene |\n| 1,4 | **para-** (p-) | p-xylene |\n\n**Preparation**:\n\n- from **coal tar** (coking coal) and from oil;\n- **dehydrogenation** of cyclohexane, C₆H₁₂ → C₆H₆ + 3H₂, or **dehydrocyclisation** of hexane, C₆H₁₄ → C₆H₆ + 4H₂ (Pt, heat);\n- **trimerisation of acetylene** over activated carbon: 3C₂H₂ → C₆H₆;\n- heating sodium benzoate with NaOH: C₆H₅COONa + NaOH → C₆H₆ + Na₂CO₃."
+      },
+      {
+        "heading": "Chemical properties of benzene",
+        "body": "**Substitution** (with catalysts), the typical reaction:\n\n- **Bromination** with FeBr₃: C₆H₆ + Br₂ → C₆H₅Br + HBr (bromobenzene).\n- **Nitration** with a mixture of concentrated HNO₃ and H₂SO₄: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (**nitrobenzene**).\n- **Alkylation** with AlCl₃: C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl; with ethene it gives ethylbenzene.\n\n**Addition**, only under harsh conditions:\n\n- **Hydrogenation**: C₆H₆ + 3H₂ → C₆H₁₂ (Ni, heat, pressure).\n- **Chlorination in UV light**: C₆H₆ + 3Cl₂ → C₆H₆Cl₆ (hexachlorocyclohexane).\n\nBenzene **does not decolourise bromine water or KMnO₄ solution**, which tells it apart from alkenes.\n\n**Combustion**: 2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O."
+      },
+      {
+        "heading": "Toluene: atoms influence each other",
+        "body": "In **toluene**, the ring and the methyl group change each other's behaviour, as Butlerov's theory predicts:\n\n- The **methyl group activates the ring**: substitution is easier than in benzene and goes to the **ortho and para** positions. With excess nitrating mixture toluene gives **2,4,6-trinitrotoluene** (TNT), C₆H₂(NO₂)₃CH₃.\n- The **ring activates the methyl group**: unlike methane, it is oxidised by hot KMnO₄ solution to a carboxyl group, giving **benzoic acid** C₆H₅COOH. So toluene decolourises KMnO₄ on heating, but benzene does not.\n- With chlorine **in light**, substitution happens in the **side chain** (C₆H₅CH₂Cl); with an **FeCl₃ catalyst**, in the **ring** (o- and p-chlorotoluene).\n\nBenzene and toluene are solvents and starting materials for dyes, medicines, plastics and explosives."
+      }
+    ],
+    "keyPoints": [
+      "Arenes CₙH₂ₙ₋₆ contain a benzene ring: flat, sp², all C–C bonds equal, one delocalised π sextet.",
+      "Benzene is stable and prefers substitution (bromination with FeBr₃, nitration, alkylation) to addition.",
+      "Addition needs harsh conditions: 3H₂ (Ni) gives cyclohexane; 3Cl₂ in UV gives C₆H₆Cl₆.",
+      "Benzene doesn't decolourise bromine water or KMnO₄.",
+      "Disubstituted benzenes have ortho (1,2), meta (1,3) and para (1,4) isomers.",
+      "In toluene, CH₃ activates the ring (o-, p-substitution, TNT) and the ring lets CH₃ be oxidised to benzoic acid."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t32.f01",
+      "front": "General formula of arenes",
+      "back": "CₙH₂ₙ₋₆."
+    },
+    {
+      "id": "chem.organic.t32.f02",
+      "front": "Structure of benzene",
+      "back": "Flat hexagon, sp² carbons, 120°, one delocalised π sextet."
+    },
+    {
+      "id": "chem.organic.t32.f03",
+      "front": "C–C bond length in benzene",
+      "back": "0.139 nm, between single and double."
+    },
+    {
+      "id": "chem.organic.t32.f04",
+      "front": "Typical reaction of benzene",
+      "back": "Substitution, which keeps the aromatic ring."
+    },
+    {
+      "id": "chem.organic.t32.f05",
+      "front": "Bromination of benzene",
+      "back": "C₆H₆ + Br₂ → C₆H₅Br + HBr (FeBr₃)."
+    },
+    {
+      "id": "chem.organic.t32.f06",
+      "front": "Nitration of benzene",
+      "back": "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (conc. H₂SO₄)."
+    },
+    {
+      "id": "chem.organic.t32.f07",
+      "front": "Alkylation of benzene",
+      "back": "C₆H₆ + CH₃Cl → C₆H₅CH₃ + HCl (AlCl₃)."
+    },
+    {
+      "id": "chem.organic.t32.f08",
+      "front": "Hydrogenation of benzene",
+      "back": "C₆H₆ + 3H₂ → C₆H₁₂ (Ni, heat, pressure)."
+    },
+    {
+      "id": "chem.organic.t32.f09",
+      "front": "Chlorination of benzene in UV light",
+      "back": "Addition: C₆H₆ + 3Cl₂ → C₆H₆Cl₆."
+    },
+    {
+      "id": "chem.organic.t32.f10",
+      "front": "Benzene and bromine water",
+      "back": "No reaction: benzene doesn't decolourise it."
+    },
+    {
+      "id": "chem.organic.t32.f11",
+      "front": "ortho, meta, para",
+      "back": "1,2-, 1,3- and 1,4-positions on a benzene ring."
+    },
+    {
+      "id": "chem.organic.t32.f12",
+      "front": "Toluene",
+      "back": "Methylbenzene, C₆H₅CH₃."
+    },
+    {
+      "id": "chem.organic.t32.f13",
+      "front": "TNT",
+      "back": "2,4,6-trinitrotoluene, from nitrating toluene."
+    },
+    {
+      "id": "chem.organic.t32.f14",
+      "front": "Oxidation of toluene by KMnO₄",
+      "back": "Gives benzoic acid, C₆H₅COOH."
+    },
+    {
+      "id": "chem.organic.t32.f15",
+      "front": "Benzene from acetylene",
+      "back": "3C₂H₂ → C₆H₆ (activated carbon, 600 °C)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t32.e01",
+      "prompt": "What mass of nitrobenzene forms from 7.8 g of benzene? (M: C₆H₆ 78, C₆H₅NO₂ 123 g/mol)",
+      "answer": 12.3,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "7.8 / 78 * 123",
+      "hints": ["C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O: 1 : 1."],
+      "solution": "n = 0.1 mol; m = 0.1 × 123 = **12.3 g**."
+    },
+    {
+      "id": "chem.organic.t32.e02",
+      "prompt": "What mass of bromobenzene forms from 15.6 g of benzene? (M: C₆H₆ 78, C₆H₅Br 157 g/mol)",
+      "answer": 31.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "15.6 / 78 * 157",
+      "hints": ["C₆H₆ + Br₂ → C₆H₅Br + HBr."],
+      "solution": "n = 0.2 mol; m = 0.2 × 157 = **31.4 g**."
+    },
+    {
+      "id": "chem.organic.t32.e03",
+      "prompt": "What volume of oxygen (STP) is needed to burn 0.1 mol of benzene?",
+      "answer": 16.8,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "0.1 * 15 / 2 * 22.4",
+      "hints": ["2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O."],
+      "solution": "n(O₂) = 0.1 × 15/2 = 0.75 mol; V = **16.8 L**."
+    },
+    {
+      "id": "chem.organic.t32.e04",
+      "prompt": "What mass of benzene can be made from 33.6 L of acetylene (STP)? (M(C₆H₆) = 78 g/mol)",
+      "answer": 39,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "33.6 / 22.4 / 3 * 78",
+      "hints": ["3C₂H₂ → C₆H₆."],
+      "solution": "n(C₂H₂) = 1.5 mol; n(C₆H₆) = 0.5 mol; m = **39 g**."
+    },
+    {
+      "id": "chem.organic.t32.e05",
+      "prompt": "From 67.2 L of acetylene (STP), 39 g of benzene was obtained. What was the yield? (M(C₆H₆) = 78 g/mol)",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "39 / (67.2 / 22.4 / 3 * 78) * 100",
+      "hints": [
+        "Find the theoretical mass of benzene first.",
+        "Yield = actual / theoretical × 100%."
+      ],
+      "solution": "1. n(C₂H₂) = 3 mol, so 1 mol (78 g) of benzene in theory.\n2. Yield = 39 / 78 × 100% = **50%**."
+    },
+    {
+      "id": "chem.organic.t32.e06",
+      "prompt": "What mass of hydrogen is needed to hydrogenate 15.6 g of benzene to cyclohexane? (M: C₆H₆ 78, H₂ 2 g/mol)",
+      "answer": 1.2,
+      "unit": "g",
+      "tolerance": 0.01,
+      "check": "15.6 / 78 * 3 * 2",
+      "hints": ["C₆H₆ + 3H₂ → C₆H₁₂."],
+      "solution": "n(C₆H₆) = 0.2 mol; n(H₂) = 0.6 mol; m = **1.2 g**."
+    },
+    {
+      "id": "chem.organic.t32.e07",
+      "prompt": "What mass of 2,4,6-trinitrotoluene forms from 9.2 g of toluene? (M: C₇H₈ 92, C₇H₅N₃O₆ 227 g/mol)",
+      "answer": 22.7,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "9.2 / 92 * 227",
+      "hints": [
+        "C₆H₅CH₃ + 3HNO₃ → C₆H₂(NO₂)₃CH₃ + 3H₂O: 1 : 1 for toluene and TNT."
+      ],
+      "solution": "n = 0.1 mol; m = 0.1 × 227 = **22.7 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t32.q01",
+      "type": "single",
+      "prompt": "Which statement about the benzene molecule is true?",
+      "options": [
+        {
+          "text": "All six C–C bonds are the same length",
+          "explanation": "Right: the π electrons are shared evenly."
+        },
+        {
+          "text": "It has three short double and three long single bonds",
+          "explanation": "That was Kekulé's picture, not the real molecule."
+        },
+        {
+          "text": "Its carbons are sp³",
+          "explanation": "They are sp²."
+        },
+        {
+          "text": "It is shaped like a chair",
+          "explanation": "That is cyclohexane; benzene is flat."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Delocalisation makes every C–C bond 0.139 nm.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t32.q02",
+      "type": "fill_blank",
+      "prompt": "The general formula of benzene and its homologues is CₙH₂ₙ₋___.",
+      "answer": ["6"],
+      "explanation": "Benzene C₆H₆, toluene C₇H₈, xylenes C₈H₁₀.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t32.q03",
+      "type": "single",
+      "prompt": "Why does benzene react mainly by substitution rather than addition?",
+      "options": [
+        {
+          "text": "Substitution keeps the stable aromatic ring",
+          "explanation": "Right."
+        },
+        {
+          "text": "Benzene has no π electrons",
+          "explanation": "It has six."
+        },
+        {
+          "text": "Benzene is saturated",
+          "explanation": "It isn't, but its π system is unusually stable."
+        },
+        {
+          "text": "Addition needs no catalyst",
+          "explanation": "Addition is actually harder."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Addition would destroy the stable π sextet.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t32.q04",
+      "type": "matching",
+      "prompt": "Match each reaction of benzene to its product.",
+      "pairs": [
+        {
+          "left": "Br₂, FeBr₃",
+          "right": "Bromobenzene"
+        },
+        {
+          "left": "HNO₃, conc. H₂SO₄",
+          "right": "Nitrobenzene"
+        },
+        {
+          "left": "CH₃Cl, AlCl₃",
+          "right": "Toluene"
+        },
+        {
+          "left": "3H₂, Ni, heat",
+          "right": "Cyclohexane"
+        }
+      ],
+      "explanation": "Three substitutions and one addition.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t32.q05",
+      "type": "true_false",
+      "prompt": "Benzene decolourises bromine water.",
+      "answer": false,
+      "explanation": "False. Benzene reacts with pure bromine only with a catalyst, by substitution.",
+      "difficulty": 1,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t32.q06",
+      "type": "true_false",
+      "prompt": "In UV light, benzene adds three molecules of chlorine.",
+      "answer": true,
+      "explanation": "True. C₆H₆ + 3Cl₂ → C₆H₆Cl₆ (hexachlorocyclohexane).",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t32.q07",
+      "type": "matching",
+      "prompt": "Match each prefix to the positions of two substituents on the ring.",
+      "pairs": [
+        {
+          "left": "ortho-",
+          "right": "1,2"
+        },
+        {
+          "left": "meta-",
+          "right": "1,3"
+        },
+        {
+          "left": "para-",
+          "right": "1,4"
+        }
+      ],
+      "explanation": "Disubstituted benzenes have three position isomers.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t32.q08",
+      "type": "multiple",
+      "prompt": "Which are isomers with the formula C₈H₁₀? Select all that apply.",
+      "options": [
+        {
+          "text": "Ethylbenzene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "o-Xylene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "p-Xylene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Toluene",
+          "explanation": "No: C₇H₈."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Ethylbenzene and the three xylenes are all C₈H₁₀.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t32.q09",
+      "type": "multiple",
+      "prompt": "Which reactions give benzene? Select all that apply.",
+      "options": [
+        {
+          "text": "3C₂H₂ (activated carbon, 600 °C)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "C₆H₁₂ → C₆H₆ + 3H₂",
+          "explanation": "Yes."
+        },
+        {
+          "text": "C₆H₅COONa + NaOH",
+          "explanation": "Yes."
+        },
+        {
+          "text": "C₆H₆ + 3H₂",
+          "explanation": "No: that uses up benzene."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Trimerisation, dehydrogenation and decarboxylation all give benzene.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t32.q10",
+      "type": "single",
+      "prompt": "How can benzene be told apart from toluene?",
+      "options": [
+        {
+          "text": "Heat each with KMnO₄ solution: only toluene decolourises it",
+          "explanation": "Right: its CH₃ is oxidised to COOH."
+        },
+        {
+          "text": "Add bromine water: only toluene decolourises it",
+          "explanation": "Neither decolourises bromine water."
+        },
+        {
+          "text": "Burn them: only benzene burns",
+          "explanation": "Both burn."
+        },
+        {
+          "text": "Add water: only benzene dissolves",
+          "explanation": "Neither dissolves."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The ring activates the side chain of toluene.",
+      "difficulty": 3,
+      "tags": ["toluene"]
+    },
+    {
+      "id": "chem.organic.t32.q11",
+      "type": "single",
+      "prompt": "What is the product of nitrating toluene with excess nitrating mixture?",
+      "options": [
+        {
+          "text": "2,4,6-trinitrotoluene (TNT)",
+          "explanation": "Right: CH₃ directs to ortho and para."
+        },
+        {
+          "text": "3,5-dinitrotoluene",
+          "explanation": "Methyl directs to ortho and para, not meta."
+        },
+        {
+          "text": "Nitrobenzene",
+          "explanation": "That comes from benzene."
+        },
+        {
+          "text": "Benzoic acid",
+          "explanation": "That comes from oxidation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The activated ring takes up three nitro groups.",
+      "difficulty": 2,
+      "tags": ["toluene"]
+    },
+    {
+      "id": "chem.organic.t32.q12",
+      "type": "matching",
+      "prompt": "Match each reagent and condition to what happens to toluene.",
+      "pairs": [
+        {
+          "left": "Cl₂ in light",
+          "right": "Substitution in the CH₃ side chain"
+        },
+        {
+          "left": "Cl₂ with FeCl₃ catalyst",
+          "right": "Substitution in the ring, ortho and para"
+        },
+        {
+          "left": "Hot KMnO₄ solution",
+          "right": "CH₃ oxidised to COOH (benzoic acid)"
+        }
+      ],
+      "explanation": "Radical conditions attack the side chain, a catalyst attacks the ring, and strong oxidants turn the side chain into a carboxyl group while the ring survives.",
+      "difficulty": 3,
+      "tags": ["toluene"]
+    },
+    {
+      "id": "chem.organic.t32.q13",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is needed to hydrogenate 0.5 mol of benzene completely?",
+      "answer": 33.6,
+      "unit": "L",
+      "tolerance": 0.05,
+      "check": "0.5 * 3 * 22.4",
+      "explanation": "C₆H₆ + 3H₂ → C₆H₁₂: 1.5 mol H₂ = 33.6 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Aromatic hydrocarbons. Benzene, structure, isomerism of derivatives, preparing methods and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 15 and 16; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
