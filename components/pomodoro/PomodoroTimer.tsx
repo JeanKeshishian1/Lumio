@@ -40,7 +40,7 @@ function chime() {
 }
 
 const pill =
-  "bg-surface shadow-card text-text flex min-h-11 items-center gap-1 rounded-full p-1";
+  "bg-surface shadow-card text-text border-accent-strong/40 flex min-h-11 border items-center gap-1 rounded-full p-1";
 const iconButton =
   "hover:bg-surface-sunken inline-flex size-11 items-center justify-center rounded-full font-bold";
 
@@ -136,7 +136,7 @@ export function PomodoroTimer({
           : ""}
       </p>
       {status.finished ? (
-        <div className="rounded-card bg-surface shadow-card flex w-72 flex-col gap-3 p-4">
+        <div className="rounded-card bg-surface shadow-card border-accent-strong/40 flex w-72 flex-col gap-3 border p-4">
           <p className="font-semibold">
             {state.phase === "focus"
               ? message || "Focus done! Time for a break."
