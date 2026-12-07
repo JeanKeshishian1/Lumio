@@ -1,0 +1,415 @@
+{
+  "id": "bio.zoology.t12",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c04",
+  "number": 12,
+  "title": "Birds",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Birds and flight",
+        "body": "**Birds** are warm-blooded vertebrates covered with **feathers**, whose front limbs are **wings**. There are about 11,000 species. The **rock dove** (pigeon) is a common example.\n\nAlmost everything in a bird's body helps it fly:\n\n- a **streamlined** body covered with feathers;\n- light **hollow bones** filled with air;\n- a light horny **beak without teeth**;\n- many bones **fused** (back and pelvis) into a strong, rigid frame;\n- a large **keel** on the breastbone, where the powerful flight muscles attach;\n- no bladder, and food digested quickly, so the bird carries little extra weight.\n\nThe long, flexible **neck** lets the bird turn its head and reach food and its feathers."
+      },
+      {
+        "heading": "Skin and feathers",
+        "body": "The skin is thin and dry. Its only gland is the **preen gland** above the tail, whose oil the bird spreads over its feathers to make them waterproof.\n\n- **Contour feathers** cover the body and form the wings and tail. Each has a shaft and a vane of barbs hooked together.\n- **Down feathers**, soft and fluffy, lie underneath and keep the body warm.\n\nBirds replace their feathers by moulting, usually once or twice a year. Their legs and feet are covered with horny **scales**, a sign of their reptile ancestry."
+      },
+      {
+        "heading": "Breathing, circulation and digestion",
+        "body": "Birds breathe with spongy **lungs** connected to thin-walled **air sacs** that fill much of the body. During flight, air passes through the lungs both when the bird breathes in and when it breathes out, so gas exchange happens twice per breath (**double breathing**).\n\nThe heart has **four chambers**: two atria and two ventricles. Oxygen-rich and oxygen-poor blood **never mix**, so organs receive fully oxygenated blood. Together with a fast metabolism, this keeps body temperature high and constant (about 40–42 °C): birds are **warm-blooded**.\n\nFood goes from the beak to the **crop**, where it is stored and softened, then to the **glandular stomach** and the **muscular stomach** (gizzard), where swallowed pebbles help grind it. The intestine ends in a **cloaca**. The large **cerebellum** coordinates the complex movements of flight, and birds show complex behaviour such as nest building and seasonal **migration**."
+      },
+      {
+        "heading": "Reproduction",
+        "body": "Birds have **internal fertilisation** and lay **eggs** with a hard limy shell, which they **incubate** with their body heat. Inside the egg are the yolk, the white (albumen), membranes and an air space.\n\n- **Precocial** chicks (hens, ducks, geese) hatch covered in down, with open eyes, and soon follow their mother and feed themselves.\n- **Altricial** chicks (pigeons, sparrows, swifts) hatch naked and blind, and stay in the nest while their parents feed them.\n\nPigeons lay two eggs, and both parents feed the chicks with \"pigeon milk\" made in the crop.\n\nFossils such as *Archaeopteryx*, with feathers but also teeth and a long bony tail, show that birds evolved from reptiles."
+      }
+    ],
+    "keyPoints": [
+      "Birds are warm-blooded, feathered vertebrates whose forelimbs are wings.",
+      "Flight adaptations: hollow bones, toothless beak, keel for flight muscles, fused bones, no bladder.",
+      "Lungs with air sacs give double breathing during flight.",
+      "Four-chambered heart with no mixing of blood; constant body temperature of about 40–42 °C.",
+      "Internal fertilisation; hard-shelled eggs are incubated; chicks are precocial or altricial."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t12.f01",
+      "front": "Two main kinds of feathers",
+      "back": "Contour feathers (body, wings, tail) and down feathers (warmth)."
+    },
+    {
+      "id": "bio.zoology.t12.f02",
+      "front": "Preen gland",
+      "back": "The only skin gland of birds; its oil waterproofs the feathers."
+    },
+    {
+      "id": "bio.zoology.t12.f03",
+      "front": "Keel",
+      "back": "The crest of the breastbone where the flight muscles attach."
+    },
+    {
+      "id": "bio.zoology.t12.f04",
+      "front": "Why bird bones are light",
+      "back": "They are hollow and filled with air."
+    },
+    {
+      "id": "bio.zoology.t12.f05",
+      "front": "Air sacs",
+      "back": "Thin sacs joined to the lungs that make double breathing possible."
+    },
+    {
+      "id": "bio.zoology.t12.f06",
+      "front": "Double breathing",
+      "back": "Air passes through the lungs on both inhaling and exhaling during flight."
+    },
+    {
+      "id": "bio.zoology.t12.f07",
+      "front": "Bird heart",
+      "back": "Four chambers; oxygen-rich and oxygen-poor blood never mix."
+    },
+    {
+      "id": "bio.zoology.t12.f08",
+      "front": "Bird body temperature",
+      "back": "About 40–42 °C, constant (warm-blooded)."
+    },
+    {
+      "id": "bio.zoology.t12.f09",
+      "front": "Crop",
+      "back": "A pouch of the oesophagus that stores and softens food."
+    },
+    {
+      "id": "bio.zoology.t12.f10",
+      "front": "Gizzard",
+      "back": "The muscular stomach that grinds food, often with swallowed pebbles."
+    },
+    {
+      "id": "bio.zoology.t12.f11",
+      "front": "Precocial chicks",
+      "back": "Hatch with down and open eyes and soon feed themselves (hen, duck)."
+    },
+    {
+      "id": "bio.zoology.t12.f12",
+      "front": "Altricial chicks",
+      "back": "Hatch naked and blind and are fed in the nest (pigeon, sparrow)."
+    },
+    {
+      "id": "bio.zoology.t12.f13",
+      "front": "Pigeon milk",
+      "back": "Food made in the crop by both parents to feed the chicks."
+    },
+    {
+      "id": "bio.zoology.t12.f14",
+      "front": "Archaeopteryx",
+      "back": "A fossil with feathers plus teeth and a bony tail, linking birds to reptiles."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t12.q01",
+      "type": "multiple",
+      "prompt": "Which features help birds fly? Select all that apply.",
+      "options": [
+        {
+          "text": "Hollow, air-filled bones",
+          "explanation": "Yes: they lighten the skeleton."
+        },
+        {
+          "text": "A keel on the breastbone",
+          "explanation": "Yes: it anchors the flight muscles."
+        },
+        {
+          "text": "A toothless horny beak",
+          "explanation": "Yes: it is lighter than jaws with teeth."
+        },
+        {
+          "text": "A urinary bladder",
+          "explanation": "No: birds have none, which saves weight."
+        },
+        {
+          "text": "Heavy teeth for grinding",
+          "explanation": "No: the gizzard grinds food instead."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Birds save weight wherever they can and have strong anchoring for flight muscles.",
+      "difficulty": 1,
+      "tags": ["flight"]
+    },
+    {
+      "id": "bio.zoology.t12.q02",
+      "type": "single",
+      "prompt": "What is the job of the preen gland?",
+      "options": [
+        {
+          "text": "Its oil makes the feathers waterproof",
+          "explanation": "Right."
+        },
+        {
+          "text": "It produces sweat to cool the bird",
+          "explanation": "Birds have no sweat glands."
+        },
+        {
+          "text": "It produces pigeon milk",
+          "explanation": "That comes from the crop."
+        },
+        {
+          "text": "It digests food",
+          "explanation": "It is a skin gland."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The bird spreads the oil over its feathers with its beak.",
+      "difficulty": 1,
+      "tags": ["skin"]
+    },
+    {
+      "id": "bio.zoology.t12.q03",
+      "type": "matching",
+      "prompt": "Match each part of a bird's cover to its role.",
+      "pairs": [
+        {
+          "left": "Contour feathers",
+          "right": "Shape the body, wings and tail"
+        },
+        {
+          "left": "Down feathers",
+          "right": "Keep the body warm"
+        },
+        {
+          "left": "Preen gland oil",
+          "right": "Makes feathers waterproof"
+        }
+      ],
+      "explanation": "Contour feathers are for flight and shape; down lies under them as insulation; preen oil keeps them dry.",
+      "difficulty": 1,
+      "tags": ["skin"]
+    },
+    {
+      "id": "bio.zoology.t12.q04",
+      "type": "single",
+      "prompt": "What is double breathing in birds?",
+      "options": [
+        {
+          "text": "Air passes through the lungs when breathing in and again when breathing out",
+          "explanation": "Right: thanks to the air sacs."
+        },
+        {
+          "text": "Breathing through lungs and skin",
+          "explanation": "Bird skin doesn't breathe."
+        },
+        {
+          "text": "Having two pairs of lungs",
+          "explanation": "Birds have one pair of lungs."
+        },
+        {
+          "text": "Breathing twice as fast in flight",
+          "explanation": "It is about the path of the air."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Air stored in the sacs flows back through the lungs, so oxygen is taken up on both phases.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.t12.q05",
+      "type": "true_false",
+      "prompt": "In a bird's heart, oxygen-rich and oxygen-poor blood mix in the ventricle.",
+      "answer": false,
+      "explanation": "False. Birds have two separate ventricles, so the blood never mixes.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t12.q06",
+      "type": "fill_blank",
+      "prompt": "The heart of a bird has ___ chambers.",
+      "answer": ["four", "4"],
+      "explanation": "Two atria and two ventricles.",
+      "difficulty": 1,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.t12.q07",
+      "type": "ordering",
+      "prompt": "Put the parts of a pigeon's digestive tract in order.",
+      "items": [
+        "Beak",
+        "Crop",
+        "Glandular stomach",
+        "Muscular stomach (gizzard)",
+        "Intestine",
+        "Cloaca"
+      ],
+      "explanation": "Food is stored in the crop, digested by juices in the glandular stomach and ground in the gizzard.",
+      "difficulty": 2,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "bio.zoology.t12.q08",
+      "type": "single",
+      "prompt": "Why do many birds swallow small pebbles?",
+      "options": [
+        {
+          "text": "To help the gizzard grind food, since they have no teeth",
+          "explanation": "Right."
+        },
+        {
+          "text": "To add weight for diving",
+          "explanation": "That isn't the main reason."
+        },
+        {
+          "text": "To build the eggshell",
+          "explanation": "Eggshell lime comes from food."
+        },
+        {
+          "text": "By accident only",
+          "explanation": "It is regular behaviour."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The muscular stomach and pebbles do the job of teeth.",
+      "difficulty": 2,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "bio.zoology.t12.q09",
+      "type": "single",
+      "prompt": "Which part of a bird's brain is especially large because of flight?",
+      "options": [
+        {
+          "text": "The cerebellum",
+          "explanation": "Right: it coordinates complex movements."
+        },
+        {
+          "text": "The medulla",
+          "explanation": "It controls breathing and heartbeat in all vertebrates."
+        },
+        {
+          "text": "The olfactory lobes",
+          "explanation": "Most birds have a weak sense of smell."
+        },
+        {
+          "text": "The pituitary gland",
+          "explanation": "That is an endocrine gland."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Flying needs precise balance and coordination.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.zoology.t12.q10",
+      "type": "matching",
+      "prompt": "Match each bird to its type of chick.",
+      "pairs": [
+        {
+          "left": "Hen",
+          "right": "Precocial"
+        },
+        {
+          "left": "Duck",
+          "right": "Precocial"
+        },
+        {
+          "left": "Pigeon",
+          "right": "Altricial"
+        },
+        {
+          "left": "Sparrow",
+          "right": "Altricial"
+        }
+      ],
+      "explanation": "Precocial chicks soon walk and feed; altricial chicks stay in the nest and are fed.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t12.q11",
+      "type": "true_false",
+      "prompt": "Both pigeon parents feed their chicks with \"milk\" made in the crop.",
+      "answer": true,
+      "explanation": "True. Crop milk is a nutritious secretion made by both male and female.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.t12.q12",
+      "type": "single",
+      "prompt": "Which evidence shows that birds evolved from reptiles?",
+      "options": [
+        {
+          "text": "Scales on the legs and fossils like Archaeopteryx with teeth and a bony tail",
+          "explanation": "Right."
+        },
+        {
+          "text": "Birds are warm-blooded",
+          "explanation": "Reptiles are cold-blooded, so this doesn't show the link."
+        },
+        {
+          "text": "Birds have a four-chambered heart",
+          "explanation": "Mammals do too; this isn't the key evidence."
+        },
+        {
+          "text": "Birds lay eggs in nests",
+          "explanation": "Many animals lay eggs; this alone proves little."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reptile features in birds and transitional fossils link the two classes.",
+      "difficulty": 2,
+      "tags": ["evolution"]
+    },
+    {
+      "id": "bio.zoology.t12.q13",
+      "type": "multiple",
+      "prompt": "What helps birds keep a constant high body temperature? Select all that apply.",
+      "options": [
+        {
+          "text": "A four-chambered heart supplying fully oxygenated blood",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A fast metabolism",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Down feathers that insulate",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Basking in the sun to warm up",
+          "explanation": "No: that is how reptiles get warm."
+        },
+        {
+          "text": "Moist skin",
+          "explanation": "No: bird skin is dry."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Efficient circulation, fast metabolism and insulation make birds warm-blooded.",
+      "difficulty": 2,
+      "tags": ["warm-blooded"]
+    }
+  ],
+  "sources": ["Class Birds."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.5, and Britannica on the rock dove)",
+    "reviewedAt": "2026-12-07"
+  }
+}
