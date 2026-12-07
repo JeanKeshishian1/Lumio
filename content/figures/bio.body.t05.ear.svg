@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270">
+  <!-- Section through the right ear, seen from the front: outside is on the left. -->
+  <!-- Temporal bone -->
+  <path class="butter" d="M44 58Q44 30 72 30H330Q350 30 350 50V236Q350 256 330 256H72Q44 256 44 228V138H40V102H44Z"/>
+  <!-- Ear canal -->
+  <path class="surface no-line" d="M30 104H158V136H30Z"/>
+  <path d="M44 104H157M44 136H161"/>
+  <!-- Middle ear cavity and Eustachian tube -->
+  <path class="surface" d="M164 74Q164 70 168 70H222Q226 70 226 74V172H214L248 240H226L196 180V172H168Q164 172 164 168Z"/>
+  <!-- Pinna -->
+  <path class="peach" d="M44 102C42 70 38 40 24 34C10 28 4 50 6 76C8 104 12 140 10 170C8 204 18 224 30 218C42 212 44 172 44 138"/>
+  <path class="thin" d="M30 56C20 68 20 92 26 104M24 150C20 170 22 190 30 200"/>
+  <!-- Eardrum -->
+  <path class="bold" d="M158 100L164 140"/>
+  <!-- Ossicles: hammer on the eardrum, anvil, stirrup on the oval window -->
+  <path class="bold" d="M162 124L176 92"/>
+  <ellipse class="peach" cx="179" cy="86" rx="8" ry="7"/>
+  <path class="peach" d="M188 82Q198 76 206 84Q206 92 198 94L203 112L198 112L192 95Q186 92 188 82Z"/>
+  <path d="M201 113L226 104M201 113L226 124"/>
+  <path class="bold" d="M227 102V126"/>
+  <!-- Inner ear: semicircular canals, vestibule, cochlea -->
+  <circle class="sky" cx="262" cy="84" r="18"/>
+  <circle class="butter" cx="262" cy="84" r="10"/>
+  <circle class="sky" cx="300" cy="84" r="18"/>
+  <circle class="butter" cx="300" cy="84" r="10"/>
+  <ellipse class="sky" cx="281" cy="64" rx="26" ry="11"/>
+  <ellipse class="butter" cx="281" cy="64" rx="17" ry="4"/>
+  <ellipse class="sky" cx="254" cy="118" rx="26" ry="16"/>
+  <circle class="sky" cx="288" cy="176" r="36"/>
+  <path class="bold" d="M284 176a4 4 0 1 1 8 0a10 10 0 1 1 -18 2a16 16 0 1 1 30 -4a22 22 0 1 1 -40 6a28 28 0 1 1 52 -8"/>
+  <!-- Auditory nerve -->
+  <path class="peach" d="M318 150L354 140V164L322 172Z"/>
+  <!-- Region labels -->
+  <text class="small muted" x="80" y="20" text-anchor="middle">Outer ear</text>
+  <text class="small muted" x="195" y="20" text-anchor="middle">Middle ear</text>
+  <text class="small muted" x="292" y="20" text-anchor="middle">Inner ear</text>
+  <!-- Part labels -->
+  <path class="lead" d="M18 200V236"/>
+  <text class="small" x="8" y="250">Pinna</text>
+  <text class="small" x="64" y="125">Ear canal</text>
+  <path class="lead" d="M162 134L128 186"/>
+  <text class="small" x="126" y="200" text-anchor="end">Eardrum</text>
+  <path class="lead" d="M174 84L146 62"/>
+  <text class="small" x="144" y="60" text-anchor="end">Hammer</text>
+  <path class="lead" d="M200 80L204 56"/>
+  <text class="small" x="204" y="50" text-anchor="middle">Anvil</text>
+  <path class="lead" d="M212 116L198 146"/>
+  <text class="small" x="195" y="160" text-anchor="middle">Stirrup</text>
+  <path class="lead" d="M222 224L176 232"/>
+  <text class="small" x="172" y="236" text-anchor="end">Eustachian tube</text>
+  <text class="small" x="281" y="45" text-anchor="middle">Semicircular canals</text>
+  <text class="small" x="300" y="240" text-anchor="middle">Cochlea</text>
+  <text class="small" x="354" y="122" text-anchor="end">Auditory</text>
+  <text class="small" x="354" y="136" text-anchor="end">nerve</text>
+</svg>

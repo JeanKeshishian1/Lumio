@@ -20,7 +20,12 @@
     "sections": [
       {
         "heading": "Outer and middle ear",
-        "body": "The ear holds two analysers: **hearing** and **balance**. It has three parts.\n\nThe **outer ear** is the **pinna** (made of cartilage covered with skin), which collects sound, and the **ear canal**, about 2.5 cm long, whose glands make protective **earwax**. The canal ends at the **eardrum**, a thin membrane that vibrates when sound waves hit it.\n\nThe **middle ear** is a small air-filled cavity in the temporal bone. It holds the three smallest bones in the body, the **auditory ossicles**: the **hammer** (malleus), attached to the eardrum, the **anvil** (incus) and the **stirrup** (stapes), which presses on the **oval window** of the inner ear. Acting as levers, the ossicles **amplify** the vibrations.\n\nThe **auditory (Eustachian) tube** joins the middle ear to the throat. It keeps the air pressure on both sides of the eardrum equal; that is why swallowing helps when a plane takes off. Throat infections can spread through it and cause middle-ear inflammation (otitis)."
+        "body": "The ear holds two analysers: **hearing** and **balance**. It has three parts.\n\nThe **outer ear** is the **pinna** (made of cartilage covered with skin), which collects sound, and the **ear canal**, about 2.5 cm long, whose glands make protective **earwax**. The canal ends at the **eardrum**, a thin membrane that vibrates when sound waves hit it.\n\nThe **middle ear** is a small air-filled cavity in the temporal bone. It holds the three smallest bones in the body, the **auditory ossicles**: the **hammer** (malleus), attached to the eardrum, the **anvil** (incus) and the **stirrup** (stapes), which presses on the **oval window** of the inner ear. Acting as levers, the ossicles **amplify** the vibrations.\n\nThe **auditory (Eustachian) tube** joins the middle ear to the throat. It keeps the air pressure on both sides of the eardrum equal; that is why swallowing helps when a plane takes off. Throat infections can spread through it and cause middle-ear inflammation (otitis).",
+        "figure": {
+          "file": "bio.body.t05.ear.svg",
+          "alt": "Section through the ear. The outer ear is the pinna and the ear canal, which ends at the eardrum. The air-filled middle ear holds the hammer, anvil and stirrup; the stirrup presses on the oval window, and the Eustachian tube runs down from the middle ear. The inner ear has the semicircular canals, the vestibule and the coiled cochlea, from which the auditory nerve leaves.",
+          "caption": "The three parts of the ear. Sound travels eardrum → hammer → anvil → stirrup → oval window → cochlea."
+        }
       },
       {
         "heading": "Inner ear and hearing",
