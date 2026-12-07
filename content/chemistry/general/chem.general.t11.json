@@ -1,0 +1,473 @@
+{
+  "id": "chem.general.t11",
+  "subjectId": "chem",
+  "sectionId": "chem.general",
+  "chapterId": "chem.general.c04",
+  "number": 11,
+  "title": "Reaction rates and equilibrium",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric",
+    "multi_step"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Reaction rate",
+        "body": "The **rate of a reaction** is how fast reactants are used up or products form. For a reaction in solution or in the gas phase it is the change in concentration per unit time:\n\nv = Δc / Δt, in mol/(L·s)\n\n*Example:* if the concentration of a reactant falls from 0.8 to 0.5 mol/L in 15 s, v = 0.3 / 15 = 0.02 mol/(L·s).\n\nMolecules react only when they collide with enough energy. The minimum energy needed is the **activation energy** (Eₐ). The lower Eₐ is, the faster the reaction."
+      },
+      {
+        "heading": "What changes the rate",
+        "body": "- **Nature of the reactants.** Potassium reacts with water far faster than iron does.\n- **Concentration.** More particles in the same volume collide more often. For a simple (one-step) reaction aA + bB → products, the **law of mass action** gives v = k × [A]ᵃ × [B]ᵇ, where k is the rate constant. For 2NO + O₂ → 2NO₂, v = k[NO]²[O₂], so tripling [NO] makes the reaction 9 times faster. Solids are left out of the expression.\n- **Pressure** (for gases). Raising the pressure raises the concentrations. Doubling the pressure for 2NO + O₂ gives 2² × 2 = 8 times the rate.\n- **Temperature.** The **van 't Hoff rule**: for every 10 °C rise, the rate grows 2 to 4 times. The factor is the temperature coefficient γ:\n\n  v₂ / v₁ = γ^((t₂ − t₁) / 10)\n\n  With γ = 3, heating from 20 °C to 50 °C makes the reaction 3³ = 27 times faster.\n- **Surface area.** Powdered solids react faster than lumps.\n- **Catalysts** speed a reaction up by offering a path with a lower activation energy, and are not used up. Enzymes are biological catalysts. **Inhibitors** slow reactions down."
+      },
+      {
+        "heading": "Chemical equilibrium",
+        "body": "Many reactions are **reversible**: the products can react to give the reactants back. As a reversible reaction runs, the forward rate falls and the reverse rate rises until they are equal. This is **chemical equilibrium**. It is *dynamic*: both reactions continue, but the concentrations no longer change.\n\nAt equilibrium the **equilibrium constant** is fixed at a given temperature. For aA + bB ⇌ cC + dD:\n\nK = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)\n\nwith equilibrium concentrations. Solids and water as solvent are left out. A large K means the products are favoured. For H₂ + I₂ ⇌ 2HI with [H₂] = [I₂] = 0.2 mol/L and [HI] = 1.2 mol/L, K = 1.2² / (0.2 × 0.2) = 36."
+      },
+      {
+        "heading": "Le Chatelier's principle",
+        "body": "If an equilibrium is disturbed, it shifts in the direction that weakens the disturbance.\n\n- **Concentration:** adding a reactant or removing a product shifts it to the right (towards products).\n- **Temperature:** heating favours the **endothermic** direction; cooling favours the exothermic one.\n- **Pressure** (gases): raising the pressure favours the side with **fewer gas molecules**. If both sides have the same number, pressure has no effect.\n- **A catalyst does not shift equilibrium.** It speeds up both directions equally, so equilibrium is only reached sooner.\n\n*Ammonia synthesis:* N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ. High pressure (4 gas molecules → 2) and removing ammonia push it right. Heating pushes it left, but a moderate temperature (about 400–450 °C) with an iron catalyst is used so that the reaction is fast enough."
+      }
+    ],
+    "keyPoints": [
+      "Rate v = Δc / Δt, in mol/(L·s); it depends on the reactants, concentration, pressure, temperature, surface area and catalysts.",
+      "Law of mass action for a one-step reaction: v = k[A]ᵃ[B]ᵇ; solids are left out.",
+      "Van 't Hoff rule: each 10 °C rise multiplies the rate by γ = 2 to 4, so v₂/v₁ = γ^(Δt/10).",
+      "A catalyst lowers the activation energy, isn't used up and doesn't shift equilibrium.",
+      "Equilibrium is dynamic: forward and reverse rates are equal; K = [products] / [reactants] with powers.",
+      "Le Chatelier: heating favours the endothermic side; higher pressure favours fewer gas molecules."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.general.t11.f01",
+      "front": "Reaction rate (formula)",
+      "back": "v = Δc / Δt, in mol/(L·s)"
+    },
+    {
+      "id": "chem.general.t11.f02",
+      "front": "Activation energy",
+      "back": "The minimum energy colliding particles need to react."
+    },
+    {
+      "id": "chem.general.t11.f03",
+      "front": "Law of mass action (rate)",
+      "back": "For a one-step reaction aA + bB: v = k[A]ᵃ[B]ᵇ."
+    },
+    {
+      "id": "chem.general.t11.f04",
+      "front": "Van 't Hoff rule",
+      "back": "Every 10 °C rise speeds a reaction up 2 to 4 times: v₂/v₁ = γ^((t₂ − t₁)/10)."
+    },
+    {
+      "id": "chem.general.t11.f05",
+      "front": "Catalyst",
+      "back": "Speeds up a reaction by lowering the activation energy; not used up."
+    },
+    {
+      "id": "chem.general.t11.f06",
+      "front": "Inhibitor",
+      "back": "A substance that slows a reaction down."
+    },
+    {
+      "id": "chem.general.t11.f07",
+      "front": "Why powder reacts faster than a lump",
+      "back": "Larger surface area, so more collisions."
+    },
+    {
+      "id": "chem.general.t11.f08",
+      "front": "Chemical equilibrium",
+      "back": "The state where forward and reverse rates are equal; concentrations stay constant."
+    },
+    {
+      "id": "chem.general.t11.f09",
+      "front": "Equilibrium constant",
+      "back": "K = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ) at equilibrium; solids left out."
+    },
+    {
+      "id": "chem.general.t11.f10",
+      "front": "Le Chatelier's principle",
+      "back": "A disturbed equilibrium shifts to weaken the disturbance."
+    },
+    {
+      "id": "chem.general.t11.f11",
+      "front": "Heating an equilibrium",
+      "back": "Shifts it in the endothermic direction."
+    },
+    {
+      "id": "chem.general.t11.f12",
+      "front": "Raising pressure on a gas equilibrium",
+      "back": "Shifts it towards fewer gas molecules."
+    },
+    {
+      "id": "chem.general.t11.f13",
+      "front": "Does a catalyst shift equilibrium?",
+      "back": "No. It only helps equilibrium be reached sooner."
+    },
+    {
+      "id": "chem.general.t11.f14",
+      "front": "Ammonia synthesis",
+      "back": "N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ; favoured by high pressure and removing NH₃."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.general.t11.e01",
+      "prompt": "The concentration of a reactant falls from 0.8 mol/L to 0.5 mol/L in 15 s. What is the average rate of the reaction?",
+      "answer": 0.02,
+      "unit": "mol/(L·s)",
+      "tolerance": 0.001,
+      "check": "(0.8 - 0.5) / 15",
+      "hints": ["v = Δc / Δt."],
+      "solution": "v = (0.8 − 0.5) / 15 = 0.3 / 15 = **0.02 mol/(L·s)**."
+    },
+    {
+      "id": "chem.general.t11.e02",
+      "prompt": "The temperature coefficient of a reaction is 3. How many times faster does it go when heated from 20 °C to 50 °C?",
+      "answer": 27,
+      "unit": "times",
+      "tolerance": 0.1,
+      "check": "3^((50 - 20) / 10)",
+      "hints": ["v₂/v₁ = γ^((t₂ − t₁)/10)."],
+      "solution": "v₂/v₁ = 3^((50 − 20)/10) = 3³ = **27 times**."
+    },
+    {
+      "id": "chem.general.t11.e03",
+      "prompt": "A reaction has a temperature coefficient of 2. By how many degrees must it be heated to make it 16 times faster?",
+      "answer": 40,
+      "unit": "°C",
+      "tolerance": 0.1,
+      "check": "10 * log10(16) / log10(2)",
+      "hints": ["16 = 2⁴."],
+      "solution": "2^(Δt/10) = 16 = 2⁴, so Δt/10 = 4 and Δt = **40 °C**."
+    },
+    {
+      "id": "chem.general.t11.e04",
+      "prompt": "At 20 °C a reaction is over in 81 minutes. Its temperature coefficient is 3. How long does it take at 60 °C?",
+      "answer": 1,
+      "unit": "min",
+      "tolerance": 0.01,
+      "check": "81 / 3^((60 - 20) / 10)",
+      "hints": [
+        "Find how many times faster it is: 3^(40/10).",
+        "Time is inversely proportional to rate."
+      ],
+      "solution": "1. Rate grows 3⁴ = 81 times.\n2. Time = 81 / 81 = **1 min**."
+    },
+    {
+      "id": "chem.general.t11.e05",
+      "prompt": "For the one-step reaction 2NO + O₂ → 2NO₂, how many times does the rate grow when the pressure is doubled?",
+      "answer": 8,
+      "unit": "times",
+      "tolerance": 0.01,
+      "check": "2^2 * 2",
+      "hints": [
+        "v = k[NO]²[O₂].",
+        "Doubling the pressure doubles each concentration."
+      ],
+      "solution": "v = k[NO]²[O₂]. Both concentrations double, so v grows 2² × 2 = **8 times**."
+    },
+    {
+      "id": "chem.general.t11.e06",
+      "prompt": "For H₂ + I₂ ⇌ 2HI, the equilibrium concentrations are [H₂] = 0.2 mol/L, [I₂] = 0.2 mol/L and [HI] = 1.2 mol/L. Calculate the equilibrium constant.",
+      "answer": 36,
+      "unit": "",
+      "tolerance": 0.1,
+      "check": "1.2^2 / (0.2 * 0.2)",
+      "hints": ["K = [HI]² / ([H₂][I₂])."],
+      "solution": "K = 1.2² / (0.2 × 0.2) = 1.44 / 0.04 = **36**."
+    },
+    {
+      "id": "chem.general.t11.e07",
+      "prompt": "For N₂ + 3H₂ ⇌ 2NH₃, the equilibrium concentrations are [N₂] = 3 mol/L, [H₂] = 9 mol/L and [NH₃] = 4 mol/L. No ammonia was present at the start. What was the starting concentration of nitrogen?",
+      "answer": 5,
+      "unit": "mol/L",
+      "tolerance": 0.01,
+      "check": "3 + 4 / 2",
+      "hints": ["Forming 2 mol of NH₃ uses 1 mol of N₂."],
+      "solution": "1. 4 mol/L of NH₃ formed, which used 4 / 2 = 2 mol/L of N₂.\n2. Start: 3 + 2 = **5 mol/L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.general.t11.q01",
+      "type": "single",
+      "prompt": "What does a catalyst do?",
+      "options": [
+        {
+          "text": "Lowers the activation energy, so the reaction goes faster",
+          "explanation": "Right: it offers an easier path and isn't used up."
+        },
+        {
+          "text": "Raises the activation energy",
+          "explanation": "That would slow the reaction down."
+        },
+        {
+          "text": "Shifts the equilibrium towards the products",
+          "explanation": "A catalyst speeds up both directions equally."
+        },
+        {
+          "text": "Is used up as the reaction proceeds",
+          "explanation": "A catalyst is recovered unchanged."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Catalysts lower Eₐ, speed up forward and reverse reactions alike, and are not consumed.",
+      "difficulty": 1,
+      "tags": ["rate"]
+    },
+    {
+      "id": "chem.general.t11.q02",
+      "type": "multiple",
+      "prompt": "Which changes speed up the reaction of zinc with hydrochloric acid? Select all that apply.",
+      "options": [
+        {
+          "text": "Using zinc powder instead of granules",
+          "explanation": "Yes: larger surface area."
+        },
+        {
+          "text": "Using more concentrated acid",
+          "explanation": "Yes: more collisions."
+        },
+        {
+          "text": "Heating the mixture",
+          "explanation": "Yes: more particles have enough energy."
+        },
+        {
+          "text": "Cooling the mixture",
+          "explanation": "No: lower temperature slows the reaction."
+        },
+        {
+          "text": "Using more dilute acid",
+          "explanation": "No: fewer collisions."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Surface area, concentration and temperature all raise the rate.",
+      "difficulty": 1,
+      "tags": ["rate"]
+    },
+    {
+      "id": "chem.general.t11.q03",
+      "type": "numeric",
+      "prompt": "A reaction has a temperature coefficient of 2. How many times faster does it go when heated by 30 °C?",
+      "answer": 8,
+      "unit": "times",
+      "tolerance": 0.01,
+      "check": "2^(30 / 10)",
+      "explanation": "v₂/v₁ = 2^(30/10) = 2³ = 8.",
+      "difficulty": 2,
+      "tags": ["van 't Hoff"]
+    },
+    {
+      "id": "chem.general.t11.q04",
+      "type": "numeric",
+      "prompt": "For the one-step reaction 2A + B → C, how many times does the rate grow when the concentration of A is tripled?",
+      "answer": 9,
+      "unit": "times",
+      "tolerance": 0.01,
+      "check": "3^2",
+      "explanation": "v = k[A]²[B]; tripling [A] multiplies v by 3² = 9.",
+      "difficulty": 2,
+      "tags": ["mass action"]
+    },
+    {
+      "id": "chem.general.t11.q05",
+      "type": "true_false",
+      "prompt": "At chemical equilibrium, the forward and reverse reactions stop.",
+      "answer": false,
+      "explanation": "False. Equilibrium is dynamic: both reactions go on at equal rates, so concentrations stay constant.",
+      "difficulty": 1,
+      "tags": ["equilibrium"]
+    },
+    {
+      "id": "chem.general.t11.q06",
+      "type": "single",
+      "prompt": "For N₂ + 3H₂ ⇌ 2NH₃ (ΔH < 0), which change shifts the equilibrium towards ammonia?",
+      "options": [
+        {
+          "text": "Raising the pressure",
+          "explanation": "Right: 4 gas molecules on the left, 2 on the right."
+        },
+        {
+          "text": "Raising the temperature",
+          "explanation": "The forward reaction is exothermic, so heating shifts it left."
+        },
+        {
+          "text": "Adding a catalyst",
+          "explanation": "A catalyst doesn't shift equilibrium."
+        },
+        {
+          "text": "Removing nitrogen",
+          "explanation": "Removing a reactant shifts it left."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Higher pressure favours the side with fewer gas molecules: the ammonia side.",
+      "difficulty": 2,
+      "tags": ["Le Chatelier"]
+    },
+    {
+      "id": "chem.general.t11.q07",
+      "type": "single",
+      "prompt": "For which equilibrium does a change in pressure have no effect?",
+      "options": [
+        {
+          "text": "H₂ + I₂ ⇌ 2HI (all gases)",
+          "explanation": "Right: 2 gas molecules on each side."
+        },
+        {
+          "text": "N₂ + 3H₂ ⇌ 2NH₃",
+          "explanation": "4 gas molecules become 2, so pressure matters."
+        },
+        {
+          "text": "2SO₂ + O₂ ⇌ 2SO₃",
+          "explanation": "3 gas molecules become 2, so pressure matters."
+        },
+        {
+          "text": "N₂O₄ ⇌ 2NO₂",
+          "explanation": "1 gas molecule becomes 2, so pressure matters."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Pressure has no effect when both sides have the same number of gas molecules.",
+      "difficulty": 2,
+      "tags": ["Le Chatelier"]
+    },
+    {
+      "id": "chem.general.t11.q08",
+      "type": "matching",
+      "prompt": "For 2SO₂ + O₂ ⇌ 2SO₃ (ΔH < 0), match each change to its effect on the equilibrium.",
+      "pairs": [
+        {
+          "left": "Raise the temperature",
+          "right": "Shifts left"
+        },
+        {
+          "left": "Raise the pressure",
+          "right": "Shifts right"
+        },
+        {
+          "left": "Add a catalyst",
+          "right": "No shift"
+        },
+        {
+          "left": "Remove SO₃",
+          "right": "Shifts right"
+        }
+      ],
+      "explanation": "Heating favours the endothermic (reverse) direction; pressure favours fewer molecules (2 vs 3); a catalyst doesn't shift equilibrium; removing a product pulls it right.",
+      "difficulty": 3,
+      "tags": ["Le Chatelier"]
+    },
+    {
+      "id": "chem.general.t11.q09",
+      "type": "fill_blank",
+      "prompt": "By the van 't Hoff rule, a 10 °C rise in temperature makes a reaction ___ to 4 times faster.",
+      "answer": ["2", "two"],
+      "explanation": "The temperature coefficient γ is usually 2 to 4.",
+      "difficulty": 1,
+      "tags": ["van 't Hoff"]
+    },
+    {
+      "id": "chem.general.t11.q10",
+      "type": "single",
+      "prompt": "What is the equilibrium constant expression for CaCO₃(s) ⇌ CaO(s) + CO₂(g)?",
+      "options": [
+        {
+          "text": "K = [CO₂]",
+          "explanation": "Right: solids are left out."
+        },
+        {
+          "text": "K = [CaO][CO₂] / [CaCO₃]",
+          "explanation": "Solids aren't included in K."
+        },
+        {
+          "text": "K = [CaCO₃] / ([CaO][CO₂])",
+          "explanation": "This is upside down and includes solids."
+        },
+        {
+          "text": "K = 1 / [CO₂]",
+          "explanation": "CO₂ is a product, so it goes on top."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Concentrations of pure solids are constant and are left out of K, so only the gas remains.",
+      "difficulty": 2,
+      "tags": ["equilibrium"]
+    },
+    {
+      "id": "chem.general.t11.q11",
+      "type": "true_false",
+      "prompt": "Heating an equilibrium always shifts it in the endothermic direction.",
+      "answer": true,
+      "explanation": "True. Taking in the added heat weakens the disturbance, so the endothermic direction is favoured.",
+      "difficulty": 2,
+      "tags": ["Le Chatelier"]
+    },
+    {
+      "id": "chem.general.t11.q12",
+      "type": "multi_step",
+      "prompt": "For the gas reaction A + B ⇌ 2C, the starting concentrations are [A] = [B] = 1 mol/L and no C. At equilibrium, [C] = 1.2 mol/L.",
+      "steps": [
+        {
+          "prompt": "What is the equilibrium concentration of A?",
+          "answer": 0.4,
+          "unit": "mol/L",
+          "tolerance": 0.01,
+          "check": "1 - 1.2 / 2"
+        },
+        {
+          "prompt": "What is the equilibrium constant?",
+          "answer": 9,
+          "unit": "",
+          "tolerance": 0.05,
+          "check": "1.2^2 / ((1 - 1.2 / 2) * (1 - 1.2 / 2))"
+        }
+      ],
+      "explanation": "1. Making 1.2 mol/L of C used 0.6 mol/L of A, so [A] = [B] = 0.4 mol/L.\n2. K = 1.2² / (0.4 × 0.4) = 1.44 / 0.16 = 9.",
+      "difficulty": 3,
+      "tags": ["equilibrium"]
+    },
+    {
+      "id": "chem.general.t11.q13",
+      "type": "single",
+      "prompt": "What are the units of reaction rate for a reaction in solution?",
+      "options": [
+        {
+          "text": "mol/(L·s)",
+          "explanation": "Right: change in concentration per unit time."
+        },
+        {
+          "text": "mol/L",
+          "explanation": "That is concentration, without time."
+        },
+        {
+          "text": "g/mol",
+          "explanation": "That is molar mass."
+        },
+        {
+          "text": "kJ/mol",
+          "explanation": "That is an energy per mole."
+        }
+      ],
+      "answer": 0,
+      "explanation": "v = Δc / Δt, so the units are mol/L divided by seconds.",
+      "difficulty": 1,
+      "tags": ["rate"]
+    }
+  ],
+  "sources": ["Rate of chemical reactions and chemical equilibrium."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 12 and 13)",
+    "reviewedAt": "2026-12-07"
+  }
+}
