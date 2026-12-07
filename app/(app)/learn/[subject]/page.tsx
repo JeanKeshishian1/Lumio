@@ -7,6 +7,12 @@ import { PageHeader } from "@/components/shell/PageHeader";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { getSubject } from "@/lib/content";
 import { toPercent } from "@/lib/domain/progress";
+import {
+  MOCK_EXAM_MIN_TOPICS,
+  MOCK_EXAM_MINUTES,
+  MOCK_EXAM_SIZE,
+  isMockExamOpen,
+} from "@/lib/domain/exams";
 import { getLearnerState } from "@/lib/learn/state";
 import { buildSubjectTree } from "@/lib/learn/tree";
 
@@ -22,7 +28,12 @@ export default async function SubjectPage({
 }: PageProps<"/learn/[subject]">) {
   const subject = getSubject((await params).subject);
   if (!subject) notFound();
-  const tree = buildSubjectTree(subject, await getLearnerState());
+  const state = await getLearnerState();
+  const tree = buildSubjectTree(subject, state);
+  const quizzesPassed = tree.sections
+    .flatMap((s) => s.chapters.flatMap((c) => c.topics))
+    .filter((t) => state.facts.get(t.id)?.quizPassed).length;
+  const mockOpen = isMockExamOpen(quizzesPassed);
   // Open the first section that isn't finished, so the learner lands where
   // they left off.
   const openId = (tree.sections.find((s) => s.fraction < 1) ?? tree.sections[0])
@@ -50,6 +61,28 @@ export default async function SubjectPage({
           />
         ))}
       </div>
+      <Link
+        href={`/learn/${subject.id}/mock`}
+        className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5"
+      >
+        <span className="flex items-center justify-between gap-3">
+          <span className="text-lg font-bold">Mock exam</span>
+          <span
+            className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+              mockOpen
+                ? "bg-accent-soft text-accent-strong"
+                : "bg-surface-sunken text-muted"
+            }`}
+          >
+            {mockOpen ? "Open" : "Locked"}
+          </span>
+        </span>
+        <span className="text-muted text-sm">
+          {mockOpen
+            ? `Timed practice: ${MOCK_EXAM_SIZE} questions in ${MOCK_EXAM_MINUTES} minutes, from every topic you've passed so far. The clock starts when you open it.`
+            : `Timed practice over ${tree.title}. Opens once you've passed ${MOCK_EXAM_MIN_TOPICS} topic quizzes.`}
+        </span>
+      </Link>
     </>
   );
 }
