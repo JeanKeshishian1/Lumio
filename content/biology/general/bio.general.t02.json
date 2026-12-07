@@ -1,0 +1,421 @@
+{
+  "id": "bio.general.t02",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c01",
+  "number": 2,
+  "title": "Organic substances of the cell",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Organic substances and polymers",
+        "body": "Organic substances make up about 20–30% of a cell's mass. The main groups are **carbohydrates, lipids, proteins and nucleic acids**. Many of them are **polymers**: long chains built from repeating small units called **monomers**. Monomers join by **condensation** (a water molecule is released at each link) and polymers are broken down by **hydrolysis** (water is added back)."
+      },
+      {
+        "heading": "Carbohydrates",
+        "body": "Carbohydrates contain C, H and O, often in the ratio Cₙ(H₂O)ₘ.\n\n- **Monosaccharides** (simple sugars): sweet, dissolve in water. **Pentoses** (5 C): **ribose** and **deoxyribose**, parts of RNA and DNA. **Hexoses** (6 C), C₆H₁₂O₆: **glucose** (the main fuel of cells), **fructose** (fruit sugar) and **galactose**.\n- **Disaccharides**, two monosaccharides: **sucrose** (glucose + fructose, cane and beet sugar), **lactose** (glucose + galactose, milk sugar), **maltose** (glucose + glucose).\n- **Polysaccharides**, long chains of glucose (or its derivatives), not sweet and mostly insoluble: **starch** (energy store of plants), **glycogen** (energy store of animals and fungi, in the liver and muscles), **cellulose** (plant cell walls), **chitin** (exoskeleton of arthropods, cell walls of fungi).\n\n**Functions**: **energy** (about 17 kJ, or 4 kcal, per gram), **storage** (starch, glycogen), **structure** (cellulose, chitin), parts of **nucleotides** and ATP, and **recognition**: sugar chains on the cell surface help cells recognise each other."
+      },
+      {
+        "heading": "Lipids",
+        "body": "**Lipids** are a varied group that **don't dissolve in water** but dissolve in organic solvents (ether, chloroform, benzene).\n\n- **Fats and oils** (triglycerides) are esters of **glycerol and three fatty acids**. Animal fats are mostly solid; plant oils are liquid because their fatty acids have more double bonds.\n- **Phospholipids**: glycerol, two fatty acids and a **phosphate group**. The phosphate \"head\" is **hydrophilic**, the fatty acid \"tails\" are **hydrophobic**, so in water they form the **lipid bilayer** of every cell membrane.\n- **Steroids**: **cholesterol**, sex hormones, cortisol, vitamin D.\n- **Waxes**: waterproof coatings on leaves, fur and feathers; beeswax.\n\n**Functions**: **energy** (about 39 kJ, or 9 kcal, per gram, more than twice as much as carbohydrates or proteins), **storage** (fat tissue, seeds), **structure** (membranes), **heat insulation** and **protection** of organs (fat under the skin and around the kidneys), **regulation** (steroid hormones) and a source of **metabolic water**: oxidising 1 g of fat yields about 1.1 g of water, which helps camels in the desert."
+      },
+      {
+        "heading": "Proteins: structure",
+        "body": "**Proteins** are polymers of **amino acids**; about **20 kinds** are used. Every amino acid has a central carbon carrying an **amino group (–NH₂)**, a **carboxyl group (–COOH)**, a hydrogen and a side chain, the **radical (R)**, which differs between amino acids. Amino acids the body can't make, and must get from food, are called **essential**.\n\nThe amino group of one amino acid and the carboxyl group of the next join by condensation into a **peptide bond**, –CO–NH–. A chain of many is a **polypeptide**.\n\nA protein has up to four levels of structure:\n\n1. **Primary**: the **sequence** of amino acids, held by peptide bonds. It determines all the others.\n2. **Secondary**: the chain coils into an **α-helix** or folds into a **β-sheet**, held by **hydrogen bonds**.\n3. **Tertiary**: the whole chain folds into a 3-D shape (often a ball, or **globule**), held by **disulfide bridges** (–S–S–), ionic and hydrogen bonds and hydrophobic interactions.\n4. **Quaternary**: several chains joined together, as in **haemoglobin** (four chains).\n\nHeat, strong acids or alkalis, alcohol and heavy metal salts break the higher levels: this is **denaturation**, and the protein loses its function. If the primary structure survives, it may refold (**renaturation**)."
+      },
+      {
+        "heading": "Proteins: functions",
+        "body": "| Function | Examples |\n|---|---|\n| **Catalytic** | **Enzymes** speed up reactions: amylase, pepsin |\n| **Structural** | Collagen (tendons, skin), keratin (hair, nails) |\n| **Transport** | Haemoglobin carries O₂; membrane carrier proteins |\n| **Motor** | Actin and myosin contract muscles |\n| **Protective** | Antibodies; fibrinogen in blood clotting |\n| **Regulatory** | Hormones such as insulin |\n| **Signalling** | Receptor proteins in membranes |\n| **Energy** | About 17 kJ per gram, used when carbohydrates and fats run short |\n\nEnzymes are **specific**: each fits its own substrate at its **active site**, like a key in a lock. They work best at a certain temperature and pH, and are denatured outside that range."
+      }
+    ],
+    "keyPoints": [
+      "Polymers are built from monomers by condensation and broken down by hydrolysis.",
+      "Carbohydrates: monosaccharides (glucose, ribose), disaccharides (sucrose, lactose, maltose), polysaccharides (starch, glycogen, cellulose, chitin).",
+      "Lipids are insoluble in water: fats (glycerol + 3 fatty acids), phospholipids (membrane bilayer), steroids, waxes.",
+      "Fat gives about 39 kJ/g, more than twice carbohydrates or proteins (about 17 kJ/g).",
+      "Proteins are chains of 20 kinds of amino acids joined by peptide bonds, with primary to quaternary structure.",
+      "Denaturation destroys a protein's shape and function; enzymes, collagen, haemoglobin, actin, antibodies and insulin show protein functions."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t02.f01",
+      "front": "Monomer and polymer",
+      "back": "A small unit and the long chain built from many of them."
+    },
+    {
+      "id": "bio.general.t02.f02",
+      "front": "Condensation vs hydrolysis",
+      "back": "Joining monomers releases water; splitting polymers uses water."
+    },
+    {
+      "id": "bio.general.t02.f03",
+      "front": "Pentoses of nucleic acids",
+      "back": "Ribose (RNA) and deoxyribose (DNA)."
+    },
+    {
+      "id": "bio.general.t02.f04",
+      "front": "Sucrose",
+      "back": "Glucose + fructose."
+    },
+    {
+      "id": "bio.general.t02.f05",
+      "front": "Lactose",
+      "back": "Glucose + galactose (milk sugar)."
+    },
+    {
+      "id": "bio.general.t02.f06",
+      "front": "Storage polysaccharide of plants / animals",
+      "back": "Starch / glycogen."
+    },
+    {
+      "id": "bio.general.t02.f07",
+      "front": "Structural polysaccharides",
+      "back": "Cellulose (plant walls), chitin (arthropods, fungi)."
+    },
+    {
+      "id": "bio.general.t02.f08",
+      "front": "A fat molecule",
+      "back": "Glycerol + three fatty acids."
+    },
+    {
+      "id": "bio.general.t02.f09",
+      "front": "Phospholipid",
+      "back": "Hydrophilic phosphate head, two hydrophobic tails: forms membranes."
+    },
+    {
+      "id": "bio.general.t02.f10",
+      "front": "Energy per gram: fat vs carbohydrate",
+      "back": "About 39 kJ vs 17 kJ."
+    },
+    {
+      "id": "bio.general.t02.f11",
+      "front": "Parts of an amino acid",
+      "back": "Amino group, carboxyl group, H and a radical (R) on one carbon."
+    },
+    {
+      "id": "bio.general.t02.f12",
+      "front": "Peptide bond",
+      "back": "–CO–NH–, formed by condensation of two amino acids."
+    },
+    {
+      "id": "bio.general.t02.f13",
+      "front": "Primary structure of a protein",
+      "back": "The sequence of amino acids."
+    },
+    {
+      "id": "bio.general.t02.f14",
+      "front": "Bonds of the secondary structure",
+      "back": "Hydrogen bonds (α-helix, β-sheet)."
+    },
+    {
+      "id": "bio.general.t02.f15",
+      "front": "Denaturation",
+      "back": "Loss of a protein's natural shape (and function) by heat, acids, alcohol..."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t02.q01",
+      "type": "matching",
+      "prompt": "Match each carbohydrate to its group.",
+      "pairs": [
+        {
+          "left": "Glucose",
+          "right": "Monosaccharide"
+        },
+        {
+          "left": "Sucrose",
+          "right": "Disaccharide"
+        },
+        {
+          "left": "Glycogen",
+          "right": "Polysaccharide"
+        }
+      ],
+      "explanation": "One, two or many sugar units.",
+      "difficulty": 1,
+      "tags": ["carbohydrates"]
+    },
+    {
+      "id": "bio.general.t02.q02",
+      "type": "single",
+      "prompt": "Which polysaccharide stores energy in the liver and muscles?",
+      "options": [
+        {
+          "text": "Glycogen",
+          "explanation": "Right: the animal storage polysaccharide."
+        },
+        {
+          "text": "Starch",
+          "explanation": "That is the plant store."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "That builds plant cell walls."
+        },
+        {
+          "text": "Chitin",
+          "explanation": "That builds exoskeletons."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Animals and fungi store glucose as glycogen.",
+      "difficulty": 2,
+      "tags": ["carbohydrates"]
+    },
+    {
+      "id": "bio.general.t02.q03",
+      "type": "multiple",
+      "prompt": "Which carbohydrates mainly do a structural job? Select all that apply.",
+      "options": [
+        {
+          "text": "Cellulose",
+          "explanation": "Yes: plant cell walls."
+        },
+        {
+          "text": "Chitin",
+          "explanation": "Yes: arthropod exoskeletons, fungal walls."
+        },
+        {
+          "text": "Starch",
+          "explanation": "No: an energy store."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "No: a fuel."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Storage and fuel are separate functions from structure.",
+      "difficulty": 2,
+      "tags": ["carbohydrates"]
+    },
+    {
+      "id": "bio.general.t02.q04",
+      "type": "single",
+      "prompt": "Which property do all lipids share?",
+      "options": [
+        {
+          "text": "They don't dissolve in water",
+          "explanation": "Right: they are hydrophobic."
+        },
+        {
+          "text": "They are polymers of glucose",
+          "explanation": "That is polysaccharides."
+        },
+        {
+          "text": "They contain peptide bonds",
+          "explanation": "That is proteins."
+        },
+        {
+          "text": "They are sweet",
+          "explanation": "That is simple sugars."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They dissolve in organic solvents such as ether.",
+      "difficulty": 2,
+      "tags": ["lipids"]
+    },
+    {
+      "id": "bio.general.t02.q05",
+      "type": "true_false",
+      "prompt": "One gram of fat releases more than twice as much energy as one gram of glucose.",
+      "answer": true,
+      "explanation": "True: about 39 kJ versus 17 kJ.",
+      "difficulty": 2,
+      "tags": ["lipids", "energy"]
+    },
+    {
+      "id": "bio.general.t02.q06",
+      "type": "single",
+      "prompt": "Why do phospholipids form a bilayer in water?",
+      "options": [
+        {
+          "text": "Their heads are hydrophilic and their tails hydrophobic",
+          "explanation": "Right: the tails hide from water inside the layer."
+        },
+        {
+          "text": "They are fully soluble in water",
+          "explanation": "Their tails aren't."
+        },
+        {
+          "text": "They join by peptide bonds",
+          "explanation": "Lipids have no peptide bonds."
+        },
+        {
+          "text": "They are polysaccharides",
+          "explanation": "They are lipids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Heads face the water on both sides; tails face each other.",
+      "difficulty": 2,
+      "tags": ["lipids"]
+    },
+    {
+      "id": "bio.general.t02.q07",
+      "type": "fill_blank",
+      "prompt": "The bond –CO–NH– that joins amino acids in a protein is called a ___ bond.",
+      "answer": ["peptide"],
+      "explanation": "It forms by condensation, releasing water.",
+      "difficulty": 1,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.t02.q08",
+      "type": "ordering",
+      "prompt": "Put the levels of protein structure in order, from simplest to most complex.",
+      "items": [
+        "Sequence of amino acids",
+        "α-helix or β-sheet",
+        "Folded 3-D globule",
+        "Several chains joined together"
+      ],
+      "explanation": "Primary, secondary, tertiary, quaternary.",
+      "difficulty": 2,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.t02.q09",
+      "type": "single",
+      "prompt": "Which bonds mainly hold the secondary structure of a protein?",
+      "options": [
+        {
+          "text": "Hydrogen bonds",
+          "explanation": "Right."
+        },
+        {
+          "text": "Peptide bonds",
+          "explanation": "They hold the primary structure."
+        },
+        {
+          "text": "Disulfide bridges only",
+          "explanation": "They help hold the tertiary structure."
+        },
+        {
+          "text": "Ionic bonds only",
+          "explanation": "Not the main bonds of helices and sheets."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen bonds between C=O and N–H groups of the backbone.",
+      "difficulty": 2,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.t02.q10",
+      "type": "true_false",
+      "prompt": "Boiling an egg breaks the peptide bonds of its proteins.",
+      "answer": false,
+      "explanation": "False. Heat denatures proteins by breaking weaker bonds; the primary structure stays.",
+      "difficulty": 2,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.t02.q11",
+      "type": "matching",
+      "prompt": "Match each protein to its function.",
+      "pairs": [
+        {
+          "left": "Haemoglobin",
+          "right": "Transport"
+        },
+        {
+          "left": "Collagen",
+          "right": "Structural"
+        },
+        {
+          "left": "Antibodies",
+          "right": "Protective"
+        },
+        {
+          "left": "Insulin",
+          "right": "Regulatory (hormone)"
+        },
+        {
+          "left": "Pepsin",
+          "right": "Catalytic (enzyme)"
+        }
+      ],
+      "explanation": "Proteins do more jobs than any other class of molecules.",
+      "difficulty": 2,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.t02.q12",
+      "type": "single",
+      "prompt": "What are the monomers of proteins?",
+      "options": [
+        {
+          "text": "Amino acids",
+          "explanation": "Right: about 20 kinds."
+        },
+        {
+          "text": "Nucleotides",
+          "explanation": "Those build nucleic acids."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "That builds starch, glycogen and cellulose."
+        },
+        {
+          "text": "Fatty acids",
+          "explanation": "Those are parts of lipids, which aren't polymers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The sequence of amino acids makes each protein unique.",
+      "difficulty": 1,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.t02.q13",
+      "type": "single",
+      "prompt": "How does fat help a camel survive in the desert, besides providing energy?",
+      "options": [
+        {
+          "text": "Oxidising fat releases water",
+          "explanation": "Right: about 1.1 g of water per gram of fat."
+        },
+        {
+          "text": "Fat dissolves water and stores it",
+          "explanation": "Fat is hydrophobic."
+        },
+        {
+          "text": "Fat is turned directly into glycogen for storage",
+          "explanation": "Not its role here."
+        },
+        {
+          "text": "Fat absorbs heat from the air",
+          "explanation": "It insulates, it doesn't absorb heat."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Metabolic water is an important function of lipids.",
+      "difficulty": 3,
+      "tags": ["lipids"]
+    }
+  ],
+  "sources": [
+    "Organic substances of the cell (proteins, lipids, carbohydrates). Structure and functions."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 3)",
+    "reviewedAt": "2026-12-07"
+  }
+}
