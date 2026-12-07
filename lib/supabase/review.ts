@@ -22,10 +22,10 @@ export type ReviewItem = ReviewState & {
   createdAt: string;
 };
 
-type Supabase = Awaited<ReturnType<typeof signedIn>>["supabase"];
+export type Supabase = Awaited<ReturnType<typeof signedIn>>["supabase"];
 
 /** The learner's IANA zone, for learning days (CLAUDE.md, Time). */
-async function timeZoneOf(supabase: Supabase): Promise<string> {
+export async function timeZoneOf(supabase: Supabase): Promise<string> {
   const { data } = await supabase
     .from("profile")
     .select("time_zone")
