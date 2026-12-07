@@ -34,7 +34,7 @@ export default async function TodayPage() {
           <h1 className="font-serif text-3xl font-semibold">
             {header.greeting}
           </h1>
-          {header.exams.length ? (
+          {header.exams.length || header.nextReminder ? (
             <ul className="mt-1 flex flex-wrap gap-2">
               {header.exams.map((exam) => (
                 <li
@@ -45,6 +45,11 @@ export default async function TodayPage() {
                   {exam.days === 1 ? "" : "s"}
                 </li>
               ))}
+              {header.nextReminder ? (
+                <li className="bg-surface-sunken rounded-full px-3 py-1 text-xs font-semibold">
+                  Next nudge around {header.nextReminder}
+                </li>
+              ) : null}
             </ul>
           ) : null}
         </div>

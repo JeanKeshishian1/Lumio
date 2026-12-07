@@ -29,6 +29,20 @@ export async function getTodayHeader(now = new Date()) {
   const zone = data?.time_zone ?? DEFAULT_ZONE;
   const today = localDate(now, zone);
 
+  // The next reminder still to come today (PLAN 3.8), if any are planned.
+  const { data: next } = supabase
+    ? await supabase
+        .from("reminders")
+        .select("send_at")
+        .eq("local_date", today)
+        .is("sent_at", null)
+        .is("skipped_at", null)
+        .gt("send_at", now.toISOString())
+        .order("send_at", { ascending: true })
+        .limit(1)
+        .maybeSingle()
+    : { data: null };
+
   const exams: ExamCountdown[] = data
     ? [
         {
@@ -55,5 +69,13 @@ export async function getTodayHeader(now = new Date()) {
       month: "long",
     }).format(now),
     exams,
+    nextReminder: next
+      ? new Intl.DateTimeFormat("en-GB", {
+          timeZone: zone,
+          hour: "2-digit",
+          minute: "2-digit",
+          hourCycle: "h23",
+        }).format(new Date(next.send_at))
+      : undefined,
   };
 }
