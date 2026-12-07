@@ -546,8 +546,8 @@ Progress percentages are computed, not stored (`lib/domain/progress.ts`):
      chapter bank the whole chapter, an exam bank the whole section, with at
      least 4 / 6 / 10 dedicated questions;
    - `lib/content/registry.ts` lists exactly the files on disk.
-   Topics without a file are fine during the rollout; `-- --require-all` makes
-   them errors for the finished curriculum.
+   `-- --require-all` also makes a syllabus topic without a file an error. All
+   129 topics were written by 7 Dec 2026, so CI runs the check with it.
 4. **Review**: each file starts `review.status = 'draft'`. Facts and answers are
    checked (spot-check against standard textbooks; numeric answers re-solved),
    then set to `reviewed`. The app shows a small "draft" chip on unreviewed topics.
