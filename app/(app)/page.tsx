@@ -1,13 +1,18 @@
 import Link from "next/link";
 
+import { StreakCard } from "@/components/fun/StreakCard";
 import { PageHeader } from "@/components/shell/PageHeader";
+import { getStreak } from "@/lib/learn/streak";
 
-export default function TodayPage() {
+export default async function TodayPage() {
+  const streak = await getStreak();
   return (
     <>
       <PageHeader title="Today">
-        Your daily plan, streak and reviews will live here.
+        Your daily plan and reviews will live here.
       </PageHeader>
+
+      {streak ? <StreakCard streak={streak} /> : null}
 
       {/* A preview of the summary-card style the Today screen will use. */}
       <section className="rounded-card bg-surface shadow-card flex flex-col gap-4 p-6">
