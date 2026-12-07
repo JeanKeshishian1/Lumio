@@ -1,0 +1,167 @@
+{
+  "id": "chem.inorganic.c02.chapter",
+  "kind": "chapter",
+  "topicIds": [
+    "chem.inorganic.t16",
+    "chem.inorganic.t17",
+    "chem.inorganic.t18"
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.c02.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each acid to its typical behaviour.",
+      "pairs": [
+        {
+          "left": "Concentrated H₂SO₄",
+          "right": "Oxidiser and dehydrating agent"
+        },
+        {
+          "left": "HNO₃",
+          "right": "Oxidiser that never gives H₂ with metals"
+        },
+        {
+          "left": "H₃PO₄",
+          "right": "Medium-strength, non-oxidising acid"
+        }
+      ],
+      "explanation": "The three oxyacids of this chapter behave very differently.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each ion to its test.",
+      "pairs": [
+        {
+          "left": "SO₄²⁻",
+          "right": "BaCl₂ gives a white precipitate"
+        },
+        {
+          "left": "PO₄³⁻",
+          "right": "AgNO₃ gives a yellow precipitate"
+        },
+        {
+          "left": "NH₄⁺",
+          "right": "Alkali releases a gas that turns red litmus blue"
+        },
+        {
+          "left": "S²⁻",
+          "right": "Lead salts give a black precipitate"
+        }
+      ],
+      "explanation": "Each ion has a characteristic reaction.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which of these oxides are acidic? Select all that apply.",
+      "options": [
+        {
+          "text": "SO₃",
+          "explanation": "Yes: gives H₂SO₄."
+        },
+        {
+          "text": "P₂O₅",
+          "explanation": "Yes: gives H₃PO₄."
+        },
+        {
+          "text": "N₂O₅",
+          "explanation": "Yes: gives HNO₃."
+        },
+        {
+          "text": "NO",
+          "explanation": "No: non-salt-forming."
+        },
+        {
+          "text": "N₂O",
+          "explanation": "No: non-salt-forming."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Higher oxides of non-metals are acidic; N₂O and NO form no salts.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q04",
+      "type": "single",
+      "prompt": "Which fertiliser supplies both nitrogen and phosphorus?",
+      "options": [
+        {
+          "text": "Ammophos, NH₄H₂PO₄",
+          "explanation": "Right."
+        },
+        {
+          "text": "Double superphosphate, Ca(H₂PO₄)₂",
+          "explanation": "Only phosphorus."
+        },
+        {
+          "text": "Ammonium sulfate, (NH₄)₂SO₄",
+          "explanation": "Only nitrogen (and sulfur)."
+        },
+        {
+          "text": "Potassium chloride, KCl",
+          "explanation": "Only potassium."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ammophos is made from ammonia and phosphoric acid.",
+      "difficulty": 1,
+      "tags": ["fertilisers"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q05",
+      "type": "numeric",
+      "prompt": "What is the mass fraction of nitrogen in ammonium sulfate, (NH₄)₂SO₄? (M = 132 g/mol)",
+      "answer": 21.2,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "28 / 132 * 100",
+      "explanation": "ω(N) = 2 × 14 / 132 × 100% ≈ 21.2% (compare 35% in NH₄NO₃).",
+      "difficulty": 2,
+      "tags": ["fertilisers"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q06",
+      "type": "numeric",
+      "prompt": "What volume of ammonia (STP) turns 9.8 g of phosphoric acid into ammonium dihydrogen phosphate, NH₄H₂PO₄? (M(H₃PO₄) = 98 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "9.8 / 98 * 22.4",
+      "explanation": "NH₃ + H₃PO₄ → NH₄H₂PO₄: 0.1 mol acid needs 0.1 mol NH₃ = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["ammonia", "phosphoric acid"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q07",
+      "type": "numeric",
+      "prompt": "What mass of sulfur is needed to make 49 g of sulfuric acid, if all the sulfur ends up in the acid? (Ar(S) = 32, M(H₂SO₄) = 98 g/mol)",
+      "answer": 16,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "49 / 98 * 32",
+      "explanation": "n(H₂SO₄) = 0.5 mol = n(S); m(S) = 0.5 × 32 = 16 g.",
+      "difficulty": 2,
+      "tags": ["sulfuric acid"]
+    },
+    {
+      "id": "chem.inorganic.c02.chapter.q08",
+      "type": "true_false",
+      "prompt": "Unlike nitric acid, phosphoric acid gives hydrogen with zinc.",
+      "answer": true,
+      "explanation": "True. H₃PO₄ is not an oxidiser, so metals before hydrogen displace H₂ from it.",
+      "difficulty": 2,
+      "tags": ["acids", "metals"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}

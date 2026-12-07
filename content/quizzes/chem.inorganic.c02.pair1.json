@@ -1,0 +1,113 @@
+{
+  "id": "chem.inorganic.c02.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.inorganic.t16", "chem.inorganic.t17"],
+  "questions": [
+    {
+      "id": "chem.inorganic.c02.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each reaction to the gas it gives.",
+      "pairs": [
+        {
+          "left": "Cu + concentrated H₂SO₄",
+          "right": "SO₂"
+        },
+        {
+          "left": "Cu + concentrated HNO₃",
+          "right": "NO₂"
+        },
+        {
+          "left": "Cu + dilute HNO₃",
+          "right": "NO"
+        },
+        {
+          "left": "Zn + dilute H₂SO₄",
+          "right": "H₂"
+        }
+      ],
+      "explanation": "Only dilute sulfuric acid reacts through H⁺; the others oxidise through S(+6) or N(+5).",
+      "difficulty": 2,
+      "tags": ["acids", "metals"]
+    },
+    {
+      "id": "chem.inorganic.c02.pair1.q02",
+      "type": "multiple",
+      "prompt": "Which metals are passivated by both cold concentrated sulfuric acid and concentrated nitric acid? Select all that apply.",
+      "options": [
+        {
+          "text": "Iron",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Aluminium",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Copper",
+          "explanation": "No: it dissolves in both."
+        },
+        {
+          "text": "Zinc",
+          "explanation": "No: it dissolves in both."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "A protective film forms on iron and aluminium.",
+      "difficulty": 2,
+      "tags": ["acids", "passivation"]
+    },
+    {
+      "id": "chem.inorganic.c02.pair1.q03",
+      "type": "numeric",
+      "prompt": "What volume of ammonia (STP) turns 9.8 g of sulfuric acid into ammonium sulfate? (M(H₂SO₄) = 98 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "9.8 / 98 * 2 * 22.4",
+      "explanation": "2NH₃ + H₂SO₄ → (NH₄)₂SO₄: 0.1 mol acid needs 0.2 mol NH₃ = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["ammonia", "sulfuric acid"]
+    },
+    {
+      "id": "chem.inorganic.c02.pair1.q04",
+      "type": "true_false",
+      "prompt": "Hydrogen sulfide and ammonia can act only as reducing agents, because sulfur and nitrogen are in their lowest states.",
+      "answer": true,
+      "explanation": "True. S is −2 in H₂S and N is −3 in NH₃; they can only be oxidised.",
+      "difficulty": 2,
+      "tags": ["redox"]
+    },
+    {
+      "id": "chem.inorganic.c02.pair1.q05",
+      "type": "single",
+      "prompt": "Which two gases are the main causes of acid rain?",
+      "options": [
+        {
+          "text": "SO₂ and NO₂",
+          "explanation": "Right: they form sulfuric and nitric acids in the air."
+        },
+        {
+          "text": "N₂ and O₂",
+          "explanation": "These are the main gases of clean air."
+        },
+        {
+          "text": "NH₃ and H₂",
+          "explanation": "Ammonia is a base; hydrogen isn't acidic."
+        },
+        {
+          "text": "H₂S and PH₃",
+          "explanation": "These are poisonous but not the main causes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Burning fuels releases SO₂ and nitrogen oxides, which turn into acids with water and oxygen.",
+      "difficulty": 1,
+      "tags": ["environment"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
