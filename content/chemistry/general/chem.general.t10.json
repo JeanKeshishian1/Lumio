@@ -471,7 +471,7 @@
   "sources": ["Electrolysis."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and CODATA Faraday constant)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 17.7)",
+    "reviewedAt": "2026-12-07"
   }
 }

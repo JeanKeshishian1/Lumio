@@ -102,14 +102,14 @@
       "type": "true_false",
       "prompt": "A hydrogen bond is as strong as a covalent bond.",
       "answer": false,
-      "explanation": "False. A hydrogen bond is roughly 5 to 40 kJ/mol, while covalent bonds are hundreds of kJ/mol. It is an attraction between molecules (or parts of one), not a shared pair.",
+      "explanation": "False. A hydrogen bond is usually a few to a few tens of kJ/mol, while most covalent bonds are hundreds of kJ/mol. It is an attraction between molecules (or parts of one), not a shared pair.",
       "difficulty": 1,
       "tags": ["hydrogen bond"]
     }
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t04-t05; numeric answers recomputed)",
+    "reviewedAt": "2026-12-07"
   }
 }

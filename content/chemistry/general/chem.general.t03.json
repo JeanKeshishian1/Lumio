@@ -29,7 +29,7 @@
       },
       {
         "heading": "Nuclear reactions",
-        "body": "In a **nuclear reaction** the nucleus itself changes, and one element can turn into another. The total mass number and the total charge stay the same on both sides of a nuclear equation.\n\n- **Alpha decay:** the nucleus gives off an α particle (⁴₂He), so A falls by 4 and Z by 2: ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.\n- **Beta decay:** a neutron turns into a proton and gives off an electron, so A stays the same and Z rises by 1: ¹⁴₆C → ¹⁴₇N + e⁻.\n- **Gamma rays** are high-energy radiation; they change neither A nor Z.\n\nNuclei can also be changed artificially. Rutherford was first, in 1919: ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H."
+        "body": "In a **nuclear reaction** the nucleus itself changes, and one element can turn into another. The total mass number and the total charge stay the same on both sides of a nuclear equation.\n\n- **Alpha decay:** the nucleus gives off an α particle (⁴₂He), so A falls by 4 and Z by 2: ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.\n- **Beta decay:** a neutron turns into a proton and gives off an electron, so A stays the same and Z rises by 1: ¹⁴₆C → ¹⁴₇N + e⁻.\n- **Gamma rays** are high-energy radiation; they change neither A nor Z.\n\nNuclei can also be changed artificially. Rutherford was first, in experiments from 1917 that he published in 1919: ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H."
       },
       {
         "heading": "Orbitals and quantum numbers",
@@ -507,7 +507,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Isotopes of chlorine and Ernest Rutherford articles)",
+    "reviewedAt": "2026-12-07"
   }
 }

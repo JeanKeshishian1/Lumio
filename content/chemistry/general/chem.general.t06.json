@@ -455,7 +455,7 @@
   "sources": ["Gas state. Molar volume."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and NIST CODATA R)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 9.3, and Wikipedia's Standard temperature and pressure and Density of air articles)",
+    "reviewedAt": "2026-12-07"
   }
 }

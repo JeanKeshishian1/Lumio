@@ -501,7 +501,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against IUPAC, NIST and OpenStax Chemistry 2e)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Avogadro constant and Standard temperature and pressure articles)",
+    "reviewedAt": "2026-12-07"
   }
 }

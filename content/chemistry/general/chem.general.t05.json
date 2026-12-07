@@ -28,7 +28,7 @@
       },
       {
         "heading": "Hydrogen bond",
-        "body": "A **hydrogen bond** is an attraction between a hydrogen atom bonded to a very electronegative atom (F, O or N) and a lone pair on another F, O or N atom. It is drawn as dots: O–H···O.\n\nIt is much weaker than a covalent bond (roughly 5 to 40 kJ/mol, compared with hundreds), but it has big effects:\n\n- Water boils at 100 °C, while H₂S, a similar but heavier molecule, boils at about −60 °C.\n- Ice is less dense than liquid water, because hydrogen bonds hold its molecules in an open lattice, so ice floats.\n- Hydrogen bonds hold the two strands of DNA together and shape proteins.\n\nThey can form between molecules (water, HF, NH₃) or inside one large molecule."
+        "body": "A **hydrogen bond** is an attraction between a hydrogen atom bonded to a very electronegative atom (F, O or N) and a lone pair on another F, O or N atom. It is drawn as dots: O–H···O.\n\nIt is much weaker than a covalent bond (usually a few kJ/mol up to a few tens, compared with hundreds for most covalent bonds), but it has big effects:\n\n- Water boils at 100 °C, while H₂S, a similar but heavier molecule, boils at about −60 °C.\n- Ice is less dense than liquid water, because hydrogen bonds hold its molecules in an open lattice, so ice floats.\n- Hydrogen bonds hold the two strands of DNA together and shape proteins.\n\nThey can form between molecules (water, HF, NH₃) or inside one large molecule."
       },
       {
         "heading": "Valence",
@@ -76,7 +76,7 @@
     {
       "id": "chem.general.t05.f06",
       "front": "Why water boils at 100 °C",
-      "back": "Hydrogen bonds between water molecules must be broken; H₂S has no such bonds and boils at about −60 °C."
+      "back": "Hydrogen bonds between water molecules must be broken; H₂S forms hardly any and boils at about −60 °C."
     },
     {
       "id": "chem.general.t05.f07",
@@ -388,7 +388,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e and IUPAC oxidation-state rules)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Hydrogen bond article)",
+    "reviewedAt": "2026-12-07"
   }
 }

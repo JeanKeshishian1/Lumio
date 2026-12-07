@@ -448,7 +448,7 @@
   "sources": ["Solutions. Solubility. Methods of expression of concentration."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 11.3, and Wikipedia's Calcium hydroxide article)",
+    "reviewedAt": "2026-12-07"
   }
 }

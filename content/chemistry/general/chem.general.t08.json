@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "Electrolytes and non-electrolytes",
-        "body": "Pure water hardly conducts electricity, but a solution of salt does. Substances whose solutions or melts conduct electricity are **electrolytes**: acids, bases and salts. Substances that don't, such as sugar, ethanol and oxygen, are **non-electrolytes**. Electrolytes have ionic or strongly polar covalent bonds.\n\nSvante Arrhenius explained this in 1887 with the **theory of electrolytic dissociation**:\n\n1. In water, electrolytes break up (**dissociate**) into ions: positive **cations** and negative **anions**.\n2. In an electric field, cations move to the negative electrode (cathode) and anions to the positive electrode (anode); this carries the current.\n3. Dissociation is reversible: ions can join back together. In solution the ions are surrounded by water molecules (**hydrated**)."
+        "body": "Pure water hardly conducts electricity, but a solution of salt does. Substances whose solutions or melts conduct electricity are **electrolytes**: acids, bases and salts. Substances that don't, such as sugar, ethanol and oxygen, are **non-electrolytes**. Electrolytes have ionic or strongly polar covalent bonds.\n\nSvante Arrhenius explained this in the 1880s with the **theory of electrolytic dissociation** (it began with his 1884 doctoral thesis and won him the 1903 Nobel Prize in Chemistry):\n\n1. In water, electrolytes break up (**dissociate**) into ions: positive **cations** and negative **anions**.\n2. In an electric field, cations move to the negative electrode (cathode) and anions to the positive electrode (anode); this carries the current.\n3. Dissociation is reversible: ions can join back together. In solution the ions are surrounded by water molecules (**hydrated**)."
       },
       {
         "heading": "How dissociation happens",
@@ -58,7 +58,7 @@
     {
       "id": "chem.general.t08.f03",
       "front": "Electrolytic dissociation",
-      "back": "The breaking up of an electrolyte into ions in water or a melt (Arrhenius, 1887)."
+      "back": "The breaking up of an electrolyte into ions in water or a melt (Arrhenius, 1880s)."
     },
     {
       "id": "chem.general.t08.f04",
@@ -151,7 +151,7 @@
       "options": [
         {
           "text": "Svante Arrhenius",
-          "explanation": "Right, in 1887."
+          "explanation": "Right, starting with his 1884 doctoral thesis."
         },
         {
           "text": "Dmitri Mendeleev",
@@ -423,7 +423,7 @@
   "sources": ["Electrolytes and electrolytic dissociation. Ionic equations."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e)",
-    "reviewedAt": "2026-12-06"
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Svante Arrhenius article and OpenStax Chemistry 2e, section 11.2)",
+    "reviewedAt": "2026-12-07"
   }
 }
