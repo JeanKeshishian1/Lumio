@@ -1,0 +1,414 @@
+{
+  "id": "bio.general.t08",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c03",
+  "number": 8,
+  "title": "Cell structure",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Three main parts",
+        "body": "Every eukaryotic cell has three main parts:\n\n1. the **surface apparatus**: the **cell membrane** (plasma membrane), plus a **glycocalyx** on animal cells or a **cell wall** on plant and fungal cells;\n2. the **cytoplasm**: everything between the membrane and the nucleus;\n3. the **nucleus**, which stores the hereditary information and controls the cell.\n\nThis topic is an overview; later topics look at the membrane, the organelles, the inclusions and the nucleus in detail."
+      },
+      {
+        "heading": "The cytoplasm",
+        "body": "The cytoplasm consists of:\n\n- the **hyaloplasm** (cytosol): a jelly-like solution of water, ions, sugars, amino acids, enzymes and other proteins. Many reactions of metabolism happen here, and it links all parts of the cell together;\n- **organelles**: permanent structures with specific jobs;\n- **inclusions**: temporary stores or products, such as starch grains, fat droplets and glycogen granules;\n- the **cytoskeleton**: a network of protein **microtubules** and **microfilaments** that gives the cell its shape, holds organelles in place and moves them.\n\nIn living cells the cytoplasm is constantly moving (**cytoplasmic streaming**, or cyclosis), which can be seen in plant cells as chloroplasts circulate."
+      },
+      {
+        "heading": "Organelles grouped by membranes",
+        "body": "| Group | Organelles | Main job |\n|---|---|---|\n| **Double-membrane** | **Mitochondria** | Cellular respiration, making ATP |\n| | **Plastids** (plants) | Photosynthesis, storage, colour |\n| **Single-membrane** | **Endoplasmic reticulum** | Making and transporting proteins (rough ER) and lipids (smooth ER) |\n| | **Golgi apparatus** | Modifying, sorting and packing substances; making lysosomes |\n| | **Lysosomes** | Digestion with enzymes |\n| | **Vacuoles** | Storage, water balance |\n| **Non-membrane** | **Ribosomes** | Protein synthesis |\n| | **Cell centre** (centrioles) | Organising the spindle in division (animals) |\n| | **Cilia and flagella** | Movement |\n\nThe **nucleus** also has a double membrane, the **nuclear envelope**.\n\nMitochondria and plastids hold their **own DNA and ribosomes** and can make some of their own proteins: they are **semi-autonomous**."
+      },
+      {
+        "heading": "Compartments working together",
+        "body": "Membranes divide the eukaryotic cell into **compartments**, so different, even opposing, reactions can run side by side: lysosome enzymes digest without harming the rest of the cell, and building reactions in the ER don't mix with breakdown reactions in mitochondria.\n\nThe membrane organelles also form one **system**: proteins made on the rough ER travel in vesicles to the Golgi apparatus, are modified there and sent to the membrane for release or packed into lysosomes. The cell works as a whole, controlled by the nucleus."
+      },
+      {
+        "heading": "How cells are studied",
+        "body": "- The **light microscope** shows cells, nuclei, chloroplasts and large vacuoles; stains make structures visible. Its limit is about **0.2 µm**.\n- The **electron microscope** magnifies up to about a million times and showed the fine structure of membranes, ribosomes, the ER and the Golgi apparatus.\n- **Centrifugation** (cell fractionation) spins broken cells at increasing speeds to separate nuclei, mitochondria and ribosomes by size and density, so each can be studied on its own."
+      }
+    ],
+    "keyPoints": [
+      "A eukaryotic cell = surface apparatus + cytoplasm + nucleus.",
+      "Cytoplasm = hyaloplasm (cytosol) + organelles + inclusions + cytoskeleton.",
+      "Double-membrane organelles: mitochondria and plastids (and the nuclear envelope).",
+      "Single-membrane: ER, Golgi apparatus, lysosomes, vacuoles. Non-membrane: ribosomes, cell centre, cilia, flagella.",
+      "Membranes split the cell into compartments, which work together as one system.",
+      "Cells are studied with light and electron microscopes and by centrifugation."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t08.f01",
+      "front": "Three main parts of a eukaryotic cell",
+      "back": "Surface apparatus, cytoplasm, nucleus."
+    },
+    {
+      "id": "bio.general.t08.f02",
+      "front": "Hyaloplasm",
+      "back": "The jelly-like fluid part of the cytoplasm (cytosol)."
+    },
+    {
+      "id": "bio.general.t08.f03",
+      "front": "Organelles vs inclusions",
+      "back": "Permanent structures with a job vs temporary stores or products."
+    },
+    {
+      "id": "bio.general.t08.f04",
+      "front": "Cytoskeleton",
+      "back": "Microtubules and microfilaments: shape, support, movement."
+    },
+    {
+      "id": "bio.general.t08.f05",
+      "front": "Cytoplasmic streaming",
+      "back": "Constant movement of cytoplasm (cyclosis)."
+    },
+    {
+      "id": "bio.general.t08.f06",
+      "front": "Double-membrane organelles",
+      "back": "Mitochondria and plastids."
+    },
+    {
+      "id": "bio.general.t08.f07",
+      "front": "Single-membrane organelles",
+      "back": "ER, Golgi apparatus, lysosomes, vacuoles."
+    },
+    {
+      "id": "bio.general.t08.f08",
+      "front": "Non-membrane organelles",
+      "back": "Ribosomes, cell centre, cilia and flagella."
+    },
+    {
+      "id": "bio.general.t08.f09",
+      "front": "Semi-autonomous organelles",
+      "back": "Mitochondria and plastids: own DNA and ribosomes."
+    },
+    {
+      "id": "bio.general.t08.f10",
+      "front": "Rough vs smooth ER",
+      "back": "Proteins (ribosomes attached) vs lipids."
+    },
+    {
+      "id": "bio.general.t08.f11",
+      "front": "Why compartments matter",
+      "back": "Different reactions can run side by side without interfering."
+    },
+    {
+      "id": "bio.general.t08.f12",
+      "front": "Limit of the light microscope",
+      "back": "About 0.2 µm."
+    },
+    {
+      "id": "bio.general.t08.f13",
+      "front": "Cell fractionation",
+      "back": "Centrifuging broken cells to separate organelles."
+    },
+    {
+      "id": "bio.general.t08.f14",
+      "front": "Organelle of protein synthesis",
+      "back": "Ribosome."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t08.q01",
+      "type": "single",
+      "prompt": "What are the three main parts of a eukaryotic cell?",
+      "options": [
+        {
+          "text": "Surface apparatus, cytoplasm, nucleus",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cell wall, vacuole, chloroplast",
+          "explanation": "Those are plant features."
+        },
+        {
+          "text": "Ribosome, mitochondrion, lysosome",
+          "explanation": "Those are organelles."
+        },
+        {
+          "text": "DNA, RNA, protein",
+          "explanation": "Those are molecules."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Organelles are part of the cytoplasm.",
+      "difficulty": 1,
+      "tags": ["parts"]
+    },
+    {
+      "id": "bio.general.t08.q02",
+      "type": "matching",
+      "prompt": "Match each organelle to its number of membranes.",
+      "pairs": [
+        {
+          "left": "Mitochondrion",
+          "right": "Two membranes"
+        },
+        {
+          "left": "Lysosome",
+          "right": "One membrane"
+        },
+        {
+          "left": "Ribosome",
+          "right": "No membrane"
+        },
+        {
+          "left": "Chloroplast",
+          "right": "Two membranes"
+        }
+      ],
+      "explanation": "Double-membrane organelles are the semi-autonomous ones.",
+      "difficulty": 2,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.t08.q03",
+      "type": "multiple",
+      "prompt": "Which organelles have no membrane? Select all that apply.",
+      "options": [
+        {
+          "text": "Ribosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cell centre",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Microtubules",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Golgi apparatus",
+          "explanation": "No: single membrane."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Non-membrane organelles are built of proteins (and rRNA in ribosomes).",
+      "difficulty": 2,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.t08.q04",
+      "type": "fill_blank",
+      "prompt": "The jelly-like fluid part of the cytoplasm is called the ___ (or cytosol).",
+      "answer": ["hyaloplasm"],
+      "explanation": "Organelles and inclusions are suspended in it.",
+      "difficulty": 1,
+      "tags": ["cytoplasm"]
+    },
+    {
+      "id": "bio.general.t08.q05",
+      "type": "single",
+      "prompt": "How do inclusions differ from organelles?",
+      "options": [
+        {
+          "text": "Inclusions are temporary stores or products; organelles are permanent",
+          "explanation": "Right."
+        },
+        {
+          "text": "Inclusions are in the nucleus",
+          "explanation": "They are in the cytoplasm."
+        },
+        {
+          "text": "Inclusions have two membranes",
+          "explanation": "No."
+        },
+        {
+          "text": "Inclusions make proteins",
+          "explanation": "Ribosomes do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Starch grains and fat droplets come and go.",
+      "difficulty": 2,
+      "tags": ["inclusions"]
+    },
+    {
+      "id": "bio.general.t08.q06",
+      "type": "matching",
+      "prompt": "Match each organelle to its job.",
+      "pairs": [
+        {
+          "left": "Ribosome",
+          "right": "Protein synthesis"
+        },
+        {
+          "left": "Mitochondrion",
+          "right": "Making ATP"
+        },
+        {
+          "left": "Golgi apparatus",
+          "right": "Packing and sorting substances"
+        },
+        {
+          "left": "Lysosome",
+          "right": "Digestion"
+        }
+      ],
+      "explanation": "Each organelle has its specialty.",
+      "difficulty": 2,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.general.t08.q07",
+      "type": "true_false",
+      "prompt": "Mitochondria and plastids contain their own DNA and ribosomes.",
+      "answer": true,
+      "explanation": "True. They are semi-autonomous.",
+      "difficulty": 2,
+      "tags": ["semi-autonomous"]
+    },
+    {
+      "id": "bio.general.t08.q08",
+      "type": "single",
+      "prompt": "What does the cytoskeleton do?",
+      "options": [
+        {
+          "text": "Gives the cell shape and moves organelles",
+          "explanation": "Right."
+        },
+        {
+          "text": "Stores hereditary information",
+          "explanation": "That is DNA."
+        },
+        {
+          "text": "Digests old organelles",
+          "explanation": "That is lysosomes."
+        },
+        {
+          "text": "Makes ATP",
+          "explanation": "That is mitochondria."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is made of microtubules and microfilaments.",
+      "difficulty": 2,
+      "tags": ["cytoskeleton"]
+    },
+    {
+      "id": "bio.general.t08.q09",
+      "type": "single",
+      "prompt": "Why is it useful that lysosome enzymes are enclosed in a membrane?",
+      "options": [
+        {
+          "text": "So they digest material without destroying the rest of the cell",
+          "explanation": "Right."
+        },
+        {
+          "text": "So they can make proteins",
+          "explanation": "They break things down."
+        },
+        {
+          "text": "So they can photosynthesise",
+          "explanation": "No."
+        },
+        {
+          "text": "So they leave the cell",
+          "explanation": "They work inside."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Compartments keep incompatible reactions apart.",
+      "difficulty": 3,
+      "tags": ["compartments"]
+    },
+    {
+      "id": "bio.general.t08.q10",
+      "type": "ordering",
+      "prompt": "Put the path of a protein made for export in order.",
+      "items": [
+        "Ribosome on the rough ER",
+        "Inside the ER channels",
+        "Golgi apparatus",
+        "Vesicle to the cell membrane"
+      ],
+      "explanation": "The membrane organelles work as one system.",
+      "difficulty": 3,
+      "tags": ["system"]
+    },
+    {
+      "id": "bio.general.t08.q11",
+      "type": "single",
+      "prompt": "Which method separates nuclei, mitochondria and ribosomes from broken cells?",
+      "options": [
+        {
+          "text": "Centrifugation",
+          "explanation": "Right: by size and density."
+        },
+        {
+          "text": "Light microscopy",
+          "explanation": "It only shows them."
+        },
+        {
+          "text": "Staining",
+          "explanation": "Stains colour structures."
+        },
+        {
+          "text": "Filtering through paper",
+          "explanation": "Far too coarse."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Faster spins bring down ever smaller particles.",
+      "difficulty": 2,
+      "tags": ["methods"]
+    },
+    {
+      "id": "bio.general.t08.q12",
+      "type": "true_false",
+      "prompt": "Ribosomes can be clearly seen with a school light microscope.",
+      "answer": false,
+      "explanation": "False. They are about 20 nm, visible only with an electron microscope.",
+      "difficulty": 1,
+      "tags": ["methods"]
+    },
+    {
+      "id": "bio.general.t08.q13",
+      "type": "single",
+      "prompt": "What is cytoplasmic streaming (cyclosis)?",
+      "options": [
+        {
+          "text": "Constant movement of the cytoplasm inside a living cell",
+          "explanation": "Right."
+        },
+        {
+          "text": "Water leaving the cell",
+          "explanation": "That is osmosis."
+        },
+        {
+          "text": "Division of the cytoplasm",
+          "explanation": "That is cytokinesis."
+        },
+        {
+          "text": "Swallowing of food particles",
+          "explanation": "That is phagocytosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It helps distribute substances; in plant cells chloroplasts can be seen moving.",
+      "difficulty": 2,
+      "tags": ["cytoplasm"]
+    }
+  ],
+  "sources": ["Cell structure."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
