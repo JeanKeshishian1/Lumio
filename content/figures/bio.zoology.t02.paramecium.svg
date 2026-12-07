@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230">
+  <!-- A paramecium, about 0.2 mm long, front end on the left. -->
+  <!-- Cilia all round -->
+  <path class="thin" d="M44 92L36 86M52 74L46 66M66 60L62 50M84 50L82 40M104 44L104 34M126 42L128 32M148 42L150 32M170 44L174 34M192 48L198 38M214 54L222 46M236 62L246 56M256 74L266 70M272 90L282 88M282 110L292 112M280 132L290 136M268 150L276 158M250 162L256 172M228 170L232 180M204 172L206 182M180 170L180 180M156 166L154 176M132 164L128 174M108 162L102 172M86 158L78 166M66 150L58 156M50 136L40 140M40 116L30 116"/>
+  <!-- Body with pellicle; the oral groove dips in on the lower side -->
+  <path class="peach" d="M42 112Q40 72 80 54Q130 36 190 46Q250 56 276 96Q292 130 262 150Q232 168 196 166Q170 160 154 148Q140 138 128 150Q104 168 72 156Q44 142 42 112Z"/>
+  <path class="surface thin" d="M50 112Q50 78 84 62Q130 46 188 54Q244 64 266 98Q280 128 254 142Q228 158 196 156Q174 150 158 140Q140 128 124 142Q102 158 74 148Q52 136 50 112Z"/>
+  <!-- Cell mouth and pharynx at the end of the oral groove -->
+  <path d="M140 134Q150 120 164 112"/>
+  <!-- Trichocysts under the pellicle -->
+  <path class="thin" d="M76 70L80 78M100 60L102 68M160 54L160 62M220 64L218 72M248 84L242 90"/>
+  <!-- Macronucleus and micronucleus -->
+  <path class="lilac" d="M150 82Q178 70 204 82Q216 96 200 104Q176 112 154 104Q140 94 150 82Z"/>
+  <circle class="lilac" cx="214" cy="104" r="6"/>
+  <!-- Food vacuoles -->
+  <circle class="butter" cx="172" cy="122" r="8"/>
+  <circle class="butter" cx="118" cy="100" r="9"/>
+  <circle class="butter" cx="230" cy="124" r="7"/>
+  <!-- Contractile vacuoles (star-shaped) at both ends -->
+  <path class="sky" d="M86 100L80 86L92 94L96 80L100 94L112 88L104 100L114 110L100 108L96 120L92 108L80 114Z"/>
+  <path class="sky" d="M246 96L240 82L252 90L256 76L260 90L272 84L264 96L274 106L260 104L256 116L252 104L240 110Z"/>
+  <!-- Labels -->
+  <path class="lead" d="M56 156L36 168"/>
+  <text class="small" x="4" y="180">Cilia</text>
+  <path class="lead" d="M102 64L96 24"/>
+  <text class="small" x="96" y="18" text-anchor="middle">Trichocysts</text>
+  <path class="lead" d="M164 88L178 24"/>
+  <text class="small" x="180" y="18">Macronucleus</text>
+  <path class="lead" d="M218 100L272 46"/>
+  <text class="small" x="276" y="40">Micro-</text>
+  <text class="small" x="276" y="54">nucleus</text>
+  <path class="lead" d="M94 118L70 196"/>
+  <text class="small" x="8" y="210">Contractile vacuole</text>
+  <path class="lead" d="M142 134L170 196"/>
+  <text class="small" x="184" y="210" text-anchor="middle">Oral groove</text>
+  <path class="lead" d="M232 132L262 212"/>
+  <text class="small" x="268" y="226" text-anchor="middle">Food vacuole</text>
+  <path class="lead" d="M276 128L318 184"/>
+  <text class="small" x="336" y="198" text-anchor="end">Pellicle</text>
+</svg>

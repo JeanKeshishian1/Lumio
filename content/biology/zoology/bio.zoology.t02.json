@@ -24,7 +24,12 @@
       },
       {
         "heading": "Body and movement",
-        "body": "The paramecium is shaped like the sole of a slipper and keeps that shape, because the outer layer of its cytoplasm forms a firm, elastic covering, the **pellicle**.\n\nThousands of **cilia** cover the cell. They beat in waves like oars, so the paramecium swims blunt end first, spinning around its long axis.\n\nUnder the pellicle lie **trichocysts**, small defence organelles. When the paramecium is attacked, they shoot out as long, sticky threads."
+        "body": "The paramecium is shaped like the sole of a slipper and keeps that shape, because the outer layer of its cytoplasm forms a firm, elastic covering, the **pellicle**.\n\nThousands of **cilia** cover the cell. They beat in waves like oars, so the paramecium swims blunt end first, spinning around its long axis.\n\nUnder the pellicle lie **trichocysts**, small defence organelles. When the paramecium is attacked, they shoot out as long, sticky threads.",
+        "figure": {
+          "file": "bio.zoology.t02.paramecium.svg",
+          "alt": "A slipper-shaped paramecium covered in cilia, with a firm pellicle and trichocysts just under it. An oral groove on one side leads to the cell mouth. Inside are a large macronucleus with a small micronucleus beside it, round food vacuoles, and a star-shaped contractile vacuole near each end.",
+          "caption": "A paramecium (about 0.2 mm long): one cell, with all its organelles."
+        }
       },
       {
         "heading": "Feeding and digestion",
