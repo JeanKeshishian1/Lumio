@@ -1,0 +1,433 @@
+{
+  "id": "bio.general.t43",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c15",
+  "number": 43,
+  "title": "The gene and its properties",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What a gene is",
+        "body": "A **gene** is a section of a DNA molecule that carries the information for one **polypeptide** chain (protein) or one functional **RNA** (such as rRNA or tRNA). It is the basic unit of heredity, and it sits at a fixed place on a chromosome, its **locus**.\n\nIn 1941 **G. Beadle and E. Tatum**, working with the mould *Neurospora*, showed that each gene controls one enzyme: the **\"one gene – one enzyme\"** idea. Since many proteins are not enzymes and some consist of several chains, it was later refined to **\"one gene – one polypeptide\"**.\n\nGenes are of two main kinds:\n\n- **structural** genes code for proteins or RNAs that build the cell or do its work;\n- **regulatory** genes control when, where and how strongly other genes are expressed."
+      },
+      {
+        "heading": "Gene structure",
+        "body": "**In prokaryotes** genes are continuous, with no introns. Genes for enzymes of one pathway are often grouped in an **operon** that is read as a unit. F. **Jacob and J. Monod** described the **lac operon** of *E. coli* in 1961: a **promoter** (where RNA polymerase binds), an **operator** (an on/off switch), and several **structural genes**, controlled by a **regulator** gene whose repressor protein can block the operator.\n\n**In eukaryotes** a gene has:\n\n- a **promoter** and other **regulatory** sequences (such as enhancers) that control its activity;\n- a coding region split into **exons** (coding parts that stay in mature mRNA) and **introns** (non-coding parts cut out by splicing);\n- a **terminator** where transcription ends.\n\nSo a eukaryotic gene is **mosaic**, and it is usually much longer than the mRNA it finally gives. Only about **1–2%** of the human genome codes for proteins."
+      },
+      {
+        "heading": "Properties of genes",
+        "body": "- **Discreteness**: genes act as separate units; alleles don't blend.\n- **Stability**: a gene is passed on unchanged over many generations.\n- **Mutability** (lability): a gene can change by **mutation**, giving new alleles. This is rare but constant.\n- **Specificity**: each gene controls its own particular trait or protein.\n- **Multiple allelism**: a gene can exist in many allelic forms in a population.\n- **Pleiotropy**: one gene can affect **several traits**. In **Marfan syndrome**, one faulty gene for the protein fibrillin causes long limbs and fingers, lens dislocation and heart defects. In phenylketonuria, one enzyme defect affects the brain, skin and hair colour.\n- **Dosage effect**: the strength of a trait can depend on the number of copies of a gene.\n- **Penetrance**: the share (in %) of individuals with a given genotype who actually **show** the trait. Penetrance is **complete** (100%) if all carriers show it and **incomplete** if some don't.\n- **Expressivity**: the **degree** to which a trait shows in those who have it. Polydactyly, for example, can mean a small extra skin tag or a full extra finger.\n\nPenetrance and expressivity depend on other genes and on the **environment**."
+      }
+    ],
+    "keyPoints": [
+      "A gene is a DNA section coding for one polypeptide or functional RNA (one gene – one polypeptide).",
+      "Structural genes code for proteins/RNAs; regulatory genes control other genes.",
+      "Prokaryotic genes are continuous and often grouped in operons (lac operon: promoter, operator, structural genes, regulator).",
+      "Eukaryotic genes are mosaic: promoter, exons and introns, terminator; only 1–2% of human DNA codes for proteins.",
+      "Properties: discreteness, stability, mutability, specificity, multiple allelism, pleiotropy, dosage effect.",
+      "Penetrance = % of carriers showing a trait; expressivity = degree of its expression."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t43.f01",
+      "front": "Gene",
+      "back": "DNA section coding for one polypeptide or functional RNA."
+    },
+    {
+      "id": "bio.general.t43.f02",
+      "front": "One gene – one enzyme",
+      "back": "Beadle and Tatum, 1941 (Neurospora)."
+    },
+    {
+      "id": "bio.general.t43.f03",
+      "front": "Structural gene",
+      "back": "Codes for a protein or RNA."
+    },
+    {
+      "id": "bio.general.t43.f04",
+      "front": "Regulatory gene",
+      "back": "Controls the activity of other genes."
+    },
+    {
+      "id": "bio.general.t43.f05",
+      "front": "Operon",
+      "back": "Group of prokaryotic genes read together under one control."
+    },
+    {
+      "id": "bio.general.t43.f06",
+      "front": "Parts of the lac operon",
+      "back": "Promoter, operator, structural genes (+ regulator gene)."
+    },
+    {
+      "id": "bio.general.t43.f07",
+      "front": "Exons / introns",
+      "back": "Coding parts kept / non-coding parts removed."
+    },
+    {
+      "id": "bio.general.t43.f08",
+      "front": "Share of human DNA coding for proteins",
+      "back": "About 1–2%."
+    },
+    {
+      "id": "bio.general.t43.f09",
+      "front": "Discreteness",
+      "back": "Genes act as separate units."
+    },
+    {
+      "id": "bio.general.t43.f10",
+      "front": "Mutability",
+      "back": "Genes can change by mutation."
+    },
+    {
+      "id": "bio.general.t43.f11",
+      "front": "Pleiotropy",
+      "back": "One gene affects several traits."
+    },
+    {
+      "id": "bio.general.t43.f12",
+      "front": "Example of pleiotropy",
+      "back": "Marfan syndrome (fibrillin gene)."
+    },
+    {
+      "id": "bio.general.t43.f13",
+      "front": "Penetrance",
+      "back": "% of carriers who show the trait."
+    },
+    {
+      "id": "bio.general.t43.f14",
+      "front": "Expressivity",
+      "back": "Degree to which a trait shows."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t43.e01",
+      "prompt": "Of 200 people with a dominant allele for a disease, 160 show symptoms. What is the penetrance in %?",
+      "answer": 80,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "160 / 200 * 100",
+      "hints": [
+        "Penetrance = carriers showing the trait / all carriers × 100."
+      ],
+      "solution": "160 / 200 × 100 = **80%** (incomplete penetrance)."
+    },
+    {
+      "id": "bio.general.t43.e02",
+      "prompt": "A dominant allele has 70% penetrance. A heterozygous parent and a homozygous recessive parent have a child. What is the probability, in %, that the child shows the trait?",
+      "answer": 35,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0.5 * 0.7 * 100",
+      "hints": [
+        "First find P(child inherits the allele).",
+        "Then multiply by the penetrance."
+      ],
+      "solution": "1. Aa × aa: P(Aa) = 1/2.\n2. 1/2 × 0.70 = 0.35 = **35%**."
+    },
+    {
+      "id": "bio.general.t43.e03",
+      "prompt": "A protein has 250 amino acids. How many nucleotides are in the coding (exon) part of its mRNA, not counting the stop codon?",
+      "answer": 750,
+      "unit": "nucleotides",
+      "tolerance": 0,
+      "check": "250 * 3",
+      "hints": ["One codon of 3 nucleotides per amino acid."],
+      "solution": "250 × 3 = **750** nucleotides."
+    },
+    {
+      "id": "bio.general.t43.e04",
+      "prompt": "A eukaryotic gene is 4,500 base pairs long from start to stop codon, and its exons total 1,200 base pairs. What percentage of this stretch is introns? Round to one decimal.",
+      "answer": 73.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(4500 - 1200) / 4500 * 100",
+      "hints": ["Introns = whole length − exons."],
+      "solution": "1. Introns = 4,500 − 1,200 = 3,300 bp.\n2. 3,300 / 4,500 × 100 = **73.3%**."
+    },
+    {
+      "id": "bio.general.t43.e05",
+      "prompt": "The exons of a gene (including the stop codon) total 903 base pairs. How many amino acids does its protein have?",
+      "answer": 300,
+      "unit": "amino acids",
+      "tolerance": 0,
+      "check": "903 / 3 - 1",
+      "hints": ["Divide by 3 for codons.", "The last codon is a stop codon."],
+      "solution": "1. 903 / 3 = 301 codons.\n2. Minus the stop codon = **300** amino acids."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t43.q01",
+      "type": "single",
+      "prompt": "What is a gene?",
+      "options": [
+        {
+          "text": "A section of DNA coding for one polypeptide or functional RNA",
+          "explanation": "Right."
+        },
+        {
+          "text": "A whole chromosome",
+          "explanation": "A chromosome has many genes."
+        },
+        {
+          "text": "A protein",
+          "explanation": "Genes code for proteins."
+        },
+        {
+          "text": "A cell organelle",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is the unit of heredity.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t43.q02",
+      "type": "matching",
+      "prompt": "Match each property of genes to its meaning.",
+      "pairs": [
+        {
+          "left": "Pleiotropy",
+          "right": "One gene affects several traits"
+        },
+        {
+          "left": "Penetrance",
+          "right": "% of carriers that show the trait"
+        },
+        {
+          "left": "Expressivity",
+          "right": "How strongly the trait shows"
+        },
+        {
+          "left": "Mutability",
+          "right": "Ability to change by mutation"
+        }
+      ],
+      "explanation": "Penetrance asks whether; expressivity asks how much.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "bio.general.t43.q03",
+      "type": "single",
+      "prompt": "Marfan syndrome causes long fingers, lens dislocation and heart defects from one faulty gene. What does this show?",
+      "options": [
+        {
+          "text": "Pleiotropy",
+          "explanation": "Right."
+        },
+        {
+          "text": "Polygeny",
+          "explanation": "That is many genes, one trait."
+        },
+        {
+          "text": "Linkage",
+          "explanation": "No."
+        },
+        {
+          "text": "Codominance",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One gene, several effects.",
+      "difficulty": 2,
+      "tags": ["pleiotropy"]
+    },
+    {
+      "id": "bio.general.t43.q04",
+      "type": "numeric",
+      "prompt": "Of 50 carriers of an allele, 45 show the trait. What is the penetrance in %?",
+      "answer": 90,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "45 / 50 * 100",
+      "explanation": "45 / 50 × 100 = 90%.",
+      "difficulty": 2,
+      "tags": ["penetrance"]
+    },
+    {
+      "id": "bio.general.t43.q05",
+      "type": "true_false",
+      "prompt": "Eukaryotic genes usually contain introns, while bacterial genes usually don't.",
+      "answer": true,
+      "explanation": "True. Eukaryotic genes are mosaic.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.general.t43.q06",
+      "type": "matching",
+      "prompt": "Match each part of the lac operon system to its role.",
+      "pairs": [
+        {
+          "left": "Promoter",
+          "right": "Where RNA polymerase binds"
+        },
+        {
+          "left": "Operator",
+          "right": "On/off switch"
+        },
+        {
+          "left": "Structural genes",
+          "right": "Code for enzymes"
+        },
+        {
+          "left": "Regulator gene",
+          "right": "Codes for the repressor"
+        }
+      ],
+      "explanation": "Described by Jacob and Monod in 1961.",
+      "difficulty": 3,
+      "tags": ["operon"]
+    },
+    {
+      "id": "bio.general.t43.q07",
+      "type": "fill_blank",
+      "prompt": "Beadle and Tatum proposed the idea of \"one gene – one ___\".",
+      "answer": ["enzyme"],
+      "explanation": "Later refined to one gene – one polypeptide.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t43.q08",
+      "type": "single",
+      "prompt": "What do regulatory genes do?",
+      "options": [
+        {
+          "text": "Control when and how strongly other genes are expressed",
+          "explanation": "Right."
+        },
+        {
+          "text": "Code for structural proteins only",
+          "explanation": "Those are structural genes."
+        },
+        {
+          "text": "Make ribosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "Copy DNA",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They switch genes on and off.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t43.q09",
+      "type": "single",
+      "prompt": "Two people with the same polydactyly allele have, respectively, a small skin tag and a full extra finger. Which property is this?",
+      "options": [
+        {
+          "text": "Variable expressivity",
+          "explanation": "Right."
+        },
+        {
+          "text": "Incomplete penetrance",
+          "explanation": "Both show the trait."
+        },
+        {
+          "text": "Pleiotropy",
+          "explanation": "That is several traits."
+        },
+        {
+          "text": "Discreteness",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The trait shows to different degrees.",
+      "difficulty": 3,
+      "tags": ["expressivity"]
+    },
+    {
+      "id": "bio.general.t43.q10",
+      "type": "multiple",
+      "prompt": "Which are properties of genes? Select all that apply.",
+      "options": [
+        {
+          "text": "Stability",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Specificity",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Discreteness",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Genes are stable, specific and discrete, yet can mutate.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "bio.general.t43.q11",
+      "type": "true_false",
+      "prompt": "Most of the human genome codes for proteins.",
+      "answer": false,
+      "explanation": "False. Only about 1–2% does.",
+      "difficulty": 2,
+      "tags": ["genome"]
+    },
+    {
+      "id": "bio.general.t43.q12",
+      "type": "single",
+      "prompt": "What does incomplete penetrance mean?",
+      "options": [
+        {
+          "text": "Some individuals with the genotype don't show the trait",
+          "explanation": "Right."
+        },
+        {
+          "text": "The trait shows weakly in everyone",
+          "explanation": "That is expressivity."
+        },
+        {
+          "text": "The gene has no effect",
+          "explanation": "No."
+        },
+        {
+          "text": "The gene is lethal",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Penetrance below 100%.",
+      "difficulty": 2,
+      "tags": ["penetrance"]
+    }
+  ],
+  "sources": ["Gene and its properties."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12, 15 and 16, and the NHGRI Talking Glossary)",
+    "reviewedAt": "2026-12-07"
+  }
+}
