@@ -1,0 +1,405 @@
+{
+  "id": "bio.general.t33",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c11",
+  "number": 33,
+  "title": "Types of inheritance",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Heredity and inheritance",
+        "body": "**Heredity** is the property of living things to pass on their traits. **Inheritance** is the actual **process** of passing genetic information from one generation to the next, through gametes in sexual reproduction or body cells in asexual reproduction.\n\nInheritance can be classified in several ways: by **where the genes are** in the cell (nuclear or cytoplasmic), by **how many genes** control the trait (monogenic or polygenic), and by **which chromosome** carries them (autosomal or sex-linked)."
+      },
+      {
+        "heading": "Nuclear and cytoplasmic inheritance",
+        "body": "**Nuclear (chromosomal) inheritance** is due to genes in the **chromosomes of the nucleus**. Both parents contribute equally, since the egg and sperm each bring one haploid set. Most traits are inherited this way and follow **Mendel's laws**.\n\n**Cytoplasmic (extranuclear) inheritance** is due to DNA outside the nucleus: in **mitochondria** and, in plants, in **plastids** (chloroplasts). The egg has a large cytoplasm full of these organelles, while the sperm contributes practically none, so cytoplasmic traits are passed on **through the mother** (**maternal inheritance**). They don't follow Mendel's ratios.\n\nExamples: leaf **variegation** in some plants (studied by C. Correns in 1909 in the four-o'clock plant), and human **mitochondrial diseases** such as Leber hereditary optic neuropathy, which a mother passes to all her children but an affected father to none."
+      },
+      {
+        "heading": "Monogenic and polygenic inheritance",
+        "body": "**Monogenic** inheritance: the trait is controlled by **one gene**. Such traits usually show clear-cut, **discrete** classes (yellow or green, normal or affected). Examples: pea seed colour, ABO blood groups, and diseases like **phenylketonuria**, **cystic fibrosis** and **sickle cell anaemia**.\n\n**Polygenic** inheritance: the trait is controlled by **many genes**, each adding a small effect, together with the environment. Such traits show **continuous variation**, a smooth range of values with most people near the middle. Examples: **height**, **skin colour**, body weight and blood pressure."
+      },
+      {
+        "heading": "Autosomal and sex-linked inheritance",
+        "body": "**Autosomal** inheritance: the gene lies on one of the **22 pairs of autosomes**. The trait appears equally often in **males and females**.\n\n- **Autosomal dominant**: one copy of the allele is enough; affected people usually have an affected parent. Examples: **Huntington's disease**, polydactyly, achondroplasia (a form of short stature).\n- **Autosomal recessive**: two copies are needed; affected children are often born to two healthy **carriers** (Aa × Aa). Examples: **albinism**, phenylketonuria, cystic fibrosis.\n\n**Sex-linked** inheritance: the gene lies on a **sex chromosome**.\n\n- **X-linked**: genes on the X chromosome. Men have only one X, so a single recessive allele shows in a man. **X-linked recessive** disorders, such as **haemophilia A**, **red-green colour blindness** and Duchenne muscular dystrophy, are therefore much more common in **men**. A man passes his X to **all daughters** and to **no sons**. Women are usually healthy **carriers** (XᴴXʰ).\n- **Y-linked** (holandric): genes on the Y chromosome pass only **from father to son**, for example the **SRY** gene that triggers male development.\n\n| Type | Key sign |\n| --- | --- |\n| Autosomal | Both sexes equally |\n| X-linked recessive | Mostly men; passed through carrier mothers |\n| Y-linked | Only men; father to all sons |\n| Cytoplasmic | Only through the mother |"
+      }
+    ],
+    "keyPoints": [
+      "Inheritance is the process of passing genetic information to the next generation.",
+      "Nuclear inheritance (chromosomes) follows Mendel; cytoplasmic (mitochondria, plastids) passes only through the mother.",
+      "Monogenic traits (one gene) give discrete classes; polygenic traits (many genes) give continuous variation, like height.",
+      "Autosomal traits appear in both sexes equally: dominant (Huntington's) or recessive (albinism, PKU, cystic fibrosis).",
+      "X-linked recessive disorders (haemophilia, colour blindness) are mostly in men; fathers pass X to daughters only.",
+      "Y-linked genes go from father to all sons (e.g. SRY)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t33.f01",
+      "front": "Inheritance",
+      "back": "Process of passing genetic information to offspring."
+    },
+    {
+      "id": "bio.general.t33.f02",
+      "front": "Nuclear inheritance",
+      "back": "Genes in nuclear chromosomes; both parents contribute."
+    },
+    {
+      "id": "bio.general.t33.f03",
+      "front": "Cytoplasmic inheritance",
+      "back": "Genes in mitochondria or plastids; through the mother."
+    },
+    {
+      "id": "bio.general.t33.f04",
+      "front": "Example of cytoplasmic inheritance",
+      "back": "Leaf variegation; mitochondrial diseases."
+    },
+    {
+      "id": "bio.general.t33.f05",
+      "front": "Monogenic trait",
+      "back": "Controlled by one gene; discrete classes."
+    },
+    {
+      "id": "bio.general.t33.f06",
+      "front": "Polygenic trait",
+      "back": "Controlled by many genes; continuous variation."
+    },
+    {
+      "id": "bio.general.t33.f07",
+      "front": "Examples of polygenic traits",
+      "back": "Height, skin colour, weight."
+    },
+    {
+      "id": "bio.general.t33.f08",
+      "front": "Autosomal dominant examples",
+      "back": "Huntington's disease, polydactyly, achondroplasia."
+    },
+    {
+      "id": "bio.general.t33.f09",
+      "front": "Autosomal recessive examples",
+      "back": "Albinism, phenylketonuria, cystic fibrosis."
+    },
+    {
+      "id": "bio.general.t33.f10",
+      "front": "X-linked recessive examples",
+      "back": "Haemophilia A, colour blindness, Duchenne muscular dystrophy."
+    },
+    {
+      "id": "bio.general.t33.f11",
+      "front": "Why X-linked recessive disorders hit men more",
+      "back": "Men have only one X chromosome."
+    },
+    {
+      "id": "bio.general.t33.f12",
+      "front": "Carrier",
+      "back": "Heterozygous person with a recessive allele and no symptoms."
+    },
+    {
+      "id": "bio.general.t33.f13",
+      "front": "Y-linked (holandric) inheritance",
+      "back": "Passed only from father to son."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t33.q01",
+      "type": "matching",
+      "prompt": "Match each type of inheritance to its key sign.",
+      "pairs": [
+        {
+          "left": "Cytoplasmic",
+          "right": "Passed only through the mother"
+        },
+        {
+          "left": "Y-linked",
+          "right": "Father to all sons"
+        },
+        {
+          "left": "Polygenic",
+          "right": "Continuous variation"
+        },
+        {
+          "left": "Autosomal",
+          "right": "Both sexes affected equally"
+        }
+      ],
+      "explanation": "Each type leaves a typical pattern.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t33.q02",
+      "type": "single",
+      "prompt": "Why are mitochondrial traits inherited only from the mother?",
+      "options": [
+        {
+          "text": "The egg provides the cytoplasm and mitochondria; the sperm provides practically none",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mitochondrial genes are on the X chromosome",
+          "explanation": "They are in mitochondrial DNA."
+        },
+        {
+          "text": "Fathers have no mitochondria",
+          "explanation": "They do."
+        },
+        {
+          "text": "Mitochondrial genes are always dominant",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This is maternal inheritance.",
+      "difficulty": 2,
+      "tags": ["cytoplasmic"]
+    },
+    {
+      "id": "bio.general.t33.q03",
+      "type": "multiple",
+      "prompt": "Which traits are polygenic? Select all that apply.",
+      "options": [
+        {
+          "text": "Height",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Skin colour",
+          "explanation": "Yes."
+        },
+        {
+          "text": "ABO blood group",
+          "explanation": "No: one gene with several alleles."
+        },
+        {
+          "text": "Body weight",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Polygenic traits vary continuously.",
+      "difficulty": 2,
+      "tags": ["polygenic"]
+    },
+    {
+      "id": "bio.general.t33.q04",
+      "type": "single",
+      "prompt": "Which disease is an example of monogenic inheritance?",
+      "options": [
+        {
+          "text": "Cystic fibrosis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Variation in height",
+          "explanation": "Polygenic."
+        },
+        {
+          "text": "Skin colour",
+          "explanation": "Polygenic."
+        },
+        {
+          "text": "Variegated leaves",
+          "explanation": "Cytoplasmic."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is caused by one gene (CFTR).",
+      "difficulty": 2,
+      "tags": ["monogenic"]
+    },
+    {
+      "id": "bio.general.t33.q05",
+      "type": "matching",
+      "prompt": "Match each condition to its type of inheritance.",
+      "pairs": [
+        {
+          "left": "Huntington's disease",
+          "right": "Autosomal dominant"
+        },
+        {
+          "left": "Albinism",
+          "right": "Autosomal recessive"
+        },
+        {
+          "left": "Haemophilia A",
+          "right": "X-linked recessive"
+        },
+        {
+          "left": "Leber optic neuropathy",
+          "right": "Mitochondrial (cytoplasmic)"
+        }
+      ],
+      "explanation": "Common exam examples.",
+      "difficulty": 3,
+      "tags": ["diseases"]
+    },
+    {
+      "id": "bio.general.t33.q06",
+      "type": "single",
+      "prompt": "Why is colour blindness much more common in men?",
+      "options": [
+        {
+          "text": "Men have one X, so one recessive allele shows",
+          "explanation": "Right."
+        },
+        {
+          "text": "The gene is on the Y chromosome",
+          "explanation": "It is on the X."
+        },
+        {
+          "text": "Men have more autosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "The allele is dominant in men only",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Women need two copies to be affected.",
+      "difficulty": 2,
+      "tags": ["X-linked"]
+    },
+    {
+      "id": "bio.general.t33.q07",
+      "type": "numeric",
+      "prompt": "A man with haemophilia (XʰY) and a non-carrier woman have children. What percentage of their daughters will be carriers?",
+      "answer": 100,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100",
+      "explanation": "Every daughter gets his Xʰ and a normal X from her mother: all are carriers.",
+      "difficulty": 3,
+      "tags": ["X-linked", "calculation"]
+    },
+    {
+      "id": "bio.general.t33.q08",
+      "type": "true_false",
+      "prompt": "A father with haemophilia passes the disease gene to his sons.",
+      "answer": false,
+      "explanation": "False. Sons get his Y chromosome, not his X.",
+      "difficulty": 2,
+      "tags": ["X-linked"]
+    },
+    {
+      "id": "bio.general.t33.q09",
+      "type": "fill_blank",
+      "prompt": "A healthy woman with one haemophilia allele (XᴴXʰ) is called a ___.",
+      "answer": ["carrier"],
+      "explanation": "She can pass the allele to half her sons.",
+      "difficulty": 2,
+      "tags": ["carrier"]
+    },
+    {
+      "id": "bio.general.t33.q10",
+      "type": "single",
+      "prompt": "Which pattern shows Y-linked inheritance?",
+      "options": [
+        {
+          "text": "Passed from father to all his sons, never to daughters",
+          "explanation": "Right."
+        },
+        {
+          "text": "Passed from mother to all children",
+          "explanation": "That is mitochondrial."
+        },
+        {
+          "text": "Equally common in both sexes",
+          "explanation": "That is autosomal."
+        },
+        {
+          "text": "Skips generations through female carriers",
+          "explanation": "That is X-linked recessive."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only males carry a Y.",
+      "difficulty": 2,
+      "tags": ["Y-linked"]
+    },
+    {
+      "id": "bio.general.t33.q11",
+      "type": "single",
+      "prompt": "Two healthy parents have a child with albinism. What are the parents' genotypes?",
+      "options": [
+        {
+          "text": "Both Aa (carriers)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both AA",
+          "explanation": "They couldn't have an aa child."
+        },
+        {
+          "text": "Both aa",
+          "explanation": "They would have albinism."
+        },
+        {
+          "text": "AA and aa",
+          "explanation": "All children would be Aa."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each parent passed on one recessive allele.",
+      "difficulty": 3,
+      "tags": ["autosomal recessive"]
+    },
+    {
+      "id": "bio.general.t33.q12",
+      "type": "true_false",
+      "prompt": "In nuclear inheritance, the mother and father contribute equally to the child's nuclear genes.",
+      "answer": true,
+      "explanation": "True. Each gamete brings one haploid set.",
+      "difficulty": 2,
+      "tags": ["nuclear"]
+    },
+    {
+      "id": "bio.general.t33.q13",
+      "type": "single",
+      "prompt": "What is the difference between heredity and inheritance?",
+      "options": [
+        {
+          "text": "Heredity is the property; inheritance is the process of passing on genes",
+          "explanation": "Right."
+        },
+        {
+          "text": "They mean opposite things",
+          "explanation": "No."
+        },
+        {
+          "text": "Heredity is about plants only",
+          "explanation": "No."
+        },
+        {
+          "text": "Inheritance is about acquired traits only",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The two terms are closely linked.",
+      "difficulty": 2,
+      "tags": ["definition"]
+    }
+  ],
+  "sources": [
+    "Heredity and inheritance. Types of inheritance (nuclear, cytoplasmic, monogenic, polygenic, autosomal, sex-linked)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12 and 13, and MedlinePlus Genetics: inheritance patterns)",
+    "reviewedAt": "2026-12-07"
+  }
+}
