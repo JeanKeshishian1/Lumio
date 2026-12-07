@@ -1,0 +1,118 @@
+{
+  "id": "bio.general.c13.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t37", "bio.general.t38"],
+  "questions": [
+    {
+      "id": "bio.general.c13.pair1.q01",
+      "type": "single",
+      "prompt": "Which pair of alleles shows codominance?",
+      "options": [
+        {
+          "text": "Iᴬ and Iᴮ",
+          "explanation": "Right: both antigens are made."
+        },
+        {
+          "text": "D and d",
+          "explanation": "D is fully dominant."
+        },
+        {
+          "text": "Iᴬ and i",
+          "explanation": "Iᴬ is dominant over i."
+        },
+        {
+          "text": "Iᴮ and i",
+          "explanation": "Iᴮ is dominant over i."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Group AB shows both.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c13.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each person to their genotype.",
+      "pairs": [
+        {
+          "left": "Group O, Rh−",
+          "right": "ii dd"
+        },
+        {
+          "left": "Group AB, Rh−",
+          "right": "IᴬIᴮ dd"
+        },
+        {
+          "left": "Group O, Rh+ (heterozygous)",
+          "right": "ii Dd"
+        }
+      ],
+      "explanation": "Write both genes together.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c13.pair1.q03",
+      "type": "numeric",
+      "prompt": "Parents are Iᴬi Dd and Iᴮi Dd. What percentage of their children are expected to be group O and Rh−? Round to one decimal.",
+      "answer": 6.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "0.25 * 0.25 * 100",
+      "explanation": "P(ii) = 1/4 and P(dd) = 1/4: 1/16 = 6.25%.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c13.pair1.q04",
+      "type": "true_false",
+      "prompt": "An Rh− mother with an Rh− baby is at risk of Rh conflict.",
+      "answer": false,
+      "explanation": "False. The baby has no D antigen to provoke antibodies.",
+      "difficulty": 2,
+      "tags": ["Rh"]
+    },
+    {
+      "id": "bio.general.c13.pair1.q05",
+      "type": "single",
+      "prompt": "A man with group O receives group A red cells. What happens?",
+      "options": [
+        {
+          "text": "His anti-A antibodies clump the donor cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "Nothing: O can receive any blood",
+          "explanation": "O is the universal donor, not recipient."
+        },
+        {
+          "text": "His cells turn group A",
+          "explanation": "No."
+        },
+        {
+          "text": "The donor cells destroy his anti-B",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Group O plasma has anti-A and anti-B.",
+      "difficulty": 2,
+      "tags": ["ABO"]
+    },
+    {
+      "id": "bio.general.c13.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "The Rh-negative genotype is ___.",
+      "answer": ["dd"],
+      "explanation": "Rh+ is DD or Dd.",
+      "difficulty": 2,
+      "tags": ["Rh"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and OpenStax Anatomy and Physiology 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
