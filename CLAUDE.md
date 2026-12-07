@@ -37,19 +37,25 @@ decision changes.
 - Friendly, short, encouraging. No guilt-tripping in reminders or streak messages.
 - Content is English, aimed at a pre-medical entrance exam level.
 
-## Planned repository layout
+## Repository layout
 
 ```
-app/                    Next.js routes (today, learn, review, progress, me, quick/[id])
+app/(app)/              signed-in screens: Today (page.tsx), learn, review,
+                        progress, me, quick/[id]; nav lives in components/shell/
+app/                    root layout, sign-in, auth/confirm, offline, manifest
 components/             UI components (ui/ for primitives, feature folders otherwise)
 lib/domain/             PURE rule logic: streak, freezes, ladder, review schedule,
                         reminder time picking, XP/levels, progress math, study schedule
-lib/content/            content schema (Zod) and loaders
-lib/supabase/           clients, typed queries
-content/                syllabus.json, topic JSON files, ladder quiz banks, PROMPT.md
+lib/learn/, lib/quiz/   learning flow, quiz drawing and grading over content + saved work
+lib/content/            content schema (Zod), loaders, registry.ts, check rules
+lib/supabase/           clients, generated types
+lib/push/               Web Push (VAPID, WebCrypto, no dependencies)
+content/                syllabus.json, PROMPT.md, biology/ and chemistry/ topic files,
+                        quizzes/ (ladder banks and section exams), figures/ (SVGs)
 supabase/migrations/    SQL migrations (the only way to change the schema)
-jobs/                   scheduled job handlers for Cron Triggers (import from lib/domain)
-scripts/                content:check and other dev scripts
+jobs/                   Cron Trigger handlers (close-day, reminders); import lib/domain
+worker.ts               Worker entry: Next.js fetch handler plus scheduled jobs
+scripts/                content:check, vapid:keys
 docs/PLAN.md            product and build plan
 ```
 
@@ -85,14 +91,41 @@ docs/PLAN.md            product and build plan
 
 ## Content workflow
 
+All 129 topics and their quiz banks are written and reviewed. CI runs
+`content:check -- --require-all`, so every syllabus topic must keep a file.
+
 1. Syllabus lives in `content/syllabus.json` (extracted from the two PDFs in the
    project files, hand-checked).
-2. Write or regenerate one topic file at a time following `content/PROMPT.md`.
+2. Write or regenerate one topic file at a time following `content/PROMPT.md`,
+   and add new files to `lib/content/registry.ts`.
 3. Run `npm run content:check` (schema, ID uniqueness, coverage, answer ranges,
-   numeric answers, ladder bank sizes). It must pass before committing.
+   numeric answers recomputed from each `check` expression, ladder bank sizes).
+   It must pass before committing.
 4. New files are `review.status: "draft"` until facts and answers are checked;
    only then set `"reviewed"`. Never mark content reviewed without checking it.
 5. Each question needs an explanation; choice questions explain each wrong option.
+
+### Fact-checking (reviewed content)
+
+- Check against sources you actually open (OpenStax, IUPAC, NIST, Wikipedia,
+  reputable references), not from memory.
+- `reviewedBy` names only the sources that were opened, e.g.
+  `"Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 4.3)"`.
+  Quiz banks point to the sources of their topics and say numeric answers were
+  recomputed.
+- Read everything line by line: lesson text, key points, every flashcard, every
+  question, every option explanation and every exercise. Cards and questions
+  must agree with the corrected lesson text.
+- When a school book and a reference disagree, teach what the reference says
+  and explain the difference briefly.
+
+### Lesson pictures
+
+- A section may carry `figure: {file, alt, caption?}`, at most 3 per topic, only
+  when seeing it helps.
+- Own line-art SVG in `content/figures/<topic-id>.<name>.svg`; colours only via
+  the classes in `lib/content/svg.ts`.
+- Dark mode shows the same light drawing on a cream panel.
 
 ## Commands
 
@@ -103,14 +136,14 @@ npm run format         # Prettier (format:check in CI)
 npm run typecheck      # next typegen + tsc --noEmit
 npm test               # Vitest unit tests
 npm run preview        # build as a Cloudflare Worker and run locally
-npm run e2e            # Playwright smoke tests (added later)
 npm run content:check  # validate content/ (-- --require-all: every topic needs a file)
+npm run vapid:keys     # generate a VAPID key pair for push
 npm run db:start       # local Supabase (Docker); db:reset applies migrations
 npm run db:types       # regenerate lib/supabase/database.types.ts
 ```
 
-Before opening a PR: lint, format check, typecheck, tests (and `content:check`
-once it exists) must pass. CI also builds the Cloudflare Worker.
+Before opening a PR: lint, format check, typecheck, tests and `content:check`
+must pass. CI also builds the Cloudflare Worker.
 
 ## Next.js version notes
 
