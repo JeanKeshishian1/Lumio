@@ -1,0 +1,140 @@
+{
+  "id": "bio.general.c06.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t16", "bio.general.t17"],
+  "questions": [
+    {
+      "id": "bio.general.c06.pair1.q01",
+      "type": "single",
+      "prompt": "Which statement links the chromosome rule of continuity to the genetic code?",
+      "options": [
+        {
+          "text": "DNA copied before division passes the same coded genes to daughter cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "Each chromosome carries a different genetic code",
+          "explanation": "The code is the same for all genes."
+        },
+        {
+          "text": "Chromosomes are rebuilt from amino acids",
+          "explanation": "No: from existing DNA."
+        },
+        {
+          "text": "The code changes in every generation",
+          "explanation": "It is stable and universal."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chromosomes arise only from chromosomes, and the code read from them stays the same.",
+      "difficulty": 2,
+      "tags": ["chromosomes", "code"]
+    },
+    {
+      "id": "bio.general.c06.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each number to what it counts.",
+      "pairs": [
+        {
+          "left": "46",
+          "right": "Chromosomes in a human body cell"
+        },
+        {
+          "left": "23",
+          "right": "Chromosomes in a human gamete"
+        },
+        {
+          "left": "64",
+          "right": "Codons in the genetic code"
+        },
+        {
+          "left": "3",
+          "right": "Stop codons"
+        }
+      ],
+      "explanation": "Keep the cell numbers and the code numbers apart.",
+      "difficulty": 2,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "bio.general.c06.pair1.q03",
+      "type": "true_false",
+      "prompt": "Humans and dogs have different chromosome numbers but use the same genetic code.",
+      "answer": true,
+      "explanation": "True. Chromosome number is species-specific; the code is universal.",
+      "difficulty": 2,
+      "tags": ["universal"]
+    },
+    {
+      "id": "bio.general.c06.pair1.q04",
+      "type": "numeric",
+      "prompt": "A protein of 120 amino acids is coded by a gene. How many nucleotides does its coding mRNA have, including the stop codon?",
+      "answer": 363,
+      "unit": "nucleotides",
+      "tolerance": 0,
+      "check": "120 * 3 + 3",
+      "explanation": "120 × 3 = 360, plus 3 for the stop codon = 363.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c06.pair1.q05",
+      "type": "single",
+      "prompt": "Tryptophan has only one codon, UGG. Which pair of amino acids both have a single codon?",
+      "options": [
+        {
+          "text": "Methionine and tryptophan",
+          "explanation": "Right."
+        },
+        {
+          "text": "Leucine and serine",
+          "explanation": "They have six codons each."
+        },
+        {
+          "text": "Phenylalanine and glycine",
+          "explanation": "They have two and four."
+        },
+        {
+          "text": "Arginine and methionine",
+          "explanation": "Arginine has six."
+        }
+      ],
+      "answer": 0,
+      "explanation": "All other amino acids have two or more codons.",
+      "difficulty": 2,
+      "tags": ["code"]
+    },
+    {
+      "id": "bio.general.c06.pair1.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "Homologous chromosomes carry the same genes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "One codon can code for two amino acids",
+          "explanation": "No: the code is unambiguous."
+        },
+        {
+          "text": "Gametes are haploid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "AUG both starts translation and codes for methionine",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 2, 3],
+      "explanation": "The code is degenerate but never ambiguous.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10, 13 and 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}
