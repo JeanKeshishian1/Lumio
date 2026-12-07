@@ -1,0 +1,474 @@
+{
+  "id": "bio.general.t03",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c01",
+  "number": 3,
+  "title": "Nucleic acids: DNA and RNA",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Nucleotides",
+        "body": "**Nucleic acids** were discovered by **Friedrich Miescher** in 1869 in cell nuclei (hence the name). They are polymers whose monomers are **nucleotides**. Each nucleotide has three parts:\n\n1. a **nitrogenous base**: **adenine (A)**, **guanine (G)**, **cytosine (C)**, **thymine (T)** or **uracil (U)**;\n2. a five-carbon sugar (**pentose**): **deoxyribose** in DNA, **ribose** in RNA;\n3. a **phosphate group** (phosphoric acid residue).\n\nNucleotides join into a chain by strong covalent bonds between the **sugar of one** and the **phosphate of the next**, so every chain has a sugar-phosphate backbone with bases sticking out to one side."
+      },
+      {
+        "heading": "DNA: the double helix",
+        "body": "**DNA** (deoxyribonucleic acid) contains the bases **A, G, C and T**. Its structure was worked out in **1953** by **James Watson and Francis Crick**, using X-ray images made by Rosalind Franklin and Maurice Wilkins.\n\n- DNA has **two chains** wound around each other in a **double helix**. The chains run in **opposite directions** (antiparallel).\n- The bases face inwards and pair by **hydrogen bonds** following the rule of **complementarity**: **A pairs with T (2 hydrogen bonds)** and **G pairs with C (3 hydrogen bonds)**. So the sequence of one chain fixes the other: opposite A-T-G-C stands T-A-C-G.\n- From this follow **Chargaff's rules**: in any DNA, **A = T** and **G = C**, so **A + G = T + C** (purines equal pyrimidines).\n- The helix is about **2 nm** wide; one full turn holds **10 base pairs** and is **3.4 nm** long, so neighbouring pairs are **0.34 nm** apart.\n\nIn eukaryotes DNA is mainly in the **nucleus**, wrapped around proteins in the **chromosomes**; small circular DNA molecules are also found in **mitochondria** and **plastids**. Bacteria have one circular DNA in the **nucleoid**.\n\n**Functions**: DNA **stores hereditary information** as the sequence of its nucleotides (a section coding for one protein is a **gene**), **passes it on** to daughter cells, and **directs protein synthesis** through RNA."
+      },
+      {
+        "heading": "Replication",
+        "body": "Before a cell divides, its DNA copies itself (**replication**, or self-doubling). Enzymes unwind the helix and separate the chains. Each old chain is a **template**: the enzyme **DNA polymerase** builds a new chain alongside it, adding complementary nucleotides (A opposite T, G opposite C). The result is **two identical DNA molecules**, each with **one old and one new chain**. This is why replication is called **semi-conservative**. It makes sure that each daughter cell gets exactly the same genetic information."
+      },
+      {
+        "heading": "RNA",
+        "body": "**RNA** (ribonucleic acid) contains **ribose** and the bases **A, G, C and U**: **uracil replaces thymine** and pairs with A. RNA is usually a **single chain** and much shorter than DNA. It is made on a DNA template (**transcription**) in the nucleus and works mostly in the cytoplasm. There are three main types:\n\n| Type | Share of cell RNA | Function |\n|---|---|---|\n| **mRNA** (messenger) | a few % | Carries the copy of a gene from DNA to the ribosomes |\n| **tRNA** (transfer) | about 10% | Smallest; brings amino acids to the ribosome; cloverleaf shape with an **anticodon** |\n| **rRNA** (ribosomal) | about 80% | With proteins, builds **ribosomes** |\n\nIn some viruses (influenza, HIV) RNA, not DNA, carries the genetic information.\n\n**ATP** (adenosine triphosphate) is also a nucleotide: adenine, ribose and **three phosphate groups**. Splitting off the last phosphate (ATP → ADP + phosphate) releases energy (roughly 30–40 kJ per mole), so ATP is the cell's universal **energy currency**."
+      },
+      {
+        "heading": "DNA and RNA compared",
+        "body": "| | DNA | RNA |\n|---|---|---|\n| Sugar | Deoxyribose | Ribose |\n| Bases | A, G, C, **T** | A, G, C, **U** |\n| Chains | Two (double helix) | One |\n| Size | Very long | Much shorter |\n| Where | Nucleus (also mitochondria, plastids) | Nucleus, cytoplasm, ribosomes |\n| Copies itself | Yes (replication) | No, made on DNA |\n| Job | Stores hereditary information | Uses it to make proteins |"
+      }
+    ],
+    "keyPoints": [
+      "Nucleic acids are polymers of nucleotides: a base + a pentose + a phosphate.",
+      "DNA: deoxyribose, bases A, G, C, T; two antiparallel chains in a double helix (Watson and Crick, 1953).",
+      "Complementarity: A–T (2 hydrogen bonds), G–C (3). Chargaff: A = T, G = C.",
+      "Helix: 2 nm wide, 10 pairs per 3.4 nm turn, 0.34 nm per pair.",
+      "Replication is semi-conservative: each new DNA has one old and one new chain.",
+      "RNA: ribose, U instead of T, single chain; mRNA, tRNA, rRNA. ATP is a nucleotide that carries energy."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t03.f01",
+      "front": "Three parts of a nucleotide",
+      "back": "Nitrogenous base, pentose sugar, phosphate group."
+    },
+    {
+      "id": "bio.general.t03.f02",
+      "front": "Sugar of DNA / RNA",
+      "back": "Deoxyribose / ribose."
+    },
+    {
+      "id": "bio.general.t03.f03",
+      "front": "Bases of DNA",
+      "back": "Adenine, guanine, cytosine, thymine."
+    },
+    {
+      "id": "bio.general.t03.f04",
+      "front": "Base in RNA instead of thymine",
+      "back": "Uracil."
+    },
+    {
+      "id": "bio.general.t03.f05",
+      "front": "Complementary pairs",
+      "back": "A–T (A–U in RNA) and G–C."
+    },
+    {
+      "id": "bio.general.t03.f06",
+      "front": "Hydrogen bonds in A–T and G–C",
+      "back": "2 and 3."
+    },
+    {
+      "id": "bio.general.t03.f07",
+      "front": "Chargaff's rules",
+      "back": "A = T, G = C, so A + G = T + C."
+    },
+    {
+      "id": "bio.general.t03.f08",
+      "front": "Who proposed the double helix",
+      "back": "Watson and Crick, 1953."
+    },
+    {
+      "id": "bio.general.t03.f09",
+      "front": "Distance between base pairs",
+      "back": "0.34 nm (10 pairs per 3.4 nm turn)."
+    },
+    {
+      "id": "bio.general.t03.f10",
+      "front": "Semi-conservative replication",
+      "back": "Each new DNA has one old and one new chain."
+    },
+    {
+      "id": "bio.general.t03.f11",
+      "front": "Enzyme that builds new DNA",
+      "back": "DNA polymerase."
+    },
+    {
+      "id": "bio.general.t03.f12",
+      "front": "mRNA",
+      "back": "Carries a gene's copy from DNA to ribosomes."
+    },
+    {
+      "id": "bio.general.t03.f13",
+      "front": "tRNA",
+      "back": "Brings amino acids to the ribosome; has an anticodon."
+    },
+    {
+      "id": "bio.general.t03.f14",
+      "front": "rRNA",
+      "back": "Builds ribosomes with proteins; most of the cell's RNA."
+    },
+    {
+      "id": "bio.general.t03.f15",
+      "front": "ATP",
+      "back": "Adenine + ribose + 3 phosphates; the cell's energy currency."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t03.e01",
+      "prompt": "In a DNA molecule, adenine makes up 20% of all nucleotides. What percentage is cytosine?",
+      "answer": 30,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(100 - 2 * 20) / 2",
+      "hints": ["A = T, so A + T = 40%.", "G + C = 60%, and G = C."],
+      "solution": "1. T = A = 20%, so A + T = 40%.\n2. G + C = 100 − 40 = 60%.\n3. C = 60 / 2 = **30%**."
+    },
+    {
+      "id": "bio.general.t03.e02",
+      "prompt": "A DNA fragment has 600 guanine nucleotides, which is 30% of all its nucleotides. How many adenine nucleotides does it have?",
+      "answer": 400,
+      "unit": "",
+      "tolerance": 0,
+      "check": "600 / 0.3 * 0.2",
+      "hints": [
+        "Find the total number of nucleotides.",
+        "G = C = 30%, so A = T = 20%."
+      ],
+      "solution": "1. Total = 600 / 0.30 = 2,000 nucleotides.\n2. A = (100 − 60) / 2 = 20% of 2,000 = **400**."
+    },
+    {
+      "id": "bio.general.t03.e03",
+      "prompt": "How long is a double-stranded DNA fragment of 300 base pairs? (0.34 nm per pair)",
+      "answer": 102,
+      "unit": "nm",
+      "tolerance": 0.1,
+      "check": "300 * 0.34",
+      "hints": ["Length = number of pairs × 0.34 nm."],
+      "solution": "300 × 0.34 = **102 nm**."
+    },
+    {
+      "id": "bio.general.t03.e04",
+      "prompt": "A DNA fragment has 100 A–T pairs and 50 G–C pairs. How many hydrogen bonds hold its two chains together?",
+      "answer": 350,
+      "unit": "",
+      "tolerance": 0,
+      "check": "100 * 2 + 50 * 3",
+      "hints": ["A–T has 2 hydrogen bonds, G–C has 3."],
+      "solution": "100 × 2 + 50 × 3 = 200 + 150 = **350**."
+    },
+    {
+      "id": "bio.general.t03.e05",
+      "prompt": "A double-stranded DNA fragment has 1,000 nucleotides, 140 of them thymine. How many hydrogen bonds hold its chains together?",
+      "answer": 1360,
+      "unit": "",
+      "tolerance": 0,
+      "check": "140 * 2 + (1000 - 2 * 140) / 2 * 3",
+      "hints": [
+        "T = A = 140, so there are 140 A–T pairs.",
+        "G + C = 1,000 − 280 = 720, so 360 G–C pairs."
+      ],
+      "solution": "1. 140 A–T pairs × 2 = 280.\n2. G + C = 720, so 360 G–C pairs × 3 = 1,080.\n3. Total = **1,360**."
+    },
+    {
+      "id": "bio.general.t03.e06",
+      "prompt": "A double-stranded DNA fragment has a molecular mass of 69,000. How long is it? (Mean mass of one nucleotide 345; 0.34 nm per base pair.)",
+      "answer": 34,
+      "unit": "nm",
+      "tolerance": 0.1,
+      "check": "69000 / 345 / 2 * 0.34",
+      "hints": [
+        "Number of nucleotides = 69,000 / 345.",
+        "Two nucleotides make one pair."
+      ],
+      "solution": "1. 69,000 / 345 = 200 nucleotides = 100 pairs.\n2. 100 × 0.34 = **34 nm**."
+    },
+    {
+      "id": "bio.general.t03.e07",
+      "prompt": "A DNA fragment has 2,400 nucleotides, and 30% of them are thymine. How many guanine nucleotides does it have?",
+      "answer": 480,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2400 * (100 - 2 * 30) / 2 / 100",
+      "hints": ["A = T = 30%, so G + C = 40%.", "G = 20%."],
+      "solution": "1. G + C = 100 − 60 = 40%, so G = 20%.\n2. 2,400 × 0.20 = **480**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t03.q01",
+      "type": "single",
+      "prompt": "What are the monomers of nucleic acids?",
+      "options": [
+        {
+          "text": "Nucleotides",
+          "explanation": "Right."
+        },
+        {
+          "text": "Amino acids",
+          "explanation": "They build proteins."
+        },
+        {
+          "text": "Monosaccharides",
+          "explanation": "They build polysaccharides."
+        },
+        {
+          "text": "Fatty acids",
+          "explanation": "They are parts of lipids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each nucleotide = base + pentose + phosphate.",
+      "difficulty": 1,
+      "tags": ["nucleotides"]
+    },
+    {
+      "id": "bio.general.t03.q02",
+      "type": "matching",
+      "prompt": "Match each feature to the nucleic acid.",
+      "pairs": [
+        {
+          "left": "Contains deoxyribose and thymine",
+          "right": "DNA"
+        },
+        {
+          "left": "Contains ribose and uracil",
+          "right": "RNA"
+        },
+        {
+          "left": "Molecule built from adenine, ribose and three phosphates",
+          "right": "ATP"
+        }
+      ],
+      "explanation": "Sugar and the fourth base tell DNA and RNA apart; ATP is a single nucleotide.",
+      "difficulty": 2,
+      "tags": ["DNA vs RNA"]
+    },
+    {
+      "id": "bio.general.t03.q03",
+      "type": "single",
+      "prompt": "Which is the complementary DNA chain to A-T-G-C-C-A?",
+      "options": [
+        {
+          "text": "T-A-C-G-G-T",
+          "explanation": "Right: A–T and G–C."
+        },
+        {
+          "text": "U-A-C-G-G-U",
+          "explanation": "Uracil is found in RNA, not DNA."
+        },
+        {
+          "text": "A-T-G-C-C-A",
+          "explanation": "That is the same chain."
+        },
+        {
+          "text": "G-C-A-T-T-G",
+          "explanation": "That swaps A with G, which doesn't pair."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each base pairs with its partner: A with T, G with C.",
+      "difficulty": 2,
+      "tags": ["complementarity"]
+    },
+    {
+      "id": "bio.general.t03.q04",
+      "type": "true_false",
+      "prompt": "A G–C pair is held by three hydrogen bonds and an A–T pair by two.",
+      "answer": true,
+      "explanation": "True. So DNA rich in G–C pairs is harder to separate.",
+      "difficulty": 2,
+      "tags": ["complementarity"]
+    },
+    {
+      "id": "bio.general.t03.q05",
+      "type": "fill_blank",
+      "prompt": "In RNA, the base ___ takes the place of thymine.",
+      "answer": ["uracil", "U"],
+      "explanation": "Uracil pairs with adenine.",
+      "difficulty": 1,
+      "tags": ["RNA"]
+    },
+    {
+      "id": "bio.general.t03.q06",
+      "type": "multiple",
+      "prompt": "Which statements about DNA are true? Select all that apply.",
+      "options": [
+        {
+          "text": "It is made of two antiparallel chains",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A = T and G = C",
+          "explanation": "Yes: Chargaff's rules."
+        },
+        {
+          "text": "It is found in mitochondria too",
+          "explanation": "Yes: small circular DNA."
+        },
+        {
+          "text": "It contains ribose",
+          "explanation": "No: deoxyribose."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Ribose is the sugar of RNA and ATP.",
+      "difficulty": 2,
+      "tags": ["DNA"]
+    },
+    {
+      "id": "bio.general.t03.q07",
+      "type": "single",
+      "prompt": "Why is DNA replication called semi-conservative?",
+      "options": [
+        {
+          "text": "Each new molecule keeps one old chain and gets one new chain",
+          "explanation": "Right."
+        },
+        {
+          "text": "Half of the genes are copied",
+          "explanation": "All the DNA is copied."
+        },
+        {
+          "text": "Only one chain is copied",
+          "explanation": "Both are templates."
+        },
+        {
+          "text": "The old molecule stays whole and a fully new one forms",
+          "explanation": "That would be conservative."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each old chain acts as a template for a new one.",
+      "difficulty": 2,
+      "tags": ["replication"]
+    },
+    {
+      "id": "bio.general.t03.q08",
+      "type": "matching",
+      "prompt": "Match each RNA to its job.",
+      "pairs": [
+        {
+          "left": "mRNA",
+          "right": "Carries a gene's copy to the ribosome"
+        },
+        {
+          "left": "tRNA",
+          "right": "Brings amino acids to the ribosome"
+        },
+        {
+          "left": "rRNA",
+          "right": "Forms ribosomes with proteins"
+        }
+      ],
+      "explanation": "All three are made on DNA by transcription.",
+      "difficulty": 2,
+      "tags": ["RNA"]
+    },
+    {
+      "id": "bio.general.t03.q09",
+      "type": "single",
+      "prompt": "Which type of RNA makes up most of the RNA in a cell?",
+      "options": [
+        {
+          "text": "rRNA",
+          "explanation": "Right: about 80%."
+        },
+        {
+          "text": "mRNA",
+          "explanation": "Only a few percent."
+        },
+        {
+          "text": "tRNA",
+          "explanation": "About 10%."
+        },
+        {
+          "text": "Viral RNA",
+          "explanation": "Not a normal cell component."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cells hold huge numbers of ribosomes.",
+      "difficulty": 2,
+      "tags": ["RNA"]
+    },
+    {
+      "id": "bio.general.t03.q10",
+      "type": "true_false",
+      "prompt": "In some viruses, RNA carries the hereditary information.",
+      "answer": true,
+      "explanation": "True: influenza and HIV, for example.",
+      "difficulty": 2,
+      "tags": ["RNA"]
+    },
+    {
+      "id": "bio.general.t03.q11",
+      "type": "single",
+      "prompt": "Who proposed the double-helix model of DNA in 1953?",
+      "options": [
+        {
+          "text": "Watson and Crick",
+          "explanation": "Right, using Franklin's and Wilkins's X-ray data."
+        },
+        {
+          "text": "Miescher",
+          "explanation": "He discovered nucleic acids in 1869."
+        },
+        {
+          "text": "Chargaff",
+          "explanation": "He found the A = T, G = C rules."
+        },
+        {
+          "text": "Mendel",
+          "explanation": "He discovered the laws of heredity."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The model explained how DNA can copy itself.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t03.q12",
+      "type": "numeric",
+      "prompt": "Thymine makes up 15% of a DNA molecule's nucleotides. What percentage is guanine?",
+      "answer": 35,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(100 - 2 * 15) / 2",
+      "explanation": "A = T = 15%, so G + C = 70% and G = 35%.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t03.q13",
+      "type": "numeric",
+      "prompt": "How long, in nm, is a DNA fragment of 1,500 base pairs? (0.34 nm per pair)",
+      "answer": 510,
+      "unit": "nm",
+      "tolerance": 0.5,
+      "check": "1500 * 0.34",
+      "explanation": "1,500 × 0.34 = 510 nm.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Nucleic acids. DNA and RNA. Structure and functions."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 3 and 14; every calculation re-solved)",
+    "reviewedAt": "2026-12-07"
+  }
+}
