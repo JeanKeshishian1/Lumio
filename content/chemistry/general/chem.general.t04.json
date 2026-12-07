@@ -37,7 +37,12 @@
       },
       {
         "heading": "Hybridisation and shape",
-        "body": "To explain bond directions, chemists use **hybridisation**: an atom's s and p orbitals mix into equal hybrid orbitals.\n\n- **sp³** (one s + three p): 4 orbitals at 109.5°, a tetrahedron. Example: CH₄.\n- **sp²** (one s + two p): 3 orbitals at 120° in a plane. Example: BF₃, and each carbon in ethene.\n- **sp** (one s + one p): 2 orbitals at 180°, a straight line. Example: BeCl₂, and each carbon in ethyne.\n\nThe p orbitals left unhybridised in sp² and sp atoms are the ones that form π bonds."
+        "body": "To explain bond directions, chemists use **hybridisation**: an atom's s and p orbitals mix into equal hybrid orbitals.\n\n- **sp³** (one s + three p): 4 orbitals at 109.5°, a tetrahedron. Example: CH₄.\n- **sp²** (one s + two p): 3 orbitals at 120° in a plane. Example: BF₃, and each carbon in ethene.\n- **sp** (one s + one p): 2 orbitals at 180°, a straight line. Example: BeCl₂, and each carbon in ethyne.\n\nThe p orbitals left unhybridised in sp² and sp atoms are the ones that form π bonds.",
+        "figure": {
+          "file": "chem.general.t04.shapes.svg",
+          "alt": "Three molecule shapes. Methane, CH₄: carbon is sp³ and its four bonds point to the corners of a tetrahedron at 109.5° (one bond drawn as a wedge towards you, one dashed away from you). Boron trifluoride, BF₃: boron is sp² and its three bonds lie flat at 120°. Beryllium chloride, BeCl₂: beryllium is sp and its two bonds form a straight line at 180°.",
+          "caption": "Hybridisation sets the shape: sp³ tetrahedral (109.5°), sp² flat (120°), sp linear (180°). A wedge points towards you, a dashed bond away."
+        }
       }
     ],
     "keyPoints": [

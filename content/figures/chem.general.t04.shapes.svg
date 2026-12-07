@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 190">
+  <!-- Molecule shapes from sp3, sp2 and sp hybridisation. -->
+  <path d="M62 88L62 38M62 88L20 112"/>
+  <path class="ink no-line" d="M62 85L100 108L94 118Z"/>
+  <path class="dash" d="M62 88L70 136"/>
+  <circle class="surface no-line" cx="62" cy="32" r="11"/>
+  <text x="62" y="37" text-anchor="middle">H</text>
+  <circle class="surface no-line" cx="16" cy="116" r="11"/>
+  <text x="16" y="121" text-anchor="middle">H</text>
+  <circle class="surface no-line" cx="102" cy="118" r="11"/>
+  <text x="102" y="123" text-anchor="middle">H</text>
+  <circle class="surface no-line" cx="72" cy="142" r="11"/>
+  <text x="72" y="147" text-anchor="middle">H</text>
+  <circle class="peach no-line" cx="62" cy="88" r="11"/>
+  <text x="62" y="93" text-anchor="middle">C</text>
+  <path class="thin" d="M55 62Q44 70 42 84"/>
+  <text class="small plain" x="4" y="62">109.5°</text>
+  <path d="M178 92L178 50M178 92L142 113M178 92L214 113"/>
+  <circle class="surface no-line" cx="178" cy="50" r="11"/>
+  <text x="178" y="55" text-anchor="middle">F</text>
+  <circle class="surface no-line" cx="142" cy="113" r="11"/>
+  <text x="142" y="118" text-anchor="middle">F</text>
+  <circle class="surface no-line" cx="214" cy="113" r="11"/>
+  <text x="214" y="118" text-anchor="middle">F</text>
+  <circle class="sky no-line" cx="178" cy="92" r="11"/>
+  <text x="178" y="97" text-anchor="middle">B</text>
+  <path class="thin" d="M166 85Q160 92 166 100"/>
+  <text class="small plain" x="150" y="96" text-anchor="end">120°</text>
+  <path d="M244 92H330"/>
+  <circle class="surface no-line" cx="244" cy="92" r="11"/>
+  <text x="244" y="97" text-anchor="middle">Cl</text>
+  <circle class="surface no-line" cx="330" cy="92" r="11"/>
+  <text x="330" y="97" text-anchor="middle">Cl</text>
+  <circle class="mint no-line" cx="287" cy="92" r="11"/>
+  <text x="287" y="97" text-anchor="middle">Be</text>
+  <path class="thin" d="M276 80Q287 70 298 80"/>
+  <text class="small plain" x="287" y="64" text-anchor="middle">180°</text>
+  <text x="62" y="166" text-anchor="middle">CH₄</text>
+  <text class="small plain" x="62" y="184" text-anchor="middle">sp³, tetrahedral</text>
+  <text x="178" y="166" text-anchor="middle">BF₃</text>
+  <text class="small plain" x="178" y="184" text-anchor="middle">sp², flat triangle</text>
+  <text x="287" y="166" text-anchor="middle">BeCl₂</text>
+  <text class="small plain" x="287" y="184" text-anchor="middle">sp, straight line</text>
+</svg>
