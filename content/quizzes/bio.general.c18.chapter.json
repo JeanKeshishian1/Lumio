@@ -1,0 +1,232 @@
+{
+  "id": "bio.general.c18.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t52", "bio.general.t53", "bio.general.t54"],
+  "questions": [
+    {
+      "id": "bio.general.c18.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each structure to its category.",
+      "pairs": [
+        {
+          "left": "Bat wing and human arm",
+          "right": "Homologous organs"
+        },
+        {
+          "left": "Bird wing and butterfly wing",
+          "right": "Analogous organs"
+        },
+        {
+          "left": "Human coccyx",
+          "right": "Vestigial organ"
+        },
+        {
+          "left": "A baby born with a tail",
+          "right": "Atavism"
+        }
+      ],
+      "explanation": "Only homology shows close shared ancestry.",
+      "difficulty": 2,
+      "tags": ["evidence"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q02",
+      "type": "single",
+      "prompt": "Homologous organs and new species both arise through which process?",
+      "options": [
+        {
+          "text": "Divergence",
+          "explanation": "Right."
+        },
+        {
+          "text": "Convergence",
+          "explanation": "That makes analogous organs."
+        },
+        {
+          "text": "Degeneration",
+          "explanation": "No."
+        },
+        {
+          "text": "Modification",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One ancestral form splits into several.",
+      "difficulty": 2,
+      "tags": ["divergence"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q03",
+      "type": "single",
+      "prompt": "A dolphin (mammal) and a shark (fish) have similar streamlined bodies. What does this show?",
+      "options": [
+        {
+          "text": "Convergence under similar conditions",
+          "explanation": "Right."
+        },
+        {
+          "text": "Close common ancestry",
+          "explanation": "They are distant relatives."
+        },
+        {
+          "text": "An atavism",
+          "explanation": "No."
+        },
+        {
+          "text": "Ecological speciation",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Similar selection pressures give similar shapes.",
+      "difficulty": 3,
+      "tags": ["convergence"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q04",
+      "type": "multiple",
+      "prompt": "Which can isolate populations within the same range? Select all that apply.",
+      "options": [
+        {
+          "text": "Different spawning times",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Different food plants",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Polyploidy",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A mountain range between them",
+          "explanation": "No: that is a geographical barrier."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "These drive ecological speciation.",
+      "difficulty": 2,
+      "tags": ["isolation"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q05",
+      "type": "true_false",
+      "prompt": "Adaptations are perfect and stay useful in any conditions.",
+      "answer": false,
+      "explanation": "False. Their fitness is relative to the conditions they evolved in.",
+      "difficulty": 2,
+      "tags": ["relative"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q06",
+      "type": "single",
+      "prompt": "What is a phylogenetic series?",
+      "options": [
+        {
+          "text": "Fossils showing a line of change through time, like the horse",
+          "explanation": "Right."
+        },
+        {
+          "text": "Stages of one embryo",
+          "explanation": "That is ontogeny."
+        },
+        {
+          "text": "A list of homologous organs",
+          "explanation": "No."
+        },
+        {
+          "text": "A food chain",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Kovalevsky described the horse series.",
+      "difficulty": 2,
+      "tags": ["fossils"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q07",
+      "type": "ordering",
+      "prompt": "Order the steps from variation to a new species.",
+      "items": [
+        "Hereditary variation in a population",
+        "Natural selection builds adaptations",
+        "Populations become reproductively isolated",
+        "A new species forms"
+      ],
+      "explanation": "Adaptation plus isolation gives speciation.",
+      "difficulty": 2,
+      "tags": ["speciation"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q08",
+      "type": "single",
+      "prompt": "Which law says that early embryos of related animals are very similar?",
+      "options": [
+        {
+          "text": "Baer's law of embryonic similarity",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mendel's first law",
+          "explanation": "That is about heredity."
+        },
+        {
+          "text": "The Hardy–Weinberg law",
+          "explanation": "That is about populations."
+        },
+        {
+          "text": "Vavilov's law",
+          "explanation": "That is about hereditary variation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Differences appear later in development.",
+      "difficulty": 2,
+      "tags": ["embryology"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q09",
+      "type": "single",
+      "prompt": "Mimicry and the cuckoo's trick both show what about adaptations?",
+      "options": [
+        {
+          "text": "A useful feature can be exploited or fail in some conditions",
+          "explanation": "Right: fitness is relative."
+        },
+        {
+          "text": "Adaptations are always perfect",
+          "explanation": "Opposite."
+        },
+        {
+          "text": "Adaptations come from modifications",
+          "explanation": "They are hereditary."
+        },
+        {
+          "text": "Adaptations prevent speciation",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Predators' learning and hosts' instincts are imperfect.",
+      "difficulty": 3,
+      "tags": ["mimicry"]
+    },
+    {
+      "id": "bio.general.c18.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "Reduced organs present in all members of a species, such as the appendix, are called ___ organs.",
+      "answer": ["vestigial", "rudimentary"],
+      "explanation": "Atavisms, by contrast, appear in rare individuals.",
+      "difficulty": 2,
+      "tags": ["vestiges"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18, 19 and 20, and Campbell Biology, chapters 22 and 24)",
+    "reviewedAt": "2026-12-07"
+  }
+}

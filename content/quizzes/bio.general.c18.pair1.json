@@ -1,0 +1,137 @@
+{
+  "id": "bio.general.c18.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t52", "bio.general.t53"],
+  "questions": [
+    {
+      "id": "bio.general.c18.pair1.q01",
+      "type": "single",
+      "prompt": "What do adaptations and new species have in common, according to Darwin?",
+      "options": [
+        {
+          "text": "Both are results of natural selection",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both arise because organisms need them",
+          "explanation": "That is Lamarck's view."
+        },
+        {
+          "text": "Both appear in one generation",
+          "explanation": "Usually they take many generations."
+        },
+        {
+          "text": "Both are modifications",
+          "explanation": "They are hereditary."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Selection adapts populations and, with isolation, splits them.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c18.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each example to the idea it shows.",
+      "pairs": [
+        {
+          "left": "Hoverfly looks like a wasp",
+          "right": "Mimicry"
+        },
+        {
+          "left": "Moths flying into lamps",
+          "right": "Relative nature of adaptations"
+        },
+        {
+          "left": "Finches on separate islands",
+          "right": "Geographical speciation"
+        },
+        {
+          "left": "Plants flowering in different months",
+          "right": "Temporal isolation"
+        }
+      ],
+      "explanation": "Two from adaptations, two from speciation.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c18.pair1.q03",
+      "type": "true_false",
+      "prompt": "Without reproductive isolation, two adapted populations of one species keep mixing their gene pools.",
+      "answer": true,
+      "explanation": "True. Isolation is needed to become separate species.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c18.pair1.q04",
+      "type": "single",
+      "prompt": "Island populations are often well adapted to local food. Why are they also likely to become new species?",
+      "options": [
+        {
+          "text": "The sea isolates them from mainland populations",
+          "explanation": "Right."
+        },
+        {
+          "text": "Islands have no natural selection",
+          "explanation": "They do."
+        },
+        {
+          "text": "Island animals don't mutate",
+          "explanation": "They do."
+        },
+        {
+          "text": "Islands always have polyploidy",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Geographical isolation plus local selection.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c18.pair1.q05",
+      "type": "fill_blank",
+      "prompt": "A harmful species with bright colours that predators learn to avoid shows ___ colouring.",
+      "answer": ["warning"],
+      "explanation": "Also called aposematic colouring.",
+      "difficulty": 2,
+      "tags": ["adaptations"]
+    },
+    {
+      "id": "bio.general.c18.pair1.q06",
+      "type": "single",
+      "prompt": "Which isolating mechanism acts after fertilisation?",
+      "options": [
+        {
+          "text": "Hybrid sterility",
+          "explanation": "Right."
+        },
+        {
+          "text": "Different courtship songs",
+          "explanation": "Before fertilisation."
+        },
+        {
+          "text": "Different breeding seasons",
+          "explanation": "Before fertilisation."
+        },
+        {
+          "text": "A river between populations",
+          "explanation": "Before fertilisation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The mule is the textbook example.",
+      "difficulty": 2,
+      "tags": ["speciation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18, 19 and 20, and Campbell Biology, chapters 22 and 24)",
+    "reviewedAt": "2026-12-07"
+  }
+}
