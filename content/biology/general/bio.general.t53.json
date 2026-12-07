@@ -1,0 +1,373 @@
+{
+  "id": "bio.general.t53",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c18",
+  "number": 53,
+  "title": "Speciation",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "How a new species forms",
+        "body": "**Speciation** is the formation of new species. It is the result of evolutionary change that starts inside populations: mutations, recombination, population waves and natural selection slowly change their gene pools. Changes within a species are called **microevolution**; speciation is where microevolution ends.\n\nThe key step is **reproductive isolation**. As long as two populations interbreed, their gene pools keep mixing. Once they can no longer interbreed and give fertile offspring, they evolve separately and become **different species**.\n\nDarwin called this splitting of one ancestral form into several **divergence** of traits. Repeated divergence gives a branching \"tree\" of related species."
+      },
+      {
+        "heading": "Geographical speciation",
+        "body": "In **geographical** (allopatric) speciation a population is split by a physical **barrier**: a mountain range, a river, a sea, a desert or a glacier. Or a few individuals reach a new place, such as an island.\n\nThe separated populations meet different conditions and collect different mutations. Natural selection adapts each one to its own area. After a long time they differ so much that they can't interbreed even if they meet again.\n\nExamples:\n\n- the **Galápagos finches**: more than a dozen species descended from one mainland ancestor, each adapted to a different food on its island, with beaks to match;\n- the antelope squirrels on the two sides of the Grand Canyon, which became separate species after the canyon divided their range."
+      },
+      {
+        "heading": "Ecological speciation",
+        "body": "In **ecological** (sympatric) speciation new species form **within the same range**. Populations become isolated because they use different **habitats** or **food**, or breed at different **times**.\n\nA classic example is the **Sevan trout** of Lake Sevan in Armenia. It formed several races that spawn in different places and seasons, some in the lake in winter or summer, others in the rivers that flow into it, so they rarely interbreed.\n\nIn plants a new species can appear in **one step** by **polyploidy**: a polyploid plant can't produce fertile offspring with its diploid parents, so it is isolated at once. Many crop plants, such as wheat, arose this way."
+      },
+      {
+        "heading": "Isolating mechanisms",
+        "body": "**Before fertilisation** (prezygotic):\n\n- **geographical**: populations live in different places;\n- **ecological**: different habitats or food in the same area;\n- **temporal**: different breeding seasons or times of day;\n- **behavioural**: different courtship songs, dances or signals;\n- **mechanical**: reproductive organs or flowers don't fit.\n\n**After fertilisation** (postzygotic):\n\n- hybrids die early;\n- hybrids are **sterile**, like the mule.\n\nSpeciation usually takes **thousands to millions of years**, but polyploidy can produce a new plant species in a single generation."
+      }
+    ],
+    "keyPoints": [
+      "Speciation is the formation of new species; it completes microevolution.",
+      "The key step is reproductive isolation: no more fertile interbreeding.",
+      "Geographical (allopatric) speciation: a barrier splits the range (Galápagos finches).",
+      "Ecological (sympatric) speciation: isolation by habitat, food or breeding time in the same range (Sevan trout).",
+      "Polyploidy can create a plant species in one generation.",
+      "Isolation can act before fertilisation (geographical, ecological, temporal, behavioural, mechanical) or after it (dead or sterile hybrids)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t53.f01",
+      "front": "Speciation",
+      "back": "The formation of new species."
+    },
+    {
+      "id": "bio.general.t53.f02",
+      "front": "Microevolution",
+      "back": "Evolution within a species, leading up to speciation."
+    },
+    {
+      "id": "bio.general.t53.f03",
+      "front": "Key step of speciation",
+      "back": "Reproductive isolation."
+    },
+    {
+      "id": "bio.general.t53.f04",
+      "front": "Divergence",
+      "back": "Splitting of one ancestral form into several."
+    },
+    {
+      "id": "bio.general.t53.f05",
+      "front": "Geographical speciation",
+      "back": "A physical barrier splits the range."
+    },
+    {
+      "id": "bio.general.t53.f06",
+      "front": "Classic island example",
+      "back": "Darwin's Galápagos finches."
+    },
+    {
+      "id": "bio.general.t53.f07",
+      "front": "Ecological speciation",
+      "back": "New species form in the same range, separated by habitat, food or timing."
+    },
+    {
+      "id": "bio.general.t53.f08",
+      "front": "Sevan trout",
+      "back": "Races spawning at different places and seasons: ecological speciation."
+    },
+    {
+      "id": "bio.general.t53.f09",
+      "front": "One-step speciation in plants",
+      "back": "Polyploidy."
+    },
+    {
+      "id": "bio.general.t53.f10",
+      "front": "Temporal isolation",
+      "back": "Different breeding times."
+    },
+    {
+      "id": "bio.general.t53.f11",
+      "front": "Behavioural isolation",
+      "back": "Different courtship songs or rituals."
+    },
+    {
+      "id": "bio.general.t53.f12",
+      "front": "Postzygotic isolation",
+      "back": "Hybrids die or are sterile."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t53.q01",
+      "type": "single",
+      "prompt": "What is the key step in the formation of a new species?",
+      "options": [
+        {
+          "text": "Reproductive isolation",
+          "explanation": "Right."
+        },
+        {
+          "text": "A larger population",
+          "explanation": "Not enough."
+        },
+        {
+          "text": "A single mutation in one individual",
+          "explanation": "Usually not enough."
+        },
+        {
+          "text": "Moving to a new climate",
+          "explanation": "Only if isolation follows."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Separate gene pools evolve separately.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t53.q02",
+      "type": "matching",
+      "prompt": "Match each example to the type of speciation.",
+      "pairs": [
+        {
+          "left": "Finches on different islands",
+          "right": "Geographical"
+        },
+        {
+          "left": "Trout races spawning in different seasons in one lake",
+          "right": "Ecological"
+        },
+        {
+          "left": "Squirrels on two sides of a canyon",
+          "right": "Geographical"
+        },
+        {
+          "left": "Insects feeding on different host plants in one area",
+          "right": "Ecological"
+        }
+      ],
+      "explanation": "Barrier or no barrier.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t53.q03",
+      "type": "true_false",
+      "prompt": "Ecological speciation happens within the same range, without a physical barrier.",
+      "answer": true,
+      "explanation": "True. Habitat, food or timing separate the populations.",
+      "difficulty": 2,
+      "tags": ["sympatric"]
+    },
+    {
+      "id": "bio.general.t53.q04",
+      "type": "single",
+      "prompt": "Which is a cause of geographical speciation?",
+      "options": [
+        {
+          "text": "A mountain range splits a population",
+          "explanation": "Right."
+        },
+        {
+          "text": "Two populations breed in different months",
+          "explanation": "That is temporal isolation."
+        },
+        {
+          "text": "Different courtship songs",
+          "explanation": "That is behavioural isolation."
+        },
+        {
+          "text": "Polyploidy",
+          "explanation": "That needs no barrier."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A barrier stops gene flow.",
+      "difficulty": 2,
+      "tags": ["allopatric"]
+    },
+    {
+      "id": "bio.general.t53.q05",
+      "type": "single",
+      "prompt": "Why do Galápagos finch species have different beaks?",
+      "options": [
+        {
+          "text": "Each adapted to a different food by natural selection",
+          "explanation": "Right."
+        },
+        {
+          "text": "They used their beaks more or less",
+          "explanation": "That is Lamarck's idea."
+        },
+        {
+          "text": "They are unrelated birds",
+          "explanation": "They share one ancestor."
+        },
+        {
+          "text": "Beak size changes each season by modification only",
+          "explanation": "Species differences are hereditary."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Divergence from a common ancestor.",
+      "difficulty": 2,
+      "tags": ["finches"]
+    },
+    {
+      "id": "bio.general.t53.q06",
+      "type": "matching",
+      "prompt": "Match each example to the isolating mechanism.",
+      "pairs": [
+        {
+          "left": "Two frog species call with different songs",
+          "right": "Behavioural"
+        },
+        {
+          "left": "Two plants flower in different months",
+          "right": "Temporal"
+        },
+        {
+          "left": "Flower shape fits only one pollinator",
+          "right": "Mechanical"
+        },
+        {
+          "left": "A hybrid is born but is sterile",
+          "right": "Postzygotic"
+        }
+      ],
+      "explanation": "Several barriers often act together.",
+      "difficulty": 3,
+      "tags": ["isolation"]
+    },
+    {
+      "id": "bio.general.t53.q07",
+      "type": "fill_blank",
+      "prompt": "In plants, a new species can arise in a single generation by ___.",
+      "answer": ["polyploidy"],
+      "explanation": "Polyploids can't produce fertile offspring with their diploid parents.",
+      "difficulty": 2,
+      "tags": ["polyploidy"]
+    },
+    {
+      "id": "bio.general.t53.q08",
+      "type": "single",
+      "prompt": "The races of Sevan trout are an example of what?",
+      "options": [
+        {
+          "text": "Ecological speciation",
+          "explanation": "Right: different spawning places and seasons."
+        },
+        {
+          "text": "Geographical speciation",
+          "explanation": "They live in one lake."
+        },
+        {
+          "text": "Artificial selection",
+          "explanation": "No."
+        },
+        {
+          "text": "Polyploidy",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Isolation without a physical barrier.",
+      "difficulty": 2,
+      "tags": ["Sevan"]
+    },
+    {
+      "id": "bio.general.t53.q09",
+      "type": "true_false",
+      "prompt": "Speciation usually takes thousands to millions of years.",
+      "answer": true,
+      "explanation": "True, with polyploidy in plants as the fast exception.",
+      "difficulty": 2,
+      "tags": ["time"]
+    },
+    {
+      "id": "bio.general.t53.q10",
+      "type": "ordering",
+      "prompt": "Put the steps of geographical speciation in order.",
+      "items": [
+        "A barrier divides a population",
+        "Gene flow between the parts stops",
+        "Different mutations and selection change each gene pool",
+        "The populations can no longer interbreed"
+      ],
+      "explanation": "Separation, divergence, isolation.",
+      "difficulty": 2,
+      "tags": ["steps"]
+    },
+    {
+      "id": "bio.general.t53.q11",
+      "type": "single",
+      "prompt": "What did Darwin call the splitting of one ancestral species into several?",
+      "options": [
+        {
+          "text": "Divergence",
+          "explanation": "Right."
+        },
+        {
+          "text": "Convergence",
+          "explanation": "That is unrelated species becoming similar."
+        },
+        {
+          "text": "Degeneration",
+          "explanation": "That is simplification."
+        },
+        {
+          "text": "Modification",
+          "explanation": "That is non-hereditary change."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It gives a branching tree of life.",
+      "difficulty": 3,
+      "tags": ["divergence"]
+    },
+    {
+      "id": "bio.general.t53.q12",
+      "type": "multiple",
+      "prompt": "Which are prezygotic isolating mechanisms? Select all that apply.",
+      "options": [
+        {
+          "text": "Different breeding seasons",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Different courtship behaviour",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Living in different habitats",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sterile hybrids",
+          "explanation": "No: that acts after fertilisation."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "They prevent fertilisation itself.",
+      "difficulty": 3,
+      "tags": ["isolation"]
+    }
+  ],
+  "sources": ["Speciation as a result of evolution."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18 and 19, and Campbell Biology, chapter 24)",
+    "reviewedAt": "2026-12-07"
+  }
+}
