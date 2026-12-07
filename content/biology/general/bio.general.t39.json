@@ -24,7 +24,7 @@
       },
       {
         "heading": "The F2 generation: 9 : 3 : 3 : 1",
-        "body": "Crossing F1 × F1 (AaBb × AaBb), four types of gametes from each parent combine in **16** ways:\n\n| | AB | Ab | aB | ab |\n| --- | --- | --- | --- | --- |\n| **AB** | AABB | AABb | AaBB | AaBb |\n| **Ab** | AABb | AAbb | AaBb | Aabb |\n| **aB** | AaBB | AaBb | aaBB | aaBb |\n| **ab** | AaBb | Aabb | aaBb | aabb |\n\nThe F2 phenotypes come in the ratio **9 : 3 : 3 : 1**:\n\n- **9** A_B_ yellow round;\n- **3** A_bb yellow wrinkled;\n- **3** aaB_ green round;\n- **1** aabb green wrinkled.\n\nMendel counted **315 : 108 : 101 : 32**, very close to 9 : 3 : 3 : 1. Two of the four classes, yellow wrinkled and green round, are **new combinations** not seen in the parents. There are **9 different genotypes** in F2.\n\nLooking at each trait alone, the ratio is still **3 : 1** (12 yellow : 4 green; 12 round : 4 wrinkled). The dihybrid result is simply two monohybrid crosses happening at once: (3 : 1) × (3 : 1) = 9 : 3 : 3 : 1."
+        "body": "Crossing F1 × F1 (AaBb × AaBb), four types of gametes from each parent combine in **16** ways:\n\n| | AB | Ab | aB | ab |\n| --- | --- | --- | --- | --- |\n| **AB** | AABB | AABb | AaBB | AaBb |\n| **Ab** | AABb | AAbb | AaBb | Aabb |\n| **aB** | AaBB | AaBb | aaBB | aaBb |\n| **ab** | AaBb | Aabb | aaBb | aabb |\n\nThe F2 phenotypes come in the ratio **9 : 3 : 3 : 1**:\n\n- **9** A_B_ yellow round;\n- **3** A_bb yellow wrinkled;\n- **3** aaB_ green round;\n- **1** aabb green wrinkled.\n\nMendel counted **315** yellow round, **101** yellow wrinkled, **108** green round and **32** green wrinkled seeds, very close to 9 : 3 : 3 : 1. Two of the four classes, yellow wrinkled and green round, are **new combinations** not seen in the parents. There are **9 different genotypes** in F2.\n\nLooking at each trait alone, the ratio is still **3 : 1** (12 yellow : 4 green; 12 round : 4 wrinkled). The dihybrid result is simply two monohybrid crosses happening at once: (3 : 1) × (3 : 1) = 9 : 3 : 3 : 1."
       },
       {
         "heading": "Mendel's third law",
@@ -68,7 +68,7 @@
     {
       "id": "bio.general.t39.f05",
       "front": "Mendel's dihybrid counts",
-      "back": "315 : 108 : 101 : 32."
+      "back": "315 yellow round, 101 yellow wrinkled, 108 green round, 32 green wrinkled."
     },
     {
       "id": "bio.general.t39.f06",
@@ -416,7 +416,7 @@
   "sources": ["Dihybrid cross. Mendel’s Law of Independent Assortment."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Mendel's 1866 paper in translation)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.3, Pierce's Genetics: A Conceptual Approach (section 3.3) and the University of Nebraska PASSEL lesson on Mendel's dihybrid cross)",
     "reviewedAt": "2026-12-07"
   }
 }

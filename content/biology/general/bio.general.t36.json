@@ -28,7 +28,7 @@
       },
       {
         "heading": "Other examples",
-        "body": "**Animals:**\n\n- **Manx cats**: tailless cats are heterozygous; homozygous embryos die early. Manx × Manx gives 2 tailless : 1 tailed.\n- **Platinum foxes** and **grey karakul (shirazi) sheep**: the attractive coat colour is heterozygous; homozygotes die (grey lambs from digestive defects soon after birth).\n- **Creeper chickens**: short-legged heterozygotes; homozygous embryos die.\n\n**Humans:**\n\n- **Tay-Sachs disease** (autosomal recessive): fat builds up in nerve cells and affected children usually die in early childhood.\n- **Sickle cell anaemia** (autosomal recessive): homozygotes (HbS HbS) have severe disease and, without treatment, often die young, so the allele acts as **sublethal**. Heterozygotes are mostly healthy and are **protected against malaria**, which keeps the allele common in Africa.\n- **Haemophilia** and **Duchenne muscular dystrophy** were sublethal before modern treatment.\n\nA late-acting dominant allele such as **Huntington's disease** isn't counted as lethal in genetics, because symptoms usually begin after the age of reproduction."
+        "body": "**Animals:**\n\n- **Manx cats**: tailless cats are heterozygous; homozygous embryos die early. Manx × Manx gives 2 tailless : 1 tailed.\n- **Creeper chickens**: short-legged heterozygotes; homozygous embryos die.\n\n**Humans:**\n\n- **Tay-Sachs disease** (autosomal recessive): fat builds up in nerve cells and affected children usually die in early childhood.\n- **Sickle cell anaemia** (autosomal recessive): homozygotes (HbS HbS) have severe disease and, without treatment, often die young, so the allele acts as **sublethal**. Heterozygotes are mostly healthy and are **protected against malaria**, which keeps the allele common in Africa.\n- **Haemophilia** and **Duchenne muscular dystrophy** were sublethal before modern treatment.\n\n**Huntington's disease** is a **dominant lethal** allele that still persists: symptoms usually begin around the age of 40, when many people have already had children and passed it on."
       },
       {
         "heading": "Why lethal genes persist",
@@ -40,7 +40,7 @@
       "Most lethal alleles are recessive: they kill homozygotes, while heterozygous carriers survive.",
       "Yellow mice (Cuénot, 1905): Aʸ is dominant for colour but recessive lethal; yellow × yellow gives 2 : 1.",
       "A 2 : 1 ratio from two hybrids suggests a recessive lethal allele; all survivors with the trait are heterozygous.",
-      "Examples: Manx cats, platinum foxes, grey karakul sheep; Tay-Sachs and sickle cell anaemia in humans.",
+      "Examples: Manx cats, creeper chickens; Tay-Sachs and sickle cell anaemia in humans.",
       "Recessive lethals persist in carriers; consanguineous marriages raise the risk of affected children."
     ]
   },
@@ -97,8 +97,8 @@
     },
     {
       "id": "bio.general.t36.f11",
-      "front": "Why Huntington's isn't called lethal in genetics",
-      "back": "Symptoms start after reproductive age."
+      "front": "Why the dominant lethal Huntington's allele persists",
+      "back": "Symptoms usually start around 40, after many people have had children."
     },
     {
       "id": "bio.general.t36.f12",
@@ -419,7 +419,7 @@
   "sources": ["Lethal and sublethal genes."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, Griffiths, Introduction to Genetic Analysis, chapter 6, and MedlinePlus Genetics)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.2, and Wikipedia's Lethal allele and Creeper chickens articles)",
     "reviewedAt": "2026-12-07"
   }
 }

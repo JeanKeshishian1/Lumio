@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "Discovery and nature of viruses",
-        "body": "In **1892** the Russian botanist **Dmitri Ivanovsky** showed that **tobacco mosaic disease** is passed on by sap even after it has gone through a filter that stops all bacteria. The agent was something far smaller. In 1898 **Martinus Beijerinck** called it a **virus** (Latin for \"poison\").\n\nViruses are **non-cellular** forms of life:\n\n- they are tiny, mostly **20–300 nm**, so they can only be seen with an **electron microscope**;\n- they contain **only one kind of nucleic acid, DNA or RNA**, never both;\n- they have **no metabolism of their own**: no ribosomes, no enzymes for making energy;\n- they reproduce **only inside living cells**, so all viruses are **obligate intracellular parasites**.\n\nOutside a cell a virus is an inert particle (a **virion**); some can even be crystallised, like a chemical. Inside a cell it behaves as a living thing, which is why viruses sit on the border between living and non-living."
+        "body": "In **1892** the Russian botanist **Dmitri Ivanovsky** showed that **tobacco mosaic disease** is passed on by sap even after it has gone through a filter that stops all bacteria. The agent was something far smaller. A few years later **Martinus Beijerinck** called it a **virus** (Latin for \"poison\").\n\nViruses are **non-cellular** forms of life:\n\n- they are tiny, from about **20 nm** to a few hundred nm, so almost all can only be seen with an **electron microscope**;\n- they contain **only one kind of nucleic acid, DNA or RNA**, never both;\n- they have **no metabolism of their own**: no ribosomes, no enzymes for making energy;\n- they reproduce **only inside living cells**, so all viruses are **obligate intracellular parasites**.\n\nOutside a cell a virus is an inert particle (a **virion**); some can even be crystallised, like a chemical. Inside a cell it behaves as a living thing, which is why viruses sit on the border between living and non-living."
       },
       {
         "heading": "Structure",
@@ -46,7 +46,7 @@
     ],
     "keyPoints": [
       "Viruses were discovered by Ivanovsky (1892) in tobacco mosaic disease; they pass through bacterial filters.",
-      "Viruses are non-cellular, 20–300 nm, contain DNA or RNA (never both), and reproduce only inside cells.",
+      "Viruses are non-cellular, tiny (most far below 1 µm), contain DNA or RNA (never both), and reproduce only inside cells.",
       "A virus = nucleic acid + protein capsid; some also have a lipid envelope from the host.",
       "Cycle: attach, enter, release genome, copy using the host's machinery, assemble, exit (lysis or budding).",
       "Bacteriophages infect bacteria; T4 injects only its DNA through its tail; lytic vs lysogenic cycles.",
@@ -62,7 +62,7 @@
     {
       "id": "bio.general.t05.f02",
       "front": "Size of viruses",
-      "back": "Mostly 20–300 nm: electron microscope only."
+      "back": "From about 20 nm to a few hundred nm: almost all need an electron microscope."
     },
     {
       "id": "bio.general.t05.f03",
@@ -191,7 +191,7 @@
       "type": "true_false",
       "prompt": "Viruses can be seen with an ordinary light microscope.",
       "answer": false,
-      "explanation": "False. At 20–300 nm they are below its 0.2 µm limit.",
+      "explanation": "False. Almost all are below its 0.2 µm limit and need an electron microscope.",
       "difficulty": 1,
       "tags": ["nature"]
     },
@@ -411,7 +411,7 @@
   "sources": ["Non-cellular forms of life (viruses and bacteriophages)."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 21, and OpenStax Microbiology, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Microbiology, section 6.1)",
     "reviewedAt": "2026-12-07"
   }
 }

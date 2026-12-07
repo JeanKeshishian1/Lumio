@@ -28,7 +28,7 @@
       },
       {
         "heading": "Why these differences matter",
-        "body": "**Unequal divisions.** By putting almost all the cytoplasm into one cell, oogenesis gives the egg enough nutrients, organelles and stored mRNA to support the first days of the embryo. Polar bodies are a way to discard the extra chromosome sets.\n\n**Numbers.** Most sperm never reach the egg, so huge numbers are needed. An egg is costly to make, so only a few are produced, and each is protected inside a follicle.\n\n**Temperature.** Sperm develop best at about **2–3 °C below body temperature**, which is why the testes hang outside the body in the scrotum.\n\n**Age effects.** Because oocytes wait in meiosis I for decades, the chance that chromosomes fail to separate (**non-disjunction**) rises with the **mother's age**; this is why the risk of Down syndrome grows after about 35. In men, spermatogonia keep dividing for life, so new **point mutations** slowly build up with the **father's age**."
+        "body": "**Unequal divisions.** By putting almost all the cytoplasm into one cell, oogenesis gives the egg enough nutrients, organelles and stored mRNA to support the first days of the embryo. Polar bodies are a way to discard the extra chromosome sets.\n\n**Numbers.** Most sperm never reach the egg, so huge numbers are needed. An egg is costly to make, so only a few are produced, and each is protected inside a follicle.\n\n**Temperature.** Sperm develop best a **few degrees below body temperature**, which is why the testes hang outside the body in the scrotum.\n\n**Age effects.** Because oocytes wait in meiosis I for decades, the chance that chromosomes fail to separate (**non-disjunction**) rises with the **mother's age**; this is why the risk of Down syndrome rises with her age, from about 1 in 1,400 pregnancies at 20 to about 3% at 45. In men, spermatogonia keep dividing for life, so new **point mutations** slowly build up with the **father's age**."
       }
     ],
     "keyPoints": [
@@ -94,7 +94,7 @@
     {
       "id": "bio.general.t28.f11",
       "front": "Why testes are in the scrotum",
-      "back": "Sperm need 2–3 °C below body temperature."
+      "back": "Sperm develop best a few degrees below body temperature."
     },
     {
       "id": "bio.general.t28.f12",
@@ -260,7 +260,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "About 2–3 °C cooler.",
+      "explanation": "A few degrees cooler.",
       "difficulty": 2,
       "tags": ["temperature"]
     },
@@ -389,7 +389,7 @@
   "sources": ["Differences of spermatogenesis and oogenesis."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 27)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Spermatogenesis, Oogenesis, Paternal age effect and Down syndrome articles)",
     "reviewedAt": "2026-12-07"
   }
 }

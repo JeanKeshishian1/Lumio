@@ -379,7 +379,7 @@
   "sources": ["Reproduction. Sexual and asexual reproduction."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11 and 43)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 43.1)",
     "reviewedAt": "2026-12-07"
   }
 }

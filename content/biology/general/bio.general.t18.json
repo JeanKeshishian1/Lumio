@@ -24,7 +24,7 @@
       },
       {
         "heading": "RNA polymerase and base pairing",
-        "body": "Transcription is carried out by the enzyme **RNA polymerase**. Unlike DNA polymerase, it **needs no primer**: it can start a new chain on its own. It unwinds a short stretch of DNA, about 10–20 base pairs, called the **transcription bubble**.\n\nRibonucleotides are added by **complementary base pairing** with the template strand:\n\n| DNA template | RNA |\n| --- | --- |\n| A | U |\n| T | A |\n| G | C |\n| C | G |\n\nThe template is read from its **3′ end to its 5′ end**, so the RNA grows from **5′ to 3′**, like all nucleic acid synthesis. For example, a template 3′-TAC-5′ gives the mRNA codon 5′-AUG-3′.\n\nBacteria have **one** kind of RNA polymerase. Eukaryotes have three in the nucleus: **RNA polymerase I** makes most rRNA, **II** makes **mRNA**, and **III** makes **tRNA** and the small 5S rRNA."
+        "body": "Transcription is carried out by the enzyme **RNA polymerase**. Unlike DNA polymerase, it **needs no primer**: it can start a new chain on its own. It unwinds a short stretch of DNA, about 13 base pairs, called the **transcription bubble**.\n\nRibonucleotides are added by **complementary base pairing** with the template strand:\n\n| DNA template | RNA |\n| --- | --- |\n| A | U |\n| T | A |\n| G | C |\n| C | G |\n\nThe template is read from its **3′ end to its 5′ end**, so the RNA grows from **5′ to 3′**, like all nucleic acid synthesis. For example, a template 3′-TAC-5′ gives the mRNA codon 5′-AUG-3′.\n\nBacteria have **one** kind of RNA polymerase. Eukaryotes have three in the nucleus: **RNA polymerase I** makes most rRNA, **II** makes **mRNA**, and **III** makes **tRNA** and the small 5S rRNA."
       },
       {
         "heading": "Three stages",
@@ -400,7 +400,7 @@
   "sources": ["Transcription."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 15, and NCBI Bookshelf: Alberts, Molecular Biology of the Cell, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 15.2, 15.3 and 15.4, and Wikipedia's RNA polymerase article)",
     "reviewedAt": "2026-12-07"
   }
 }

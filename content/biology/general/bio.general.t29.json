@@ -29,7 +29,7 @@
       },
       {
         "heading": "Monospermy and polyspermy",
-        "body": "In most animals, including humans, only **one sperm** enters the egg (**monospermy**). If two sperm got in, the embryo would have too many chromosomes (3n) and couldn't develop normally.\n\nIn some animals with yolky eggs, such as **birds**, **reptiles** and some insects, several sperm normally enter (**physiological polyspermy**), but **only one** male nucleus fuses with the egg nucleus; the rest break down."
+        "body": "In most animals, including humans, only **one sperm** enters the egg (**monospermy**). If two sperm got in, the embryo would have too many chromosomes (3n) and couldn't develop normally.\n\nIn some animals with yolky eggs, such as **birds**, **reptiles** and tailed amphibians (salamanders), several sperm normally enter (**physiological polyspermy**), but **only one** male nucleus fuses with the egg nucleus; the rest break down."
       },
       {
         "heading": "Biological significance",
@@ -360,7 +360,7 @@
   "sources": ["Fertilization, biological significance."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 28)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 43.6, and Wikipedia's Human fertilization, Ovulation, Polyspermy and Spermatozoon articles)",
     "reviewedAt": "2026-12-07"
   }
 }

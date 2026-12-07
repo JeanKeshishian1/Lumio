@@ -402,7 +402,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 10)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 4.3, and Wikipedia's Cell nucleus article)",
     "reviewedAt": "2026-12-07"
   }
 }

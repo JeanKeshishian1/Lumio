@@ -436,7 +436,7 @@
   "sources": ["Multiple alleles. ABO blood groups."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, OpenStax Anatomy and Physiology 2e, chapter 18, and NCBI Bookshelf: Dean, Blood Groups and Red Cell Antigens)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.2, and Wikipedia's ABO blood group system article)",
     "reviewedAt": "2026-12-07"
   }
 }

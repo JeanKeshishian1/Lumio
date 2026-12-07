@@ -400,7 +400,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and NIH NHGRI Talking Glossary of Genomic and Genetic Terms)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.1, and Wikipedia's Gene, Gregor Mendel, History of genetics and Human genome articles)",
     "reviewedAt": "2026-12-07"
   }
 }

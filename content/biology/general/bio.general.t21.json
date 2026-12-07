@@ -21,11 +21,11 @@
     "sections": [
       {
         "heading": "What mitosis is",
-        "body": "**Mitosis** is the indirect division of the nucleus of a **somatic** (body) cell, which gives **two daughter nuclei** with the **same number and the same set** of chromosomes as the parent. A diploid cell (2n) gives two diploid cells (2n).\n\nIt follows interphase, in which the DNA was copied, so each chromosome enters mitosis with **two sister chromatids** joined at the centromere (**2n4c**). Mitosis separates the sister chromatids so that each daughter gets one copy of every chromosome.\n\nMitosis is a continuous process, but it is divided into **four phases**: **prophase, metaphase, anaphase and telophase**. It usually takes about an hour, much less than interphase. It is followed by **cytokinesis**, the division of the cytoplasm."
+        "body": "**Mitosis** is the indirect division of the nucleus of a **somatic** (body) cell, which gives **two daughter nuclei** with the **same number and the same set** of chromosomes as the parent. A diploid cell (2n) gives two diploid cells (2n).\n\nIt follows interphase, in which the DNA was copied, so each chromosome enters mitosis with **two sister chromatids** joined at the centromere (**2n4c**). Mitosis separates the sister chromatids so that each daughter gets one copy of every chromosome.\n\nMitosis is a continuous process, but it is divided into **four phases**: **prophase, metaphase, anaphase and telophase**. It takes only about a tenth of the cell cycle, much less than interphase. It is followed by **cytokinesis**, the division of the cytoplasm."
       },
       {
         "heading": "The four phases",
-        "body": "**Prophase** (2n4c)\n\n- Chromosomes **condense** (coil up) and become visible; each has two chromatids.\n- The **nucleolus** disappears.\n- In animal cells the two pairs of **centrioles** move to opposite poles, and the **spindle** of microtubules forms between them.\n- At the end of prophase the **nuclear envelope breaks down**, and chromosomes lie free in the cytoplasm (some books call this prometaphase).\n\n**Metaphase** (2n4c)\n\n- Spindle fibres attach to the **kinetochores** at the centromeres.\n- Chromosomes line up at the cell's equator, forming the **metaphase plate**.\n- Chromosomes are **most condensed**, so this is the best stage for **counting and studying them** (the karyotype).\n\n**Anaphase** (4n4c)\n\n- The centromeres split, and the **sister chromatids separate**; each is now a chromosome in its own right.\n- Spindle fibres shorten and pull them to **opposite poles**. Anaphase is the **shortest** phase.\n\n**Telophase** (2n2c in each new nucleus)\n\n- Chromosomes arrive at the poles and **uncoil**.\n- A **nuclear envelope** forms around each set and **nucleoli** reappear.\n- The spindle breaks down.",
+        "body": "**Prophase** (2n4c)\n\n- Chromosomes **condense** (coil up) and become visible; each has two chromatids.\n- The **nucleolus** disappears.\n- In animal cells the two pairs of **centrioles** move to opposite poles, and the **spindle** of microtubules forms between them.\n- At the end of prophase the **nuclear envelope breaks down**, and chromosomes lie free in the cytoplasm (some books call this prometaphase).\n\n**Metaphase** (2n4c)\n\n- Spindle fibres attach to the **kinetochores** at the centromeres.\n- Chromosomes line up at the cell's equator, forming the **metaphase plate**.\n- Chromosomes are **most condensed**, so this is the best stage for **counting and studying them** (the karyotype).\n\n**Anaphase** (4n4c)\n\n- The centromeres split, and the **sister chromatids separate**; each is now a chromosome in its own right.\n- Spindle fibres shorten and pull them to **opposite poles**.\n\n**Telophase** (2n2c in each new nucleus)\n\n- Chromosomes arrive at the poles and **uncoil**.\n- A **nuclear envelope** forms around each set and **nucleoli** reappear.\n- The spindle breaks down.",
         "figure": {
           "file": "bio.general.t21.mitosis.svg",
           "alt": "Four animal cells showing the phases of mitosis, each with two pairs of homologous chromosomes in two colours. Prophase: chromosomes of two chromatids condense inside a breaking-down nucleus, with centrioles at the poles. Metaphase: chromosomes line up at the equator, held by spindle fibres from both poles. Anaphase: sister chromatids separate and are pulled to opposite poles. Telophase: the cell pinches in two, and a new nucleus forms around each set of uncoiling chromosomes.",
@@ -45,7 +45,7 @@
       "Mitosis divides the nucleus of a somatic cell into two nuclei identical to the parent (2n → 2n).",
       "Prophase: chromosomes condense, nucleolus and nuclear envelope disappear, spindle forms.",
       "Metaphase: chromosomes line up at the equator; best time to count them.",
-      "Anaphase: sister chromatids separate and move to the poles (4n4c); the shortest phase.",
+      "Anaphase: sister chromatids separate and move to the poles (4n4c).",
       "Telophase: nuclei re-form, chromosomes uncoil; cytokinesis by furrow (animals) or cell plate (plants).",
       "Significance: genetic stability, growth, repair, regeneration and asexual reproduction."
     ]
@@ -381,7 +381,7 @@
   "sources": ["Mitosis. Biological significance of mitosis."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 10, and NCBI Bookshelf: Cooper, The Cell, chapter 16)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 10.2, and Wikipedia's Cell cycle article)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -32,7 +32,7 @@
       },
       {
         "heading": "Cell size and diversity",
-        "body": "Most cells are **10–100 µm** (micrometres; 1 µm = 0.001 mm) across; **bacteria** are usually 1–10 µm. Some cells are huge: the **yolk of a bird's egg** is a single cell, and the processes of some **nerve cells** reach over a metre.\n\nCells stay small because of the **surface-area-to-volume ratio**: as a cell grows, its volume rises faster than its surface, so the membrane could no longer supply enough food and oxygen or remove wastes fast enough.\n\nCell **shape** fits function: long thin nerve cells carry signals, disc-shaped red blood cells carry oxygen, flat epithelial cells cover surfaces.\n\nThe cell is one of the **levels of organisation** of life: molecular, **cellular**, tissue, organ, organism, population-species, ecosystem and biosphere."
+        "body": "Most cells are **10–100 µm** (micrometres; 1 µm = 0.001 mm) across; **bacteria** are much smaller, about 0.1–5 µm. Some cells are huge: the **yolk of a bird's egg** is a single cell, and the processes of some **nerve cells** reach over a metre.\n\nCells stay small because of the **surface-area-to-volume ratio**: as a cell grows, its volume rises faster than its surface, so the membrane could no longer supply enough food and oxygen or remove wastes fast enough.\n\nCell **shape** fits function: long thin nerve cells carry signals, disc-shaped red blood cells carry oxygen, flat epithelial cells cover surfaces.\n\nThe cell is one of the **levels of organisation** of life: molecular, **cellular**, tissue, organ, organism, population-species, ecosystem and biosphere."
       }
     ],
     "keyPoints": [
@@ -98,7 +98,7 @@
     {
       "id": "bio.general.t04.f11",
       "front": "Typical cell size",
-      "back": "10–100 µm; bacteria 1–10 µm."
+      "back": "10–100 µm; bacteria about 0.1–5 µm."
     },
     {
       "id": "bio.general.t04.f12",
@@ -396,7 +396,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 1 and 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 4.1 and 4.2, Britannica on the cell theory, Wikipedia's Cell nucleus article and Hektoen International on Schleiden, Schwann and Virchow)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -427,7 +427,7 @@
   "sources": ["Gene and its properties."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12, 15 and 16, and the NHGRI Talking Glossary)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's One gene–one enzyme hypothesis, Lac operon and Human genome articles and OpenStax Biology 2e, section 12.2)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -160,7 +160,7 @@
       "type": "ordering",
       "prompt": "Put these in order from smallest to largest.",
       "items": ["Virus", "Bacterium", "Human cell", "Bird's egg yolk"],
-      "explanation": "About 100 nm, 1–10 µm, 10–100 µm, centimetres.",
+      "explanation": "Tens to hundreds of nm, about 0.1–5 µm, 10–100 µm, centimetres.",
       "difficulty": 2,
       "tags": ["size"]
     },
@@ -179,7 +179,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 1, 4, 21 and 22)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t04-t06; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

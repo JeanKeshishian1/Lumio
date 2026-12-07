@@ -28,11 +28,11 @@
       },
       {
         "heading": "Epistasis",
-        "body": "In **epistasis**, one gene **suppresses** the expression of another, non-allelic gene. The suppressing gene is **epistatic**; the suppressed one is **hypostatic**. (Don't confuse this with dominance, which is between alleles of one gene.)\n\n**Dominant epistasis**: a dominant allele (I) blocks the other gene. In chickens, **I** prevents colour, so I_C_ birds are white even though C codes for colour; F2 gives **13 white : 3 coloured**. In some plants and horses dominant epistasis gives **12 : 3 : 1**.\n\n**Recessive epistasis**: a recessive homozygote blocks the other gene. In mice, **aa** (albino) prevents any pigment, hiding the coat-colour gene; F2 gives **9 agouti : 3 black : 4 albino**. In humans, the rare **Bombay phenotype** (hh) prevents A and B antigens from forming, so a person with Iᴬ or Iᴮ alleles tests as group O."
+        "body": "In **epistasis**, one gene **suppresses** the expression of another, non-allelic gene. The suppressing gene is **epistatic**; the suppressed one is **hypostatic**. (Don't confuse this with dominance, which is between alleles of one gene.)\n\n**Dominant epistasis**: a dominant allele (I) blocks the other gene. In chickens, **I** prevents colour, so I_C_ birds are white even though C codes for colour; F2 gives **13 white : 3 coloured**. In summer squash, dominant epistasis gives **12 white : 3 yellow : 1 green** fruits.\n\n**Recessive epistasis**: a recessive homozygote blocks the other gene. In mice, **aa** (albino) prevents any pigment, hiding the coat-colour gene; F2 gives **9 agouti : 3 black : 4 albino**. In humans, the rare **Bombay phenotype** (hh) prevents A and B antigens from forming, so a person with Iᴬ or Iᴮ alleles tests as group O."
       },
       {
         "heading": "Polymery",
-        "body": "In **polymery** (polygenic inheritance), **several genes** affect the **same trait** in the **same direction**, and their effects **add up**. The more dominant alleles, the stronger the trait. Such genes are written with the same letter and numbers: A₁, A₂, A₃.\n\n**Wheat kernel colour** (H. Nilsson-Ehle, 1909): with two genes, A₁A₁A₂A₂ (dark red) × a₁a₁a₂a₂ (white) gives intermediate F1, and in F2 the colours range from dark red to white in the ratio **1 : 4 : 6 : 4 : 1** (by the number of dominant alleles: 4, 3, 2, 1, 0). If any dominant allele gives colour, the ratio is **15 coloured : 1 white**.\n\nPolymery explains **quantitative traits** with **continuous variation** in humans: **skin colour**, **height**, body weight, blood pressure. These traits are also strongly influenced by the **environment**."
+        "body": "In **polymery** (polygenic inheritance), **several genes** affect the **same trait** in the **same direction**, and their effects **add up**. The more dominant alleles, the stronger the trait. Such genes are written with the same letter and numbers: A₁, A₂, A₃.\n\n**Wheat kernel colour** (studied by H. Nilsson-Ehle): with two genes, A₁A₁A₂A₂ (dark red) × a₁a₁a₂a₂ (white) gives intermediate F1, and in F2 the colours range from dark red to white in the ratio **1 : 4 : 6 : 4 : 1** (by the number of dominant alleles: 4, 3, 2, 1, 0). If any dominant allele gives colour, the ratio is **15 coloured : 1 white**.\n\nPolymery explains **quantitative traits** with **continuous variation** in humans: **skin colour**, **height**, body weight, blood pressure. These traits are also strongly influenced by the **environment**."
       }
     ],
     "keyPoints": [
@@ -409,7 +409,7 @@
       "options": [
         {
           "text": "H. Nilsson-Ehle",
-          "explanation": "Right, in 1909."
+          "explanation": "Right."
         },
         {
           "text": "T. H. Morgan",
@@ -435,7 +435,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Griffiths, Introduction to Genetic Analysis, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.3, Punnett's Mendelism (Project Gutenberg) and Pierce's Genetics Essentials on wheat kernel colour)",
     "reviewedAt": "2026-12-07"
   }
 }

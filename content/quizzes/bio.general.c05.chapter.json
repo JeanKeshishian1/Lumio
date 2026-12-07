@@ -9,7 +9,7 @@
       "prompt": "Put these in order from smallest to largest.",
       "items": [
         "DNA double helix (2 nm)",
-        "Nucleosome chain (11 nm)",
+        "Nucleosome chain (10 nm)",
         "Metaphase chromosome",
         "Nucleus (5–10 µm)"
       ],
@@ -168,7 +168,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4, 10 and 13)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t13-t15; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

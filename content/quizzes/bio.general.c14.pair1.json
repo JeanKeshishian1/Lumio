@@ -134,7 +134,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and MedlinePlus Genetics)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t40-t41; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

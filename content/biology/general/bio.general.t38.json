@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "The Rh factor",
-        "body": "The **Rh factor** is a protein **antigen** on the surface of **red blood cells**. It was discovered in **1940** by **K. Landsteiner and A. Wiener** in experiments with blood of **rhesus monkeys**, which gave it its name. The most important Rh antigen is called **D**.\n\n- People whose red cells carry the D antigen are **Rh-positive (Rh+)**: about **85%** of Europeans.\n- People without it are **Rh-negative (Rh−)**: about **15%** of Europeans, fewer in Asia and Africa.\n\nIn a simplified model, the Rh factor is controlled by one gene (on chromosome 1) with two alleles: **D** (Rh+) is **dominant** over **d** (Rh−).\n\n| Genotype | Phenotype |\n| --- | --- |\n| DD | Rh+ |\n| Dd | Rh+ |\n| dd | Rh− |\n\nSo two Rh+ parents who are both **Dd** can have an Rh− child (dd) with probability 1/4."
+        "body": "The **Rh factor** is a protein **antigen** on the surface of **red blood cells**. It was described in **1940** by **K. Landsteiner and A. Wiener** in experiments with blood of **rhesus monkeys**, which gave it its name. The most important Rh antigen is called **D**.\n\n- People whose red cells carry the D antigen are **Rh-positive (Rh+)**: about **85%** of Europeans.\n- People without it are **Rh-negative (Rh−)**: about **15%** of Europeans, fewer in Asia and Africa.\n\nIn a simplified model, the Rh factor is controlled by one gene (on chromosome 1) with two alleles: **D** (Rh+) is **dominant** over **d** (Rh−).\n\n| Genotype | Phenotype |\n| --- | --- |\n| DD | Rh+ |\n| Dd | Rh+ |\n| dd | Rh− |\n\nSo two Rh+ parents who are both **Dd** can have an Rh− child (dd) with probability 1/4."
       },
       {
         "heading": "Rh antibodies",
@@ -33,7 +33,7 @@
       },
       {
         "heading": "Prevention and treatment",
-        "body": "Every pregnant woman has her blood group and Rh factor tested.\n\nAn Rh− mother is given an injection of **anti-D immunoglobulin** around the **28th week** of pregnancy and again within **72 hours** after the birth of an Rh+ baby (and after a miscarriage or abortion). These ready-made antibodies remove any fetal Rh+ cells from her blood **before her own immune system notices them**, so she doesn't become sensitised. This simple measure has made severe Rh disease rare.\n\nIf a baby is already affected, doctors can treat it with light therapy for jaundice, or with **exchange transfusion** or transfusion in the womb."
+        "body": "Every pregnant woman has her blood group and Rh factor tested.\n\nAn Rh− mother is given an injection of **anti-D immunoglobulin** around the **28th week** of pregnancy and again within **72 hours** after the birth of an Rh+ baby (and, following local guidance, after an abortion or some miscarriages). These ready-made antibodies remove any fetal Rh+ cells from her blood **before her own immune system notices them**, so she doesn't become sensitised. This simple measure has made severe Rh disease rare.\n\nIf a baby is already affected, doctors can treat it with light therapy for jaundice, or with **exchange transfusion** or transfusion in the womb."
       }
     ],
     "keyPoints": [
@@ -410,7 +410,7 @@
   "sources": ["Rh factor. Rh conflict."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 18, NCBI Bookshelf: Dean, Blood Groups and Red Cell Antigens, and MedlinePlus: Rh incompatibility)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Rh blood group system and Rho(D) immune globulin articles)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -399,7 +399,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12 and 13, and MedlinePlus Genetics: inheritance patterns)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 12.2, and Wikipedia's Carl Correns article)",
     "reviewedAt": "2026-12-07"
   }
 }

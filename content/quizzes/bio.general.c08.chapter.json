@@ -221,7 +221,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 32 and 43)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t22-t24; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

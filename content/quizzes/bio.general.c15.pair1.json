@@ -116,7 +116,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Griffiths, Introduction to Genetic Analysis, chapter 6)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t43-t44; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

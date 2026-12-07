@@ -25,7 +25,7 @@
       },
       {
         "heading": "Direct division: amitosis",
-        "body": "In **amitosis** the nucleus simply **pinches in two** by constriction, without the stages of mitosis:\n\n- the chromosomes **don't condense** and are not visible;\n- **no spindle** is formed;\n- the nuclear envelope stays intact;\n- the genetic material is shared out **unequally** and at random.\n\nThe nucleus may divide without the cytoplasm following, which gives **binucleate** cells. Amitosis is rare. It is seen in highly specialised, ageing or damaged cells, for example some cells of the liver, cartilage, placenta (fetal membranes) and in tumour cells, and in the large nucleus (macronucleus) of ciliates such as *Paramecium*. Cells that divide by amitosis usually can't go on to divide by mitosis."
+        "body": "In **amitosis** the nucleus simply **pinches in two** by constriction, without the stages of mitosis:\n\n- the chromosomes **don't condense** and are not visible;\n- **no spindle** is formed;\n- the nuclear envelope stays intact;\n- the genetic material is shared out **unequally** and at random.\n\nThe nucleus may divide without the cytoplasm following, which gives **binucleate** cells. Amitosis is rare. It is seen in highly specialised, ageing or damaged cells, for example some cells of the liver and placenta and in tumour cells, and in the large nucleus (macronucleus) of ciliates such as *Paramecium*. Cells that divide by amitosis usually can't go on to divide by mitosis."
       },
       {
         "heading": "Indirect division: mitosis and meiosis",
@@ -33,7 +33,7 @@
       },
       {
         "heading": "The cell cycle",
-        "body": "The **cell cycle** (mitotic cycle) is the life of a cell from one division to the next. It has two main parts: **interphase** and the **M phase**.\n\n**Interphase** is the long part, about **90%** of the cycle:\n\n- **G1** (first gap): the cell grows and makes proteins and organelles. Chromosomes have one chromatid each (**2n2c**).\n- **S** (synthesis): **DNA replication**. Each chromosome now has **two sister chromatids** (**2n4c**). Centrioles are also copied.\n- **G2** (second gap): the cell prepares for division and stores energy.\n\nThe **M phase** is **mitosis** (division of the nucleus) followed by **cytokinesis** (division of the cytoplasm).\n\nCells that stop dividing leave the cycle and enter **G0**, a resting state. Mature nerve and muscle cells stay in G0 for life. In some cells DNA is copied without division (**endoreduplication**), giving polyploid cells or the giant polytene chromosomes of fly salivary glands.\n\nHere **n** is the number of chromosome sets and **c** the amount of DNA in one set. A typical human cell in culture completes the cycle in about **24 hours**. Checkpoints in G1, G2 and mitosis stop the cycle if something is wrong; failure of this control can lead to **cancer**."
+        "body": "The **cell cycle** (mitotic cycle) is the life of a cell from one division to the next. It has two main parts: **interphase** and the **M phase**.\n\n**Interphase** is the long part, about **90%** of the cycle or more:\n\n- **G1** (first gap): the cell grows and makes proteins and organelles. Chromosomes have one chromatid each (**2n2c**).\n- **S** (synthesis): **DNA replication**. Each chromosome now has **two sister chromatids** (**2n4c**). Centrioles are also copied.\n- **G2** (second gap): the cell prepares for division and stores energy.\n\nThe **M phase** is **mitosis** (division of the nucleus) followed by **cytokinesis** (division of the cytoplasm).\n\nCells that stop dividing leave the cycle and enter **G0**, a resting state. Mature nerve and muscle cells stay in G0 for life. In some cells DNA is copied without division (**endoreduplication**), giving polyploid cells or the giant polytene chromosomes of fly salivary glands.\n\nHere **n** is the number of chromosome sets and **c** the amount of DNA in one set. In many mammalian cells interphase alone lasts about a day, while mitosis and cytokinesis take only about a tenth of the cycle. Checkpoints in G1, G2 and mitosis stop the cycle if something is wrong; failure of this control can lead to **cancer**."
       }
     ],
     "keyPoints": [
@@ -366,7 +366,7 @@
   "sources": ["Cell division. Direct and indirect divisions."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 10, and NCBI Bookshelf: Cooper, The Cell, chapter 16)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, section 10.2, and Wikipedia's Amitosis, Interphase and Cell cycle articles)",
     "reviewedAt": "2026-12-07"
   }
 }
