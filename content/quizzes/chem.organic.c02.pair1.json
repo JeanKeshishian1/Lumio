@@ -130,7 +130,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 7 to 9 and 14)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t29-t30; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

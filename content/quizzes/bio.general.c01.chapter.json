@@ -115,7 +115,7 @@
       "type": "ordering",
       "prompt": "Put these substances in order from the least to the most energy released per gram.",
       "items": ["Water", "Glucose", "Fat"],
-      "explanation": "Water releases no energy; glucose about 17 kJ/g; fat about 39 kJ/g.",
+      "explanation": "Water releases no energy; glucose about 17 kJ/g; fat about 37 kJ/g.",
       "difficulty": 2,
       "tags": ["energy"]
     },

@@ -25,7 +25,7 @@
       },
       {
         "heading": "Isomerism, naming and preparation",
-        "body": "**Naming**: the longest chain containing both double bonds, numbered to give them the lowest numbers, with the ending **-diene**: CH₂=CH–CH=CH–CH₃ is **penta-1,3-diene**.\n\n**Isomerism**: chain, position of the double bonds, cis–trans, and **between classes**: dienes are isomers of **alkynes** (C₄H₆ is both buta-1,3-diene and but-1-yne) and of cycloalkenes.\n\n**Preparation**:\n\n- **Lebedev's method** (the first industrial synthetic rubber process, 1932): ethanol vapour over a catalyst at about 400–500 °C, 2C₂H₅OH → CH₂=CH–CH=CH₂ + 2H₂O + H₂.\n- **Dehydrogenation** of alkanes from oil gases over a catalyst: CH₃–CH₂–CH₂–CH₃ → CH₂=CH–CH=CH₂ + 2H₂; 2-methylbutane gives isoprene the same way."
+        "body": "**Naming**: the longest chain containing both double bonds, numbered to give them the lowest numbers, with the ending **-diene**: CH₂=CH–CH=CH–CH₃ is **penta-1,3-diene**.\n\n**Isomerism**: chain, position of the double bonds, cis–trans, and **between classes**: dienes are isomers of **alkynes** (C₄H₆ is both buta-1,3-diene and but-1-yne) and of cycloalkenes.\n\n**Preparation**:\n\n- **Lebedev's method** (used in the first Soviet synthetic rubber plants, 1932–33): ethanol vapour over a metal oxide catalyst at about 400–450 °C, 2C₂H₅OH → CH₂=CH–CH=CH₂ + 2H₂O + H₂.\n- **Dehydrogenation** of alkanes from oil gases over a catalyst: CH₃–CH₂–CH₂–CH₃ → CH₂=CH–CH=CH₂ + 2H₂; 2-methylbutane gives isoprene the same way."
       },
       {
         "heading": "Chemical properties",
@@ -79,7 +79,7 @@
     {
       "id": "chem.organic.t30.f07",
       "front": "Lebedev's method",
-      "back": "2C₂H₅OH → C₄H₆ + 2H₂O + H₂ (catalyst, 400–500 °C)."
+      "back": "2C₂H₅OH → C₄H₆ + 2H₂O + H₂ (catalyst, 400–450 °C)."
     },
     {
       "id": "chem.organic.t30.f08",
@@ -303,7 +303,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "Lebedev's process made the first industrial synthetic rubber.",
+      "explanation": "Lebedev's process supplied the first Soviet synthetic rubber plants in 1932–33.",
       "difficulty": 2,
       "tags": ["preparation"]
     },
@@ -397,7 +397,7 @@
       "type": "true_false",
       "prompt": "Natural rubber is the trans form of polyisoprene.",
       "answer": false,
-      "explanation": "False. Natural rubber is cis-polyisoprene; the trans form (gutta-percha) is hard.",
+      "explanation": "False. Natural rubber is cis-polyisoprene; the trans form is gutta-percha, which is much less elastic.",
       "difficulty": 2,
       "tags": ["rubber"]
     },
@@ -461,7 +461,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 14 and 31, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's 1,3-Butadiene, Sergei Vasilyevich Lebedev and Natural rubber articles)",
     "reviewedAt": "2026-12-07"
   }
 }

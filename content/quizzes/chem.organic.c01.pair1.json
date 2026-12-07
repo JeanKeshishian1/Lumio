@@ -112,7 +112,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 20, and OpenStax Organic Chemistry, chapters 3 and 4)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t26-t27; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

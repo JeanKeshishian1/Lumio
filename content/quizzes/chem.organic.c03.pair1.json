@@ -64,7 +64,7 @@
     {
       "id": "chem.organic.c03.pair1.q04",
       "type": "single",
-      "prompt": "Ethanol heated with concentrated H₂SO₄ above 140 °C gives a gas. What does that gas give with benzene and an AlCl₃ catalyst?",
+      "prompt": "Ethanol heated with concentrated H₂SO₄ above 150 °C gives a gas. What does that gas give with benzene and an AlCl₃ catalyst?",
       "options": [
         {
           "text": "Ethylbenzene",
@@ -76,7 +76,7 @@
         },
         {
           "text": "Diethyl ether",
-          "explanation": "That forms below 140 °C and doesn't react with benzene."
+          "explanation": "That forms at a lower temperature (about 130 °C) and doesn't react with benzene."
         },
         {
           "text": "Nitrobenzene",
@@ -130,7 +130,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 15 to 17)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t32-t33; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

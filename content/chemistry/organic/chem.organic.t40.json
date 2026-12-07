@@ -33,7 +33,7 @@
       },
       {
         "heading": "Preparation and uses",
-        "body": "**Zinin reaction** (Nikolai Zinin, 1842): **reduction of nitrobenzene** to aniline. Today it is done with hydrogen on a catalyst, or with iron and hydrochloric acid:\n\nC₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O\n\nThis made aniline cheap and started the **synthetic dye industry**.\n\nAliphatic amines can be made by heating **haloalkanes with ammonia**: CH₃Cl + 2NH₃ → CH₃NH₂ + NH₄Cl.\n\n**Uses of aniline**: **aniline dyes**, medicines (sulfonamide drugs, paracetamol), polymers (polyurethanes) and rubber chemicals. Amino groups are also found throughout nature: in **amino acids and proteins**, in many alkaloids and in hormones such as adrenaline."
+        "body": "**Zinin reaction** (Nikolai Zinin, 1842, using sulfide salts): **reduction of nitrobenzene** to aniline. Today it is done with hydrogen on a catalyst, or with iron and hydrochloric acid:\n\nC₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O\n\nThis made aniline cheap and started the **synthetic dye industry**.\n\nAliphatic amines can be made by heating **haloalkanes with ammonia**: CH₃Cl + 2NH₃ → CH₃NH₂ + NH₄Cl.\n\n**Uses of aniline**: today most aniline goes into **polyurethanes** (via MDI); it is also used for **aniline dyes**, medicines (sulfonamide drugs, paracetamol) and rubber chemicals. Amino groups are also found throughout nature: in **amino acids and proteins**, in many alkaloids and in hormones such as adrenaline."
       }
     ],
     "keyPoints": [
@@ -109,7 +109,7 @@
     {
       "id": "chem.organic.t40.f13",
       "front": "Main use of aniline",
-      "back": "Making dyes (and medicines)."
+      "back": "Today mostly polyurethanes (via MDI); also dyes and medicines."
     },
     {
       "id": "chem.organic.t40.f14",
@@ -455,7 +455,7 @@
   "sources": ["Amines. Aniline, preparing methods and properties."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 24, and OpenStax Chemistry 2e, section 20.4; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Aniline article)",
     "reviewedAt": "2026-12-07"
   }
 }

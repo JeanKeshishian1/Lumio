@@ -21,11 +21,11 @@
     "sections": [
       {
         "heading": "Structure and naming",
-        "body": "**Aldehydes** contain the **aldehyde group –CHO**: a **carbonyl group** (C=O) with a hydrogen on the same carbon. The saturated aldehydes have the general formula **CₙH₂ₙO** (or CₙH₂ₙ₊₁CHO).\n\n| Formula | Systematic name | Common name |\n|---|---|---|\n| HCHO | methanal | **formaldehyde** |\n| CH₃CHO | ethanal | **acetaldehyde** |\n| C₂H₅CHO | propanal | propionaldehyde |\n\nThe name ends in **-al**, and the CHO carbon is carbon 1. The C=O bond is **polar** (O is partly negative, C partly positive), which makes aldehydes reactive.\n\n**Isomerism**: of the carbon chain, and **interclass** isomerism with **ketones**, which have the C=O inside the chain: propanal CH₃CH₂CHO and **acetone** (propanone) CH₃COCH₃ are both C₃H₆O.\n\nFormaldehyde is a gas with a sharp smell; its 40% water solution is **formalin**. Acetaldehyde is a volatile liquid (boils at about 20 °C). Aldehydes don't form hydrogen bonds with each other, so they boil lower than the alcohols they come from. Formaldehyde is toxic."
+        "body": "**Aldehydes** contain the **aldehyde group –CHO**: a **carbonyl group** (C=O) with a hydrogen on the same carbon. The saturated aldehydes have the general formula **CₙH₂ₙO** (or CₙH₂ₙ₊₁CHO).\n\n| Formula | Systematic name | Common name |\n|---|---|---|\n| HCHO | methanal | **formaldehyde** |\n| CH₃CHO | ethanal | **acetaldehyde** |\n| C₂H₅CHO | propanal | propionaldehyde |\n\nThe name ends in **-al**, and the CHO carbon is carbon 1. The C=O bond is **polar** (O is partly negative, C partly positive), which makes aldehydes reactive.\n\n**Isomerism**: of the carbon chain, and **interclass** isomerism with **ketones**, which have the C=O inside the chain: propanal CH₃CH₂CHO and **acetone** (propanone) CH₃COCH₃ are both C₃H₆O.\n\nFormaldehyde is a gas with a sharp smell; its water solution of about 37% by mass (40% by volume) is **formalin**. Acetaldehyde is a volatile liquid (boils at about 20 °C). Aldehydes don't form hydrogen bonds with each other, so they boil lower than the alcohols they come from. Formaldehyde is toxic and causes cancer."
       },
       {
         "heading": "Preparation",
-        "body": "- **Oxidation of primary alcohols**: C₂H₅OH + CuO → CH₃CHO + Cu + H₂O (heat). In industry methanol is oxidised by air over a copper or silver catalyst: 2CH₃OH + O₂ → 2HCHO + 2H₂O.\n- **Kucherov reaction**: hydration of acetylene with Hg²⁺ salts: C₂H₂ + H₂O → CH₃CHO.\n- **Oxidation of ethene** by oxygen over a PdCl₂/CuCl₂ catalyst: 2CH₂=CH₂ + O₂ → 2CH₃CHO (the main industrial route)."
+        "body": "- **Oxidation of primary alcohols**: C₂H₅OH + CuO → CH₃CHO + Cu + H₂O (heat). In industry methanol is oxidised by air over a silver or iron–molybdenum oxide catalyst: 2CH₃OH + O₂ → 2HCHO + 2H₂O.\n- **Kucherov reaction**: hydration of acetylene with Hg²⁺ salts: C₂H₂ + H₂O → CH₃CHO.\n- **Oxidation of ethene** by oxygen over a PdCl₂/CuCl₂ catalyst: 2CH₂=CH₂ + O₂ → 2CH₃CHO (the main industrial route)."
       },
       {
         "heading": "Chemical properties",
@@ -33,7 +33,7 @@
       },
       {
         "heading": "Uses",
-        "body": "**Formaldehyde** makes phenol-formaldehyde and urea resins (plastics, glues, chipboard); **formalin** preserves biological specimens and disinfects. **Acetaldehyde** is mainly turned into **acetic acid**. Many aldehydes have pleasant smells and are used in perfumes and food flavours (vanillin, cinnamaldehyde)."
+        "body": "**Formaldehyde** makes phenol-formaldehyde and urea resins (plastics, glues, chipboard); **formalin** preserves biological specimens and disinfects. **Acetaldehyde** was traditionally turned mainly into **acetic acid** (now mostly made from methanol); today it is a raw material for other chemicals. Many aldehydes have pleasant smells and are used in perfumes and food flavours (vanillin, cinnamaldehyde)."
       }
     ],
     "keyPoints": [
@@ -69,7 +69,7 @@
     {
       "id": "chem.organic.t35.f05",
       "front": "Formalin",
-      "back": "A 40% water solution of formaldehyde."
+      "back": "A water solution of about 37% formaldehyde by mass."
     },
     {
       "id": "chem.organic.t35.f06",
@@ -114,7 +114,7 @@
     {
       "id": "chem.organic.t35.f14",
       "front": "Main use of acetaldehyde",
-      "back": "Making acetic acid."
+      "back": "Traditionally, making acetic acid (now mostly made from methanol)."
     }
   ],
   "exercises": [
@@ -173,13 +173,13 @@
     },
     {
       "id": "chem.organic.t35.e06",
-      "prompt": "What mass of formaldehyde is needed to make 500 g of formalin (a 40% solution)?",
-      "answer": 200,
+      "prompt": "What mass of formaldehyde is in 500 g of formalin containing 37% formaldehyde by mass?",
+      "answer": 185,
       "unit": "g",
       "tolerance": 0.05,
-      "check": "500 * 0.4",
+      "check": "500 * 0.37",
       "hints": ["m(solute) = m(solution) × mass fraction."],
-      "solution": "500 × 0.40 = **200 g**."
+      "solution": "500 × 0.37 = **185 g**."
     },
     {
       "id": "chem.organic.t35.e07",
@@ -392,7 +392,7 @@
         },
         {
           "left": "Acetaldehyde",
-          "right": "Making acetic acid"
+          "right": "Traditionally, making acetic acid"
         }
       ],
       "explanation": "Formaldehyde and acetaldehyde are the most used aldehydes.",
@@ -451,7 +451,7 @@
   "sources": ["Aldehydes, structure, preparing methods and properties."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 19, and OpenStax Chemistry 2e, section 20.3; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Acetaldehyde and Formaldehyde articles)",
     "reviewedAt": "2026-12-07"
   }
 }

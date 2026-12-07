@@ -38,7 +38,7 @@
       },
       {
         "heading": "Occurrence and uses",
-        "body": "Glucose occurs in grapes, fruits and honey, and in **blood**, where its level is held at about **0.1%** (roughly 3.3–5.5 mmol/L when fasting). It is the brain's main fuel.\n\nIt is made in industry by **hydrolysis of starch** with acid or enzymes: (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆.\n\n**Uses**: medicine (as a quick energy source, given into a vein), confectionery, making vitamin C, ethanol and lactic acid, and silvering mirrors."
+        "body": "Glucose occurs in grapes, fruits and honey, and in **blood**, where its level is held at about **0.1%** (roughly 3.9–5.5 mmol/L when fasting). It is the brain's main fuel.\n\nIt is made in industry by **hydrolysis of starch** with acid or enzymes: (C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆.\n\n**Uses**: medicine (as a quick energy source, given into a vein), confectionery, making vitamin C, ethanol and lactic acid, and silvering mirrors."
       }
     ],
     "keyPoints": [
@@ -448,7 +448,7 @@
   "sources": ["Carbohydrates. Glucose, structure, properties, uses."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 25, and OpenStax Biology 2e, chapter 3; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Glucose, Fructose and Blood sugar level articles)",
     "reviewedAt": "2026-12-07"
   }
 }
