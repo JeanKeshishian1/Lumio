@@ -1,0 +1,140 @@
+{
+  "id": "bio.zoology.c04.pair2",
+  "kind": "pair",
+  "topicIds": ["bio.zoology.t12", "bio.zoology.t13"],
+  "questions": [
+    {
+      "id": "bio.zoology.c04.pair2.q01",
+      "type": "multiple",
+      "prompt": "Which features do birds and mammals share? Select all that apply.",
+      "options": [
+        {
+          "text": "Warm-bloodedness",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A four-chambered heart",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Care for their young",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Feathers",
+          "explanation": "No: only birds."
+        },
+        {
+          "text": "Mammary glands",
+          "explanation": "No: only mammals."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Both are warm-blooded with full separation of blood and parental care.",
+      "difficulty": 1,
+      "tags": ["birds", "mammals"]
+    },
+    {
+      "id": "bio.zoology.c04.pair2.q02",
+      "type": "matching",
+      "prompt": "Match each feature to the bird or the mammal.",
+      "pairs": [
+        {
+          "left": "Air sacs",
+          "right": "Bird"
+        },
+        {
+          "left": "Diaphragm",
+          "right": "Mammal"
+        },
+        {
+          "left": "Gizzard",
+          "right": "Bird"
+        },
+        {
+          "left": "Teeth of different kinds",
+          "right": "Mammal"
+        },
+        {
+          "left": "Preen gland",
+          "right": "Bird"
+        },
+        {
+          "left": "Sweat glands",
+          "right": "Mammal"
+        }
+      ],
+      "explanation": "Birds and mammals reached warm-bloodedness by different routes.",
+      "difficulty": 2,
+      "tags": ["birds", "mammals"]
+    },
+    {
+      "id": "bio.zoology.c04.pair2.q03",
+      "type": "single",
+      "prompt": "How do birds and mammals keep warm?",
+      "options": [
+        {
+          "text": "Birds with feathers, mammals with hair and fat",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both by basking in the sun",
+          "explanation": "That is how reptiles warm up."
+        },
+        {
+          "text": "Both with scales",
+          "explanation": "Scales don't insulate."
+        },
+        {
+          "text": "Both by sweating",
+          "explanation": "Sweating cools mammals; birds have no sweat glands."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both make heat by metabolism and keep it with an insulating cover.",
+      "difficulty": 2,
+      "tags": ["birds", "mammals"]
+    },
+    {
+      "id": "bio.zoology.c04.pair2.q04",
+      "type": "true_false",
+      "prompt": "The platypus lays eggs like a bird, but it is a mammal because it feeds its young with milk.",
+      "answer": true,
+      "explanation": "True. Milk and hair, not live birth, define a mammal.",
+      "difficulty": 1,
+      "tags": ["birds", "mammals"]
+    },
+    {
+      "id": "bio.zoology.c04.pair2.q05",
+      "type": "single",
+      "prompt": "How does breathing in birds differ from mammals?",
+      "options": [
+        {
+          "text": "Birds have air sacs and double breathing; mammals use a diaphragm and alveoli",
+          "explanation": "Right."
+        },
+        {
+          "text": "Birds breathe through their skin",
+          "explanation": "Bird skin doesn't breathe."
+        },
+        {
+          "text": "Mammals have air sacs",
+          "explanation": "Air sacs are a bird feature."
+        },
+        {
+          "text": "There is no difference",
+          "explanation": "The systems are quite different."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both get a lot of oxygen, but in different ways.",
+      "difficulty": 2,
+      "tags": ["birds", "mammals", "breathing"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 29)",
+    "reviewedAt": "2026-12-07"
+  }
+}
