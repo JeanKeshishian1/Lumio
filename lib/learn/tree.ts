@@ -8,6 +8,7 @@ import {
   type TopicFacts,
 } from "@/lib/domain/progress";
 import type { Subject } from "@/lib/content";
+import { isSectionExamUnlocked } from "@/lib/domain/exams";
 import { chapterLadder, type LadderStep } from "@/lib/domain/ladder";
 
 /** What the Learn screen shows for one topic. */
@@ -43,6 +44,8 @@ export type SectionNode = {
   topicCount: number;
   topicsDone: number;
   chapters: ChapterNode[];
+  /** The section exam: open once every chapter is complete. */
+  exam: { unlocked: boolean; passed: boolean };
 };
 
 export type SubjectNode = {
@@ -134,6 +137,10 @@ export function buildSubjectTree(
       topicCount: all.length,
       topicsDone: all.filter((t) => t.complete).length,
       chapters,
+      exam: {
+        unlocked: isSectionExamUnlocked(chapters.map((c) => c.complete)),
+        passed: state.examsPassed.has(section.id),
+      },
     };
   });
 

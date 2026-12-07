@@ -6,21 +6,19 @@ import {
   loadTopic,
 } from "@/lib/content";
 import { getTopicFacts } from "@/lib/supabase/progress";
-import { getLadderPassed } from "@/lib/supabase/quiz";
+import { getLadderPassed, getSectionExamsPassed } from "@/lib/supabase/quiz";
 
 import { buildSubjectTree, type LearnerState, type SubjectNode } from "./tree";
 
-/**
- * Everything the Learn screens need for the signed-in learner. Section
- * exams arrive with their own PR; until then none count as passed.
- */
+/** Everything the Learn screens need for the signed-in learner. */
 export async function getLearnerState(): Promise<LearnerState> {
   const written = listTopics()
     .map((entry) => entry.topic.id)
     .filter(hasTopicFile);
-  const [facts, ladderPassed, topics] = await Promise.all([
+  const [facts, ladderPassed, examsPassed, topics] = await Promise.all([
     getTopicFacts(),
     getLadderPassed(),
+    getSectionExamsPassed(),
     Promise.all(written.map((id) => loadTopic(id))),
   ]);
   const banks = getSyllabus().subjects.flatMap((subject) =>
@@ -38,7 +36,7 @@ export async function getLearnerState(): Promise<LearnerState> {
     ),
     ladderPassed,
     banksWritten: new Set(banks.filter(hasQuizBankFile)),
-    examsPassed: new Set(),
+    examsPassed,
   };
 }
 

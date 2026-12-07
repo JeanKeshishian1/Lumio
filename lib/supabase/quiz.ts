@@ -1,5 +1,7 @@
 import { connection } from "next/server";
 
+import { lastAnsweredWrong } from "@/lib/domain/mistakes";
+
 import type { Json } from "./database.types";
 import { signedIn } from "./progress";
 import { createClient } from "./server";
@@ -12,7 +14,7 @@ export type GradedAnswer = {
 
 /** Saves a finished quiz and its answers for the signed-in learner. */
 export async function saveQuizAttempt(attempt: {
-  kind: "topic" | "pair" | "chapter" | "section" | "mock" | "quick";
+  kind: AttemptKind;
   scopeId: string;
   answers: GradedAnswer[];
   score: number;
@@ -50,19 +52,58 @@ export async function saveQuizAttempt(attempt: {
   }
 }
 
-/** Ladder quiz banks (pair and chapter) the learner has passed. */
-export async function getLadderPassed(): Promise<Set<string>> {
+type AttemptKind = "topic" | "pair" | "chapter" | "section" | "mock" | "quick";
+
+/** Scopes (bank, section or subject IDs) of the quizzes passed, by kind. */
+async function getPassedScopes(kinds: AttemptKind[]): Promise<Set<string>> {
   await connection();
   const supabase = await createClient();
   if (!supabase) return new Set();
   const { data, error } = await supabase
     .from("quiz_attempts")
     .select("scope_id")
-    .in("kind", ["pair", "chapter"])
+    .in("kind", kinds)
     .eq("passed", true);
   if (error) {
-    console.error("Loading ladder quizzes failed:", error.message);
+    console.error("Loading passed quizzes failed:", error.message);
     return new Set();
   }
   return new Set(data.map((row) => row.scope_id));
+}
+
+/** Ladder quiz banks (pair and chapter) the learner has passed. */
+export function getLadderPassed(): Promise<Set<string>> {
+  return getPassedScopes(["pair", "chapter"]);
+}
+
+/** Sections whose exam the learner has passed. */
+export function getSectionExamsPassed(): Promise<Set<string>> {
+  return getPassedScopes(["section"]);
+}
+
+/**
+ * Questions the learner last answered wrong, anywhere, judged over their
+ * most recent 1,000 answers (the API's page size), which is plenty to
+ * weight an exam.
+ */
+export async function getLastWrong(): Promise<Set<string>> {
+  await connection();
+  const supabase = await createClient();
+  if (!supabase) return new Set();
+  const { data, error } = await supabase
+    .from("quiz_answers")
+    .select("question_id, correct, answered_at")
+    .order("answered_at", { ascending: false })
+    .limit(1000);
+  if (error) {
+    console.error("Loading past answers failed:", error.message);
+    return new Set();
+  }
+  return lastAnsweredWrong(
+    data.map((row) => ({
+      questionId: row.question_id,
+      correct: row.correct,
+      answeredAt: row.answered_at,
+    })),
+  );
 }
