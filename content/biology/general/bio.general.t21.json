@@ -1,0 +1,382 @@
+{
+  "id": "bio.general.t21",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c07",
+  "number": 21,
+  "title": "Mitosis",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What mitosis is",
+        "body": "**Mitosis** is the indirect division of the nucleus of a **somatic** (body) cell, which gives **two daughter nuclei** with the **same number and the same set** of chromosomes as the parent. A diploid cell (2n) gives two diploid cells (2n).\n\nIt follows interphase, in which the DNA was copied, so each chromosome enters mitosis with **two sister chromatids** joined at the centromere (**2n4c**). Mitosis separates the sister chromatids so that each daughter gets one copy of every chromosome.\n\nMitosis is a continuous process, but it is divided into **four phases**: **prophase, metaphase, anaphase and telophase**. It usually takes about an hour, much less than interphase. It is followed by **cytokinesis**, the division of the cytoplasm."
+      },
+      {
+        "heading": "The four phases",
+        "body": "**Prophase** (2n4c)\n\n- Chromosomes **condense** (coil up) and become visible; each has two chromatids.\n- The **nucleolus** disappears.\n- In animal cells the two pairs of **centrioles** move to opposite poles, and the **spindle** of microtubules forms between them.\n- At the end of prophase the **nuclear envelope breaks down**, and chromosomes lie free in the cytoplasm (some books call this prometaphase).\n\n**Metaphase** (2n4c)\n\n- Spindle fibres attach to the **kinetochores** at the centromeres.\n- Chromosomes line up at the cell's equator, forming the **metaphase plate**.\n- Chromosomes are **most condensed**, so this is the best stage for **counting and studying them** (the karyotype).\n\n**Anaphase** (4n4c)\n\n- The centromeres split, and the **sister chromatids separate**; each is now a chromosome in its own right.\n- Spindle fibres shorten and pull them to **opposite poles**. Anaphase is the **shortest** phase.\n\n**Telophase** (2n2c in each new nucleus)\n\n- Chromosomes arrive at the poles and **uncoil**.\n- A **nuclear envelope** forms around each set and **nucleoli** reappear.\n- The spindle breaks down."
+      },
+      {
+        "heading": "Cytokinesis",
+        "body": "Cytokinesis usually starts during telophase.\n\n- In **animal** cells a ring of actin filaments pinches the cell in two, forming a **cleavage furrow**.\n- In **plant** cells, which have a rigid wall, a **cell plate** forms in the middle from Golgi vesicles and becomes the new wall.\n\nMost higher plants have **no centrioles**, but they still form a spindle. If cytokinesis doesn't follow mitosis, the cell becomes **binucleate** or multinucleate.\n\nThe drug **colchicine** blocks spindle formation, so chromosomes stay at metaphase. It is used to prepare karyotypes and, in plant breeding, to obtain **polyploid** plants."
+      },
+      {
+        "heading": "Biological significance of mitosis",
+        "body": "- **Genetic stability**: daughter cells receive exactly the same chromosomes as the parent, so all body cells of an organism carry the same genetic information.\n- **Growth**: a multicellular organism grows by increasing its number of cells.\n- **Replacement and repair**: worn-out cells (skin, blood, gut lining) are replaced, and wounds heal.\n- **Regeneration** of lost parts, for example a lizard's tail or a hydra's body.\n- **Asexual (vegetative) reproduction**: offspring are identical copies (clones) of the parent.\n\nUncontrolled mitosis, when its regulation fails, leads to **tumours**."
+      }
+    ],
+    "keyPoints": [
+      "Mitosis divides the nucleus of a somatic cell into two nuclei identical to the parent (2n → 2n).",
+      "Prophase: chromosomes condense, nucleolus and nuclear envelope disappear, spindle forms.",
+      "Metaphase: chromosomes line up at the equator; best time to count them.",
+      "Anaphase: sister chromatids separate and move to the poles (4n4c); the shortest phase.",
+      "Telophase: nuclei re-form, chromosomes uncoil; cytokinesis by furrow (animals) or cell plate (plants).",
+      "Significance: genetic stability, growth, repair, regeneration and asexual reproduction."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t21.f01",
+      "front": "Mitosis",
+      "back": "Division of a somatic nucleus into two identical diploid nuclei."
+    },
+    {
+      "id": "bio.general.t21.f02",
+      "front": "Four phases of mitosis",
+      "back": "Prophase, metaphase, anaphase, telophase."
+    },
+    {
+      "id": "bio.general.t21.f03",
+      "front": "Prophase",
+      "back": "Chromosomes condense; nucleolus and envelope disappear; spindle forms."
+    },
+    {
+      "id": "bio.general.t21.f04",
+      "front": "Metaphase",
+      "back": "Chromosomes line up at the equator (metaphase plate)."
+    },
+    {
+      "id": "bio.general.t21.f05",
+      "front": "Anaphase",
+      "back": "Sister chromatids separate and move to opposite poles."
+    },
+    {
+      "id": "bio.general.t21.f06",
+      "front": "Telophase",
+      "back": "Nuclei re-form and chromosomes uncoil."
+    },
+    {
+      "id": "bio.general.t21.f07",
+      "front": "Genetic formula in metaphase",
+      "back": "2n4c."
+    },
+    {
+      "id": "bio.general.t21.f08",
+      "front": "Genetic formula in anaphase",
+      "back": "4n4c."
+    },
+    {
+      "id": "bio.general.t21.f09",
+      "front": "Best stage to count chromosomes",
+      "back": "Metaphase."
+    },
+    {
+      "id": "bio.general.t21.f10",
+      "front": "Kinetochore",
+      "back": "Protein structure at the centromere where spindle fibres attach."
+    },
+    {
+      "id": "bio.general.t21.f11",
+      "front": "Cytokinesis in animal cells",
+      "back": "Cleavage furrow."
+    },
+    {
+      "id": "bio.general.t21.f12",
+      "front": "Cytokinesis in plant cells",
+      "back": "Cell plate."
+    },
+    {
+      "id": "bio.general.t21.f13",
+      "front": "Colchicine",
+      "back": "Blocks the spindle; stops cells in metaphase."
+    },
+    {
+      "id": "bio.general.t21.f14",
+      "front": "Main significance of mitosis",
+      "back": "Keeps the chromosome set constant in body cells."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t21.q01",
+      "type": "ordering",
+      "prompt": "Put the phases of mitosis in order.",
+      "items": ["Prophase", "Metaphase", "Anaphase", "Telophase"],
+      "explanation": "PMAT.",
+      "difficulty": 1,
+      "tags": ["phases"]
+    },
+    {
+      "id": "bio.general.t21.q02",
+      "type": "matching",
+      "prompt": "Match each phase to its main event.",
+      "pairs": [
+        {
+          "left": "Prophase",
+          "right": "Chromosomes condense and the spindle forms"
+        },
+        {
+          "left": "Metaphase",
+          "right": "Chromosomes line up at the equator"
+        },
+        {
+          "left": "Anaphase",
+          "right": "Sister chromatids move to the poles"
+        },
+        {
+          "left": "Telophase",
+          "right": "Nuclear envelopes re-form"
+        }
+      ],
+      "explanation": "Each phase has one key event to remember.",
+      "difficulty": 2,
+      "tags": ["phases"]
+    },
+    {
+      "id": "bio.general.t21.q03",
+      "type": "single",
+      "prompt": "At which phase are chromosomes best counted and studied?",
+      "options": [
+        {
+          "text": "Metaphase",
+          "explanation": "Right: they are most condensed and lined up."
+        },
+        {
+          "text": "Interphase",
+          "explanation": "Chromosomes aren't condensed then."
+        },
+        {
+          "text": "Telophase",
+          "explanation": "They are uncoiling."
+        },
+        {
+          "text": "Prophase",
+          "explanation": "They are still condensing."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Karyotypes are made from metaphase cells.",
+      "difficulty": 2,
+      "tags": ["metaphase"]
+    },
+    {
+      "id": "bio.general.t21.q04",
+      "type": "single",
+      "prompt": "What separates in anaphase of mitosis?",
+      "options": [
+        {
+          "text": "Sister chromatids",
+          "explanation": "Right."
+        },
+        {
+          "text": "Homologous chromosomes",
+          "explanation": "That happens in meiosis I."
+        },
+        {
+          "text": "Centrioles from the nucleus",
+          "explanation": "No."
+        },
+        {
+          "text": "The two DNA strands",
+          "explanation": "They separate in replication."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each chromatid becomes a daughter chromosome.",
+      "difficulty": 2,
+      "tags": ["anaphase"]
+    },
+    {
+      "id": "bio.general.t21.q05",
+      "type": "matching",
+      "prompt": "Match each phase to the genetic formula of a human cell.",
+      "pairs": [
+        {
+          "left": "Metaphase",
+          "right": "2n4c"
+        },
+        {
+          "left": "Anaphase",
+          "right": "4n4c"
+        },
+        {
+          "left": "Each nucleus after telophase",
+          "right": "2n2c"
+        }
+      ],
+      "explanation": "Chromatids become separate chromosomes in anaphase, so n doubles while c stays.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.t21.q06",
+      "type": "numeric",
+      "prompt": "How many chromosomes are in a human cell during anaphase of mitosis?",
+      "answer": 92,
+      "unit": "",
+      "tolerance": 0,
+      "check": "46 * 2",
+      "explanation": "The 92 separated chromatids each count as a chromosome (4n).",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t21.q07",
+      "type": "true_false",
+      "prompt": "Mitosis produces two daughter cells with half the parent's chromosomes.",
+      "answer": false,
+      "explanation": "False. They have the same number (2n → 2n); halving happens in meiosis.",
+      "difficulty": 2,
+      "tags": ["result"]
+    },
+    {
+      "id": "bio.general.t21.q08",
+      "type": "multiple",
+      "prompt": "Which events happen in prophase? Select all that apply.",
+      "options": [
+        {
+          "text": "Chromosomes condense",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The nucleolus disappears",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The spindle starts to form",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sister chromatids separate",
+          "explanation": "No: that is anaphase."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The nuclear envelope also breaks down at the end of prophase.",
+      "difficulty": 2,
+      "tags": ["prophase"]
+    },
+    {
+      "id": "bio.general.t21.q09",
+      "type": "matching",
+      "prompt": "Match each cell type to its way of cytokinesis.",
+      "pairs": [
+        {
+          "left": "Animal cell",
+          "right": "Cleavage furrow"
+        },
+        {
+          "left": "Plant cell",
+          "right": "Cell plate"
+        },
+        {
+          "left": "No cytokinesis",
+          "right": "Binucleate cell"
+        }
+      ],
+      "explanation": "Plant cells can't pinch because of their wall.",
+      "difficulty": 2,
+      "tags": ["cytokinesis"]
+    },
+    {
+      "id": "bio.general.t21.q10",
+      "type": "single",
+      "prompt": "Colchicine destroys the spindle. What happens to dividing cells treated with it?",
+      "options": [
+        {
+          "text": "They stop at metaphase",
+          "explanation": "Right."
+        },
+        {
+          "text": "They divide faster",
+          "explanation": "No."
+        },
+        {
+          "text": "They skip the S phase",
+          "explanation": "No."
+        },
+        {
+          "text": "They become haploid",
+          "explanation": "No: they can become polyploid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without a spindle the chromatids can't be pulled apart.",
+      "difficulty": 3,
+      "tags": ["colchicine"]
+    },
+    {
+      "id": "bio.general.t21.q11",
+      "type": "multiple",
+      "prompt": "What is the biological significance of mitosis? Select all that apply.",
+      "options": [
+        {
+          "text": "Growth of the organism",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Repair and replacement of cells",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Asexual reproduction",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Formation of human gametes",
+          "explanation": "No: that needs meiosis."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Mitosis keeps the genetic information the same in body cells.",
+      "difficulty": 2,
+      "tags": ["significance"]
+    },
+    {
+      "id": "bio.general.t21.q12",
+      "type": "fill_blank",
+      "prompt": "Spindle fibres attach to chromosomes at the ___, a protein structure on the centromere.",
+      "answer": ["kinetochore", "kinetochores"],
+      "explanation": "Kinetochores link chromosomes to spindle microtubules.",
+      "difficulty": 2,
+      "tags": ["kinetochore"]
+    },
+    {
+      "id": "bio.general.t21.q13",
+      "type": "true_false",
+      "prompt": "Most higher plant cells divide without centrioles.",
+      "answer": true,
+      "explanation": "True. They still build a spindle from microtubules.",
+      "difficulty": 2,
+      "tags": ["plants"]
+    }
+  ],
+  "sources": ["Mitosis. Biological significance of mitosis."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 10, and NCBI Bookshelf: Cooper, The Cell, chapter 16)",
+    "reviewedAt": "2026-12-07"
+  }
+}
