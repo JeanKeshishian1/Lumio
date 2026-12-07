@@ -15,7 +15,7 @@ export default async function ReviewPage() {
       <PageHeader title="Review">
         A little practice now keeps it fresh later.
       </PageHeader>
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-4 lg:grid lg:grid-cols-3">
         <ReviewCard
           title="Questions"
           count={overview.dueQuestions}

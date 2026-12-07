@@ -384,3 +384,18 @@
 .flame-glow {
   animation: flame-glow 2.4s ease-in-out infinite;
 }
+
+/* Laptops and desktops: everything is sized in rem, so a slightly larger
+   root size scales text, cards and buttons together and the app doesn't
+   look like a phone screen in the middle of a big display. */
+@media (min-width: 64rem) {
+  html {
+    font-size: 106.25%;
+  }
+}
+
+@media (min-width: 80rem) {
+  html {
+    font-size: 112.5%;
+  }
+}

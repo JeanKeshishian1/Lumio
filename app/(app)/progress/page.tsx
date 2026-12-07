@@ -21,18 +21,20 @@ export default async function ProgressPage() {
   return (
     <>
       <PageHeader title="Progress">See how far you&apos;ve come.</PageHeader>
-      {trees.map((subject) => (
-        <SubjectSummary
-          key={subject.id}
-          subject={subject}
-          plan={plan?.subjects.find((s) => s.id === subject.id)}
-        />
-      ))}
+      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2">
+        {trees.map((subject) => (
+          <SubjectSummary
+            key={subject.id}
+            subject={subject}
+            plan={plan?.subjects.find((s) => s.id === subject.id)}
+          />
+        ))}
+      </div>
       {overview ? (
-        <>
+        <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start">
           <ActivityChart days={overview.activity} />
           <MistakesBySection sections={overview.mistakes} />
-        </>
+        </div>
       ) : null}
       <SyllabusChecklist subjects={trees} />
     </>

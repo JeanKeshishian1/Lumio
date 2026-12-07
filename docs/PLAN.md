@@ -417,6 +417,11 @@ with lots of white space, rounded cards and soft fills; plus a warm cream
   serif for big headings (e.g. Fraunces), like the summary-card reference.
 - **Illustrations**: simple line art with a single accent fill, recolored by the accent.
 - **Motion**: short, springy, subtle. All motion respects `prefers-reduced-motion`.
+- **Laptops**: phone first, but from 1024px wide the root text size grows a
+  little (17px, then 18px from 1280px) so everything scales together, the side
+  rail widens, and the five tab screens use a wider column with two or three
+  card columns (`components/shell/Main.tsx`). Lessons, quizzes and settings keep
+  a comfortable reading width.
 - **Instant screens**: every signed-in screen has a `loading.tsx` that shows a
   soft skeleton (`components/shell/PageSkeleton.tsx`) the moment a tab or link
   is tapped, while its data loads. Layouts don't wait on data (the topic

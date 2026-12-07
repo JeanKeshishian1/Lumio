@@ -13,7 +13,7 @@ export default async function LearnPage() {
       <PageHeader title="Learn">
         Biology and Chemistry, one topic at a time.
       </PageHeader>
-      <div className="flex flex-col gap-4">
+      <div className="flex flex-col gap-4 lg:grid lg:grid-cols-2">
         {subjects.map((subject) => (
           <SubjectCard key={subject.id} subject={subject} />
         ))}

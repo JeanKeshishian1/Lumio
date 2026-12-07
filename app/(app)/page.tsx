@@ -62,19 +62,24 @@ export default async function TodayPage() {
           badges={achievements.badges.filter((b) => b.earned)}
         />
       ) : null}
-      {streak ? <StreakCard streak={streak} /> : null}
+      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start">
+        {streak ? <StreakCard streak={streak} /> : null}
 
-      {plan ? <DailyGoalCard plan={plan} /> : null}
+        {plan ? <DailyGoalCard plan={plan} /> : null}
 
-      {trees.map((subject) => (
-        <UpNextCard key={subject.id} subject={subject} />
-      ))}
+        {trees.map((subject) => (
+          <UpNextCard key={subject.id} subject={subject} />
+        ))}
 
-      <ReviewDueCard questions={review.dueQuestions} cards={review.dueCards} />
+        <ReviewDueCard
+          questions={review.dueQuestions}
+          cards={review.dueCards}
+        />
 
-      {achievements ? (
-        <LevelCard xp={achievements.xp} level={achievements.level} />
-      ) : null}
+        {achievements ? (
+          <LevelCard xp={achievements.xp} level={achievements.level} />
+        ) : null}
+      </div>
     </>
   );
 }
