@@ -1,0 +1,213 @@
+{
+  "id": "bio.general.c12.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t34", "bio.general.t35", "bio.general.t36"],
+  "questions": [
+    {
+      "id": "bio.general.c12.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each result to its explanation.",
+      "pairs": [
+        {
+          "left": "3 : 1 in F2",
+          "right": "Complete dominance, all genotypes survive"
+        },
+        {
+          "left": "2 : 1 from two hybrids",
+          "right": "Homozygous dominant is lethal"
+        },
+        {
+          "left": "1 : 1 in a test cross",
+          "right": "Tested parent is heterozygous"
+        }
+      ],
+      "explanation": "Ratios reveal what is going on.",
+      "difficulty": 3,
+      "tags": ["ratios"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q02",
+      "type": "single",
+      "prompt": "Why can't breeders get a pure-breeding line of yellow mice?",
+      "options": [
+        {
+          "text": "Homozygous yellow embryos die",
+          "explanation": "Right."
+        },
+        {
+          "text": "Yellow is recessive",
+          "explanation": "It is dominant for colour."
+        },
+        {
+          "text": "Yellow mice are sterile",
+          "explanation": "They breed."
+        },
+        {
+          "text": "Yellow is cytoplasmic",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Every live yellow mouse is heterozygous.",
+      "difficulty": 2,
+      "tags": ["lethal"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q03",
+      "type": "numeric",
+      "prompt": "Two carriers of a recessive lethal allele (Aa × Aa) conceive 80 embryos. How many are expected to survive?",
+      "answer": 60,
+      "unit": "",
+      "tolerance": 0,
+      "check": "80 * 3 / 4",
+      "explanation": "aa = 1/4 dies, so 3/4 survive: 60.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q04",
+      "type": "true_false",
+      "prompt": "Test-crossing a yellow mouse would always give a 1 : 1 ratio.",
+      "answer": true,
+      "explanation": "True. Every yellow mouse is AʸA, and AʸA × AA gives 1 yellow : 1 agouti.",
+      "difficulty": 2,
+      "tags": ["lethal"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q05",
+      "type": "single",
+      "prompt": "What does Mendel's first law predict for TT × tt?",
+      "options": [
+        {
+          "text": "All Tt, all with the dominant trait",
+          "explanation": "Right."
+        },
+        {
+          "text": "3 tall : 1 dwarf",
+          "explanation": "That is F2."
+        },
+        {
+          "text": "1 : 1",
+          "explanation": "That is a test cross of a heterozygote."
+        },
+        {
+          "text": "All tt",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "F1 is uniform.",
+      "difficulty": 2,
+      "tags": ["first law"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "Each gamete carries one allele of a gene",
+          "explanation": "Yes: purity of gametes."
+        },
+        {
+          "text": "A recessive phenotype always shows the genotype",
+          "explanation": "Yes: aa."
+        },
+        {
+          "text": "Dominant lethal alleles are widespread",
+          "explanation": "No."
+        },
+        {
+          "text": "A test cross reveals the tested parent's gametes",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "These are core ideas of the chapter.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q07",
+      "type": "single",
+      "prompt": "Two carriers of a recessive disease have three healthy children. What is the chance the fourth is affected?",
+      "options": [
+        {
+          "text": "25%",
+          "explanation": "Right: each child is independent."
+        },
+        {
+          "text": "100%",
+          "explanation": "Earlier births don't change the odds."
+        },
+        {
+          "text": "0%",
+          "explanation": "No."
+        },
+        {
+          "text": "75%",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chance has no memory.",
+      "difficulty": 3,
+      "tags": ["probability"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "In a test cross, the tested organism is crossed with a homozygous ___ organism.",
+      "answer": ["recessive"],
+      "explanation": "It hides nothing.",
+      "difficulty": 2,
+      "tags": ["test cross"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q09",
+      "type": "ordering",
+      "prompt": "Put Mendel's monohybrid experiment in order.",
+      "items": [
+        "Choose pure lines differing in one trait",
+        "Cross them to get uniform F1",
+        "Self-pollinate F1",
+        "Count F2 and find 3 : 1"
+      ],
+      "explanation": "Then he used test crosses to confirm the F1 genotype.",
+      "difficulty": 2,
+      "tags": ["mendel"]
+    },
+    {
+      "id": "bio.general.c12.chapter.q10",
+      "type": "single",
+      "prompt": "Which allele behaves as dominant for a visible trait but recessive for lethality?",
+      "options": [
+        {
+          "text": "The yellow coat allele in mice",
+          "explanation": "Right."
+        },
+        {
+          "text": "The green seed allele in peas",
+          "explanation": "It is recessive and harmless."
+        },
+        {
+          "text": "The tall allele in peas",
+          "explanation": "Harmless."
+        },
+        {
+          "text": "The allele for blood group O",
+          "explanation": "Harmless."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One copy gives yellow; two copies kill.",
+      "difficulty": 2,
+      "tags": ["lethal"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12)",
+    "reviewedAt": "2026-12-07"
+  }
+}

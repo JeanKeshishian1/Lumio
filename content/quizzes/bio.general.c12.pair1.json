@@ -1,0 +1,118 @@
+{
+  "id": "bio.general.c12.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t34", "bio.general.t35"],
+  "questions": [
+    {
+      "id": "bio.general.c12.pair1.q01",
+      "type": "single",
+      "prompt": "An F1 pea from AA × aa is test-crossed. What ratio is expected?",
+      "options": [
+        {
+          "text": "1 dominant : 1 recessive",
+          "explanation": "Right: F1 is Aa."
+        },
+        {
+          "text": "All dominant",
+          "explanation": "That would mean AA."
+        },
+        {
+          "text": "3 : 1",
+          "explanation": "That is F1 × F1."
+        },
+        {
+          "text": "1 : 2 : 1",
+          "explanation": "That is the F2 genotype ratio."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Aa × aa gives 1 Aa : 1 aa.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c12.pair1.q02",
+      "type": "numeric",
+      "prompt": "Aa × Aa gives 200 offspring. How many are expected to be homozygous (AA or aa)?",
+      "answer": 100,
+      "unit": "",
+      "tolerance": 0,
+      "check": "200 / 4 + 200 / 4",
+      "explanation": "AA = 1/4 and aa = 1/4, so half: 100.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c12.pair1.q03",
+      "type": "matching",
+      "prompt": "Match each cross to its phenotype ratio.",
+      "pairs": [
+        {
+          "left": "Aa × Aa",
+          "right": "3 : 1"
+        },
+        {
+          "left": "Aa × aa",
+          "right": "1 : 1"
+        },
+        {
+          "left": "AA × aa",
+          "right": "All dominant"
+        }
+      ],
+      "explanation": "Know these three by heart.",
+      "difficulty": 2,
+      "tags": ["crosses"]
+    },
+    {
+      "id": "bio.general.c12.pair1.q04",
+      "type": "true_false",
+      "prompt": "A test cross uses a homozygous dominant partner.",
+      "answer": false,
+      "explanation": "False. It uses a homozygous recessive (aa).",
+      "difficulty": 2,
+      "tags": ["test cross"]
+    },
+    {
+      "id": "bio.general.c12.pair1.q05",
+      "type": "single",
+      "prompt": "An F2 yellow pea is test-crossed and gives only yellow offspring in a large sample. Which F2 class did it belong to?",
+      "options": [
+        {
+          "text": "AA, the 1/4 of F2 that is homozygous dominant",
+          "explanation": "Right."
+        },
+        {
+          "text": "Aa",
+          "explanation": "It would give green offspring too."
+        },
+        {
+          "text": "aa",
+          "explanation": "It would be green."
+        },
+        {
+          "text": "It can't be said",
+          "explanation": "A large uniform sample points to AA."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Among yellow F2 plants, one third are AA.",
+      "difficulty": 3,
+      "tags": ["genotype"]
+    },
+    {
+      "id": "bio.general.c12.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "Mendel's second law is the law of ___.",
+      "answer": ["segregation"],
+      "explanation": "F2 splits 3 : 1.",
+      "difficulty": 2,
+      "tags": ["laws"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12)",
+    "reviewedAt": "2026-12-07"
+  }
+}
