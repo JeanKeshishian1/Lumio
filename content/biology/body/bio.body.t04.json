@@ -1,0 +1,396 @@
+{
+  "id": "bio.body.t04",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c02",
+  "number": 4,
+  "title": "The eye",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Analysers and the eye",
+        "body": "Each sense works through an **analyser** (sensory system) with three parts: **receptors** that detect a stimulus, a **nerve pathway** that carries the signal, and an area of the **cerebral cortex** that turns it into a sensation. For vision these are the retina, the **optic nerve** and the **occipital lobe**. Much of our information about the world comes through vision.\n\nThe **eyeball** sits in the bony orbit, cushioned by fat and moved by six muscles. Eyelids, eyelashes and **tears** (from the lacrimal gland) protect it; tears also contain lysozyme, which kills bacteria."
+      },
+      {
+        "heading": "Structure of the eyeball",
+        "body": "The wall of the eyeball has three layers:\n\n- **Outer (fibrous) layer**: the tough white **sclera** at the back and the clear, curved **cornea** at the front, through which light enters.\n- **Middle (vascular) layer**: the **choroid**, rich in blood vessels and dark pigment; at the front it forms the **ciliary body** and the **iris**. The iris gives eye colour; the hole in its centre is the **pupil**, which narrows in bright light and widens in dim light.\n- **Inner layer**: the **retina**, with light receptors.\n\nInside the eye are the **lens**, a clear, elastic biconvex disc hung from the ciliary body, and the jelly-like **vitreous body** that fills the eyeball. The space in front of the lens holds watery **aqueous humour**.\n\nLight passes through cornea → aqueous humour → pupil → lens → vitreous body → retina."
+      },
+      {
+        "heading": "The retina and how we see",
+        "body": "The retina has two kinds of receptor cells:\n\n| | Rods | Cones |\n|---|---|---|\n| Number | about 120 million | about 6–7 million |\n| Work in | dim light (twilight vision) | bright light |\n| Colour | no (black and white) | yes (three types) |\n| Pigment | rhodopsin, needs **vitamin A** | iodopsins |\n\nThe **yellow spot** (macula), with its central pit, is packed with cones and gives the sharpest vision. Where the optic nerve leaves the eye there are no receptors: this is the **blind spot**.\n\nThe cornea and lens bend (refract) light so that a **small, upside-down** image forms on the retina; the brain turns it the right way up. To focus on near objects, the ciliary muscle contracts and the lens becomes **rounder**; for distant objects it flattens. This adjustment is **accommodation**. Lack of vitamin A weakens rod function and causes **night blindness**."
+      },
+      {
+        "heading": "Vision defects and eye care",
+        "body": "- **Short sight (myopia)**: the eyeball is too long or the lens too strong, so the image forms **in front of** the retina; distant objects look blurred. It is corrected with **concave (diverging)** lenses.\n- **Long sight (hyperopia)**: the eyeball is too short, so the image falls **behind** the retina; near objects look blurred. It is corrected with **convex (converging)** lenses.\n- With age the lens loses elasticity, and near vision fades (age-related long sight). A clouded lens is a **cataract**.\n- **Colour blindness** is an inherited lack of one type of cone, more common in men.\n\nTo protect your eyes: read in good light, at about 30–35 cm, take breaks from screens and look into the distance, and eat foods rich in vitamin A (carrots, liver)."
+      }
+    ],
+    "keyPoints": [
+      "The visual analyser: retina receptors → optic nerve → occipital lobe of the cortex.",
+      "Eye wall layers: sclera and cornea; choroid, ciliary body and iris; retina.",
+      "Light path: cornea → aqueous humour → pupil → lens → vitreous body → retina.",
+      "Rods work in dim light without colour (rhodopsin, vitamin A); cones give colour and sharp vision in the yellow spot.",
+      "Accommodation changes the lens shape; myopia is corrected with concave and hyperopia with convex lenses."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t04.f01",
+      "front": "Three parts of an analyser",
+      "back": "Receptors, nerve pathway, cortex area."
+    },
+    {
+      "id": "bio.body.t04.f02",
+      "front": "Visual cortex location",
+      "back": "The occipital lobe."
+    },
+    {
+      "id": "bio.body.t04.f03",
+      "front": "Sclera and cornea",
+      "back": "The outer layer: white sclera at the back, clear cornea at the front."
+    },
+    {
+      "id": "bio.body.t04.f04",
+      "front": "Iris and pupil",
+      "back": "The iris colours the eye; its central hole, the pupil, controls how much light enters."
+    },
+    {
+      "id": "bio.body.t04.f05",
+      "front": "Retina",
+      "back": "The inner layer of the eye, with rods and cones."
+    },
+    {
+      "id": "bio.body.t04.f06",
+      "front": "Lens",
+      "back": "Clear elastic biconvex disc that focuses light; its shape changes in accommodation."
+    },
+    {
+      "id": "bio.body.t04.f07",
+      "front": "Path of light in the eye",
+      "back": "Cornea → aqueous humour → pupil → lens → vitreous body → retina."
+    },
+    {
+      "id": "bio.body.t04.f08",
+      "front": "Rods",
+      "back": "About 120 million; dim-light, black-and-white vision; pigment rhodopsin."
+    },
+    {
+      "id": "bio.body.t04.f09",
+      "front": "Cones",
+      "back": "About 6–7 million; colour and sharp vision in bright light."
+    },
+    {
+      "id": "bio.body.t04.f10",
+      "front": "Yellow spot",
+      "back": "Area of the retina packed with cones; sharpest vision."
+    },
+    {
+      "id": "bio.body.t04.f11",
+      "front": "Blind spot",
+      "back": "Where the optic nerve leaves the eye; no receptors."
+    },
+    {
+      "id": "bio.body.t04.f12",
+      "front": "Image on the retina",
+      "back": "Small, real and upside down."
+    },
+    {
+      "id": "bio.body.t04.f13",
+      "front": "Accommodation",
+      "back": "Changing the lens curvature to focus at different distances."
+    },
+    {
+      "id": "bio.body.t04.f14",
+      "front": "Myopia correction",
+      "back": "Concave (diverging) lenses."
+    },
+    {
+      "id": "bio.body.t04.f15",
+      "front": "Hyperopia correction",
+      "back": "Convex (converging) lenses."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t04.q01",
+      "type": "ordering",
+      "prompt": "Put the structures light passes through in order.",
+      "items": [
+        "Cornea",
+        "Aqueous humour",
+        "Pupil",
+        "Lens",
+        "Vitreous body",
+        "Retina"
+      ],
+      "explanation": "Light is refracted mainly by the cornea and the lens.",
+      "difficulty": 1,
+      "tags": ["light path"]
+    },
+    {
+      "id": "bio.body.t04.q02",
+      "type": "matching",
+      "prompt": "Match each part of the eye to its job.",
+      "pairs": [
+        {
+          "left": "Iris",
+          "right": "Controls the size of the pupil"
+        },
+        {
+          "left": "Lens",
+          "right": "Focuses light on the retina"
+        },
+        {
+          "left": "Retina",
+          "right": "Contains light receptors"
+        },
+        {
+          "left": "Sclera",
+          "right": "Tough protective outer coat"
+        },
+        {
+          "left": "Choroid",
+          "right": "Supplies blood and absorbs stray light"
+        }
+      ],
+      "explanation": "Each part plays its role in forming a clear image.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t04.q03",
+      "type": "single",
+      "prompt": "Where in the brain is visual information processed?",
+      "options": [
+        {
+          "text": "The occipital lobe",
+          "explanation": "Right."
+        },
+        {
+          "text": "The temporal lobe",
+          "explanation": "That handles hearing."
+        },
+        {
+          "text": "The cerebellum",
+          "explanation": "That coordinates movement."
+        },
+        {
+          "text": "The frontal lobe",
+          "explanation": "That plans and controls voluntary movement."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The visual analyser ends in the occipital cortex.",
+      "difficulty": 1,
+      "tags": ["analyser"]
+    },
+    {
+      "id": "bio.body.t04.q04",
+      "type": "matching",
+      "prompt": "Match each feature to rods or cones.",
+      "pairs": [
+        {
+          "left": "Colour vision",
+          "right": "Cones"
+        },
+        {
+          "left": "Work in dim light",
+          "right": "Rods"
+        },
+        {
+          "left": "Pigment rhodopsin",
+          "right": "Rods"
+        },
+        {
+          "left": "Packed in the yellow spot",
+          "right": "Cones"
+        }
+      ],
+      "explanation": "Rods for twilight vision; cones for colour and detail.",
+      "difficulty": 2,
+      "tags": ["retina"]
+    },
+    {
+      "id": "bio.body.t04.q05",
+      "type": "true_false",
+      "prompt": "The blind spot is the place on the retina with the sharpest vision.",
+      "answer": false,
+      "explanation": "False. The blind spot has no receptors at all; the yellow spot gives the sharpest vision.",
+      "difficulty": 1,
+      "tags": ["retina"]
+    },
+    {
+      "id": "bio.body.t04.q06",
+      "type": "single",
+      "prompt": "Lack of which vitamin causes night blindness?",
+      "options": [
+        {
+          "text": "Vitamin A",
+          "explanation": "Right: it is needed to make rhodopsin."
+        },
+        {
+          "text": "Vitamin C",
+          "explanation": "Lack of C causes scurvy."
+        },
+        {
+          "text": "Vitamin D",
+          "explanation": "Lack of D causes rickets."
+        },
+        {
+          "text": "Vitamin B₁",
+          "explanation": "Lack of B₁ causes beriberi."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without enough rhodopsin, rods can't work in dim light.",
+      "difficulty": 2,
+      "tags": ["retina"]
+    },
+    {
+      "id": "bio.body.t04.q07",
+      "type": "single",
+      "prompt": "What happens to the lens when you look at a near object?",
+      "options": [
+        {
+          "text": "It becomes rounder (more curved)",
+          "explanation": "Right: it bends light more strongly."
+        },
+        {
+          "text": "It becomes flatter",
+          "explanation": "That happens for distant objects."
+        },
+        {
+          "text": "It moves backwards",
+          "explanation": "In humans the lens changes shape, not position."
+        },
+        {
+          "text": "Nothing changes",
+          "explanation": "The lens accommodates."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The ciliary muscle contracts, the lens ligaments slacken and the elastic lens rounds up.",
+      "difficulty": 2,
+      "tags": ["accommodation"]
+    },
+    {
+      "id": "bio.body.t04.q08",
+      "type": "fill_blank",
+      "prompt": "The eye's ability to focus at different distances by changing the lens shape is called ___.",
+      "answer": ["accommodation"],
+      "explanation": "It weakens with age as the lens loses elasticity.",
+      "difficulty": 1,
+      "tags": ["accommodation"]
+    },
+    {
+      "id": "bio.body.t04.q09",
+      "type": "single",
+      "prompt": "In short sight (myopia), where does the image form, and which lenses correct it?",
+      "options": [
+        {
+          "text": "In front of the retina; concave lenses",
+          "explanation": "Right."
+        },
+        {
+          "text": "Behind the retina; convex lenses",
+          "explanation": "That describes long sight."
+        },
+        {
+          "text": "In front of the retina; convex lenses",
+          "explanation": "Convex lenses would make it worse."
+        },
+        {
+          "text": "On the blind spot; no lenses help",
+          "explanation": "That isn't myopia."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Concave lenses spread the light so it focuses further back, on the retina.",
+      "difficulty": 2,
+      "tags": ["defects"]
+    },
+    {
+      "id": "bio.body.t04.q10",
+      "type": "matching",
+      "prompt": "Match each condition to its description.",
+      "pairs": [
+        {
+          "left": "Myopia",
+          "right": "Distant objects blurred"
+        },
+        {
+          "left": "Hyperopia",
+          "right": "Near objects blurred"
+        },
+        {
+          "left": "Cataract",
+          "right": "Clouded lens"
+        },
+        {
+          "left": "Colour blindness",
+          "right": "Missing type of cone"
+        }
+      ],
+      "explanation": "Each defect affects a different part of vision.",
+      "difficulty": 2,
+      "tags": ["defects"]
+    },
+    {
+      "id": "bio.body.t04.q11",
+      "type": "true_false",
+      "prompt": "The image on the retina is upside down, and the brain turns it the right way up.",
+      "answer": true,
+      "explanation": "True. The lens forms a small, inverted image.",
+      "difficulty": 1,
+      "tags": ["image"]
+    },
+    {
+      "id": "bio.body.t04.q12",
+      "type": "multiple",
+      "prompt": "What protects the eye? Select all that apply.",
+      "options": [
+        {
+          "text": "Eyelids and eyelashes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Tears with lysozyme",
+          "explanation": "Yes: they wash and disinfect."
+        },
+        {
+          "text": "The bony orbit",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The vitreous body",
+          "explanation": "No: it keeps the eyeball's shape, inside."
+        },
+        {
+          "text": "The blind spot",
+          "explanation": "No: it's just where the optic nerve leaves."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The eye is guarded by bone, lids, lashes and tears.",
+      "difficulty": 2,
+      "tags": ["protection"]
+    }
+  ],
+  "sources": ["Structure and physiology of human eye."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, section 14.1)",
+    "reviewedAt": "2026-12-07"
+  }
+}
