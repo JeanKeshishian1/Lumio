@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 264">
+  <!-- A ribosome during elongation: tRNAs in the P and A sites pair with mRNA codons. -->
+  <path class="peach" d="M92 164C80 120 92 60 150 52C190 46 230 52 252 76C272 100 270 140 262 164Z"/>
+  <path class="butter" d="M100 180H258C262 204 240 214 220 214H138C118 214 96 204 100 180Z"/>
+  <path class="bold" d="M14 172H338"/>
+  <text class="small" x="14" y="192">5′</text>
+  <text class="small" x="336" y="192" text-anchor="end">3′</text>
+  <text class="small plain" x="75" y="192" text-anchor="middle">AUG</text>
+  <text class="small plain" x="125" y="192" text-anchor="middle">GCU</text>
+  <text class="small plain" x="175" y="192" text-anchor="middle">UUC</text>
+  <text class="small plain" x="225" y="192" text-anchor="middle">GGA</text>
+  <text class="small plain" x="275" y="192" text-anchor="middle">AAA</text>
+  <path class="thin" d="M100 166V178M150 166V178M200 166V178M250 166V178M300 166V178"/>
+  <path class="thin dash" d="M150 96V164M200 96V164"/>
+  <path class="mint" d="M158 116Q158 110 164 110H186Q192 110 192 116V164H158Z"/>
+  <path class="thin" d="M158 128H192"/>
+  <text class="small plain" x="175" y="160" text-anchor="middle">AAG</text>
+  <path class="mint" d="M208 116Q208 110 214 110H236Q242 110 242 116V164H208Z"/>
+  <path class="thin" d="M208 128H242"/>
+  <text class="small plain" x="225" y="160" text-anchor="middle">CCU</text>
+  <path class="mint dash" d="M108 114L124 104L150 140L134 150Z"/>
+  <path d="M175 110V100M175 84L160 66M146 56L128 44"/>
+  <circle class="rose" cx="175" cy="92" r="15"/>
+  <text class="small plain" x="175" y="96" text-anchor="middle">Phe</text>
+  <circle class="rose" cx="150" cy="60" r="15"/>
+  <text class="small plain" x="150" y="64" text-anchor="middle">Ala</text>
+  <circle class="rose" cx="116" cy="36" r="15"/>
+  <text class="small plain" x="116" y="40" text-anchor="middle">Met</text>
+  <path d="M225 110V100"/>
+  <circle class="rose" cx="225" cy="92" r="15"/>
+  <text class="small plain" x="225" y="96" text-anchor="middle">Gly</text>
+  <text class="small" x="125" y="236" text-anchor="middle">E site</text>
+  <text class="small" x="175" y="236" text-anchor="middle">P site</text>
+  <text class="small" x="225" y="236" text-anchor="middle">A site</text>
+  <path class="lead" d="M262 108L286 104"/>
+  <text class="small" x="290" y="104">Large</text>
+  <text class="small" x="290" y="120">subunit</text>
+  <path class="lead" d="M240 88L286 50"/>
+  <text class="small" x="290" y="46">Amino</text>
+  <text class="small" x="290" y="62">acid</text>
+  <path class="lead" d="M242 140L286 152"/>
+  <text class="small" x="290" y="156">tRNA</text>
+  <path class="lead" d="M250 208L290 226"/>
+  <text class="small" x="290" y="240">Small</text>
+  <text class="small" x="290" y="256">subunit</text>
+  <path class="lead" d="M100 36L70 24"/>
+  <text class="small" x="8" y="22">Growing</text>
+  <text class="small" x="8" y="38">chain</text>
+  <text class="small" x="72" y="214" text-anchor="middle">mRNA</text>
+</svg>
