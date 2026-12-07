@@ -24,7 +24,12 @@
       },
       {
         "heading": "Structure of the eyeball",
-        "body": "The wall of the eyeball has three layers:\n\n- **Outer (fibrous) layer**: the tough white **sclera** at the back and the clear, curved **cornea** at the front, through which light enters.\n- **Middle (vascular) layer**: the **choroid**, rich in blood vessels and dark pigment; at the front it forms the **ciliary body** and the **iris**. The iris gives eye colour; the hole in its centre is the **pupil**, which narrows in bright light and widens in dim light.\n- **Inner layer**: the **retina**, with light receptors.\n\nInside the eye are the **lens**, a clear, elastic biconvex disc hung from the ciliary body, and the jelly-like **vitreous body** that fills the eyeball. The space in front of the lens holds watery **aqueous humour**.\n\nLight passes through cornea → aqueous humour → pupil → lens → vitreous body → retina."
+        "body": "The wall of the eyeball has three layers:\n\n- **Outer (fibrous) layer**: the tough white **sclera** at the back and the clear, curved **cornea** at the front, through which light enters.\n- **Middle (vascular) layer**: the **choroid**, rich in blood vessels and dark pigment; at the front it forms the **ciliary body** and the **iris**. The iris gives eye colour; the hole in its centre is the **pupil**, which narrows in bright light and widens in dim light.\n- **Inner layer**: the **retina**, with light receptors.\n\nInside the eye are the **lens**, a clear, elastic biconvex disc hung from the ciliary body, and the jelly-like **vitreous body** that fills the eyeball. The space in front of the lens holds watery **aqueous humour**.\n\nLight passes through cornea → aqueous humour → pupil → lens → vitreous body → retina.",
+        "figure": {
+          "file": "bio.body.t04.eye.svg",
+          "alt": "Horizontal section of the eyeball with light entering from the left. At the front are the clear cornea, the aqueous humour, the iris around the pupil, and the lens hung from the ciliary body. The wall has three layers: sclera outside, choroid in the middle and retina inside. The vitreous body fills the eye. At the back are the yellow spot on the line of sight and, a little to one side, the blind spot where the optic nerve leaves.",
+          "caption": "The eyeball cut across, seen from above. Light passes cornea, pupil and lens to land on the retina."
+        }
       },
       {
         "heading": "The retina and how we see",
