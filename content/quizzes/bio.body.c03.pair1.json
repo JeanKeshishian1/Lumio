@@ -1,0 +1,137 @@
+{
+  "id": "bio.body.c03.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.body.t07", "bio.body.t08"],
+  "questions": [
+    {
+      "id": "bio.body.c03.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each structure to what it is made of or contains.",
+      "pairs": [
+        {
+          "left": "Skeletal muscle fibre",
+          "right": "Actin and myosin filaments"
+        },
+        {
+          "left": "Red blood cell",
+          "right": "Haemoglobin"
+        },
+        {
+          "left": "Clot",
+          "right": "Fibrin threads"
+        },
+        {
+          "left": "Tendon",
+          "right": "Dense connective tissue"
+        }
+      ],
+      "explanation": "Each structure's contents match its job.",
+      "difficulty": 2,
+      "tags": ["muscle", "blood"]
+    },
+    {
+      "id": "bio.body.c03.pair1.q02",
+      "type": "multiple",
+      "prompt": "In which processes do calcium ions play a key part? Select all that apply.",
+      "options": [
+        {
+          "text": "Muscle contraction",
+          "explanation": "Yes: Ca²⁺ released in the fibre lets myosin pull actin."
+        },
+        {
+          "text": "Blood clotting",
+          "explanation": "Yes: needed to turn prothrombin into thrombin."
+        },
+        {
+          "text": "Oxygen transport by haemoglobin",
+          "explanation": "No: that depends on iron."
+        },
+        {
+          "text": "Phagocytosis by neutrophils",
+          "explanation": "Not as a key step here."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Calcium is needed both for contraction and for clotting.",
+      "difficulty": 2,
+      "tags": ["calcium"]
+    },
+    {
+      "id": "bio.body.c03.pair1.q03",
+      "type": "true_false",
+      "prompt": "Blood and tendons are both kinds of connective tissue.",
+      "answer": true,
+      "explanation": "True. Blood is a liquid connective tissue; tendons are dense connective tissue.",
+      "difficulty": 2,
+      "tags": ["tissues"]
+    },
+    {
+      "id": "bio.body.c03.pair1.q04",
+      "type": "single",
+      "prompt": "Smooth muscle in the walls of blood vessels mainly helps to...",
+      "options": [
+        {
+          "text": "Change the width of the vessels and so the blood flow",
+          "explanation": "Right."
+        },
+        {
+          "text": "Make red blood cells",
+          "explanation": "Red cells are made in bone marrow."
+        },
+        {
+          "text": "Clot the blood",
+          "explanation": "Clotting is done by platelets and plasma proteins."
+        },
+        {
+          "text": "Move the bones",
+          "explanation": "That is skeletal muscle."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Narrowing a damaged vessel is also the first step in stopping bleeding.",
+      "difficulty": 2,
+      "tags": ["muscle", "blood"]
+    },
+    {
+      "id": "bio.body.c03.pair1.q05",
+      "type": "fill_blank",
+      "prompt": "The protein that forms the threads of a blood clot is ___.",
+      "answer": ["fibrin"],
+      "explanation": "Thrombin turns soluble fibrinogen into insoluble fibrin.",
+      "difficulty": 1,
+      "tags": ["blood"]
+    },
+    {
+      "id": "bio.body.c03.pair1.q06",
+      "type": "single",
+      "prompt": "Where are red blood cells made, and which tissue do they supply with oxygen during exercise?",
+      "options": [
+        {
+          "text": "Red bone marrow; working skeletal muscles",
+          "explanation": "Right."
+        },
+        {
+          "text": "Liver; only the heart",
+          "explanation": "They are made in the marrow and supply all tissues."
+        },
+        {
+          "text": "Spleen; only the lungs",
+          "explanation": "The spleen destroys old red cells."
+        },
+        {
+          "text": "Muscle; the bone marrow",
+          "explanation": "Muscles don't make blood cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Bones, muscles and blood work together in movement.",
+      "difficulty": 2,
+      "tags": ["muscle", "blood"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
