@@ -1,0 +1,218 @@
+{
+  "id": "bio.body.c02.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.body.t04", "bio.body.t05", "bio.body.t06"],
+  "questions": [
+    {
+      "id": "bio.body.c02.chapter.q01",
+      "type": "ordering",
+      "prompt": "Put the path of sound in the right order.",
+      "items": [
+        "Eardrum",
+        "Hammer, anvil and stirrup",
+        "Oval window",
+        "Fluid of the cochlea",
+        "Hair cells of the organ of Corti",
+        "Auditory nerve"
+      ],
+      "explanation": "Vibrations go from the eardrum through the ossicles to the oval window, then as waves in cochlear fluid that bend the hair cells, which fire the auditory nerve.",
+      "difficulty": 2,
+      "tags": ["ear"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q02",
+      "type": "ordering",
+      "prompt": "Put the path of light through the eye in the right order.",
+      "items": [
+        "Cornea",
+        "Aqueous humour",
+        "Pupil",
+        "Lens",
+        "Vitreous body",
+        "Retina"
+      ],
+      "explanation": "Light passes cornea, aqueous humour, pupil, lens and vitreous body before reaching the retina.",
+      "difficulty": 2,
+      "tags": ["eye"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q03",
+      "type": "matching",
+      "prompt": "Match each bone or bony structure to what it holds or protects.",
+      "pairs": [
+        {
+          "left": "Orbit of the skull",
+          "right": "The eyeball"
+        },
+        {
+          "left": "Temporal bone",
+          "right": "The middle and inner ear"
+        },
+        {
+          "left": "Vertebral canal",
+          "right": "The spinal cord"
+        },
+        {
+          "left": "Rib cage",
+          "right": "The heart and lungs"
+        }
+      ],
+      "explanation": "Protecting organs is one of the main jobs of the skeleton, including the sense organs.",
+      "difficulty": 2,
+      "tags": ["bones", "eye", "ear"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q04",
+      "type": "single",
+      "prompt": "Which are the smallest bones in the human body?",
+      "options": [
+        {
+          "text": "The auditory ossicles of the middle ear",
+          "explanation": "Right: hammer, anvil and stirrup; the stirrup is the smallest."
+        },
+        {
+          "text": "The finger bones",
+          "explanation": "They are small but bigger than the ossicles."
+        },
+        {
+          "text": "The coccygeal vertebrae",
+          "explanation": "They are larger and fused into the coccyx."
+        },
+        {
+          "text": "The wrist bones",
+          "explanation": "They are short bones, but larger than the ossicles."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The stirrup (stapes) is the smallest bone of the body.",
+      "difficulty": 2,
+      "tags": ["bones", "ear"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q05",
+      "type": "single",
+      "prompt": "Which skull bone is the only one that moves?",
+      "options": [
+        {
+          "text": "The lower jaw",
+          "explanation": "Right: it is joined to the temporal bones by a joint."
+        },
+        {
+          "text": "The frontal bone",
+          "explanation": "It is fixed by sutures."
+        },
+        {
+          "text": "The upper jaw",
+          "explanation": "It is fused to the rest of the skull."
+        },
+        {
+          "text": "The temporal bone",
+          "explanation": "It is fixed by sutures."
+        }
+      ],
+      "answer": 0,
+      "explanation": "All other skull bones are joined by fixed sutures.",
+      "difficulty": 2,
+      "tags": ["bones"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q06",
+      "type": "true_false",
+      "prompt": "A bone soaked in acid becomes bendy because it loses its mineral salts.",
+      "answer": true,
+      "explanation": "True. Acid dissolves calcium phosphate, leaving flexible collagen; burning does the opposite, removing organic matter and leaving a brittle bone.",
+      "difficulty": 2,
+      "tags": ["bones"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q07",
+      "type": "multiple",
+      "prompt": "Which statements about nutrition and these organs are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "Lack of vitamin A causes night blindness",
+          "explanation": "Yes: rhodopsin in rods needs vitamin A."
+        },
+        {
+          "text": "Calcium and phosphorus are stored in bones",
+          "explanation": "Yes: bones are the body's mineral store."
+        },
+        {
+          "text": "Cones need vitamin A only for night vision",
+          "explanation": "No: night vision is the job of rods."
+        },
+        {
+          "text": "Red bone marrow stores fat",
+          "explanation": "No: yellow marrow is fat; red marrow makes blood cells."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Vitamin A for rods; calcium and phosphorus in bone; red marrow makes blood.",
+      "difficulty": 3,
+      "tags": ["vitamins", "eye", "bones"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q08",
+      "type": "matching",
+      "prompt": "Match each type of bone connection to an example.",
+      "pairs": [
+        {
+          "left": "Fixed",
+          "right": "Sutures of the skull"
+        },
+        {
+          "left": "Semi-movable",
+          "right": "Vertebrae joined by cartilage"
+        },
+        {
+          "left": "Movable",
+          "right": "Knee joint"
+        }
+      ],
+      "explanation": "Bones are joined by sutures, by cartilage, or by joints with a capsule and synovial fluid.",
+      "difficulty": 2,
+      "tags": ["bones"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q09",
+      "type": "single",
+      "prompt": "Which pair works together to keep the body upright?",
+      "options": [
+        {
+          "text": "The vestibular apparatus and the skeleton with its muscles",
+          "explanation": "Right: balance signals reach the cerebellum, which adjusts muscle tone on the skeleton."
+        },
+        {
+          "text": "The cochlea and the retina",
+          "explanation": "They are for hearing and sight."
+        },
+        {
+          "text": "The lens and the pinna",
+          "explanation": "Neither senses body position."
+        },
+        {
+          "text": "The lacrimal gland and the sternum",
+          "explanation": "Neither keeps balance."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The vestibular apparatus senses head position; the brain then uses muscles to keep the skeleton upright.",
+      "difficulty": 3,
+      "tags": ["balance", "bones"]
+    },
+    {
+      "id": "bio.body.c02.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "The adult human skeleton has about ___ bones.",
+      "answer": ["206"],
+      "explanation": "About 206 bones; babies have more, which fuse as they grow.",
+      "difficulty": 1,
+      "tags": ["bones"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
