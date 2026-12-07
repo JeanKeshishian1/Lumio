@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { Question } from "@/lib/content";
 
 import {
+  drawExam,
   drawLadderQuiz,
   drawQuiz,
   isPass,
@@ -109,5 +110,57 @@ describe("drawLadderQuiz", () => {
       seededRandom(1),
     );
     expect(quiz).toHaveLength(3);
+  });
+});
+
+describe("drawExam", () => {
+  const bank = (topic: string, n: number) =>
+    Array.from({ length: n }, (_, i) =>
+      question(i + 1, {
+        id: `bio.botany.${topic}.q${String(i + 1).padStart(2, "0")}`,
+      }),
+    );
+  const topics = [bank("t01", 10), bank("t02", 10), bank("t03", 10)];
+  const extra = Array.from({ length: 8 }, (_, i) =>
+    question(i + 1, { id: `bio.botany.c01.chapter.q0${i + 1}` }),
+  );
+
+  it("leans on past mistakes, then cross-topic, then every topic", () => {
+    const mistakes = new Set([
+      "bio.botany.t03.q01",
+      "bio.botany.t03.q02",
+      "bio.botany.t03.q03",
+    ]);
+    const exam = drawExam(topics, extra, mistakes, 20, 0.4, seededRandom(3));
+    const ids = exam.map((q) => q.id);
+    expect(ids).toHaveLength(20);
+    expect(new Set(ids).size).toBe(20);
+    for (const id of mistakes) expect(ids).toContain(id);
+    expect(ids.filter((id) => id.includes(".c01.")).length).toBe(5);
+    for (const t of ["t01", "t02", "t03"]) {
+      expect(ids.filter((id) => id.includes(`.${t}.`)).length).toBeGreaterThan(
+        3,
+      );
+    }
+  });
+
+  it("caps the mistakes at their share", () => {
+    const mistakes = new Set(topics[0].map((q) => q.id));
+    const exam = drawExam(topics, [], mistakes, 10, 0.4, seededRandom(9));
+    const fromT01 = exam.filter((q) => q.id.includes(".t01.")).length;
+    // 4 mistakes, then 2 more t01 questions in the round-robin.
+    expect(fromT01).toBe(6);
+  });
+
+  it("tops up from cross-topic questions when topics run out", () => {
+    const exam = drawExam(
+      [bank("t01", 2)],
+      extra,
+      new Set(),
+      8,
+      0.4,
+      seededRandom(1),
+    );
+    expect(exam).toHaveLength(8);
   });
 });

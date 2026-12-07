@@ -137,3 +137,58 @@ function withOrders(
           : undefined,
   }));
 }
+
+/**
+ * Picks a section or mock exam (PLAN 3.2): first, up to `mistakeShare` of
+ * it from questions the learner last got wrong; then up to a quarter from
+ * the cross-topic questions (`extra`: exam, chapter and pair banks); the
+ * rest round-robin across the topics so every one gets asked. Shuffled,
+ * so formats and topics mix.
+ */
+export function drawExam(
+  topicBanks: readonly (readonly Question[])[],
+  extra: readonly Question[],
+  mistakes: ReadonlySet<string>,
+  size: number,
+  mistakeShare: number,
+  random: () => number,
+): PlayableQuestion[] {
+  const usable = (bank: readonly Question[]) =>
+    bank.filter((q) => !q.retired).filter(isPlayable);
+  const topicPools = topicBanks.map((bank) => shuffle(usable(bank), random));
+  const extraPool = shuffle(usable(extra), random);
+  const picked = new Map<string, PlayableQuestion>();
+  const take = (q: PlayableQuestion) => {
+    if (picked.size < size && !picked.has(q.id)) picked.set(q.id, q);
+  };
+
+  const missed = shuffle(
+    [...topicPools.flat(), ...extraPool].filter((q) => mistakes.has(q.id)),
+    random,
+  );
+  missed.slice(0, Math.floor(size * mistakeShare)).forEach(take);
+  const extraCap = picked.size + Math.floor(size / 4);
+  for (const q of extraPool) if (picked.size < extraCap) take(q);
+
+  const longest = Math.max(0, ...topicPools.map((pool) => pool.length));
+  for (let round = 0; round < longest && picked.size < size; round += 1) {
+    for (const pool of topicPools) if (pool[round]) take(pool[round]);
+  }
+  for (const q of extraPool) take(q); // Topics ran out: top up.
+  return shuffle([...picked.values()], random);
+}
+
+/** drawExam with a random seed and scrambles, ready to show. */
+export function drawFreshExam(
+  topicBanks: readonly (readonly Question[])[],
+  extra: readonly Question[],
+  mistakes: ReadonlySet<string>,
+  size: number,
+  mistakeShare: number,
+): DrawnQuestion[] {
+  const random = seededRandom(crypto.getRandomValues(new Uint32Array(1))[0]);
+  return withOrders(
+    drawExam(topicBanks, extra, mistakes, size, mistakeShare, random),
+    random,
+  );
+}
