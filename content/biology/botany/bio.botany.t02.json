@@ -21,7 +21,12 @@
       },
       {
         "heading": "Two classes",
-        "body": "Flowering plants are divided into two classes, named after the number of **cotyledons** (seed leaves) in the embryo: **monocots** have one and **dicots** have two. (Modern classification splits the dicots further, but the two-class system is the one used in school biology.)\n\n| Feature | Monocots | Dicots |\n|---|---|---|\n| Cotyledons | One | Two |\n| Root system | Fibrous: the main root dies early | Taproot: a main root with side roots |\n| Leaf veins | Parallel or arc-shaped | Net-like |\n| Vascular bundles in the stem | Scattered | In a ring |\n| Cambium | Usually absent, so no annual rings | Present, so stems can thicken |\n| Flower parts | In threes | In fours or fives |\n\nThere are exceptions: plantain is a dicot with arc-shaped veins, and herb Paris is a monocot with net veins. Look at several features together."
+        "body": "Flowering plants are divided into two classes, named after the number of **cotyledons** (seed leaves) in the embryo: **monocots** have one and **dicots** have two. (Modern classification splits the dicots further, but the two-class system is the one used in school biology.)\n\n| Feature | Monocots | Dicots |\n|---|---|---|\n| Cotyledons | One | Two |\n| Root system | Fibrous: the main root dies early | Taproot: a main root with side roots |\n| Leaf veins | Parallel or arc-shaped | Net-like |\n| Vascular bundles in the stem | Scattered | In a ring |\n| Cambium | Usually absent, so no annual rings | Present, so stems can thicken |\n| Flower parts | In threes | In fours or fives |\n\nThere are exceptions: plantain is a dicot with arc-shaped veins, and herb Paris is a monocot with net veins. Look at several features together.",
+        "figure": {
+          "file": "bio.botany.t02.monocot-dicot.svg",
+          "alt": "Monocots and dicots compared in five rows. Seed leaves: a monocot seedling has one, a dicot two. Leaf veins: parallel in a monocot, net-like in a dicot. Stem bundles: scattered in a monocot, in a ring in a dicot. Roots: fibrous in a monocot, a taproot with side roots in a dicot. Flower parts: in threes in a monocot, in fours or fives in a dicot.",
+          "caption": "The main differences at a glance, matching the table above."
+        }
       },
       {
         "heading": "Typical families",
