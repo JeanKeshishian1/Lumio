@@ -1,0 +1,440 @@
+{
+  "id": "chem.inorganic.t18",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c02",
+  "number": 18,
+  "title": "Phosphorus",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Phosphorus: forms and occurrence",
+        "body": "Phosphorus is too reactive to occur free. It is found in **phosphorites** and **apatites**, minerals based on calcium phosphate Ca₃(PO₄)₂, and it is vital for life: it is in **bones and teeth**, in DNA and RNA, and in **ATP**, the cell's energy carrier.\n\nIts main **allotropes** are very different:\n\n| | White phosphorus | Red phosphorus |\n|---|---|---|\n| Structure | P₄ molecules | long chains (polymer) |\n| Reactivity | very high; can catch fire in air and glows in the dark | much lower; stable in air |\n| Toxicity | highly poisonous | not poisonous |\n| Storage, use | kept under water | match-box striking surface |\n\nBlack phosphorus, made under high pressure, is layered like graphite.\n\nIn industry phosphorus is made by heating calcium phosphate with sand and coke in an electric furnace: Ca₃(PO₄)₂ + 3SiO₂ + 5C → 3CaSiO₃ + 2P + 5CO."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "Phosphorus shows states from **−3** to **+5**.\n\n- **Oxidising agent** with active metals, giving **phosphides**: 3Ca + 2P → Ca₃P₂. Phosphides react with water to give poisonous **phosphine**: Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃↑.\n- **Reducing agent** with oxygen, chlorine and strong oxidisers: 4P + 5O₂ → 2P₂O₅ (excess oxygen; 4P + 3O₂ → 2P₂O₃ if oxygen is short); 2P + 5Cl₂ → 2PCl₅; P + 5HNO₃(conc.) → H₃PO₄ + 5NO₂ + H₂O.\n\nMatches use this: the head contains KClO₃, and red phosphorus on the box ignites by friction."
+      },
+      {
+        "heading": "Phosphorus(V) oxide and phosphoric acid",
+        "body": "**Phosphorus(V) oxide**, P₂O₅, is a white powder that takes up water so strongly that it is used to **dry gases**. It is an acidic oxide: P₂O₅ + 3H₂O → 2H₃PO₄ (with hot water).\n\n**Phosphoric acid**, H₃PO₄, is a colourless solid that dissolves easily in water. It is a **tribasic acid of medium strength** and, unlike nitric acid, **not an oxidiser**. It is made from phosphate rock and sulfuric acid: Ca₃(PO₄)₂ + 3H₂SO₄ → 3CaSO₄↓ + 2H₃PO₄.\n\nIt forms three series of salts:\n\n- **dihydrogen phosphates**: NaH₂PO₄, Ca(H₂PO₄)₂ (all soluble);\n- **hydrogen phosphates**: Na₂HPO₄, CaHPO₄;\n- **phosphates**: Na₃PO₄, Ca₃(PO₄)₂ (only those of Na, K and NH₄⁺ dissolve).\n\nThe test for phosphate ions: silver nitrate gives a **yellow** precipitate, 3Ag⁺ + PO₄³⁻ → Ag₃PO₄↓, which dissolves in nitric acid."
+      },
+      {
+        "heading": "Phosphate fertilisers",
+        "body": "Plants need phosphorus for roots, flowers and seeds, but calcium phosphate in rock is insoluble. Fertilisers make it soluble:\n\n- **simple superphosphate**: Ca₃(PO₄)₂ + 2H₂SO₄ → Ca(H₂PO₄)₂ + 2CaSO₄ (a mixture with gypsum);\n- **double superphosphate**: Ca₃(PO₄)₂ + 4H₃PO₄ → 3Ca(H₂PO₄)₂ (no gypsum, richer in phosphorus);\n- **ammophos**: NH₄H₂PO₄, which also supplies nitrogen.\n\nThe nutrient value of a phosphate fertiliser is usually given as its mass fraction of P₂O₅."
+      }
+    ],
+    "keyPoints": [
+      "White phosphorus (P₄) is reactive, glows and is poisonous; red phosphorus is stable and safe.",
+      "Phosphorus is made from Ca₃(PO₄)₂, sand and coke in an electric furnace.",
+      "It oxidises active metals to phosphides and is oxidised by O₂ to P₂O₅; phosphides give poisonous PH₃ with water.",
+      "P₂O₅ is a drying agent and gives H₃PO₄, a medium-strength, non-oxidising tribasic acid.",
+      "Three salt series: H₂PO₄⁻, HPO₄²⁻, PO₄³⁻; AgNO₃ gives yellow Ag₃PO₄.",
+      "Superphosphates make phosphate soluble for plants; value given as % P₂O₅."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t18.f01",
+      "front": "Phosphate minerals",
+      "back": "Phosphorites and apatites (based on Ca₃(PO₄)₂)."
+    },
+    {
+      "id": "chem.inorganic.t18.f02",
+      "front": "Where phosphorus is in the body",
+      "back": "Bones and teeth, DNA, RNA and ATP."
+    },
+    {
+      "id": "chem.inorganic.t18.f03",
+      "front": "White phosphorus",
+      "back": "P₄ molecules; very reactive, glows in the dark, poisonous, kept under water."
+    },
+    {
+      "id": "chem.inorganic.t18.f04",
+      "front": "Red phosphorus",
+      "back": "Polymer chains; stable in air, not poisonous; used on match-boxes."
+    },
+    {
+      "id": "chem.inorganic.t18.f05",
+      "front": "Industrial phosphorus",
+      "back": "Ca₃(PO₄)₂ + 3SiO₂ + 5C → 3CaSiO₃ + 2P + 5CO"
+    },
+    {
+      "id": "chem.inorganic.t18.f06",
+      "front": "Phosphide",
+      "back": "A compound of phosphorus (−3) with a metal, e.g. Ca₃P₂."
+    },
+    {
+      "id": "chem.inorganic.t18.f07",
+      "front": "Phosphine",
+      "back": "PH₃, a poisonous gas from phosphides and water."
+    },
+    {
+      "id": "chem.inorganic.t18.f08",
+      "front": "Burning phosphorus",
+      "back": "4P + 5O₂ → 2P₂O₅"
+    },
+    {
+      "id": "chem.inorganic.t18.f09",
+      "front": "P₂O₅ as a drying agent",
+      "back": "It absorbs water very strongly."
+    },
+    {
+      "id": "chem.inorganic.t18.f10",
+      "front": "Phosphoric acid",
+      "back": "H₃PO₄: tribasic, medium strength, not an oxidiser."
+    },
+    {
+      "id": "chem.inorganic.t18.f11",
+      "front": "Three salts of phosphoric acid",
+      "back": "Dihydrogen phosphates, hydrogen phosphates, phosphates."
+    },
+    {
+      "id": "chem.inorganic.t18.f12",
+      "front": "Test for phosphate ions",
+      "back": "AgNO₃ gives yellow Ag₃PO₄, soluble in HNO₃."
+    },
+    {
+      "id": "chem.inorganic.t18.f13",
+      "front": "Simple superphosphate",
+      "back": "Ca(H₂PO₄)₂ + 2CaSO₄"
+    },
+    {
+      "id": "chem.inorganic.t18.f14",
+      "front": "Double superphosphate",
+      "back": "Ca(H₂PO₄)₂ without gypsum."
+    },
+    {
+      "id": "chem.inorganic.t18.f15",
+      "front": "Ammophos",
+      "back": "NH₄H₂PO₄: gives both nitrogen and phosphorus."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t18.e01",
+      "prompt": "What mass of phosphorus(V) oxide forms when 6.2 g of phosphorus burns in excess oxygen? (Ar(P) = 31; M(P₂O₅) = 142 g/mol)",
+      "answer": 14.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "6.2 / 31 / 2 * 142",
+      "hints": ["4P + 5O₂ → 2P₂O₅: 2 mol P give 1 mol P₂O₅."],
+      "solution": "n(P) = 0.2 mol; n(P₂O₅) = 0.1 mol; m = **14.2 g**."
+    },
+    {
+      "id": "chem.inorganic.t18.e02",
+      "prompt": "What volume of oxygen (STP) is needed to burn 12.4 g of phosphorus to P₂O₅? (Ar(P) = 31)",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "12.4 / 31 * 5 / 4 * 22.4",
+      "hints": ["4P + 5O₂ → 2P₂O₅: n(O₂) = n(P) × 5/4."],
+      "solution": "n(P) = 0.4 mol; n(O₂) = 0.5 mol; V = **11.2 L**."
+    },
+    {
+      "id": "chem.inorganic.t18.e03",
+      "prompt": "What mass of phosphoric acid forms when 14.2 g of P₂O₅ reacts with hot water? (M: P₂O₅ 142, H₃PO₄ 98 g/mol)",
+      "answer": 19.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "14.2 / 142 * 2 * 98",
+      "hints": ["P₂O₅ + 3H₂O → 2H₃PO₄."],
+      "solution": "n(P₂O₅) = 0.1 mol; n(H₃PO₄) = 0.2 mol; m = **19.6 g**."
+    },
+    {
+      "id": "chem.inorganic.t18.e04",
+      "prompt": "What is the mass fraction of phosphorus in calcium phosphate, Ca₃(PO₄)₂? (M = 310 g/mol, Ar(P) = 31)",
+      "answer": 20,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "62 / 310 * 100",
+      "hints": ["There are 2 P atoms in the formula."],
+      "solution": "ω(P) = 2 × 31 / 310 × 100% = **20%**."
+    },
+    {
+      "id": "chem.inorganic.t18.e05",
+      "prompt": "Double superphosphate is Ca(H₂PO₄)₂ (M = 234 g/mol). What is its nutrient value, expressed as the mass fraction of P₂O₅? (M(P₂O₅) = 142 g/mol)",
+      "answer": 60.7,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "142 / 234 * 100",
+      "hints": ["One Ca(H₂PO₄)₂ contains 2 P, which corresponds to one P₂O₅."],
+      "solution": "ω(P₂O₅) = 142 / 234 × 100% ≈ **60.7%**."
+    },
+    {
+      "id": "chem.inorganic.t18.e06",
+      "prompt": "What mass of sodium hydroxide turns 0.1 mol of phosphoric acid fully into sodium phosphate, Na₃PO₄? (M(NaOH) = 40 g/mol)",
+      "answer": 12,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.1 * 3 * 40",
+      "hints": ["H₃PO₄ + 3NaOH → Na₃PO₄ + 3H₂O."],
+      "solution": "n(NaOH) = 3 × 0.1 = 0.3 mol; m = **12 g**."
+    },
+    {
+      "id": "chem.inorganic.t18.e07",
+      "prompt": "What volume of phosphine (STP) is released when 18.2 g of calcium phosphide reacts with water? (M(Ca₃P₂) = 182 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "18.2 / 182 * 2 * 22.4",
+      "hints": ["Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃."],
+      "solution": "n(Ca₃P₂) = 0.1 mol; n(PH₃) = 0.2 mol; V = **4.48 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t18.q01",
+      "type": "matching",
+      "prompt": "Match each property to white or red phosphorus.",
+      "pairs": [
+        {
+          "left": "Glows in the dark",
+          "right": "White"
+        },
+        {
+          "left": "Stored under water",
+          "right": "White"
+        },
+        {
+          "left": "Used on match-boxes",
+          "right": "Red"
+        },
+        {
+          "left": "Not poisonous",
+          "right": "Red"
+        }
+      ],
+      "explanation": "White phosphorus is reactive and toxic; red phosphorus is stable and safe.",
+      "difficulty": 1,
+      "tags": ["allotropes"]
+    },
+    {
+      "id": "chem.inorganic.t18.q02",
+      "type": "single",
+      "prompt": "White and red phosphorus are...",
+      "options": [
+        {
+          "text": "allotropes",
+          "explanation": "Right: different forms of the same element."
+        },
+        {
+          "text": "isotopes",
+          "explanation": "Isotopes differ in neutrons."
+        },
+        {
+          "text": "isomers",
+          "explanation": "Isomers are compounds."
+        },
+        {
+          "text": "different elements",
+          "explanation": "Both are phosphorus."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Like O₂ and O₃, or diamond and graphite.",
+      "difficulty": 1,
+      "tags": ["allotropes"]
+    },
+    {
+      "id": "chem.inorganic.t18.q03",
+      "type": "single",
+      "prompt": "In which reaction is phosphorus an oxidising agent?",
+      "options": [
+        {
+          "text": "3Ca + 2P → Ca₃P₂",
+          "explanation": "Right: P goes from 0 to −3."
+        },
+        {
+          "text": "4P + 5O₂ → 2P₂O₅",
+          "explanation": "P is oxidised to +5."
+        },
+        {
+          "text": "2P + 5Cl₂ → 2PCl₅",
+          "explanation": "P is oxidised to +5."
+        },
+        {
+          "text": "P + 5HNO₃ → H₃PO₄ + 5NO₂ + H₂O",
+          "explanation": "P is oxidised to +5."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phosphorus gains electrons only from active metals.",
+      "difficulty": 2,
+      "tags": ["properties", "redox"]
+    },
+    {
+      "id": "chem.inorganic.t18.q04",
+      "type": "true_false",
+      "prompt": "Phosphorus(V) oxide is used to dry gases because it absorbs water very strongly.",
+      "answer": true,
+      "explanation": "True. It reacts with water to give phosphoric acid.",
+      "difficulty": 1,
+      "tags": ["oxide"]
+    },
+    {
+      "id": "chem.inorganic.t18.q05",
+      "type": "multiple",
+      "prompt": "Which statements about phosphoric acid are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "It is tribasic",
+          "explanation": "Yes: three H can be replaced."
+        },
+        {
+          "text": "It is of medium strength",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It forms three series of salts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It is a strong oxidiser like nitric acid",
+          "explanation": "No: it isn't an oxidiser."
+        },
+        {
+          "text": "It is a gas at room temperature",
+          "explanation": "No: it is a solid."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "H₃PO₄ behaves as a typical, non-oxidising acid.",
+      "difficulty": 2,
+      "tags": ["acid"]
+    },
+    {
+      "id": "chem.inorganic.t18.q06",
+      "type": "matching",
+      "prompt": "Match each salt to its type.",
+      "pairs": [
+        {
+          "left": "NaH₂PO₄",
+          "right": "Dihydrogen phosphate"
+        },
+        {
+          "left": "Na₂HPO₄",
+          "right": "Hydrogen phosphate"
+        },
+        {
+          "left": "Na₃PO₄",
+          "right": "Phosphate"
+        }
+      ],
+      "explanation": "Each step replaces one more hydrogen with sodium.",
+      "difficulty": 2,
+      "tags": ["salts"]
+    },
+    {
+      "id": "chem.inorganic.t18.q07",
+      "type": "single",
+      "prompt": "What colour is the precipitate when silver nitrate is added to sodium phosphate solution?",
+      "options": [
+        {
+          "text": "Yellow",
+          "explanation": "Right: Ag₃PO₄."
+        },
+        {
+          "text": "White",
+          "explanation": "AgCl is white."
+        },
+        {
+          "text": "Black",
+          "explanation": "PbS and CuS are black."
+        },
+        {
+          "text": "Blue",
+          "explanation": "Cu(OH)₂ is blue."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Unlike AgI, yellow Ag₃PO₄ dissolves in nitric acid.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.t18.q08",
+      "type": "fill_blank",
+      "prompt": "Calcium phosphide reacts with water to give the poisonous gas ___.",
+      "answer": ["phosphine", "PH3", "PH₃"],
+      "explanation": "Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃↑.",
+      "difficulty": 1,
+      "tags": ["phosphine"]
+    },
+    {
+      "id": "chem.inorganic.t18.q09",
+      "type": "single",
+      "prompt": "Why is phosphate rock treated with acid to make fertilisers?",
+      "options": [
+        {
+          "text": "Calcium phosphate is insoluble; acid turns it into soluble Ca(H₂PO₄)₂",
+          "explanation": "Right."
+        },
+        {
+          "text": "To remove the phosphorus",
+          "explanation": "The phosphorus is what plants need."
+        },
+        {
+          "text": "To add nitrogen",
+          "explanation": "Sulfuric acid adds no nitrogen."
+        },
+        {
+          "text": "To make it explosive",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Plants can only take up dissolved phosphate.",
+      "difficulty": 2,
+      "tags": ["fertilisers"]
+    },
+    {
+      "id": "chem.inorganic.t18.q10",
+      "type": "true_false",
+      "prompt": "Double superphosphate contains gypsum, so it is less rich in phosphorus than simple superphosphate.",
+      "answer": false,
+      "explanation": "False. Simple superphosphate contains gypsum (CaSO₄); double superphosphate doesn't, so it is richer.",
+      "difficulty": 2,
+      "tags": ["fertilisers"]
+    },
+    {
+      "id": "chem.inorganic.t18.q11",
+      "type": "ordering",
+      "prompt": "Order these compounds by the oxidation state of phosphorus, from lowest to highest.",
+      "items": ["PH₃ (−3)", "P₄ (0)", "P₂O₃ (+3)", "H₃PO₄ (+5)"],
+      "explanation": "Phosphorus ranges from −3 to +5.",
+      "difficulty": 2,
+      "tags": ["oxidation states"]
+    },
+    {
+      "id": "chem.inorganic.t18.q12",
+      "type": "numeric",
+      "prompt": "How many moles of phosphoric acid form from 0.5 mol of P₂O₅?",
+      "answer": 1,
+      "unit": "mol",
+      "tolerance": 0.001,
+      "check": "0.5 * 2",
+      "explanation": "P₂O₅ + 3H₂O → 2H₃PO₄, so 0.5 × 2 = 1 mol.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Phosphorus, compounds."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.7; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
