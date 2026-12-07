@@ -1,0 +1,429 @@
+{
+  "id": "bio.body.t03",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c01",
+  "number": 3,
+  "title": "Nervous system",
+  "subtopics": [
+    "Central nervous system (CNS): brain and spinal cord",
+    "Peripheral nervous system (PNS)."
+  ],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "How the nervous system is organised",
+        "body": "The nervous system receives information from the senses, processes it and controls the body's responses. It is divided into:\n\n- the **central nervous system (CNS)**: the **brain** and the **spinal cord**;\n- the **peripheral nervous system (PNS)**: the **nerves** (12 pairs of cranial nerves and 31 pairs of spinal nerves) and the **ganglia** (clusters of nerve cell bodies outside the CNS).\n\nIn the CNS, **grey matter** is made of neuron cell bodies, and **white matter** of axons wrapped in white, fatty **myelin**.\n\nThe basic way the nervous system works is the **reflex**: a response to a stimulus carried out through the nervous system. Its path is the **reflex arc**: receptor → **sensory** neuron → **interneuron** in the CNS → **motor** neuron → effector (a muscle or gland). The knee-jerk reflex is the simplest, with just two neurons. **Unconditioned** reflexes are inborn (blinking, sucking); **conditioned** reflexes are learned during life, as Ivan Pavlov showed with dogs that salivated at a signal linked to food."
+      },
+      {
+        "heading": "The spinal cord",
+        "body": "The **spinal cord** lies in the canal of the spine, from the base of the skull to about the first or second lumbar vertebra, and is about 45 cm long. In cross-section, the **grey matter** inside is shaped like a butterfly, surrounded by **white matter**.\n\nEach of the 31 pairs of **spinal nerves** joins the cord by two roots: the **dorsal (back) root** brings sensory signals in, and the **ventral (front) root** carries motor commands out. So spinal nerves are mixed.\n\nThe spinal cord has two functions:\n\n- **reflex**: it closes simple reflex arcs, such as the knee jerk and pulling a hand away from something hot;\n- **conduction**: its white matter carries signals up to the brain and down from it. If the cord is injured, the body below the injury loses sensation and voluntary movement."
+      },
+      {
+        "heading": "The brain",
+        "body": "The brain weighs about 1.3–1.4 kg and is protected by the skull, three membranes (meninges) and **cerebrospinal fluid**.\n\n| Part | Main functions |\n|---|---|\n| Medulla oblongata | breathing, heartbeat, blood vessel tone; coughing, sneezing, swallowing, vomiting |\n| Pons and midbrain | relay pathways; midbrain: reflexes to sudden light and sound, muscle tone |\n| Cerebellum | coordination, balance, smooth precise movements |\n| Diencephalon | **thalamus**: relays sensory signals to the cortex; **hypothalamus**: body temperature, hunger, thirst, control of the pituitary |\n| Cerebrum | two hemispheres joined by the corpus callosum; conscious thought, memory, speech, voluntary movement |\n\nThe medulla, pons and midbrain form the **brain stem**. The **cerebral cortex** is a 2–4 mm layer of grey matter with many folds (gyri) and grooves (sulci) that increase its area. Its lobes have different jobs: **frontal** (planning, voluntary movement, speech), **parietal** (touch, temperature, pain), **temporal** (hearing) and **occipital** (vision)."
+      },
+      {
+        "heading": "Somatic and autonomic nervous system",
+        "body": "By function, the nervous system has two parts:\n\n- the **somatic** system controls **skeletal muscles**, mostly voluntarily;\n- the **autonomic** system controls the **internal organs**, heart, vessels and glands, without our conscious will.\n\nThe autonomic system has two divisions with mostly opposite effects:\n\n| | Sympathetic | Parasympathetic |\n|---|---|---|\n| Role | \"fight or flight\" | \"rest and digest\" |\n| Heart | faster, stronger | slower |\n| Pupils | widen | narrow |\n| Airways | widen | narrow |\n| Digestion | slowed | stimulated |\n\nThe main parasympathetic nerve is the **vagus nerve**. The balance of the two keeps the body's internal state stable."
+      }
+    ],
+    "keyPoints": [
+      "CNS = brain and spinal cord; PNS = 12 pairs of cranial and 31 pairs of spinal nerves plus ganglia.",
+      "Reflex arc: receptor → sensory neuron → interneuron → motor neuron → effector.",
+      "The spinal cord has grey matter inside and white outside; dorsal roots are sensory, ventral roots motor; it does reflex and conduction.",
+      "Medulla: breathing and heartbeat; cerebellum: coordination; hypothalamus: temperature, hunger, thirst; cortex: conscious activity.",
+      "The autonomic system's sympathetic division prepares for action; the parasympathetic calms and aids digestion."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t03.f01",
+      "front": "Central nervous system",
+      "back": "Brain and spinal cord."
+    },
+    {
+      "id": "bio.body.t03.f02",
+      "front": "Peripheral nervous system",
+      "back": "12 pairs of cranial nerves, 31 pairs of spinal nerves and ganglia."
+    },
+    {
+      "id": "bio.body.t03.f03",
+      "front": "Grey vs white matter",
+      "back": "Grey: neuron cell bodies; white: myelinated axons."
+    },
+    {
+      "id": "bio.body.t03.f04",
+      "front": "Reflex arc",
+      "back": "Receptor → sensory neuron → interneuron → motor neuron → effector."
+    },
+    {
+      "id": "bio.body.t03.f05",
+      "front": "Unconditioned vs conditioned reflex",
+      "back": "Inborn vs learned during life (Pavlov)."
+    },
+    {
+      "id": "bio.body.t03.f06",
+      "front": "Dorsal and ventral roots",
+      "back": "Dorsal: sensory (in); ventral: motor (out)."
+    },
+    {
+      "id": "bio.body.t03.f07",
+      "front": "Two functions of the spinal cord",
+      "back": "Reflex and conduction."
+    },
+    {
+      "id": "bio.body.t03.f08",
+      "front": "Medulla oblongata",
+      "back": "Controls breathing, heartbeat, vessel tone; coughing, sneezing, swallowing."
+    },
+    {
+      "id": "bio.body.t03.f09",
+      "front": "Cerebellum",
+      "back": "Coordination, balance, precise movement."
+    },
+    {
+      "id": "bio.body.t03.f10",
+      "front": "Hypothalamus",
+      "back": "Controls temperature, hunger, thirst and the pituitary."
+    },
+    {
+      "id": "bio.body.t03.f11",
+      "front": "Thalamus",
+      "back": "Relays sensory signals to the cortex."
+    },
+    {
+      "id": "bio.body.t03.f12",
+      "front": "Lobes of the cortex",
+      "back": "Frontal (movement, speech), parietal (touch), temporal (hearing), occipital (vision)."
+    },
+    {
+      "id": "bio.body.t03.f13",
+      "front": "Somatic nervous system",
+      "back": "Controls skeletal muscles."
+    },
+    {
+      "id": "bio.body.t03.f14",
+      "front": "Sympathetic division",
+      "back": "Fight or flight: faster heart, wider pupils and airways, slower digestion."
+    },
+    {
+      "id": "bio.body.t03.f15",
+      "front": "Parasympathetic division",
+      "back": "Rest and digest; main nerve: the vagus."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t03.q01",
+      "type": "matching",
+      "prompt": "Match each structure to its division of the nervous system.",
+      "pairs": [
+        {
+          "left": "Spinal cord",
+          "right": "Central"
+        },
+        {
+          "left": "Brain",
+          "right": "Central"
+        },
+        {
+          "left": "Sciatic nerve",
+          "right": "Peripheral"
+        },
+        {
+          "left": "Ganglion",
+          "right": "Peripheral"
+        }
+      ],
+      "explanation": "The CNS is the brain and spinal cord; everything else is peripheral.",
+      "difficulty": 1,
+      "tags": ["divisions"]
+    },
+    {
+      "id": "bio.body.t03.q02",
+      "type": "ordering",
+      "prompt": "Put the parts of a reflex arc in the order the signal passes.",
+      "items": [
+        "Receptor",
+        "Sensory neuron",
+        "Interneuron",
+        "Motor neuron",
+        "Effector (muscle or gland)"
+      ],
+      "explanation": "The signal goes in to the CNS, is processed and goes out to the effector.",
+      "difficulty": 1,
+      "tags": ["reflex"]
+    },
+    {
+      "id": "bio.body.t03.q03",
+      "type": "single",
+      "prompt": "A dog salivates when it hears a bell that has often come before food. What kind of reflex is this?",
+      "options": [
+        {
+          "text": "Conditioned",
+          "explanation": "Right: it was learned, as Pavlov showed."
+        },
+        {
+          "text": "Unconditioned",
+          "explanation": "Salivating at food itself is unconditioned; at a bell it is learned."
+        },
+        {
+          "text": "Spinal",
+          "explanation": "Salivation is controlled by the brain."
+        },
+        {
+          "text": "Knee-jerk",
+          "explanation": "That is a stretch reflex."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Conditioned reflexes form when a signal is repeatedly paired with an unconditioned stimulus.",
+      "difficulty": 2,
+      "tags": ["reflex"]
+    },
+    {
+      "id": "bio.body.t03.q04",
+      "type": "single",
+      "prompt": "Which root of a spinal nerve carries sensory signals into the spinal cord?",
+      "options": [
+        {
+          "text": "The dorsal (back) root",
+          "explanation": "Right."
+        },
+        {
+          "text": "The ventral (front) root",
+          "explanation": "It carries motor signals out."
+        },
+        {
+          "text": "Both equally",
+          "explanation": "Each root has its own direction."
+        },
+        {
+          "text": "Neither; spinal nerves are only motor",
+          "explanation": "Spinal nerves are mixed."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Dorsal root = in (sensory); ventral root = out (motor).",
+      "difficulty": 2,
+      "tags": ["spinal cord"]
+    },
+    {
+      "id": "bio.body.t03.q05",
+      "type": "true_false",
+      "prompt": "In the spinal cord, grey matter lies inside and white matter outside.",
+      "answer": true,
+      "explanation": "True. It is the reverse of the cerebral cortex, where grey matter is on the surface.",
+      "difficulty": 1,
+      "tags": ["spinal cord"]
+    },
+    {
+      "id": "bio.body.t03.q06",
+      "type": "multiple",
+      "prompt": "Which functions does the medulla oblongata control? Select all that apply.",
+      "options": [
+        {
+          "text": "Breathing",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Heartbeat",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Coughing and sneezing",
+          "explanation": "Yes: protective reflexes."
+        },
+        {
+          "text": "Vision",
+          "explanation": "No: the occipital lobe processes vision."
+        },
+        {
+          "text": "Balance",
+          "explanation": "No: that is the cerebellum."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Damage to the medulla is life-threatening because it controls vital functions.",
+      "difficulty": 2,
+      "tags": ["brain"]
+    },
+    {
+      "id": "bio.body.t03.q07",
+      "type": "matching",
+      "prompt": "Match each part of the brain to its main function.",
+      "pairs": [
+        {
+          "left": "Cerebellum",
+          "right": "Coordination and balance"
+        },
+        {
+          "left": "Hypothalamus",
+          "right": "Body temperature, hunger, thirst"
+        },
+        {
+          "left": "Thalamus",
+          "right": "Relays sensory signals to the cortex"
+        },
+        {
+          "left": "Occipital lobe",
+          "right": "Vision"
+        },
+        {
+          "left": "Temporal lobe",
+          "right": "Hearing"
+        }
+      ],
+      "explanation": "Each part of the brain has its own specialisation.",
+      "difficulty": 2,
+      "tags": ["brain"]
+    },
+    {
+      "id": "bio.body.t03.q08",
+      "type": "single",
+      "prompt": "After an injury a person walks unsteadily and can't make smooth, precise movements. Which part of the brain is most likely affected?",
+      "options": [
+        {
+          "text": "Cerebellum",
+          "explanation": "Right."
+        },
+        {
+          "text": "Medulla oblongata",
+          "explanation": "It controls vital functions."
+        },
+        {
+          "text": "Occipital lobe",
+          "explanation": "It handles vision."
+        },
+        {
+          "text": "Hypothalamus",
+          "explanation": "It controls internal balance, not movement."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The cerebellum coordinates movements and balance.",
+      "difficulty": 2,
+      "tags": ["brain"]
+    },
+    {
+      "id": "bio.body.t03.q09",
+      "type": "fill_blank",
+      "prompt": "The two cerebral hemispheres are joined by a thick band of white matter called the ___.",
+      "answer": ["corpus callosum"],
+      "explanation": "It lets the two hemispheres share information.",
+      "difficulty": 1,
+      "tags": ["brain"]
+    },
+    {
+      "id": "bio.body.t03.q10",
+      "type": "matching",
+      "prompt": "Match each effect to the sympathetic or parasympathetic division.",
+      "pairs": [
+        {
+          "left": "Faster heartbeat",
+          "right": "Sympathetic"
+        },
+        {
+          "left": "Wider pupils",
+          "right": "Sympathetic"
+        },
+        {
+          "left": "Stimulated digestion",
+          "right": "Parasympathetic"
+        },
+        {
+          "left": "Slower heartbeat",
+          "right": "Parasympathetic"
+        }
+      ],
+      "explanation": "Sympathetic prepares for action; parasympathetic restores and digests.",
+      "difficulty": 2,
+      "tags": ["autonomic"]
+    },
+    {
+      "id": "bio.body.t03.q11",
+      "type": "single",
+      "prompt": "What does the somatic nervous system control?",
+      "options": [
+        {
+          "text": "Skeletal muscles",
+          "explanation": "Right."
+        },
+        {
+          "text": "The heart",
+          "explanation": "The autonomic system controls it."
+        },
+        {
+          "text": "Digestive glands",
+          "explanation": "The autonomic system controls them."
+        },
+        {
+          "text": "Blood vessels",
+          "explanation": "The autonomic system controls them."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Somatic = voluntary control of skeletal muscle; autonomic = internal organs.",
+      "difficulty": 1,
+      "tags": ["autonomic"]
+    },
+    {
+      "id": "bio.body.t03.q12",
+      "type": "true_false",
+      "prompt": "If the spinal cord is cut in the neck, the body below loses sensation and voluntary movement, because signals can no longer travel to and from the brain.",
+      "answer": true,
+      "explanation": "True. The conduction function of the white matter is lost below the injury.",
+      "difficulty": 2,
+      "tags": ["spinal cord"]
+    },
+    {
+      "id": "bio.body.t03.q13",
+      "type": "single",
+      "prompt": "Which nerve is the main parasympathetic nerve of the heart and digestive organs?",
+      "options": [
+        {
+          "text": "The vagus nerve",
+          "explanation": "Right."
+        },
+        {
+          "text": "The sciatic nerve",
+          "explanation": "A spinal nerve of the leg."
+        },
+        {
+          "text": "The optic nerve",
+          "explanation": "It carries visual signals."
+        },
+        {
+          "text": "The facial nerve",
+          "explanation": "It mainly moves the face muscles."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The vagus (tenth cranial) nerve slows the heart and stimulates digestion.",
+      "difficulty": 2,
+      "tags": ["autonomic"]
+    }
+  ],
+  "sources": [
+    "Nervous system:",
+    "Central nervous system (CNS): brain and spinal cord",
+    "Peripheral nervous system (PNS)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 12 to 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}
