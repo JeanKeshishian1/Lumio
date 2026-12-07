@@ -1,0 +1,390 @@
+{
+  "id": "bio.general.t59",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c20",
+  "number": 59,
+  "title": "Relationships between organisms",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Kinds of relationships",
+        "body": "Organisms in a community constantly affect one another. Ecologists describe each relationship by its effect on the two partners: **+** (benefit), **−** (harm) or **0** (no effect).\n\n| Relationship | Effect | Example |\n| --- | --- | --- |\n| Mutualism (symbiosis) | + / + | Lichen: fungus and alga |\n| Commensalism | + / 0 | Remora riding on a shark |\n| Predation | + / − | Wolf and hare |\n| Parasitism | + / − | Tapeworm and human |\n| Competition | − / − | Two species eating the same food |\n| Amensalism | 0 / − | Spruce shading out grasses |\n| Neutralism | 0 / 0 | Squirrel and moose in one forest |"
+      },
+      {
+        "heading": "Symbiosis",
+        "body": "**Symbiosis** means a close living together of two species. In school biology the word usually means **mutualism**, where **both partners benefit**, often so much that they can't live apart:\n\n- **lichens**: a fungus gives water and shelter, an alga or cyanobacterium gives organic matter;\n- **nodule bacteria** on the roots of legumes fix nitrogen for the plant and get sugars in return;\n- **mycorrhiza**: fungi on tree roots help them absorb water and minerals;\n- **flagellates** in the gut of termites digest cellulose for them;\n- **gut bacteria** in humans help digest food and make vitamin K.\n\nIn **commensalism** one partner benefits and the other is unaffected: the remora gets scraps and a free ride from a shark, and jackals eat the remains of a lion's prey."
+      },
+      {
+        "heading": "Predation",
+        "body": "In **predation** one animal, the **predator**, hunts, kills and eats another, the **prey**. Wolves and hares, owls and mice, and ladybirds and aphids are examples. Insect-eating plants such as the sundew also behave like predators.\n\nPredators **regulate** prey numbers and often take the sick, old and weak, which keeps prey populations healthy. Predator and prey numbers rise and fall in linked **cycles**: when prey is plentiful, predators multiply; then prey numbers fall, predators starve, and prey recovers. The records of fur trappers in Canada show such cycles in lynx and snowshoe hares.\n\nBoth sides evolve adaptations: faster running, sharper senses and camouflage."
+      },
+      {
+        "heading": "Parasitism",
+        "body": "In **parasitism** one organism, the **parasite**, lives on or in another, the **host**, and feeds on it. Unlike a predator, a parasite usually **doesn't kill** its host quickly, because it depends on it.\n\n- **Ectoparasites** live on the surface: lice, fleas, ticks.\n- **Endoparasites** live inside: tapeworms, roundworms, the malaria parasite.\n- Plants have parasites too, such as **dodder** and rust fungi.\n\nMany parasites have complex life cycles with **intermediate** hosts, where larvae develop, and a **definitive** host, where the adult breeds. Parasites often show **degeneration** of unneeded organs and produce huge numbers of eggs."
+      },
+      {
+        "heading": "Competition",
+        "body": "**Competition** happens when organisms need the **same limited resource**: food, light, water, space or mates. Both sides lose something.\n\n- **Intraspecific** competition (within one species) is the most intense, as Darwin noted.\n- **Interspecific** competition is between different species.\n\nG. F. **Gause** grew two species of *Paramecium* together on the same food. One always outcompeted the other. His **competitive exclusion principle** states that two species with exactly the same needs can't live together for long. Similar species coexist by dividing resources: different foods, feeding places or times of activity.\n\nIn **amensalism** one species harms another without being affected itself: a spruce shades out plants beneath it, and the mould *Penicillium* releases penicillin that kills bacteria."
+      }
+    ],
+    "keyPoints": [
+      "Relationships are classified by effect: + benefit, − harm, 0 none.",
+      "Mutualism (symbiosis) +/+: lichens, nodule bacteria, mycorrhiza.",
+      "Commensalism +/0: remora and shark.",
+      "Predation +/−: predator kills prey; their numbers cycle together.",
+      "Parasitism +/−: the parasite lives on or in a host and usually doesn't kill it quickly.",
+      "Competition −/−: for the same resource; Gause's competitive exclusion principle."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t59.f01",
+      "front": "Mutualism",
+      "back": "Both partners benefit (+/+)."
+    },
+    {
+      "id": "bio.general.t59.f02",
+      "front": "Lichen",
+      "back": "Mutualism of a fungus and an alga or cyanobacterium."
+    },
+    {
+      "id": "bio.general.t59.f03",
+      "front": "Mycorrhiza",
+      "back": "Mutualism of a fungus and plant roots."
+    },
+    {
+      "id": "bio.general.t59.f04",
+      "front": "Commensalism",
+      "back": "One benefits, the other is unaffected (+/0)."
+    },
+    {
+      "id": "bio.general.t59.f05",
+      "front": "Predation",
+      "back": "A predator kills and eats its prey (+/−)."
+    },
+    {
+      "id": "bio.general.t59.f06",
+      "front": "Parasitism",
+      "back": "A parasite feeds on a living host, usually without killing it quickly (+/−)."
+    },
+    {
+      "id": "bio.general.t59.f07",
+      "front": "Ectoparasites",
+      "back": "Live on the surface: lice, fleas, ticks."
+    },
+    {
+      "id": "bio.general.t59.f08",
+      "front": "Endoparasites",
+      "back": "Live inside: tapeworms, roundworms, malaria parasite."
+    },
+    {
+      "id": "bio.general.t59.f09",
+      "front": "Definitive host",
+      "back": "Where the adult parasite breeds."
+    },
+    {
+      "id": "bio.general.t59.f10",
+      "front": "Competition",
+      "back": "Both lose by using the same limited resource (−/−)."
+    },
+    {
+      "id": "bio.general.t59.f11",
+      "front": "Gause's principle",
+      "back": "Two species with identical needs can't coexist for long."
+    },
+    {
+      "id": "bio.general.t59.f12",
+      "front": "Amensalism",
+      "back": "One is harmed, the other unaffected (0/−)."
+    },
+    {
+      "id": "bio.general.t59.f13",
+      "front": "Neutralism",
+      "back": "Neither affects the other (0/0)."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t59.q01",
+      "type": "matching",
+      "prompt": "Match each relationship to its effect on the two partners.",
+      "pairs": [
+        {
+          "left": "Mutualism",
+          "right": "+ / +"
+        },
+        {
+          "left": "Commensalism",
+          "right": "+ / 0"
+        },
+        {
+          "left": "Parasitism",
+          "right": "+ / −"
+        },
+        {
+          "left": "Competition",
+          "right": "− / −"
+        }
+      ],
+      "explanation": "Benefit, harm or no effect.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t59.q02",
+      "type": "single",
+      "prompt": "Which is an example of mutualism?",
+      "options": [
+        {
+          "text": "Nodule bacteria on the roots of beans",
+          "explanation": "Right: both benefit."
+        },
+        {
+          "text": "A tapeworm in the intestine",
+          "explanation": "Parasitism."
+        },
+        {
+          "text": "A fox eating a hare",
+          "explanation": "Predation."
+        },
+        {
+          "text": "Two birds fighting for a nest site",
+          "explanation": "Competition."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Nitrogen for the plant, sugar for the bacteria.",
+      "difficulty": 1,
+      "tags": ["symbiosis"]
+    },
+    {
+      "id": "bio.general.t59.q03",
+      "type": "single",
+      "prompt": "What does the alga give the fungus in a lichen?",
+      "options": [
+        {
+          "text": "Organic matter from photosynthesis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Water and minerals",
+          "explanation": "The fungus supplies those."
+        },
+        {
+          "text": "Shelter",
+          "explanation": "The fungus supplies it."
+        },
+        {
+          "text": "Nothing",
+          "explanation": "It is mutualism."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The fungus gives water and shelter in return.",
+      "difficulty": 2,
+      "tags": ["lichen"]
+    },
+    {
+      "id": "bio.general.t59.q04",
+      "type": "true_false",
+      "prompt": "In commensalism, one partner benefits and the other is harmed.",
+      "answer": false,
+      "explanation": "False. The other partner is unaffected (+/0).",
+      "difficulty": 2,
+      "tags": ["commensalism"]
+    },
+    {
+      "id": "bio.general.t59.q05",
+      "type": "single",
+      "prompt": "How does a parasite usually differ from a predator?",
+      "options": [
+        {
+          "text": "It lives on or in its host and doesn't kill it quickly",
+          "explanation": "Right."
+        },
+        {
+          "text": "It benefits its host",
+          "explanation": "That is mutualism."
+        },
+        {
+          "text": "It eats only plants",
+          "explanation": "No."
+        },
+        {
+          "text": "It never harms anyone",
+          "explanation": "It harms its host."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The parasite depends on a living host.",
+      "difficulty": 2,
+      "tags": ["parasitism"]
+    },
+    {
+      "id": "bio.general.t59.q06",
+      "type": "matching",
+      "prompt": "Match each parasite to its type.",
+      "pairs": [
+        {
+          "left": "Head louse",
+          "right": "Ectoparasite"
+        },
+        {
+          "left": "Pork tapeworm",
+          "right": "Endoparasite"
+        },
+        {
+          "left": "Tick",
+          "right": "Ectoparasite"
+        },
+        {
+          "left": "Malaria parasite",
+          "right": "Endoparasite"
+        }
+      ],
+      "explanation": "On the surface or inside.",
+      "difficulty": 2,
+      "tags": ["parasites"]
+    },
+    {
+      "id": "bio.general.t59.q07",
+      "type": "fill_blank",
+      "prompt": "Gause's principle of competitive ___ says two species with identical needs can't coexist for long.",
+      "answer": ["exclusion"],
+      "explanation": "Shown with two Paramecium species.",
+      "difficulty": 2,
+      "tags": ["Gause"]
+    },
+    {
+      "id": "bio.general.t59.q08",
+      "type": "single",
+      "prompt": "Hare numbers in a forest peak and then crash. What usually happens to lynx numbers?",
+      "options": [
+        {
+          "text": "They peak a little later and then fall too",
+          "explanation": "Right: predator cycles follow prey cycles."
+        },
+        {
+          "text": "They stay exactly constant",
+          "explanation": "No."
+        },
+        {
+          "text": "They fall first, before the hares",
+          "explanation": "They follow the prey."
+        },
+        {
+          "text": "They rise forever",
+          "explanation": "Food runs out."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Linked predator–prey cycles.",
+      "difficulty": 3,
+      "tags": ["predation"]
+    },
+    {
+      "id": "bio.general.t59.q09",
+      "type": "multiple",
+      "prompt": "Which resources can organisms compete for? Select all that apply.",
+      "options": [
+        {
+          "text": "Food",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Light",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Nesting sites",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sunlight reaching another planet",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Any limited shared resource.",
+      "difficulty": 2,
+      "tags": ["competition"]
+    },
+    {
+      "id": "bio.general.t59.q10",
+      "type": "single",
+      "prompt": "The mould Penicillium kills nearby bacteria but isn't affected by them. This is...",
+      "options": [
+        {
+          "text": "Amensalism",
+          "explanation": "Right: 0 / −."
+        },
+        {
+          "text": "Mutualism",
+          "explanation": "No one benefits mutually."
+        },
+        {
+          "text": "Commensalism",
+          "explanation": "That is + / 0."
+        },
+        {
+          "text": "Neutralism",
+          "explanation": "That is 0 / 0."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Penicillin harms the bacteria.",
+      "difficulty": 2,
+      "tags": ["amensalism"]
+    },
+    {
+      "id": "bio.general.t59.q11",
+      "type": "true_false",
+      "prompt": "Predators help keep prey populations healthy by often catching sick and weak animals.",
+      "answer": true,
+      "explanation": "True. They act as a selecting force.",
+      "difficulty": 2,
+      "tags": ["predation"]
+    },
+    {
+      "id": "bio.general.t59.q12",
+      "type": "single",
+      "prompt": "Several warbler species feed in the same tree without excluding each other. How?",
+      "options": [
+        {
+          "text": "Each feeds in a different part of the tree",
+          "explanation": "Right: they divide the resource."
+        },
+        {
+          "text": "Gause's principle doesn't apply to birds",
+          "explanation": "It does."
+        },
+        {
+          "text": "They have identical needs",
+          "explanation": "Then one would win."
+        },
+        {
+          "text": "They are one species",
+          "explanation": "They are different species."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Dividing resources reduces competition.",
+      "difficulty": 3,
+      "tags": ["coexistence"]
+    }
+  ],
+  "sources": [
+    "Type of relationship between organisms: parasitism, competition, symbiosis, predation."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 45, and Campbell Biology, chapter 54)",
+    "reviewedAt": "2026-12-07"
+  }
+}
