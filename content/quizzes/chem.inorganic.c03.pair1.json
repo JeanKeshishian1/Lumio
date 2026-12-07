@@ -13,7 +13,7 @@
           "right": "CO₂"
         },
         {
-          "left": "Giant atomic lattice, melts near 1700 °C",
+          "left": "Giant atomic lattice, melts above 1600 °C",
           "right": "SiO₂"
         },
         {
@@ -40,7 +40,7 @@
         },
         {
           "text": "Both are metals",
-          "explanation": "Both are non-metals."
+          "explanation": "Carbon is a non-metal and silicon a metalloid."
         },
         {
           "text": "Both occur mostly as the free element",
@@ -89,7 +89,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t19-t20; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "The carbon group and carbon",
-        "body": "Group IVA (14) holds carbon, silicon, germanium, tin and lead. Their atoms have **four outer electrons** (ns²np²) and show the states **−4**, **+2** and **+4**. Down the group, metallic character grows: carbon and silicon are non-metals, while tin and lead are metals.\n\nCarbon's **allotropes** differ in how the atoms are joined:\n\n- **diamond**: each atom bonded to four others in a 3D network; the hardest natural substance, transparent, does not conduct electricity;\n- **graphite**: flat layers of atoms that slide over each other; soft, grey, **conducts electricity**; used in pencils, electrodes and lubricants;\n- **fullerenes** such as C₆₀, ball-shaped molecules, and **graphene**, a single graphite layer.\n\n**Amorphous carbon** (charcoal, coke, soot) is mostly tiny graphite crystals. **Activated charcoal** has a huge porous surface and **adsorbs** gases and dissolved substances, so it is used in gas masks, water filters and to treat poisoning."
+        "body": "Group IVA (14) holds carbon, silicon, germanium, tin and lead. Their atoms have **four outer electrons** (ns²np²) and show the states **−4**, **+2** and **+4**. Down the group, metallic character grows: carbon is a non-metal, silicon and germanium are metalloids (semiconductors, between metals and non-metals), while tin and lead are metals.\n\nCarbon's **allotropes** differ in how the atoms are joined:\n\n- **diamond**: each atom bonded to four others in a 3D network; the hardest natural substance, transparent, does not conduct electricity;\n- **graphite**: flat layers of atoms that slide over each other; soft, grey, **conducts electricity**; used in pencils, electrodes and lubricants;\n- **fullerenes** such as C₆₀, ball-shaped molecules, and **graphene**, a single graphite layer.\n\n**Amorphous carbon** (charcoal, coke, soot) is mostly tiny graphite crystals. **Activated charcoal** has a huge porous surface and **adsorbs** gases and dissolved substances, so it is used in gas masks, water filters and to treat poisoning."
       },
       {
         "heading": "Chemical properties of carbon",
@@ -462,7 +462,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, sections 18.4 and 18.5; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, sections 18.3 and 18.4, Wikipedia's Carbon dioxide and Carbon monoxide articles, Encyclopedia.com on carbon monoxide poisoning and a Purdue demo sheet on magnesium burning in CO₂)",
     "reviewedAt": "2026-12-07"
   }
 }

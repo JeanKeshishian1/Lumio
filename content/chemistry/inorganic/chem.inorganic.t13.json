@@ -464,7 +464,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, sections 18.5 and 18.9; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 18.5, Wikipedia's Hydrogen peroxide article, an AIC Book and Paper Group paper on peroxide treatment of darkened lead white, and Live Science on why peroxide fizzes on cuts)",
     "reviewedAt": "2026-12-07"
   }
 }

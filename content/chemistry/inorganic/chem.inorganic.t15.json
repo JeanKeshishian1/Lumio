@@ -20,7 +20,7 @@
     "sections": [
       {
         "heading": "The oxygen group",
-        "body": "Group VIA (16) holds oxygen, sulfur, selenium, tellurium and polonium, also called the **chalcogens**. Their atoms have **six outer electrons** (ns²np⁴), so they gain two electrons to reach a stable octet and show the state **−2** with metals and hydrogen. Sulfur, selenium and tellurium also show **+4** and **+6**. Oxygen, the second most electronegative element, is almost always −2 (−1 in peroxides).\n\nGoing **down the group**, atoms get larger, non-metallic character and oxidising power fall, and polonium is a metal. The hydrogen compounds H₂O, H₂S, H₂Se, H₂Te become **stronger acids** down the group."
+        "body": "Group VIA (16) holds oxygen, sulfur, selenium, tellurium and polonium, also called the **chalcogens**. Their atoms have **six outer electrons** (ns²np⁴), so they gain two electrons to reach a stable octet and show the state **−2** with metals and hydrogen. Sulfur, selenium and tellurium also show **+4** and **+6**. Oxygen, the second most electronegative element, is almost always −2 (−1 in peroxides, +2 only in OF₂ with fluorine).\n\nGoing **down the group**, atoms get larger, non-metallic character and oxidising power fall, and polonium is a metal. The hydrogen compounds H₂O, H₂S, H₂Se, H₂Te become **stronger acids** down the group."
       },
       {
         "heading": "Oxygen: occurrence and preparation",
@@ -446,7 +446,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, sections 18.9 and 18.10, and NOAA on the ozone layer)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 18.9, and Wikipedia's Oxygen, Ozone and Ozone layer articles)",
     "reviewedAt": "2026-12-07"
   }
 }

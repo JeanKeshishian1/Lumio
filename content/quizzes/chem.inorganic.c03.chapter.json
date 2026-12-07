@@ -48,15 +48,15 @@
         },
         {
           "text": "Silicon",
-          "explanation": "Silicon is a non-metal (a semiconductor)."
+          "explanation": "Silicon is a metalloid (a semiconductor)."
         },
         {
           "text": "Germanium",
-          "explanation": "Germanium is a semimetal."
+          "explanation": "Germanium is a metalloid, less metallic than tin and lead."
         }
       ],
       "answer": 0,
-      "explanation": "C and Si are non-metals; Sn and Pb are metals.",
+      "explanation": "C is a non-metal, Si and Ge are metalloids, and Sn and Pb are metals.",
       "difficulty": 2,
       "tags": ["trends"]
     },
@@ -177,7 +177,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t19-t21; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

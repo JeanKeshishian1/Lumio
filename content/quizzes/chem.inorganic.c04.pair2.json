@@ -90,9 +90,9 @@
     {
       "id": "chem.inorganic.c04.pair2.q04",
       "type": "true_false",
-      "prompt": "Calcium, magnesium and aluminium are all made industrially by electrolysis of melts.",
-      "answer": true,
-      "explanation": "True. Molten CaCl₂ and MgCl₂, and Al₂O₃ in molten cryolite.",
+      "prompt": "Most magnesium today is made by electrolysis of magnesium chloride solution.",
+      "answer": false,
+      "explanation": "False. Electrolysis of a solution would give hydrogen at the cathode instead. Magnesium comes from molten MgCl₂ or, mostly, from reducing MgO with silicon at high temperature.",
       "difficulty": 2,
       "tags": ["preparation"]
     },
@@ -138,7 +138,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t24-t25; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }
