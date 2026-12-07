@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 152">
+  <!-- A human sperm cell (not to scale): head with acrosome and nucleus, neck, midpiece with mitochondria, tail. -->
+  <path d="M172.0 80.0L174.0 80.4L176.0 80.8L178.0 81.3L180.0 81.7L182.0 82.1L184.0 82.5L186.0 82.8L188.0 83.1L190.0 83.4L192.0 83.6L194.0 83.7L196.0 83.7L198.0 83.7L200.0 83.6L202.0 83.4L204.0 83.1L206.0 82.7L208.0 82.3L210.0 81.8L212.0 81.2L214.0 80.6L216.0 80.0L218.0 79.3L220.0 78.6L222.0 78.0L224.0 77.3L226.0 76.7L228.0 76.1L230.0 75.6L232.0 75.2L234.0 74.9L236.0 74.6L238.0 74.5L240.0 74.5L242.0 74.6L244.0 74.8L246.0 75.1L248.0 75.5L250.0 76.1L252.0 76.7L254.0 77.4L256.0 78.3L258.0 79.1L260.0 80.0L262.0 80.9L264.0 81.9L266.0 82.8L268.0 83.7L270.0 84.5L272.0 85.2L274.0 85.9L276.0 86.5L278.0 86.9L280.0 87.2L282.0 87.3L284.0 87.3L286.0 87.2L288.0 86.9L290.0 86.4L292.0 85.8L294.0 85.1L296.0 84.3L298.0 83.3L300.0 82.2L302.0 81.1L304.0 80.0L306.0 78.8L308.0 77.6L310.0 76.4L312.0 75.3L314.0 74.3L316.0 73.4L318.0 72.6L320.0 71.9L322.0 71.4L324.0 71.0L326.0 70.9L328.0 70.9L330.0 71.1L332.0 71.5L334.0 72.1L336.0 72.8L338.0 73.7L340.0 74.8L342.0 76.0"/>
+  <rect class="peach" x="118" y="70" width="56" height="20" rx="6"/>
+  <path class="thin" d="M122 71L132 89M130 71L140 89M138 71L148 89M146 71L156 89M154 71L164 89M162 71L172 89"/>
+  <rect class="surface" x="104" y="73" width="16" height="14" rx="3"/>
+  <rect class="ink no-line" x="108" y="78.5" width="8" height="3"/>
+  <rect class="ink no-line" x="110.5" y="76" width="3" height="8"/>
+  <ellipse class="surface" cx="70" cy="80" rx="36" ry="24"/>
+  <ellipse class="lilac" cx="74" cy="80" rx="26" ry="18"/>
+  <path class="butter" d="M52 58C38 62 32 72 32 80C32 88 38 98 52 102C42 94 40 86 40 80C40 74 42 66 52 58Z"/>
+  <path class="lead" d="M38 70L24 34"/>
+  <text class="small" x="8" y="28">Acrosome</text>
+  <path class="lead" d="M82 76L112 34"/>
+  <text class="small" x="114" y="28" text-anchor="middle">Nucleus</text>
+  <path class="lead" d="M114 74L172 34"/>
+  <text class="small" x="178" y="28" text-anchor="middle">Neck</text>
+  <path class="lead" d="M160 72L244 34"/>
+  <text class="small" x="250" y="28" text-anchor="middle">Midpiece</text>
+  <path class="lead" d="M146 90L146 126"/>
+  <text class="small" x="146" y="142" text-anchor="middle">Mitochondria</text>
+  <path class="lead" d="M290 86L300 126"/>
+  <text class="small" x="300" y="142" text-anchor="middle">Tail</text>
+  <path class="lead" d="M34 112V118H106V112"/>
+  <text class="small" x="70" y="136" text-anchor="middle">Head</text>
+</svg>
