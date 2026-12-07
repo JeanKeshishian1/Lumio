@@ -1,0 +1,403 @@
+{
+  "id": "bio.general.t10",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c04",
+  "number": 10,
+  "title": "Phagocytosis and pinocytosis",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Endocytosis: taking things in by folding the membrane",
+        "body": "Some substances are too large to pass through membrane channels or pumps. Cells take them in by **endocytosis**: the cell membrane folds around the material, closes over it and pinches off as a **vesicle** inside the cytoplasm. Because the membrane is fluid, it reseals at once. Endocytosis **uses energy (ATP)**.\n\nThere are two main kinds:\n\n| | **Phagocytosis** | **Pinocytosis** |\n|---|---|---|\n| Meaning | \"Cell eating\" | \"Cell drinking\" |\n| Takes in | **Solid particles**: bacteria, dead cells, food particles | **Droplets of liquid** with dissolved substances |\n| Membrane | Extends **pseudopodia** around the particle | Forms small **pits** that sink inwards |\n| Vesicle | Large: **phagosome** | Small: **pinocytic vesicle** |\n| Done by | Amoebae, white blood cells | Almost all animal cells |\n\nCells with a rigid wall (plants, fungi, bacteria) can't carry out phagocytosis."
+      },
+      {
+        "heading": "Phagocytosis",
+        "body": "Phagocytosis was discovered by the Russian zoologist **Ilya Mechnikov** (1882). He pushed rose thorns into transparent starfish larvae and saw mobile cells gather around the thorns and engulf foreign material. He called them **phagocytes** and proposed the **phagocytic (cellular) theory of immunity**, for which he shared the Nobel Prize in 1908.\n\nSteps:\n\n1. The phagocyte **recognises** and attaches to the particle (often helped by antibodies coating it).\n2. **Pseudopodia** flow around the particle and fuse, enclosing it in a **phagosome**.\n3. A **lysosome** fuses with the phagosome, adding digestive enzymes: a **digestive vacuole** (phagolysosome) forms.\n4. The particle is **digested**; useful products pass into the cytoplasm.\n5. Undigested remains are thrown out by **exocytosis**.\n\nIn humans, the main phagocytes are **neutrophils** and **macrophages** (which develop from monocytes). They kill bacteria, clear away dead and old cells (old red blood cells in the spleen and liver), and are the first line of the body's internal defence. In **protists** such as the amoeba, phagocytosis is the way of **feeding**."
+      },
+      {
+        "heading": "Pinocytosis",
+        "body": "In **pinocytosis**, small areas of the membrane sink in, take up a drop of the surrounding fluid with whatever is dissolved in it (proteins, other large molecules), and pinch off as small **pinocytic vesicles**. It was first described by Warren Lewis in 1931 in cultured cells. It goes on constantly in most animal cells, for example in the **lining of blood capillaries**, the **intestine** and the **kidney tubules**.\n\nA more selective form is **receptor-mediated endocytosis**: **receptor proteins** in coated pits bind particular molecules (such as cholesterol-carrying particles in the blood), and only these are taken in."
+      },
+      {
+        "heading": "Exocytosis",
+        "body": "**Exocytosis** is the reverse process: a vesicle inside the cell moves to the surface, **fuses with the membrane** and empties its contents outside. Cells use it to:\n\n- **secrete** hormones (insulin), digestive enzymes, mucus and neurotransmitters;\n- **remove** undigested remains after phagocytosis;\n- add new membrane to the cell surface.\n\nTogether, endocytosis and exocytosis are called **bulk transport** (or cytosis)."
+      }
+    ],
+    "keyPoints": [
+      "Endocytosis takes material in by folding the membrane into a vesicle; it uses ATP.",
+      "Phagocytosis (\"cell eating\") engulfs solid particles with pseudopodia, forming a phagosome.",
+      "A lysosome fuses with the phagosome to digest the particle; remains leave by exocytosis.",
+      "Mechnikov discovered phagocytosis (1882) and founded the cellular theory of immunity.",
+      "Pinocytosis (\"cell drinking\") takes in droplets of fluid in small vesicles; receptor-mediated endocytosis is selective.",
+      "Exocytosis releases hormones, enzymes and wastes from vesicles; cells with walls can't phagocytose."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t10.f01",
+      "front": "Endocytosis",
+      "back": "Taking material in by enclosing it in a membrane vesicle."
+    },
+    {
+      "id": "bio.general.t10.f02",
+      "front": "Phagocytosis",
+      "back": "\"Cell eating\": engulfing solid particles."
+    },
+    {
+      "id": "bio.general.t10.f03",
+      "front": "Pinocytosis",
+      "back": "\"Cell drinking\": taking in droplets of fluid."
+    },
+    {
+      "id": "bio.general.t10.f04",
+      "front": "Phagosome",
+      "back": "Vesicle holding an engulfed particle."
+    },
+    {
+      "id": "bio.general.t10.f05",
+      "front": "Digestive vacuole (phagolysosome)",
+      "back": "Phagosome fused with a lysosome."
+    },
+    {
+      "id": "bio.general.t10.f06",
+      "front": "Pseudopodia",
+      "back": "Cytoplasm extensions that flow around a particle."
+    },
+    {
+      "id": "bio.general.t10.f07",
+      "front": "Who discovered phagocytosis",
+      "back": "Ilya Mechnikov, 1882, in starfish larvae."
+    },
+    {
+      "id": "bio.general.t10.f08",
+      "front": "Mechnikov's theory",
+      "back": "Phagocytic (cellular) theory of immunity; Nobel Prize 1908."
+    },
+    {
+      "id": "bio.general.t10.f09",
+      "front": "Main human phagocytes",
+      "back": "Neutrophils and macrophages."
+    },
+    {
+      "id": "bio.general.t10.f10",
+      "front": "Receptor-mediated endocytosis",
+      "back": "Selective uptake of molecules bound to receptors."
+    },
+    {
+      "id": "bio.general.t10.f11",
+      "front": "Exocytosis",
+      "back": "Vesicle fuses with the membrane and releases its contents."
+    },
+    {
+      "id": "bio.general.t10.f12",
+      "front": "Examples of exocytosis",
+      "back": "Secreting insulin, enzymes, mucus; removing wastes."
+    },
+    {
+      "id": "bio.general.t10.f13",
+      "front": "Energy for endocytosis",
+      "back": "Needs ATP."
+    },
+    {
+      "id": "bio.general.t10.f14",
+      "front": "Why plant cells can't phagocytose",
+      "back": "Their rigid cell wall."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t10.q01",
+      "type": "matching",
+      "prompt": "Match each process to what it takes in or out.",
+      "pairs": [
+        {
+          "left": "Phagocytosis",
+          "right": "Solid particles"
+        },
+        {
+          "left": "Pinocytosis",
+          "right": "Droplets of liquid"
+        },
+        {
+          "left": "Exocytosis",
+          "right": "Releases vesicle contents"
+        }
+      ],
+      "explanation": "Bulk transport moves large amounts in vesicles.",
+      "difficulty": 1,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t10.q02",
+      "type": "single",
+      "prompt": "Who discovered phagocytosis?",
+      "options": [
+        {
+          "text": "Ilya Mechnikov",
+          "explanation": "Right: in starfish larvae, 1882."
+        },
+        {
+          "text": "Louis Pasteur",
+          "explanation": "He worked on vaccines."
+        },
+        {
+          "text": "Robert Koch",
+          "explanation": "He discovered disease bacteria."
+        },
+        {
+          "text": "Theodor Schwann",
+          "explanation": "He formulated the cell theory."
+        }
+      ],
+      "answer": 0,
+      "explanation": "He founded the cellular theory of immunity.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t10.q03",
+      "type": "ordering",
+      "prompt": "Put the steps of phagocytosis in order.",
+      "items": [
+        "Phagocyte attaches to the bacterium",
+        "Pseudopodia surround it",
+        "Phagosome forms",
+        "Lysosome fuses and enzymes digest it",
+        "Remains leave by exocytosis"
+      ],
+      "explanation": "Engulf, enclose, digest, expel.",
+      "difficulty": 2,
+      "tags": ["steps"]
+    },
+    {
+      "id": "bio.general.t10.q04",
+      "type": "single",
+      "prompt": "Which organelle supplies the enzymes that digest a phagocytosed bacterium?",
+      "options": [
+        {
+          "text": "Lysosome",
+          "explanation": "Right."
+        },
+        {
+          "text": "Ribosome",
+          "explanation": "It makes proteins, not digestive vacuoles."
+        },
+        {
+          "text": "Mitochondrion",
+          "explanation": "It makes ATP."
+        },
+        {
+          "text": "Chloroplast",
+          "explanation": "Not in animal cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The lysosome fuses with the phagosome.",
+      "difficulty": 2,
+      "tags": ["lysosome"]
+    },
+    {
+      "id": "bio.general.t10.q05",
+      "type": "true_false",
+      "prompt": "Phagocytosis and pinocytosis need energy from ATP.",
+      "answer": true,
+      "explanation": "True. Moving and reshaping the membrane uses energy.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.t10.q06",
+      "type": "multiple",
+      "prompt": "Which cells carry out phagocytosis? Select all that apply.",
+      "options": [
+        {
+          "text": "Neutrophils",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Macrophages",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Amoeba",
+          "explanation": "Yes: to feed."
+        },
+        {
+          "text": "Leaf cells",
+          "explanation": "No: their wall prevents it."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "A rigid wall rules out phagocytosis.",
+      "difficulty": 2,
+      "tags": ["phagocytes"]
+    },
+    {
+      "id": "bio.general.t10.q07",
+      "type": "fill_blank",
+      "prompt": "\"Cell drinking\", the uptake of droplets of fluid in small vesicles, is called ___.",
+      "answer": ["pinocytosis"],
+      "explanation": "It goes on constantly in most animal cells.",
+      "difficulty": 1,
+      "tags": ["pinocytosis"]
+    },
+    {
+      "id": "bio.general.t10.q08",
+      "type": "single",
+      "prompt": "How does a pancreas cell release insulin?",
+      "options": [
+        {
+          "text": "By exocytosis",
+          "explanation": "Right: vesicles fuse with the membrane."
+        },
+        {
+          "text": "By phagocytosis",
+          "explanation": "That takes things in."
+        },
+        {
+          "text": "By simple diffusion",
+          "explanation": "Insulin is a large protein."
+        },
+        {
+          "text": "By osmosis",
+          "explanation": "That moves water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Large molecules leave cells in vesicles.",
+      "difficulty": 2,
+      "tags": ["exocytosis"]
+    },
+    {
+      "id": "bio.general.t10.q09",
+      "type": "single",
+      "prompt": "How does receptor-mediated endocytosis differ from ordinary pinocytosis?",
+      "options": [
+        {
+          "text": "Only molecules bound to specific receptors are taken in",
+          "explanation": "Right: it is selective."
+        },
+        {
+          "text": "It takes in whole bacteria",
+          "explanation": "That is phagocytosis."
+        },
+        {
+          "text": "It needs no energy",
+          "explanation": "It does."
+        },
+        {
+          "text": "It happens only in plants",
+          "explanation": "It is typical of animal cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cholesterol-carrying particles enter cells this way.",
+      "difficulty": 3,
+      "tags": ["selective"]
+    },
+    {
+      "id": "bio.general.t10.q10",
+      "type": "true_false",
+      "prompt": "Pinocytic vesicles are larger than phagosomes.",
+      "answer": false,
+      "explanation": "False. Phagosomes hold whole particles and are larger.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t10.q11",
+      "type": "single",
+      "prompt": "What is the role of phagocytosis in an amoeba?",
+      "options": [
+        {
+          "text": "Feeding",
+          "explanation": "Right."
+        },
+        {
+          "text": "Reproduction",
+          "explanation": "Amoebae reproduce by division."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "Amoebae are heterotrophs."
+        },
+        {
+          "text": "Movement only",
+          "explanation": "Pseudopodia also move it, but phagocytosis is feeding."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In humans the same process is used for defence.",
+      "difficulty": 2,
+      "tags": ["function"]
+    },
+    {
+      "id": "bio.general.t10.q12",
+      "type": "matching",
+      "prompt": "Match each structure to its description.",
+      "pairs": [
+        {
+          "left": "Phagosome",
+          "right": "Vesicle holding an engulfed particle"
+        },
+        {
+          "left": "Digestive vacuole",
+          "right": "Phagosome after a lysosome joins it"
+        },
+        {
+          "left": "Pinocytic vesicle",
+          "right": "Small vesicle of fluid"
+        }
+      ],
+      "explanation": "The vesicle's name follows what happens to it.",
+      "difficulty": 2,
+      "tags": ["vesicles"]
+    },
+    {
+      "id": "bio.general.t10.q13",
+      "type": "single",
+      "prompt": "What did Mechnikov's rose-thorn experiment show?",
+      "options": [
+        {
+          "text": "Mobile cells gather around and engulf foreign material",
+          "explanation": "Right."
+        },
+        {
+          "text": "Thorns dissolve in larvae",
+          "explanation": "No."
+        },
+        {
+          "text": "Antibodies are proteins",
+          "explanation": "Not from this experiment."
+        },
+        {
+          "text": "Cells come from cells",
+          "explanation": "That is Virchow."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This was the start of the cellular theory of immunity.",
+      "difficulty": 2,
+      "tags": ["immunity"]
+    }
+  ],
+  "sources": ["Phagocytosis and pinocytosis."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 5, and OpenStax Anatomy and Physiology 2e, chapter 21)",
+    "reviewedAt": "2026-12-07"
+  }
+}
