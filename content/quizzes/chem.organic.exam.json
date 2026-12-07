@@ -1,0 +1,352 @@
+{
+  "id": "chem.organic.exam",
+  "kind": "exam",
+  "topicIds": [
+    "chem.organic.t26",
+    "chem.organic.t27",
+    "chem.organic.t28",
+    "chem.organic.t29",
+    "chem.organic.t30",
+    "chem.organic.t31",
+    "chem.organic.t32",
+    "chem.organic.t33",
+    "chem.organic.t34",
+    "chem.organic.t35",
+    "chem.organic.t36",
+    "chem.organic.t37",
+    "chem.organic.t38",
+    "chem.organic.t39",
+    "chem.organic.t40",
+    "chem.organic.t41"
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.exam.q01",
+      "type": "single",
+      "prompt": "According to Butlerov's theory, what decides a compound's properties?",
+      "options": [
+        {
+          "text": "Its composition and the order in which its atoms are bonded",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only its molar mass",
+          "explanation": "Isomers share a mass but differ in properties."
+        },
+        {
+          "text": "Only the number of carbon atoms",
+          "explanation": "No."
+        },
+        {
+          "text": "Its colour",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That is why isomers, with the same formula, behave differently.",
+      "difficulty": 2,
+      "tags": ["structure theory"]
+    },
+    {
+      "id": "chem.organic.exam.q02",
+      "type": "matching",
+      "prompt": "Match each class to its general formula.",
+      "pairs": [
+        {
+          "left": "Alkanes",
+          "right": "CₙH₂ₙ₊₂"
+        },
+        {
+          "left": "Alkenes and cycloalkanes",
+          "right": "CₙH₂ₙ"
+        },
+        {
+          "left": "Alkynes and alkadienes",
+          "right": "CₙH₂ₙ₋₂"
+        },
+        {
+          "left": "Arenes (benzene series)",
+          "right": "CₙH₂ₙ₋₆"
+        }
+      ],
+      "explanation": "Each double bond or ring removes 2 H; a triple bond removes 4.",
+      "difficulty": 2,
+      "tags": ["general formulas"]
+    },
+    {
+      "id": "chem.organic.exam.q03",
+      "type": "multiple",
+      "prompt": "Which decolourise bromine water? Select all that apply.",
+      "options": [
+        {
+          "text": "Ethene",
+          "explanation": "Yes: addition to C=C."
+        },
+        {
+          "text": "Acetylene",
+          "explanation": "Yes: addition to C≡C."
+        },
+        {
+          "text": "Phenol",
+          "explanation": "Yes: substitution in the activated ring, white precipitate."
+        },
+        {
+          "text": "Benzene",
+          "explanation": "No: it needs pure bromine and a catalyst."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Alkanes and benzene don't decolourise bromine water.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.exam.q04",
+      "type": "matching",
+      "prompt": "Match each named reaction to what it makes.",
+      "pairs": [
+        {
+          "left": "Kucherov reaction",
+          "right": "Acetaldehyde from acetylene"
+        },
+        {
+          "left": "Zinin reaction",
+          "right": "Aniline from nitrobenzene"
+        },
+        {
+          "left": "Wurtz reaction",
+          "right": "Longer alkanes from haloalkanes"
+        },
+        {
+          "left": "Lebedev method",
+          "right": "Butadiene from ethanol"
+        }
+      ],
+      "explanation": "Named reactions are favourite exam questions.",
+      "difficulty": 3,
+      "tags": ["named reactions"]
+    },
+    {
+      "id": "chem.organic.exam.q05",
+      "type": "ordering",
+      "prompt": "Put the steps of this chain in order, starting from calcium carbide.",
+      "items": [
+        "CaC₂ + water → acetylene",
+        "Acetylene + water (Hg²⁺) → acetaldehyde",
+        "Acetaldehyde + O₂ → acetic acid",
+        "Acetic acid + ethanol → ethyl acetate"
+      ],
+      "explanation": "Carbide method, Kucherov reaction, oxidation, esterification.",
+      "difficulty": 3,
+      "tags": ["chains"]
+    },
+    {
+      "id": "chem.organic.exam.q06",
+      "type": "single",
+      "prompt": "Which pair are interclass isomers?",
+      "options": [
+        {
+          "text": "Ethanol and dimethyl ether",
+          "explanation": "Right: both C₂H₆O."
+        },
+        {
+          "text": "Ethane and ethene",
+          "explanation": "Different formulas."
+        },
+        {
+          "text": "Methanol and ethanol",
+          "explanation": "Homologues."
+        },
+        {
+          "text": "Benzene and toluene",
+          "explanation": "Homologues."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Other pairs: aldehydes and ketones, acids and esters, alkynes and dienes.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.exam.q07",
+      "type": "matching",
+      "prompt": "Match each test to the compound it identifies.",
+      "pairs": [
+        {
+          "left": "Violet colour with FeCl₃",
+          "right": "Phenol"
+        },
+        {
+          "left": "Bright blue solution with Cu(OH)₂",
+          "right": "Glycerol"
+        },
+        {
+          "left": "Silver mirror",
+          "right": "Aldehyde"
+        },
+        {
+          "left": "Blue colour with iodine",
+          "right": "Starch"
+        }
+      ],
+      "explanation": "Each reagent picks out one functional group or structure.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.exam.q08",
+      "type": "single",
+      "prompt": "What does oxidation of a primary alcohol give first?",
+      "options": [
+        {
+          "text": "An aldehyde",
+          "explanation": "Right; it can be oxidised further to an acid."
+        },
+        {
+          "text": "A ketone",
+          "explanation": "That comes from a secondary alcohol."
+        },
+        {
+          "text": "An alkene",
+          "explanation": "That is dehydration."
+        },
+        {
+          "text": "An ester",
+          "explanation": "That needs an acid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Alcohol → aldehyde → carboxylic acid.",
+      "difficulty": 2,
+      "tags": ["oxidation"]
+    },
+    {
+      "id": "chem.organic.exam.q09",
+      "type": "true_false",
+      "prompt": "Phenol reacts with NaOH, but ethanol doesn't.",
+      "answer": true,
+      "explanation": "True. The benzene ring makes phenol's –OH more acidic.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.exam.q10",
+      "type": "single",
+      "prompt": "Which is a synthetic polymer, not a natural one?",
+      "options": [
+        {
+          "text": "Polyethylene",
+          "explanation": "Right: made by polymerising ethene."
+        },
+        {
+          "text": "Starch",
+          "explanation": "Natural."
+        },
+        {
+          "text": "Protein",
+          "explanation": "Natural."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "Natural."
+        }
+      ],
+      "answer": 0,
+      "explanation": "n CH₂=CH₂ → (–CH₂–CH₂–)ₙ.",
+      "difficulty": 2,
+      "tags": ["polymers"]
+    },
+    {
+      "id": "chem.organic.exam.q11",
+      "type": "single",
+      "prompt": "What is the main product when HBr adds to propene?",
+      "options": [
+        {
+          "text": "2-bromopropane",
+          "explanation": "Right: Markovnikov's rule."
+        },
+        {
+          "text": "1-bromopropane",
+          "explanation": "H goes to the carbon that already has more H."
+        },
+        {
+          "text": "1,2-dibromopropane",
+          "explanation": "That forms with Br₂."
+        },
+        {
+          "text": "Propane",
+          "explanation": "That forms with H₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen adds to the CH₂ end, bromine to the middle carbon.",
+      "difficulty": 3,
+      "tags": ["Markovnikov"]
+    },
+    {
+      "id": "chem.organic.exam.q12",
+      "type": "multiple",
+      "prompt": "Which substances undergo hydrolysis? Select all that apply.",
+      "options": [
+        {
+          "text": "Fats",
+          "explanation": "Yes: glycerol + fatty acids or soap."
+        },
+        {
+          "text": "Sucrose",
+          "explanation": "Yes: glucose + fructose."
+        },
+        {
+          "text": "Proteins",
+          "explanation": "Yes: amino acids."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "No: a monosaccharide."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Esters, glycosides and peptides are split by water.",
+      "difficulty": 3,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.organic.exam.q13",
+      "type": "fill_blank",
+      "prompt": "Esters, including fats, have the general form R–___–R′. Fill in the functional group.",
+      "answer": ["COO"],
+      "explanation": "R–COO–R′.",
+      "difficulty": 2,
+      "tags": ["functional groups"]
+    },
+    {
+      "id": "chem.organic.exam.q14",
+      "type": "numeric",
+      "prompt": "What volume of acetylene (STP) is released when 32 g of calcium carbide reacts with excess water? (M(CaC₂) = 64 g/mol)",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "32 / 64 * 22.4",
+      "explanation": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂: 0.5 mol, 11.2 L.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "chem.organic.exam.q15",
+      "type": "numeric",
+      "prompt": "What mass of ethyl acetate forms from 6 g of acetic acid and excess ethanol, with 100% yield? (M: CH₃COOH 60, CH₃COOC₂H₅ 88 g/mol)",
+      "answer": 8.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "6 / 60 * 88",
+      "explanation": "0.1 mol acid → 0.1 mol ester = 8.8 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 1 to 27)",
+    "reviewedAt": "2026-12-07"
+  }
+}
