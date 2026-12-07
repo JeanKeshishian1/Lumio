@@ -1,0 +1,387 @@
+{
+  "id": "bio.general.t16",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c06",
+  "number": 16,
+  "title": "Chromosome rules",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Four chromosome rules",
+        "body": "Studies of chromosomes in many species showed that they follow four general rules.\n\n**1. Constancy of number.** The body cells of every species have a **fixed number** of chromosomes, the same in all its individuals: humans **46**, chimpanzees 48, dogs 78, pea 14, maize 20, fruit fly 8. The number doesn't show how complex an organism is: a crayfish has over 200, while a horse roundworm has only 2.\n\n**2. Pairing.** In body (**somatic**) cells, chromosomes come in **pairs of homologous chromosomes**. The two homologues are alike in **size, shape and centromere position** and carry the **same genes in the same order** (though possibly different versions, or alleles, of them). One homologue comes from the **mother**, the other from the **father**.\n\n**3. Individuality.** Each pair of homologues differs from every other pair in size, shape and the genes it carries. Non-homologous chromosomes are not interchangeable.\n\n**4. Continuity.** Chromosomes **don't arise anew**: each comes from a pre-existing chromosome when its DNA is **copied** before division. This keeps the genetic information unbroken from cell to cell and from parents to offspring."
+      },
+      {
+        "heading": "Diploid and haploid sets",
+        "body": "A set holding one chromosome of each pair is called **haploid** and written **n**; a set with both homologues of each pair is **diploid**, **2n**.\n\n- **Somatic cells** are **diploid**: in humans 2n = **46** (23 pairs).\n- **Gametes** (eggs and sperm) are **haploid**: in humans n = **23**.\n- At **fertilisation**, n + n = 2n: the zygote gets one set from each parent and the diploid number is restored.\n\nWithout the halving in gamete formation (meiosis), the chromosome number would double every generation. Cells with three or more sets (3n, 4n...) are **polyploid**; this is common in cultivated plants such as wheat and potatoes."
+      },
+      {
+        "heading": "The karyotype",
+        "body": "The **karyotype** is the complete set of chromosomes of a cell, described by their **number, size and shape**. It is typical of each species. To study it, dividing cells (often blood lymphocytes) are stopped at metaphase, spread and stained; the chromosomes are photographed and arranged in pairs by size and centromere position. Such an ordered diagram is called an **idiogram**.\n\nThe human karyotype has **46 chromosomes**:\n\n- **22 pairs of autosomes**, the same in both sexes, numbered 1 to 22 from largest to smallest;\n- **1 pair of sex chromosomes**: **XX** in women, **XY** in men. X is a large chromosome; Y is small.\n\nSo a woman's karyotype is written **46,XX** and a man's **46,XY**.\n\nKaryotyping reveals **chromosome disorders**, for example **Down syndrome** (an extra chromosome 21: 47 chromosomes), **Klinefelter syndrome** (47,XXY) and **Turner syndrome** (45,X)."
+      }
+    ],
+    "keyPoints": [
+      "Constancy: each species has a fixed chromosome number (humans 46).",
+      "Pairing: somatic cells have homologous pairs, one from each parent, alike in shape and genes.",
+      "Individuality: each pair differs from the others. Continuity: chromosomes come only from chromosomes.",
+      "Somatic cells are diploid (2n = 46 in humans); gametes are haploid (n = 23); fertilisation restores 2n.",
+      "The karyotype is the full chromosome set by number, size and shape; humans have 22 pairs of autosomes + XX or XY.",
+      "Karyotyping detects disorders like Down (trisomy 21), Klinefelter (XXY) and Turner (X)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t16.f01",
+      "front": "Rule of constancy",
+      "back": "Each species has a fixed chromosome number."
+    },
+    {
+      "id": "bio.general.t16.f02",
+      "front": "Rule of pairing",
+      "back": "Somatic cells have pairs of homologous chromosomes."
+    },
+    {
+      "id": "bio.general.t16.f03",
+      "front": "Rule of individuality",
+      "back": "Each pair of homologues differs from all other pairs."
+    },
+    {
+      "id": "bio.general.t16.f04",
+      "front": "Rule of continuity",
+      "back": "Every chromosome arises from a pre-existing one."
+    },
+    {
+      "id": "bio.general.t16.f05",
+      "front": "Homologous chromosomes",
+      "back": "Same size, shape and genes; one from each parent."
+    },
+    {
+      "id": "bio.general.t16.f06",
+      "front": "Diploid / haploid",
+      "back": "2n, both homologues / n, one of each pair."
+    },
+    {
+      "id": "bio.general.t16.f07",
+      "front": "Human 2n and n",
+      "back": "46 and 23."
+    },
+    {
+      "id": "bio.general.t16.f08",
+      "front": "Ploidy of gametes",
+      "back": "Haploid."
+    },
+    {
+      "id": "bio.general.t16.f09",
+      "front": "Polyploid",
+      "back": "Three or more chromosome sets (common in crop plants)."
+    },
+    {
+      "id": "bio.general.t16.f10",
+      "front": "Karyotype",
+      "back": "A cell's chromosome set described by number, size and shape."
+    },
+    {
+      "id": "bio.general.t16.f11",
+      "front": "Idiogram",
+      "back": "Chromosomes arranged in pairs by size and centromere position."
+    },
+    {
+      "id": "bio.general.t16.f12",
+      "front": "Human karyotype",
+      "back": "22 pairs of autosomes + XX (female) or XY (male)."
+    },
+    {
+      "id": "bio.general.t16.f13",
+      "front": "Down syndrome karyotype",
+      "back": "47 chromosomes: extra chromosome 21."
+    },
+    {
+      "id": "bio.general.t16.f14",
+      "front": "Turner and Klinefelter syndromes",
+      "back": "45,X and 47,XXY."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t16.q01",
+      "type": "matching",
+      "prompt": "Match each chromosome rule to its meaning.",
+      "pairs": [
+        {
+          "left": "Constancy",
+          "right": "Fixed number in each species"
+        },
+        {
+          "left": "Pairing",
+          "right": "Homologous pairs in body cells"
+        },
+        {
+          "left": "Individuality",
+          "right": "Each pair differs from the others"
+        },
+        {
+          "left": "Continuity",
+          "right": "Chromosomes arise only from chromosomes"
+        }
+      ],
+      "explanation": "These four rules describe chromosomes in all eukaryotes.",
+      "difficulty": 2,
+      "tags": ["rules"]
+    },
+    {
+      "id": "bio.general.t16.q02",
+      "type": "single",
+      "prompt": "What do homologous chromosomes have in common?",
+      "options": [
+        {
+          "text": "Size, shape and the same genes in the same order",
+          "explanation": "Right."
+        },
+        {
+          "text": "They come from the same parent",
+          "explanation": "One comes from each parent."
+        },
+        {
+          "text": "They are identical copies",
+          "explanation": "Those are sister chromatids."
+        },
+        {
+          "text": "They are always sex chromosomes",
+          "explanation": "Most are autosomes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They may carry different alleles of the same genes.",
+      "difficulty": 2,
+      "tags": ["homologues"]
+    },
+    {
+      "id": "bio.general.t16.q03",
+      "type": "true_false",
+      "prompt": "Species with more chromosomes are always more complex.",
+      "answer": false,
+      "explanation": "False. A crayfish has over 200; humans have 46.",
+      "difficulty": 2,
+      "tags": ["constancy"]
+    },
+    {
+      "id": "bio.general.t16.q04",
+      "type": "fill_blank",
+      "prompt": "Human gametes are haploid and contain ___ chromosomes.",
+      "answer": ["23"],
+      "explanation": "Fertilisation restores 46.",
+      "difficulty": 1,
+      "tags": ["ploidy"]
+    },
+    {
+      "id": "bio.general.t16.q05",
+      "type": "single",
+      "prompt": "Why must gametes be haploid?",
+      "options": [
+        {
+          "text": "So the chromosome number stays constant after fertilisation",
+          "explanation": "Right."
+        },
+        {
+          "text": "So they can swim faster",
+          "explanation": "No."
+        },
+        {
+          "text": "Because they have no DNA",
+          "explanation": "They do."
+        },
+        {
+          "text": "So they can divide quickly",
+          "explanation": "Gametes don't divide."
+        }
+      ],
+      "answer": 0,
+      "explanation": "n + n = 2n.",
+      "difficulty": 2,
+      "tags": ["ploidy"]
+    },
+    {
+      "id": "bio.general.t16.q06",
+      "type": "matching",
+      "prompt": "Match each cell to its chromosome number in humans.",
+      "pairs": [
+        {
+          "left": "Skin cell",
+          "right": "46"
+        },
+        {
+          "left": "Sperm cell",
+          "right": "23"
+        },
+        {
+          "left": "Zygote",
+          "right": "46"
+        },
+        {
+          "left": "Cell with Down syndrome",
+          "right": "47"
+        }
+      ],
+      "explanation": "Only gametes are haploid.",
+      "difficulty": 2,
+      "tags": ["numbers"]
+    },
+    {
+      "id": "bio.general.t16.q07",
+      "type": "single",
+      "prompt": "What is a karyotype?",
+      "options": [
+        {
+          "text": "The full chromosome set of a cell, by number, size and shape",
+          "explanation": "Right."
+        },
+        {
+          "text": "A single gene",
+          "explanation": "No."
+        },
+        {
+          "text": "The DNA sequence of a chromosome",
+          "explanation": "No."
+        },
+        {
+          "text": "A type of cell division",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is typical of each species.",
+      "difficulty": 2,
+      "tags": ["karyotype"]
+    },
+    {
+      "id": "bio.general.t16.q08",
+      "type": "single",
+      "prompt": "How is a normal man's karyotype written?",
+      "options": [
+        {
+          "text": "46,XY",
+          "explanation": "Right."
+        },
+        {
+          "text": "46,XX",
+          "explanation": "That is a woman."
+        },
+        {
+          "text": "47,XXY",
+          "explanation": "That is Klinefelter syndrome."
+        },
+        {
+          "text": "23,Y",
+          "explanation": "That would be a haploid set."
+        }
+      ],
+      "answer": 0,
+      "explanation": "22 pairs of autosomes plus X and Y.",
+      "difficulty": 2,
+      "tags": ["karyotype"]
+    },
+    {
+      "id": "bio.general.t16.q09",
+      "type": "multiple",
+      "prompt": "Which statements about the human karyotype are true? Select all that apply.",
+      "options": [
+        {
+          "text": "It has 22 pairs of autosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Women have two X chromosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The Y chromosome is small",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Men have 47 chromosomes",
+          "explanation": "No: 46."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Both sexes have 46 chromosomes.",
+      "difficulty": 2,
+      "tags": ["karyotype"]
+    },
+    {
+      "id": "bio.general.t16.q10",
+      "type": "matching",
+      "prompt": "Match each condition to its karyotype.",
+      "pairs": [
+        {
+          "left": "Down syndrome",
+          "right": "47, extra chromosome 21"
+        },
+        {
+          "left": "Klinefelter syndrome",
+          "right": "47,XXY"
+        },
+        {
+          "left": "Turner syndrome",
+          "right": "45,X"
+        }
+      ],
+      "explanation": "Karyotyping detects changes in chromosome number.",
+      "difficulty": 3,
+      "tags": ["disorders"]
+    },
+    {
+      "id": "bio.general.t16.q11",
+      "type": "true_false",
+      "prompt": "New chromosomes are formed from scratch in each new cell.",
+      "answer": false,
+      "explanation": "False. They come from existing chromosomes by DNA copying.",
+      "difficulty": 2,
+      "tags": ["continuity"]
+    },
+    {
+      "id": "bio.general.t16.q12",
+      "type": "ordering",
+      "prompt": "Put the steps of preparing a karyotype in order.",
+      "items": [
+        "Grow dividing cells",
+        "Stop them at metaphase",
+        "Spread and stain the chromosomes",
+        "Arrange them in pairs by size"
+      ],
+      "explanation": "Metaphase chromosomes are the most condensed.",
+      "difficulty": 2,
+      "tags": ["karyotyping"]
+    },
+    {
+      "id": "bio.general.t16.q13",
+      "type": "numeric",
+      "prompt": "A dog's body cells have 78 chromosomes. How many chromosomes are in a dog's sperm cell?",
+      "answer": 39,
+      "unit": "",
+      "tolerance": 0,
+      "check": "78 / 2",
+      "explanation": "Gametes are haploid: n = 78 / 2 = 39.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Chromosome rules."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10, 11 and 13)",
+    "reviewedAt": "2026-12-07"
+  }
+}
