@@ -1,0 +1,137 @@
+{
+  "id": "bio.body.c02.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.body.t04", "bio.body.t05"],
+  "questions": [
+    {
+      "id": "bio.body.c02.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each part of an analyser to what it is for vision and for hearing.",
+      "pairs": [
+        {
+          "left": "Receptors of vision",
+          "right": "Rods and cones of the retina"
+        },
+        {
+          "left": "Receptors of hearing",
+          "right": "Hair cells of the organ of Corti"
+        },
+        {
+          "left": "Cortex area for vision",
+          "right": "Occipital lobe"
+        },
+        {
+          "left": "Cortex area for hearing",
+          "right": "Temporal lobe"
+        }
+      ],
+      "explanation": "Every analyser has receptors, a nerve pathway and a cortex area: retina, optic nerve, occipital lobe for sight; organ of Corti, auditory nerve, temporal lobe for hearing.",
+      "difficulty": 2,
+      "tags": ["analysers"]
+    },
+    {
+      "id": "bio.body.c02.pair1.q02",
+      "type": "single",
+      "prompt": "What do the lens of the eye and the ossicles of the ear have in common?",
+      "options": [
+        {
+          "text": "Both pass the stimulus on to the receptors in a changed, more useful form",
+          "explanation": "Right: the lens focuses light on the retina and the ossicles amplify vibrations for the cochlea."
+        },
+        {
+          "text": "Both contain receptor cells",
+          "explanation": "Neither does: receptors are in the retina and the cochlea."
+        },
+        {
+          "text": "Both are made of bone",
+          "explanation": "The lens is a clear elastic disc, not bone."
+        },
+        {
+          "text": "Both are filled with fluid",
+          "explanation": "The lens is solid and the ossicles are tiny bones."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both are auxiliary parts that prepare the stimulus before it reaches the receptors.",
+      "difficulty": 2,
+      "tags": ["eye", "ear"]
+    },
+    {
+      "id": "bio.body.c02.pair1.q03",
+      "type": "true_false",
+      "prompt": "The cochlea senses rotation of the head.",
+      "answer": false,
+      "explanation": "False. The cochlea is for hearing; rotation is sensed by the three semicircular canals of the vestibular apparatus.",
+      "difficulty": 2,
+      "tags": ["ear", "balance"]
+    },
+    {
+      "id": "bio.body.c02.pair1.q04",
+      "type": "multiple",
+      "prompt": "Which habits protect the eyes or ears? Select all that apply.",
+      "options": [
+        {
+          "text": "Taking breaks from screens and looking into the distance",
+          "explanation": "Yes: it relaxes accommodation."
+        },
+        {
+          "text": "Keeping headphone volume moderate",
+          "explanation": "Yes: loud sound above about 85 dB damages hair cells."
+        },
+        {
+          "text": "Cleaning the ear canal with sharp objects",
+          "explanation": "No: it can damage the eardrum."
+        },
+        {
+          "text": "Reading in dim light at 10 cm",
+          "explanation": "No: read in good light at about 30–35 cm."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Good light, sensible distance, breaks and moderate volume protect the senses.",
+      "difficulty": 2,
+      "tags": ["eye", "ear", "hygiene"]
+    },
+    {
+      "id": "bio.body.c02.pair1.q05",
+      "type": "fill_blank",
+      "prompt": "The tube that joins the middle ear to the throat and equalises pressure is the auditory, or ___, tube.",
+      "answer": ["Eustachian", "eustachian"],
+      "explanation": "Swallowing opens the Eustachian tube and equalises pressure on both sides of the eardrum.",
+      "difficulty": 1,
+      "tags": ["ear"]
+    },
+    {
+      "id": "bio.body.c02.pair1.q06",
+      "type": "single",
+      "prompt": "Which lens corrects short sight, and why?",
+      "options": [
+        {
+          "text": "A concave lens, because the image forms in front of the retina",
+          "explanation": "Right: a diverging lens moves the image back onto the retina."
+        },
+        {
+          "text": "A convex lens, because the image forms in front of the retina",
+          "explanation": "A convex lens would bring it even further forward."
+        },
+        {
+          "text": "A concave lens, because the image forms behind the retina",
+          "explanation": "Image behind the retina is long sight."
+        },
+        {
+          "text": "No lens can correct it",
+          "explanation": "Glasses or contact lenses correct it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Myopia: eyeball too long, image in front of the retina, corrected with diverging (concave) lenses.",
+      "difficulty": 2,
+      "tags": ["eye"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
