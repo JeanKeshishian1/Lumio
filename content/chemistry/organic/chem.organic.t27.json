@@ -1,0 +1,452 @@
+{
+  "id": "chem.organic.t27",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c01",
+  "number": 27,
+  "title": "Alkanes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure and homologous series",
+        "body": "**Alkanes** are **saturated** hydrocarbons with only single bonds and the general formula **CₙH₂ₙ₊₂**. Every carbon atom is **sp³**-hybridised: its four bonds point to the corners of a tetrahedron at **109.5°**, so carbon chains are zig-zag, not straight. Groups can rotate freely around C–C single bonds.\n\n| n | Alkane | Formula | n | Alkane | Formula |\n|---|---|---|---|---|---|\n| 1 | methane | CH₄ | 6 | hexane | C₆H₁₄ |\n| 2 | ethane | C₂H₆ | 7 | heptane | C₇H₁₆ |\n| 3 | propane | C₃H₈ | 8 | octane | C₈H₁₈ |\n| 4 | butane | C₄H₁₀ | 9 | nonane | C₉H₂₀ |\n| 5 | pentane | C₅H₁₂ | 10 | decane | C₁₀H₂₂ |\n\nRemoving one H gives an **alkyl** group: methyl CH₃–, ethyl C₂H₅–, propyl C₃H₇–.\n\nAlkanes C₁–C₄ are **gases**, C₅–C₁₅ **liquids**, and higher ones **solids** (paraffin wax). Boiling points rise with chain length; branching lowers them. Alkanes are insoluble in water and lighter than it. Natural gas (mostly methane) and oil are their main sources."
+      },
+      {
+        "heading": "Isomerism and naming",
+        "body": "Alkanes show only **chain (skeletal) isomerism**, starting from butane. C₄H₁₀ has 2 isomers, C₅H₁₂ has 3, and C₆H₁₄ has 5.\n\n**IUPAC naming** of a branched alkane:\n\n1. Find the **longest chain**; it gives the parent name.\n2. Number it from the end **nearest a branch**.\n3. Name the branches (alkyl groups) with their numbers; use di-, tri- for repeats and list different groups alphabetically.\n4. Write it as one word, numbers separated from letters by hyphens.\n\nExamples: CH₃–CH(CH₃)–CH₃ is **2-methylpropane**; CH₃–CH(CH₃)–CH₂–CH₃ is **2-methylbutane**; CH₃–C(CH₃)₂–CH₃ is **2,2-dimethylpropane**.\n\nA carbon bonded to one other carbon is **primary**, to two **secondary**, to three **tertiary**, and to four **quaternary**."
+      },
+      {
+        "heading": "How alkanes are made",
+        "body": "In industry, alkanes come from **natural gas** and **oil** (by distillation and cracking). In the laboratory:\n\n- **Wurtz reaction**: a haloalkane with sodium doubles the chain, 2CH₃Cl + 2Na → CH₃–CH₃ + 2NaCl.\n- **Heating a sodium salt of a carboxylic acid with alkali** (soda lime): CH₃COONa + NaOH → CH₄↑ + Na₂CO₃. The chain gets one carbon shorter.\n- **Hydrolysis of aluminium carbide**: Al₄C₃ + 12H₂O → 3CH₄↑ + 4Al(OH)₃.\n- **Hydrogenation of alkenes** over a Ni or Pt catalyst: CH₂=CH₂ + H₂ → CH₃–CH₃."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "Strong, non-polar σ bonds make alkanes fairly **unreactive**; they don't decolourise bromine water or potassium permanganate solution. Their typical reactions are **substitution** by a **free-radical** mechanism:\n\n- **Halogenation**, in light or on heating: CH₄ + Cl₂ → CH₃Cl + HCl. It continues step by step to CH₂Cl₂, CHCl₃ (**chloroform**) and CCl₄. In longer chains, H is replaced most easily at a **tertiary** carbon, then secondary, then primary.\n- **Nitration** (Konovalov reaction) with dilute nitric acid at about 140 °C: CH₄ + HNO₃ → CH₃NO₂ + H₂O.\n\nOther reactions:\n\n- **Combustion**: CH₄ + 2O₂ → CO₂ + 2H₂O, releasing much heat; that is why alkanes are fuels. Too little oxygen gives poisonous CO or soot.\n- **Thermal decomposition**: CH₄ → C + 2H₂ (about 1000 °C); 2CH₄ → C₂H₂ + 3H₂ (about 1500 °C, quick cooling).\n- **Cracking** splits long chains into an alkane and an alkene: C₈H₁₈ → C₄H₁₀ + C₄H₈.\n- **Dehydrogenation** over a catalyst: C₂H₆ → C₂H₄ + H₂.\n- **Isomerisation** with AlCl₃: butane → 2-methylpropane."
+      }
+    ],
+    "keyPoints": [
+      "Alkanes CₙH₂ₙ₊₂ are saturated; carbon is sp³ with 109.5° angles.",
+      "C₁–C₄ are gases, C₅–C₁₅ liquids, higher ones solids; branching lowers the boiling point.",
+      "They show chain isomerism from C₄; IUPAC names use the longest chain and numbered branches.",
+      "Made by the Wurtz reaction, from sodium carboxylates with NaOH, from Al₄C₃, or by hydrogenating alkenes.",
+      "Typical reactions are free-radical substitution (halogenation, nitration); they also burn, crack, dehydrogenate and isomerise.",
+      "Alkanes don't decolourise bromine water or KMnO₄ solution."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t27.f01",
+      "front": "General formula of alkanes",
+      "back": "CₙH₂ₙ₊₂."
+    },
+    {
+      "id": "chem.organic.t27.f02",
+      "front": "Hybridisation and angle in alkanes",
+      "back": "sp³, 109.5°."
+    },
+    {
+      "id": "chem.organic.t27.f03",
+      "front": "First five alkanes",
+      "back": "Methane, ethane, propane, butane, pentane."
+    },
+    {
+      "id": "chem.organic.t27.f04",
+      "front": "Ethyl group",
+      "back": "C₂H₅–."
+    },
+    {
+      "id": "chem.organic.t27.f05",
+      "front": "Physical state of C₁–C₄ alkanes",
+      "back": "Gases."
+    },
+    {
+      "id": "chem.organic.t27.f06",
+      "front": "Isomers of C₄H₁₀",
+      "back": "Butane and 2-methylpropane."
+    },
+    {
+      "id": "chem.organic.t27.f07",
+      "front": "Number of C₅H₁₂ isomers",
+      "back": "Three."
+    },
+    {
+      "id": "chem.organic.t27.f08",
+      "front": "Wurtz reaction",
+      "back": "2CH₃Cl + 2Na → C₂H₆ + 2NaCl."
+    },
+    {
+      "id": "chem.organic.t27.f09",
+      "front": "Methane from sodium acetate",
+      "back": "CH₃COONa + NaOH → CH₄ + Na₂CO₃."
+    },
+    {
+      "id": "chem.organic.t27.f10",
+      "front": "Methane from aluminium carbide",
+      "back": "Al₄C₃ + 12H₂O → 3CH₄ + 4Al(OH)₃."
+    },
+    {
+      "id": "chem.organic.t27.f11",
+      "front": "Typical reaction of alkanes",
+      "back": "Free-radical substitution, e.g. CH₄ + Cl₂ → CH₃Cl + HCl (light)."
+    },
+    {
+      "id": "chem.organic.t27.f12",
+      "front": "Chloroform",
+      "back": "CHCl₃."
+    },
+    {
+      "id": "chem.organic.t27.f13",
+      "front": "Konovalov reaction",
+      "back": "Nitration with dilute HNO₃: CH₄ + HNO₃ → CH₃NO₂ + H₂O."
+    },
+    {
+      "id": "chem.organic.t27.f14",
+      "front": "Cracking",
+      "back": "Splitting a long alkane: C₈H₁₈ → C₄H₁₀ + C₄H₈."
+    },
+    {
+      "id": "chem.organic.t27.f15",
+      "front": "Test that alkanes fail",
+      "back": "They don't decolourise bromine water or KMnO₄."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t27.e01",
+      "prompt": "What volume of oxygen (STP) is needed to burn 5.6 L of methane completely?",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "5.6 * 2",
+      "hints": ["CH₄ + 2O₂ → CO₂ + 2H₂O: gas volumes follow the coefficients."],
+      "solution": "V(O₂) = 2 × 5.6 = **11.2 L**."
+    },
+    {
+      "id": "chem.organic.t27.e02",
+      "prompt": "What mass of CO₂ forms when 3.2 g of methane burns? (M: CH₄ 16, CO₂ 44 g/mol)",
+      "answer": 8.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "3.2 / 16 * 44",
+      "hints": ["n(CO₂) = n(CH₄)."],
+      "solution": "n(CH₄) = 0.2 mol = n(CO₂); m = 0.2 × 44 = **8.8 g**."
+    },
+    {
+      "id": "chem.organic.t27.e03",
+      "prompt": "An alkane has a density relative to hydrogen of 36. How many carbon atoms does its molecule contain? (Ar: C 12, H 1)",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "(36 * 2 - 2) / 14",
+      "hints": ["M = 36 × 2 = 72 g/mol.", "For CₙH₂ₙ₊₂, M = 14n + 2."],
+      "solution": "1. M = 72 g/mol.\n2. 14n + 2 = 72, so n = **5**: pentane, C₅H₁₂."
+    },
+    {
+      "id": "chem.organic.t27.e04",
+      "prompt": "What volume of air (STP) is needed to burn 1 L of propane? Air contains 21% oxygen by volume.",
+      "answer": 23.8,
+      "unit": "L",
+      "tolerance": 0.1,
+      "check": "5 / 0.21",
+      "hints": ["C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.", "V(air) = V(O₂) / 0.21."],
+      "solution": "1. V(O₂) = 5 × 1 = 5 L.\n2. V(air) = 5 / 0.21 ≈ **23.8 L**."
+    },
+    {
+      "id": "chem.organic.t27.e05",
+      "prompt": "What mass of ethane is obtained by the Wurtz reaction from 10.1 g of chloromethane? (M: CH₃Cl 50.5, C₂H₆ 30 g/mol)",
+      "answer": 3,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "10.1 / 50.5 / 2 * 30",
+      "hints": ["2CH₃Cl + 2Na → C₂H₆ + 2NaCl: n(C₂H₆) = n(CH₃Cl) / 2."],
+      "solution": "n(CH₃Cl) = 0.2 mol; n(C₂H₆) = 0.1 mol; m = **3 g**."
+    },
+    {
+      "id": "chem.organic.t27.e06",
+      "prompt": "What volume of methane (STP) is released when 16.4 g of sodium acetate is heated with excess NaOH? (M(CH₃COONa) = 82 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "16.4 / 82 * 22.4",
+      "hints": ["CH₃COONa + NaOH → CH₄ + Na₂CO₃."],
+      "solution": "n = 0.2 mol; V = 0.2 × 22.4 = **4.48 L**."
+    },
+    {
+      "id": "chem.organic.t27.e07",
+      "prompt": "What volume of methane (STP) forms from 14.4 g of aluminium carbide and water? (M(Al₄C₃) = 144 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "14.4 / 144 * 3 * 22.4",
+      "hints": ["Al₄C₃ + 12H₂O → 3CH₄ + 4Al(OH)₃."],
+      "solution": "n(Al₄C₃) = 0.1 mol; n(CH₄) = 0.3 mol; V = **6.72 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t27.q01",
+      "type": "single",
+      "prompt": "Which formula belongs to an alkane?",
+      "options": [
+        {
+          "text": "C₅H₁₂",
+          "explanation": "Right: CₙH₂ₙ₊₂ with n = 5."
+        },
+        {
+          "text": "C₅H₁₀",
+          "explanation": "That fits CₙH₂ₙ (alkenes or cycloalkanes)."
+        },
+        {
+          "text": "C₅H₈",
+          "explanation": "That fits CₙH₂ₙ₋₂."
+        },
+        {
+          "text": "C₆H₆",
+          "explanation": "That is benzene."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Alkanes have the most hydrogen possible: CₙH₂ₙ₊₂.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t27.q02",
+      "type": "single",
+      "prompt": "What is the bond angle around carbon in alkanes?",
+      "options": [
+        {
+          "text": "109.5°",
+          "explanation": "Right: sp³, tetrahedral."
+        },
+        {
+          "text": "120°",
+          "explanation": "That is sp²."
+        },
+        {
+          "text": "180°",
+          "explanation": "That is sp."
+        },
+        {
+          "text": "90°",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That is why alkane chains are zig-zag.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t27.q03",
+      "type": "true_false",
+      "prompt": "Propane, C₃H₈, has no structural isomers.",
+      "answer": true,
+      "explanation": "True. Chain isomerism starts with butane, C₄H₁₀.",
+      "difficulty": 1,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t27.q04",
+      "type": "single",
+      "prompt": "What is the IUPAC name of CH₃–CH(CH₃)–CH₂–CH₃?",
+      "options": [
+        {
+          "text": "2-methylbutane",
+          "explanation": "Right: a four-carbon chain with a methyl on C2."
+        },
+        {
+          "text": "3-methylbutane",
+          "explanation": "Number from the end nearest the branch."
+        },
+        {
+          "text": "Pentane",
+          "explanation": "Pentane is unbranched, though it is an isomer."
+        },
+        {
+          "text": "2-ethylpropane",
+          "explanation": "Choose the longest chain: it has four carbons."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Longest chain, lowest numbers for branches.",
+      "difficulty": 2,
+      "tags": ["nomenclature"]
+    },
+    {
+      "id": "chem.organic.t27.q05",
+      "type": "single",
+      "prompt": "What is the IUPAC name of C(CH₃)₄?",
+      "options": [
+        {
+          "text": "2,2-dimethylpropane",
+          "explanation": "Right."
+        },
+        {
+          "text": "Tetramethylmethane",
+          "explanation": "Not the IUPAC name: use the longest chain."
+        },
+        {
+          "text": "2-methylbutane",
+          "explanation": "That has a different structure."
+        },
+        {
+          "text": "Pentane",
+          "explanation": "That is the unbranched isomer."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The longest chain is three carbons, with two methyls on C2.",
+      "difficulty": 2,
+      "tags": ["nomenclature"]
+    },
+    {
+      "id": "chem.organic.t27.q06",
+      "type": "ordering",
+      "prompt": "Order these alkanes by increasing boiling point.",
+      "items": ["Methane", "Propane", "Pentane", "Octane"],
+      "explanation": "Longer chains have stronger forces between molecules.",
+      "difficulty": 2,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.organic.t27.q07",
+      "type": "multiple",
+      "prompt": "Which reactions give methane? Select all that apply.",
+      "options": [
+        {
+          "text": "CH₃COONa + NaOH (heat)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Al₄C₃ + H₂O",
+          "explanation": "Yes."
+        },
+        {
+          "text": "2CH₃Cl + 2Na",
+          "explanation": "No: that gives ethane."
+        },
+        {
+          "text": "CH₂=CH₂ + H₂",
+          "explanation": "No: that gives ethane."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Decarboxylation of sodium acetate and hydrolysis of aluminium carbide both give CH₄.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t27.q08",
+      "type": "single",
+      "prompt": "What is the typical reaction type of alkanes?",
+      "options": [
+        {
+          "text": "Free-radical substitution",
+          "explanation": "Right."
+        },
+        {
+          "text": "Addition",
+          "explanation": "There is no multiple bond to add to."
+        },
+        {
+          "text": "Polymerisation",
+          "explanation": "Alkanes don't polymerise."
+        },
+        {
+          "text": "Neutralisation",
+          "explanation": "Alkanes aren't acids or bases."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Light breaks Cl₂ into radicals, which replace H atoms step by step.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t27.q09",
+      "type": "ordering",
+      "prompt": "Put the products of the stepwise chlorination of methane in order.",
+      "items": ["CH₃Cl", "CH₂Cl₂", "CHCl₃", "CCl₄"],
+      "explanation": "Each step replaces one more H by Cl and releases HCl.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t27.q10",
+      "type": "true_false",
+      "prompt": "Hexane decolourises bromine water.",
+      "answer": false,
+      "explanation": "False. Alkanes have no multiple bonds, so they don't add bromine.",
+      "difficulty": 1,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t27.q11",
+      "type": "matching",
+      "prompt": "Match each reaction to its name.",
+      "pairs": [
+        {
+          "left": "C₈H₁₈ → C₄H₁₀ + C₄H₈",
+          "right": "Cracking"
+        },
+        {
+          "left": "C₂H₆ → C₂H₄ + H₂",
+          "right": "Dehydrogenation"
+        },
+        {
+          "left": "CH₄ + HNO₃ → CH₃NO₂ + H₂O",
+          "right": "Nitration"
+        },
+        {
+          "left": "Butane → 2-methylpropane (AlCl₃)",
+          "right": "Isomerisation"
+        }
+      ],
+      "explanation": "Alkanes react mainly at high temperature or with radicals.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t27.q12",
+      "type": "fill_blank",
+      "prompt": "Natural gas is mostly ___.",
+      "answer": ["methane", "CH4", "CH₄"],
+      "explanation": "Methane burns cleanly to CO₂ and water.",
+      "difficulty": 1,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t27.q13",
+      "type": "numeric",
+      "prompt": "What volume of CO₂ (STP) forms when 2.24 L of ethane burns?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.24 * 2",
+      "explanation": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O: each volume of ethane gives two volumes of CO₂, so V = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Alkanes, structure, isomerism, nomenclature. Preparing methods and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 20, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
