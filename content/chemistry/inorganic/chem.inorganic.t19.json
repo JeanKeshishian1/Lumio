@@ -1,0 +1,468 @@
+{
+  "id": "chem.inorganic.t19",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c03",
+  "number": 19,
+  "title": "Carbon group: carbon",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The carbon group and carbon",
+        "body": "Group IVA (14) holds carbon, silicon, germanium, tin and lead. Their atoms have **four outer electrons** (ns²np²) and show the states **−4**, **+2** and **+4**. Down the group, metallic character grows: carbon and silicon are non-metals, while tin and lead are metals.\n\nCarbon's **allotropes** differ in how the atoms are joined:\n\n- **diamond**: each atom bonded to four others in a 3D network; the hardest natural substance, transparent, does not conduct electricity;\n- **graphite**: flat layers of atoms that slide over each other; soft, grey, **conducts electricity**; used in pencils, electrodes and lubricants;\n- **fullerenes** such as C₆₀, ball-shaped molecules, and **graphene**, a single graphite layer.\n\n**Amorphous carbon** (charcoal, coke, soot) is mostly tiny graphite crystals. **Activated charcoal** has a huge porous surface and **adsorbs** gases and dissolved substances, so it is used in gas masks, water filters and to treat poisoning."
+      },
+      {
+        "heading": "Chemical properties of carbon",
+        "body": "Carbon is unreactive at room temperature but reacts when heated.\n\n- **Reducing agent** (most reactions): C + O₂ → CO₂ (2C + O₂ → 2CO when oxygen is short); it reduces metals from their oxides, 2CuO + C → 2Cu + CO₂; with steam it gives \"water gas\", C + H₂O → CO + H₂; C + CO₂ → 2CO.\n- **Oxidising agent** with metals and hydrogen, giving **carbides** and methane: Ca + 2C → CaC₂; 4Al + 3C → Al₄C₃; C + 2H₂ → CH₄.\n\nCarbides react with water to give hydrocarbons: CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ (acetylene); Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄ (methane). Carbon's compounds with hydrogen, the **hydrocarbons**, are the subject of organic chemistry; the simplest is methane, CH₄."
+      },
+      {
+        "heading": "Carbon monoxide and carbon dioxide",
+        "body": "**Carbon monoxide**, CO (C +2), is a colourless, odourless and **very poisonous** gas. It binds to haemoglobin far more strongly than oxygen does, so blood can no longer carry oxygen. It forms when fuels burn with too little air. CO is a non-salt-forming oxide. It burns with a blue flame, 2CO + O₂ → 2CO₂, and is a good **reducing agent** used to make iron: Fe₂O₃ + 3CO → 2Fe + 3CO₂.\n\n**Carbon dioxide**, CO₂ (C +4), is a colourless gas, about 1.5 times heavier than air, that does not burn or support burning, so it is used in **fire extinguishers**. Solid CO₂ (\"dry ice\") turns straight to gas. Burning magnesium keeps burning in it, though: 2Mg + CO₂ → 2MgO + C.\n\nCO₂ is an **acidic oxide**. With water it gives weak, unstable **carbonic acid**: CO₂ + H₂O ⇌ H₂CO₃. With limewater it gives a white precipitate, Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O, which is the **test for CO₂**; excess CO₂ dissolves it again: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.\n\nIn the lab, CO₂ is made from marble and hydrochloric acid: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑; in industry by heating limestone: CaCO₃ → CaO + CO₂. Plants use CO₂ in photosynthesis; its rise in the air strengthens the **greenhouse effect**."
+      },
+      {
+        "heading": "Carbonates and hydrogencarbonates",
+        "body": "Carbonic acid gives **carbonates** (Na₂CO₃ soda ash, CaCO₃ limestone, chalk, marble) and **hydrogencarbonates** (NaHCO₃ baking soda, Ca(HCO₃)₂).\n\n- Any acid stronger than carbonic acid releases CO₂ from them, with fizzing: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑. This is the **test for carbonates**.\n- On heating, carbonates of most metals decompose (CaCO₃ → CaO + CO₂), but those of sodium and potassium do not.\n- Hydrogencarbonates decompose easily: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, which is why baking soda makes dough rise."
+      }
+    ],
+    "keyPoints": [
+      "Group IVA atoms have 4 outer electrons; metallic character grows from C to Pb.",
+      "Diamond is a hard 3D network; graphite has sliding layers and conducts; activated charcoal adsorbs.",
+      "Carbon is mostly a reducing agent (reduces metal oxides); with metals it forms carbides.",
+      "CO is a poisonous, non-salt-forming reducer; CO₂ is an acidic oxide that doesn't support burning.",
+      "CO₂ turns limewater milky; carbonates fizz with acids; NaHCO₃ decomposes on heating."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t19.f01",
+      "front": "Outer electrons of group IVA",
+      "back": "Four (ns²np²)."
+    },
+    {
+      "id": "chem.inorganic.t19.f02",
+      "front": "Diamond",
+      "back": "3D network; hardest natural substance; doesn't conduct."
+    },
+    {
+      "id": "chem.inorganic.t19.f03",
+      "front": "Graphite",
+      "back": "Layers that slide; soft; conducts electricity."
+    },
+    {
+      "id": "chem.inorganic.t19.f04",
+      "front": "Activated charcoal",
+      "back": "Porous carbon that adsorbs gases and dissolved substances."
+    },
+    {
+      "id": "chem.inorganic.t19.f05",
+      "front": "Carbon reducing copper oxide",
+      "back": "2CuO + C → 2Cu + CO₂"
+    },
+    {
+      "id": "chem.inorganic.t19.f06",
+      "front": "Water gas",
+      "back": "C + H₂O → CO + H₂"
+    },
+    {
+      "id": "chem.inorganic.t19.f07",
+      "front": "Calcium carbide with water",
+      "back": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂"
+    },
+    {
+      "id": "chem.inorganic.t19.f08",
+      "front": "Aluminium carbide with water",
+      "back": "Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄"
+    },
+    {
+      "id": "chem.inorganic.t19.f09",
+      "front": "Why CO is poisonous",
+      "back": "It binds haemoglobin more strongly than oxygen."
+    },
+    {
+      "id": "chem.inorganic.t19.f10",
+      "front": "CO in iron making",
+      "back": "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+    },
+    {
+      "id": "chem.inorganic.t19.f11",
+      "front": "Why CO₂ puts out fires",
+      "back": "It doesn't burn or support burning and is heavier than air."
+    },
+    {
+      "id": "chem.inorganic.t19.f12",
+      "front": "Test for CO₂",
+      "back": "Limewater turns milky: Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O."
+    },
+    {
+      "id": "chem.inorganic.t19.f13",
+      "front": "Lab preparation of CO₂",
+      "back": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂"
+    },
+    {
+      "id": "chem.inorganic.t19.f14",
+      "front": "Test for carbonates",
+      "back": "Fizzing with acid; the gas turns limewater milky."
+    },
+    {
+      "id": "chem.inorganic.t19.f15",
+      "front": "Baking soda on heating",
+      "back": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t19.e01",
+      "prompt": "10 g of calcium carbonate reacts with excess hydrochloric acid. What volume of CO₂ forms at STP? (M(CaCO₃) = 100 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "10 / 100 * 22.4",
+      "hints": ["CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂."],
+      "solution": "n(CaCO₃) = 0.1 mol = n(CO₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t19.e02",
+      "prompt": "What mass of quicklime, CaO, is obtained by heating 50 g of limestone, CaCO₃? (M: CaCO₃ 100, CaO 56 g/mol)",
+      "answer": 28,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "50 / 100 * 56",
+      "hints": ["CaCO₃ → CaO + CO₂."],
+      "solution": "n(CaCO₃) = 0.5 mol = n(CaO); m = 0.5 × 56 = **28 g**."
+    },
+    {
+      "id": "chem.inorganic.t19.e03",
+      "prompt": "What mass of iron is obtained when 16 g of iron(III) oxide is reduced by carbon monoxide? (M(Fe₂O₃) = 160 g/mol, Ar(Fe) = 56)",
+      "answer": 11.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "16 / 160 * 2 * 56",
+      "hints": ["Fe₂O₃ + 3CO → 2Fe + 3CO₂."],
+      "solution": "n(Fe₂O₃) = 0.1 mol; n(Fe) = 0.2 mol; m = **11.2 g**."
+    },
+    {
+      "id": "chem.inorganic.t19.e04",
+      "prompt": "What volume of carbon monoxide (STP) is needed to reduce 16 g of iron(III) oxide completely? (M(Fe₂O₃) = 160 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "16 / 160 * 3 * 22.4",
+      "hints": ["1 mol Fe₂O₃ needs 3 mol CO."],
+      "solution": "n(CO) = 3 × 0.1 = 0.3 mol; V = **6.72 L**."
+    },
+    {
+      "id": "chem.inorganic.t19.e05",
+      "prompt": "What volume of acetylene (STP) forms when 6.4 g of calcium carbide reacts with water? (M(CaC₂) = 64 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6.4 / 64 * 22.4",
+      "hints": ["CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂."],
+      "solution": "n(CaC₂) = 0.1 mol = n(C₂H₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t19.e06",
+      "prompt": "What volume of CO₂ (STP) is released when 16.8 g of baking soda, NaHCO₃, is heated until it fully decomposes? (M = 84 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "16.8 / 84 / 2 * 22.4",
+      "hints": ["2NaHCO₃ → Na₂CO₃ + H₂O + CO₂: 2 mol give 1 mol CO₂."],
+      "solution": "n(NaHCO₃) = 0.2 mol; n(CO₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t19.e07",
+      "prompt": "What is the mass fraction of carbon in calcium carbonate, CaCO₃? (M = 100 g/mol)",
+      "answer": 12,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "12 / 100 * 100",
+      "hints": ["One C atom of mass 12 per formula unit."],
+      "solution": "ω(C) = 12 / 100 × 100% = **12%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t19.q01",
+      "type": "matching",
+      "prompt": "Match each property to diamond or graphite.",
+      "pairs": [
+        {
+          "left": "Hardest natural substance",
+          "right": "Diamond"
+        },
+        {
+          "left": "Conducts electricity",
+          "right": "Graphite"
+        },
+        {
+          "left": "Used in pencils",
+          "right": "Graphite"
+        },
+        {
+          "left": "Used to cut glass",
+          "right": "Diamond"
+        }
+      ],
+      "explanation": "A rigid 3D network makes diamond hard; free electrons in layers make graphite conduct.",
+      "difficulty": 1,
+      "tags": ["allotropes"]
+    },
+    {
+      "id": "chem.inorganic.t19.q02",
+      "type": "single",
+      "prompt": "Why is activated charcoal given to people who have swallowed a poison?",
+      "options": [
+        {
+          "text": "It adsorbs the poison on its huge porous surface",
+          "explanation": "Right."
+        },
+        {
+          "text": "It reacts with the poison to make water",
+          "explanation": "It works by adsorption."
+        },
+        {
+          "text": "It neutralises stomach acid",
+          "explanation": "That isn't its main action."
+        },
+        {
+          "text": "It oxidises the poison",
+          "explanation": "Charcoal isn't an oxidiser."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Adsorbed substances stay bound to the charcoal and leave the body with it.",
+      "difficulty": 1,
+      "tags": ["charcoal"]
+    },
+    {
+      "id": "chem.inorganic.t19.q03",
+      "type": "single",
+      "prompt": "In which reaction is carbon an oxidising agent?",
+      "options": [
+        {
+          "text": "Ca + 2C → CaC₂",
+          "explanation": "Right: carbon gains electrons from calcium."
+        },
+        {
+          "text": "C + O₂ → CO₂",
+          "explanation": "Here carbon is oxidised."
+        },
+        {
+          "text": "2CuO + C → 2Cu + CO₂",
+          "explanation": "Here carbon reduces copper."
+        },
+        {
+          "text": "C + H₂O → CO + H₂",
+          "explanation": "Here carbon is oxidised to +2."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carbon oxidises active metals (and hydrogen); with everything else it is a reducer.",
+      "difficulty": 2,
+      "tags": ["carbon", "redox"]
+    },
+    {
+      "id": "chem.inorganic.t19.q04",
+      "type": "fill_blank",
+      "prompt": "Calcium carbide reacts with water to give calcium hydroxide and the gas ___.",
+      "answer": ["acetylene", "ethyne", "C2H2", "C₂H₂"],
+      "explanation": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂.",
+      "difficulty": 1,
+      "tags": ["carbides"]
+    },
+    {
+      "id": "chem.inorganic.t19.q05",
+      "type": "multiple",
+      "prompt": "Which statements about carbon monoxide are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "It is very poisonous",
+          "explanation": "Yes: it blocks haemoglobin."
+        },
+        {
+          "text": "It burns with a blue flame",
+          "explanation": "Yes: 2CO + O₂ → 2CO₂."
+        },
+        {
+          "text": "It reduces iron oxide in iron making",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It turns limewater milky",
+          "explanation": "No: that is CO₂."
+        },
+        {
+          "text": "It is an acidic oxide",
+          "explanation": "No: it is non-salt-forming."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "CO is a poisonous, flammable reducing agent.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.t19.q06",
+      "type": "true_false",
+      "prompt": "Burning magnesium goes out in carbon dioxide.",
+      "answer": false,
+      "explanation": "False. Magnesium is so active that it keeps burning: 2Mg + CO₂ → 2MgO + C. That is why CO₂ extinguishers can't be used on magnesium fires.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.t19.q07",
+      "type": "single",
+      "prompt": "How is carbon dioxide detected?",
+      "options": [
+        {
+          "text": "It turns limewater milky",
+          "explanation": "Right: CaCO₃ precipitates."
+        },
+        {
+          "text": "It relights a glowing splint",
+          "explanation": "That is oxygen."
+        },
+        {
+          "text": "It burns with a pop",
+          "explanation": "That is hydrogen."
+        },
+        {
+          "text": "It turns starch blue",
+          "explanation": "That is iodine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O.",
+      "difficulty": 1,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.t19.q08",
+      "type": "single",
+      "prompt": "CO₂ is bubbled through limewater for a long time. What happens?",
+      "options": [
+        {
+          "text": "It turns milky, then clears again",
+          "explanation": "Right: excess CO₂ turns CaCO₃ into soluble Ca(HCO₃)₂."
+        },
+        {
+          "text": "It turns milky and stays milky",
+          "explanation": "With excess CO₂ the precipitate dissolves."
+        },
+        {
+          "text": "Nothing happens",
+          "explanation": "CaCO₃ first precipitates."
+        },
+        {
+          "text": "It turns blue",
+          "explanation": "No colour change of that kind."
+        }
+      ],
+      "answer": 0,
+      "explanation": "CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂, which is soluble.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.t19.q09",
+      "type": "ordering",
+      "prompt": "Order these substances by the oxidation state of carbon, from lowest to highest.",
+      "items": ["CH₄", "C (graphite)", "CO", "CO₂"],
+      "explanation": "−4, 0, +2, +4.",
+      "difficulty": 2,
+      "tags": ["oxidation states"]
+    },
+    {
+      "id": "chem.inorganic.t19.q10",
+      "type": "single",
+      "prompt": "Why does baking soda make dough rise when baked?",
+      "options": [
+        {
+          "text": "It decomposes on heating and releases CO₂",
+          "explanation": "Right: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂."
+        },
+        {
+          "text": "It releases oxygen",
+          "explanation": "The gas is CO₂."
+        },
+        {
+          "text": "It absorbs water",
+          "explanation": "That isn't what makes the dough rise."
+        },
+        {
+          "text": "It reacts with flour to give hydrogen",
+          "explanation": "No hydrogen forms."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Bubbles of CO₂ expand in the hot dough.",
+      "difficulty": 2,
+      "tags": ["carbonates"]
+    },
+    {
+      "id": "chem.inorganic.t19.q11",
+      "type": "multiple",
+      "prompt": "Which carbonates decompose when heated? Select all that apply.",
+      "options": [
+        {
+          "text": "CaCO₃",
+          "explanation": "Yes: to CaO + CO₂."
+        },
+        {
+          "text": "MgCO₃",
+          "explanation": "Yes: to MgO + CO₂."
+        },
+        {
+          "text": "NaHCO₃",
+          "explanation": "Yes: hydrogencarbonates decompose easily."
+        },
+        {
+          "text": "Na₂CO₃",
+          "explanation": "No: sodium carbonate is stable to heat."
+        },
+        {
+          "text": "K₂CO₃",
+          "explanation": "No: potassium carbonate is stable to heat."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Only carbonates of the alkali metals (except Li) survive heating.",
+      "difficulty": 2,
+      "tags": ["carbonates"]
+    },
+    {
+      "id": "chem.inorganic.t19.q12",
+      "type": "numeric",
+      "prompt": "What volume of oxygen (STP) is needed to burn 4.48 L of carbon monoxide?",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.48 / 2",
+      "explanation": "2CO + O₂ → 2CO₂: V(O₂) = 4.48 / 2 = 2.24 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Subgroup of carbon, general description. Carbon and its hydrogen and oxygen compounds."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, sections 18.4 and 18.5; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
