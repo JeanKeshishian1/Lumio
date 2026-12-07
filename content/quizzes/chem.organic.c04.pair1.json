@@ -1,0 +1,118 @@
+{
+  "id": "chem.organic.c04.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.organic.t35", "chem.organic.t36"],
+  "questions": [
+    {
+      "id": "chem.organic.c04.pair1.q01",
+      "type": "ordering",
+      "prompt": "Put these in order as ethanol is oxidised step by step.",
+      "items": ["Ethanol", "Acetaldehyde", "Acetic acid"],
+      "explanation": "Primary alcohol → aldehyde → carboxylic acid.",
+      "difficulty": 2,
+      "tags": ["oxidation"]
+    },
+    {
+      "id": "chem.organic.c04.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each test to the substance that gives it.",
+      "pairs": [
+        {
+          "left": "Silver mirror, but no fizzing with Na₂CO₃",
+          "right": "Acetaldehyde"
+        },
+        {
+          "left": "Fizzing with Na₂CO₃, but no silver mirror",
+          "right": "Acetic acid"
+        },
+        {
+          "left": "Both a silver mirror and fizzing with Na₂CO₃",
+          "right": "Formic acid"
+        }
+      ],
+      "explanation": "Formic acid is both an acid and, through its H–C=O, an aldehyde.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c04.pair1.q03",
+      "type": "single",
+      "prompt": "Which pair has the same general formula CₙH₂ₙO₂?",
+      "options": [
+        {
+          "text": "Saturated monobasic acids and esters",
+          "explanation": "Right: interclass isomers."
+        },
+        {
+          "text": "Aldehydes and acids",
+          "explanation": "Aldehydes are CₙH₂ₙO."
+        },
+        {
+          "text": "Alcohols and aldehydes",
+          "explanation": "Alcohols are CₙH₂ₙ₊₂O."
+        },
+        {
+          "text": "Aldehydes and alkanes",
+          "explanation": "Alkanes contain no oxygen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Acetic acid and methyl formate are both C₂H₄O₂.",
+      "difficulty": 2,
+      "tags": ["formulas"]
+    },
+    {
+      "id": "chem.organic.c04.pair1.q04",
+      "type": "true_false",
+      "prompt": "Hydrogenating acetaldehyde gives ethanol, and oxidising it gives acetic acid.",
+      "answer": true,
+      "explanation": "True. The aldehyde sits between the alcohol and the acid.",
+      "difficulty": 2,
+      "tags": ["reduction"]
+    },
+    {
+      "id": "chem.organic.c04.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which reagents react with acetic acid but not with acetaldehyde? Select all that apply.",
+      "options": [
+        {
+          "text": "Sodium carbonate",
+          "explanation": "Yes: only acids release CO₂."
+        },
+        {
+          "text": "Magnesium",
+          "explanation": "Yes: only acids release H₂ with Mg."
+        },
+        {
+          "text": "Ammonia solution of Ag₂O",
+          "explanation": "No: that reacts with the aldehyde."
+        },
+        {
+          "text": "Hydrogen over nickel",
+          "explanation": "No: that reduces the aldehyde."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Acid properties need the –COOH group.",
+      "difficulty": 3,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.c04.pair1.q06",
+      "type": "numeric",
+      "prompt": "11 g of acetaldehyde is fully oxidised to acetic acid. What mass of NaOH neutralises the acid formed? (M: CH₃CHO 44, NaOH 40 g/mol)",
+      "answer": 10,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "11 / 44 * 40",
+      "explanation": "0.25 mol aldehyde → 0.25 mol acid → 0.25 mol NaOH = 10 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 19 to 21 and 27)",
+    "reviewedAt": "2026-12-07"
+  }
+}
