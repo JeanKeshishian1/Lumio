@@ -1,0 +1,196 @@
+{
+  "id": "bio.general.c03.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t07", "bio.general.t08", "bio.general.t09"],
+  "questions": [
+    {
+      "id": "bio.general.c03.chapter.q01",
+      "type": "single",
+      "prompt": "Plant and animal cells are put in distilled water. What happens?",
+      "options": [
+        {
+          "text": "The animal cell may burst; the plant cell becomes turgid",
+          "explanation": "Right: the wall resists."
+        },
+        {
+          "text": "Both burst",
+          "explanation": "The plant wall prevents bursting."
+        },
+        {
+          "text": "Both shrink",
+          "explanation": "Water flows in, not out."
+        },
+        {
+          "text": "Nothing happens to either",
+          "explanation": "Water enters both."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Distilled water is hypotonic to both.",
+      "difficulty": 2,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each cell type to what covers its membrane.",
+      "pairs": [
+        {
+          "left": "Animal cell",
+          "right": "Glycocalyx"
+        },
+        {
+          "left": "Plant cell",
+          "right": "Cellulose wall"
+        },
+        {
+          "left": "Fungal cell",
+          "right": "Chitin wall"
+        },
+        {
+          "left": "Bacterial cell",
+          "right": "Murein wall"
+        }
+      ],
+      "explanation": "Only animal cells lack a rigid wall.",
+      "difficulty": 2,
+      "tags": ["surface"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q03",
+      "type": "ordering",
+      "prompt": "Put these ways of crossing a membrane in order from no energy used to energy used.",
+      "items": [
+        "Simple diffusion of O₂",
+        "Facilitated diffusion of glucose",
+        "Na⁺/K⁺ pump",
+        "Exocytosis of a hormone"
+      ],
+      "explanation": "Diffusion is passive; pumps and vesicle transport use ATP.",
+      "difficulty": 2,
+      "tags": ["transport"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q04",
+      "type": "multiple",
+      "prompt": "Which jobs do membrane proteins do? Select all that apply.",
+      "options": [
+        {
+          "text": "Form channels for ions",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pump ions using ATP",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Act as receptors",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Make up the oily core of the membrane",
+          "explanation": "No: that is the lipid tails."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The lipids form the barrier; the proteins do most of the work.",
+      "difficulty": 3,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q05",
+      "type": "single",
+      "prompt": "Why does plasmolysis happen in a plant cell in strong salt solution?",
+      "options": [
+        {
+          "text": "Water leaves the cell by osmosis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Salt enters and dissolves the wall",
+          "explanation": "No."
+        },
+        {
+          "text": "Active transport pumps water out",
+          "explanation": "Water moves passively."
+        },
+        {
+          "text": "The vacuole bursts",
+          "explanation": "It shrinks."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The solution is hypertonic to the cell.",
+      "difficulty": 2,
+      "tags": ["plasmolysis"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q06",
+      "type": "true_false",
+      "prompt": "All organelles of a cell are surrounded by membranes.",
+      "answer": false,
+      "explanation": "False. Ribosomes, the cell centre and the cytoskeleton have no membrane.",
+      "difficulty": 2,
+      "tags": ["membrane"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q07",
+      "type": "single",
+      "prompt": "A gland cell releases digestive enzymes. Which organelles does this process mainly use?",
+      "options": [
+        {
+          "text": "Rough ER, Golgi apparatus and the cell membrane",
+          "explanation": "Right: make, pack, release."
+        },
+        {
+          "text": "Chloroplasts and vacuole",
+          "explanation": "Not for secretion."
+        },
+        {
+          "text": "Lysosomes only",
+          "explanation": "They digest inside the cell."
+        },
+        {
+          "text": "Centrioles only",
+          "explanation": "They organise division."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Proteins are made on the rough ER, packed by the Golgi and released by exocytosis.",
+      "difficulty": 3,
+      "tags": ["system"]
+    },
+    {
+      "id": "bio.general.c03.chapter.q08",
+      "type": "single",
+      "prompt": "Which feature do plant and animal cells share?",
+      "options": [
+        {
+          "text": "A selectively permeable cell membrane",
+          "explanation": "Right."
+        },
+        {
+          "text": "A cellulose wall",
+          "explanation": "Only plants."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "Only plants."
+        },
+        {
+          "text": "A large central vacuole",
+          "explanation": "Only plants."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Every cell has a membrane.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 5)",
+    "reviewedAt": "2026-12-07"
+  }
+}

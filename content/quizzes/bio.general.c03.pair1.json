@@ -1,0 +1,133 @@
+{
+  "id": "bio.general.c03.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t07", "bio.general.t08"],
+  "questions": [
+    {
+      "id": "bio.general.c03.pair1.q01",
+      "type": "single",
+      "prompt": "A plant cell has both a cell wall and a cell membrane. Which of them controls what enters the cell?",
+      "options": [
+        {
+          "text": "The cell membrane",
+          "explanation": "Right: it is selectively permeable."
+        },
+        {
+          "text": "The cell wall",
+          "explanation": "It is freely permeable and gives support."
+        },
+        {
+          "text": "Both equally",
+          "explanation": "The wall lets most dissolved substances through."
+        },
+        {
+          "text": "Neither",
+          "explanation": "The membrane does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The wall supports and protects; the membrane selects.",
+      "difficulty": 2,
+      "tags": ["wall", "membrane"]
+    },
+    {
+      "id": "bio.general.c03.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each organelle to the cells it is found in.",
+      "pairs": [
+        {
+          "left": "Chloroplast",
+          "right": "Plant cells only"
+        },
+        {
+          "left": "Centrioles",
+          "right": "Animal cells (not higher plants)"
+        },
+        {
+          "left": "Mitochondrion",
+          "right": "Both plant and animal cells"
+        }
+      ],
+      "explanation": "Mitochondria are found in almost all eukaryotic cells.",
+      "difficulty": 2,
+      "tags": ["organelles"]
+    },
+    {
+      "id": "bio.general.c03.pair1.q03",
+      "type": "multiple",
+      "prompt": "Which double-membrane structures are found in a leaf cell? Select all that apply.",
+      "options": [
+        {
+          "text": "Chloroplasts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Nucleus (nuclear envelope)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Golgi apparatus",
+          "explanation": "No: single membrane."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Animal cells have the same, minus chloroplasts.",
+      "difficulty": 2,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.c03.pair1.q04",
+      "type": "true_false",
+      "prompt": "Plant cells store carbohydrate as glycogen.",
+      "answer": false,
+      "explanation": "False. Plants store starch; animals and fungi store glycogen.",
+      "difficulty": 2,
+      "tags": ["storage"]
+    },
+    {
+      "id": "bio.general.c03.pair1.q05",
+      "type": "single",
+      "prompt": "Which structure takes up most of the volume of a mature plant cell?",
+      "options": [
+        {
+          "text": "The central vacuole",
+          "explanation": "Right."
+        },
+        {
+          "text": "The nucleus",
+          "explanation": "Much smaller."
+        },
+        {
+          "text": "A mitochondrion",
+          "explanation": "Much smaller."
+        },
+        {
+          "text": "The Golgi apparatus",
+          "explanation": "Much smaller."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is filled with cell sap and keeps the cell turgid.",
+      "difficulty": 2,
+      "tags": ["vacuole"]
+    },
+    {
+      "id": "bio.general.c03.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "Temporary stores in the cytoplasm, such as starch grains and fat droplets, are called ___.",
+      "answer": ["inclusions"],
+      "explanation": "Unlike organelles, they come and go.",
+      "difficulty": 2,
+      "tags": ["cytoplasm"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 5)",
+    "reviewedAt": "2026-12-07"
+  }
+}
