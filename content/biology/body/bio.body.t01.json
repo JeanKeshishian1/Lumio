@@ -1,0 +1,377 @@
+{
+  "id": "bio.body.t01",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c01",
+  "number": 1,
+  "title": "Tissues and their types",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "From cells to organs",
+        "body": "A **tissue** is a group of cells with a similar structure and origin, together with the material between them (the **intercellular substance**), that carry out a shared function. Tissues build **organs**, such as the stomach or the heart, and organs working together form **organ systems**, such as the digestive system.\n\nThe human body has **four types of tissue**: epithelial, connective, muscle and nervous. The science of tissues is **histology**."
+      },
+      {
+        "heading": "Epithelial tissue",
+        "body": "**Epithelium** covers the body surface and lines internal cavities, tubes and vessels. Its cells are packed tightly in sheets, with almost no intercellular substance. They sit on a thin **basement membrane**, have no blood vessels of their own and renew themselves quickly.\n\n- By the number of layers: **simple** (one layer, e.g. the lining of the lung air sacs, where gases pass easily) or **stratified** (many layers, e.g. the outer skin, the epidermis, which protects).\n- By cell shape: **flat** (squamous), **cuboidal** and **columnar**. **Ciliated** epithelium in the airways sweeps dust and mucus out.\n\nEpithelium **protects**, **absorbs** (the lining of the intestine), and **secretes**: **glands** are made of epithelium. **Exocrine** glands release their products through ducts (sweat, salivary glands); **endocrine** glands release hormones straight into the blood."
+      },
+      {
+        "heading": "Connective tissue",
+        "body": "In **connective tissue** the cells lie scattered in a large amount of **intercellular substance**, made of a ground substance and **fibres** (strong collagen fibres and stretchy elastic fibres). It supports, connects, protects, stores and transports. Its types are:\n\n- **loose** connective tissue: under the skin and around organs and vessels;\n- **dense** connective tissue: tendons and ligaments;\n- **adipose** (fat) tissue: stores energy and insulates;\n- **cartilage**: firm and flexible (joint surfaces, ear, windpipe rings);\n- **bone**: hard, because its intercellular substance holds calcium phosphate salts;\n- **blood and lymph**: connective tissue with a *liquid* intercellular substance, plasma."
+      },
+      {
+        "heading": "Muscle and nervous tissue",
+        "body": "**Muscle tissue** can **contract**.\n\n| Type | Cells | Control | Where |\n|---|---|---|---|\n| Skeletal (striated) | long fibres with many nuclei, cross-striped | voluntary | skeletal muscles, tongue |\n| Cardiac | striated, branched cells joined together | involuntary | heart |\n| Smooth | spindle-shaped cells with one nucleus, no stripes | involuntary | walls of the stomach, intestine, vessels, bladder |\n\n**Nervous tissue** is made of **neurons** and **neuroglia**. A neuron has a **cell body**, several short branched **dendrites** that bring signals in, and one long **axon** that carries them away. Neurons have **excitability** and **conductivity**: they respond to stimuli and pass nerve impulses on. Neurons meet at **synapses**. Neuroglia cells support, feed and protect the neurons."
+      }
+    ],
+    "keyPoints": [
+      "A tissue is a group of similar cells plus intercellular substance with one function; there are four types.",
+      "Epithelium: tightly packed cells on a basement membrane; it covers, lines, absorbs and forms glands.",
+      "Connective tissue has much intercellular substance; it includes loose, dense, fat, cartilage, bone and blood.",
+      "Muscle tissue is skeletal (voluntary), cardiac or smooth (both involuntary).",
+      "Nervous tissue: neurons (dendrites bring signals in, the axon carries them away) and supporting neuroglia."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t01.f01",
+      "front": "Tissue",
+      "back": "A group of cells of similar structure and origin, with intercellular substance, doing a shared job."
+    },
+    {
+      "id": "bio.body.t01.f02",
+      "front": "Four tissue types",
+      "back": "Epithelial, connective, muscle, nervous."
+    },
+    {
+      "id": "bio.body.t01.f03",
+      "front": "Histology",
+      "back": "The science of tissues."
+    },
+    {
+      "id": "bio.body.t01.f04",
+      "front": "Features of epithelium",
+      "back": "Tightly packed cells, basement membrane, no blood vessels, fast renewal."
+    },
+    {
+      "id": "bio.body.t01.f05",
+      "front": "Ciliated epithelium",
+      "back": "Lines the airways and sweeps out dust and mucus."
+    },
+    {
+      "id": "bio.body.t01.f06",
+      "front": "Exocrine vs endocrine glands",
+      "back": "Exocrine release through ducts; endocrine release hormones into the blood."
+    },
+    {
+      "id": "bio.body.t01.f07",
+      "front": "Feature of connective tissue",
+      "back": "Much intercellular substance with fibres."
+    },
+    {
+      "id": "bio.body.t01.f08",
+      "front": "Types of connective tissue",
+      "back": "Loose, dense, adipose, cartilage, bone, blood and lymph."
+    },
+    {
+      "id": "bio.body.t01.f09",
+      "front": "Why bone is hard",
+      "back": "Its intercellular substance contains calcium phosphate salts."
+    },
+    {
+      "id": "bio.body.t01.f10",
+      "front": "Blood as a tissue",
+      "back": "Connective tissue with liquid intercellular substance (plasma)."
+    },
+    {
+      "id": "bio.body.t01.f11",
+      "front": "Skeletal muscle tissue",
+      "back": "Striated, multinucleate fibres; voluntary."
+    },
+    {
+      "id": "bio.body.t01.f12",
+      "front": "Smooth muscle tissue",
+      "back": "Spindle cells with one nucleus; involuntary; in organ walls."
+    },
+    {
+      "id": "bio.body.t01.f13",
+      "front": "Parts of a neuron",
+      "back": "Cell body, dendrites (bring signals in), axon (carries them away)."
+    },
+    {
+      "id": "bio.body.t01.f14",
+      "front": "Neuroglia",
+      "back": "Cells that support, feed and protect neurons."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t01.q01",
+      "type": "matching",
+      "prompt": "Match each example to its tissue type.",
+      "pairs": [
+        {
+          "left": "Outer layer of the skin",
+          "right": "Epithelial"
+        },
+        {
+          "left": "Tendon",
+          "right": "Connective"
+        },
+        {
+          "left": "Biceps",
+          "right": "Muscle"
+        },
+        {
+          "left": "Spinal cord",
+          "right": "Nervous"
+        }
+      ],
+      "explanation": "Each of the four tissue types has typical locations.",
+      "difficulty": 1,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.body.t01.q02",
+      "type": "single",
+      "prompt": "Which feature is typical of epithelial tissue?",
+      "options": [
+        {
+          "text": "Tightly packed cells with almost no intercellular substance",
+          "explanation": "Right."
+        },
+        {
+          "text": "A large amount of intercellular substance",
+          "explanation": "That is connective tissue."
+        },
+        {
+          "text": "The ability to contract",
+          "explanation": "That is muscle tissue."
+        },
+        {
+          "text": "Cells with axons and dendrites",
+          "explanation": "That is nervous tissue."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Epithelial cells form continuous sheets on a basement membrane.",
+      "difficulty": 1,
+      "tags": ["epithelium"]
+    },
+    {
+      "id": "bio.body.t01.q03",
+      "type": "single",
+      "prompt": "What is the job of ciliated epithelium in the airways?",
+      "options": [
+        {
+          "text": "Sweeping dust and mucus out of the airways",
+          "explanation": "Right."
+        },
+        {
+          "text": "Exchanging gases",
+          "explanation": "That happens through the flat epithelium of the air sacs."
+        },
+        {
+          "text": "Contracting to move air",
+          "explanation": "Muscles do that."
+        },
+        {
+          "text": "Producing hormones",
+          "explanation": "Endocrine glands do that."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cilia beat together and move the mucus layer up towards the throat.",
+      "difficulty": 2,
+      "tags": ["epithelium"]
+    },
+    {
+      "id": "bio.body.t01.q04",
+      "type": "multiple",
+      "prompt": "Which of these are connective tissues? Select all that apply.",
+      "options": [
+        {
+          "text": "Blood",
+          "explanation": "Yes: with liquid intercellular substance."
+        },
+        {
+          "text": "Bone",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cartilage",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fat (adipose) tissue",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Lining of the intestine",
+          "explanation": "No: that is epithelium."
+        }
+      ],
+      "answer": [0, 1, 2, 3],
+      "explanation": "Connective tissues all have cells scattered in much intercellular substance.",
+      "difficulty": 2,
+      "tags": ["connective"]
+    },
+    {
+      "id": "bio.body.t01.q05",
+      "type": "true_false",
+      "prompt": "Blood is considered a connective tissue.",
+      "answer": true,
+      "explanation": "True. Its intercellular substance is liquid: the plasma.",
+      "difficulty": 1,
+      "tags": ["connective"]
+    },
+    {
+      "id": "bio.body.t01.q06",
+      "type": "fill_blank",
+      "prompt": "Bone is hard because its intercellular substance contains calcium ___ salts.",
+      "answer": ["phosphate", "phosphates"],
+      "explanation": "Mineral salts give hardness; collagen fibres give some flexibility.",
+      "difficulty": 1,
+      "tags": ["connective"]
+    },
+    {
+      "id": "bio.body.t01.q07",
+      "type": "matching",
+      "prompt": "Match each type of muscle tissue to its description.",
+      "pairs": [
+        {
+          "left": "Skeletal",
+          "right": "Striated, voluntary, many nuclei per fibre"
+        },
+        {
+          "left": "Cardiac",
+          "right": "Striated, involuntary, branched cells"
+        },
+        {
+          "left": "Smooth",
+          "right": "No stripes, involuntary, spindle cells"
+        }
+      ],
+      "explanation": "Only skeletal muscle is under conscious control.",
+      "difficulty": 2,
+      "tags": ["muscle"]
+    },
+    {
+      "id": "bio.body.t01.q08",
+      "type": "single",
+      "prompt": "Where is smooth muscle tissue found?",
+      "options": [
+        {
+          "text": "In the walls of the stomach, intestine and blood vessels",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the biceps",
+          "explanation": "That is skeletal muscle."
+        },
+        {
+          "text": "In the heart",
+          "explanation": "The heart has cardiac muscle."
+        },
+        {
+          "text": "In the tongue",
+          "explanation": "The tongue is skeletal muscle."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Smooth muscle moves food along the gut and changes vessel diameter, without conscious control.",
+      "difficulty": 2,
+      "tags": ["muscle"]
+    },
+    {
+      "id": "bio.body.t01.q09",
+      "type": "single",
+      "prompt": "Which part of a neuron carries the nerve impulse away from the cell body?",
+      "options": [
+        {
+          "text": "The axon",
+          "explanation": "Right."
+        },
+        {
+          "text": "The dendrites",
+          "explanation": "Dendrites bring impulses to the cell body."
+        },
+        {
+          "text": "The nucleus",
+          "explanation": "The nucleus is inside the cell body."
+        },
+        {
+          "text": "The neuroglia",
+          "explanation": "Neuroglia are separate supporting cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A neuron usually has one long axon and several short dendrites.",
+      "difficulty": 1,
+      "tags": ["nervous"]
+    },
+    {
+      "id": "bio.body.t01.q10",
+      "type": "multiple",
+      "prompt": "What are the main properties of nervous tissue? Select all that apply.",
+      "options": [
+        {
+          "text": "Excitability",
+          "explanation": "Yes: it responds to stimuli."
+        },
+        {
+          "text": "Conductivity",
+          "explanation": "Yes: it passes impulses on."
+        },
+        {
+          "text": "Contractility",
+          "explanation": "No: that is muscle tissue."
+        },
+        {
+          "text": "Secretion of sweat",
+          "explanation": "No: that is glandular epithelium."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Neurons receive stimuli and conduct impulses.",
+      "difficulty": 2,
+      "tags": ["nervous"]
+    },
+    {
+      "id": "bio.body.t01.q11",
+      "type": "ordering",
+      "prompt": "Put the levels of body organisation in order, from smallest to largest.",
+      "items": ["Cell", "Tissue", "Organ", "Organ system", "Organism"],
+      "explanation": "Cells form tissues, tissues form organs, organs form systems, and systems make up the body.",
+      "difficulty": 1,
+      "tags": ["levels"]
+    },
+    {
+      "id": "bio.body.t01.q12",
+      "type": "true_false",
+      "prompt": "Endocrine glands release their hormones through ducts onto a surface.",
+      "answer": false,
+      "explanation": "False. Endocrine glands have no ducts and release hormones into the blood; exocrine glands use ducts.",
+      "difficulty": 2,
+      "tags": ["epithelium"]
+    }
+  ],
+  "sources": ["Body tissue and its types."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
