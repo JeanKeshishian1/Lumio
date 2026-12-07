@@ -1,0 +1,396 @@
+{
+  "id": "bio.body.t08",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c03",
+  "number": 8,
+  "title": "Blood",
+  "subtopics": ["Blood cells.", "Blood clotting."],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Blood and plasma",
+        "body": "**Blood** is a liquid connective tissue. An adult has about **5 litres**, roughly 7–8% of body mass. It **transports** oxygen, carbon dioxide, nutrients, hormones and wastes; it **protects** the body by fighting infection and by clotting; and it **regulates** body temperature, water balance and pH (about 7.4).\n\nIf blood is kept from clotting and left to stand, it separates into two parts:\n\n- **plasma**, a pale yellow liquid, about **55%** of the volume;\n- **formed elements** (blood cells and platelets), about **45%**.\n\nPlasma is about **90% water**. It also holds **proteins** (about 7%: albumins, antibody globulins and the clotting protein **fibrinogen**), mineral salts (about 0.9%, mostly NaCl), glucose (about 0.1%), and other dissolved nutrients and wastes. A 0.9% NaCl solution has the same salt concentration as plasma and is called **physiological saline**. Plasma without fibrinogen is **serum**."
+      },
+      {
+        "heading": "Red blood cells",
+        "body": "**Red blood cells (erythrocytes)** are the most numerous cells: about **4.5–5 million in 1 mm³** of blood. They are small **biconcave discs**, about 7–8 µm across. Mature human red cells have **no nucleus**, which leaves more room for **haemoglobin**, and their shape gives a large surface for gas exchange and lets them bend through narrow capillaries.\n\n**Haemoglobin** is a protein containing **iron**. In the lungs it binds oxygen, forming bright red **oxyhaemoglobin**; in the tissues it releases it. It also carries part of the CO₂. **Carbon monoxide** binds haemoglobin far more strongly than oxygen (forming carboxyhaemoglobin), so even a little CO in the air is dangerous.\n\nRed cells are made in the **red bone marrow**, live about **120 days**, and are destroyed in the **spleen** and **liver**. Too few red cells or too little haemoglobin is **anaemia**; lack of iron is a common cause."
+      },
+      {
+        "heading": "White blood cells and platelets",
+        "body": "**White blood cells (leukocytes)** have **nuclei**, are larger than red cells and much fewer: about **4,000–9,000 in 1 mm³**. They can squeeze out of capillaries and move like amoebas to sites of infection. They are formed in the red bone marrow; some lymphocytes mature in the thymus and lymph nodes.\n\n- **Neutrophils** and **monocytes** (which become **macrophages**) engulf and digest microbes: **phagocytosis**, discovered by I. I. Mechnikov.\n- **Lymphocytes** give specific **immunity**: B lymphocytes make **antibodies**; T lymphocytes attack infected cells and coordinate the response.\n- Eosinophils and basophils act in allergies and against parasites.\n\nA rise in white cell count is a sign of infection or inflammation.\n\n**Platelets (thrombocytes)** are small fragments of large bone-marrow cells, **without a nucleus**, about 2–4 µm. There are about **150,000–400,000 in 1 mm³**, and each lives about 10 days. Their job is **clotting**."
+      },
+      {
+        "heading": "Blood clotting",
+        "body": "**Clotting (coagulation)** stops bleeding when a vessel is damaged. It happens in steps:\n\n1. The damaged vessel **narrows**, slowing the flow.\n2. **Platelets** stick to the injury and to each other, forming a **platelet plug**.\n3. Damaged tissue and platelets release **thromboplastin** (tissue factor). With **calcium ions** and other clotting factors in plasma, it turns inactive **prothrombin** into the enzyme **thrombin**.\n4. Thrombin turns soluble **fibrinogen** into insoluble **fibrin** threads, which form a net that traps blood cells: the **clot (thrombus)**.\n\nIn a cut, bleeding usually stops within a few minutes. Clotting factors are made in the **liver**, and **vitamin K** is needed for making prothrombin. In donated blood, clotting is prevented by binding Ca²⁺ with sodium citrate.\n\n**Haemophilia** is an inherited disease in which a clotting factor is missing, so even small wounds bleed for a long time. It is carried on the X chromosome and affects almost only males. A clot forming inside an intact vessel (thrombosis) is dangerous, because it can block blood flow to the heart or brain."
+      }
+    ],
+    "keyPoints": [
+      "Blood (about 5 L) is a liquid connective tissue: about 55% plasma and 45% formed elements.",
+      "Plasma is about 90% water, with proteins (including fibrinogen), salts (0.9%) and glucose (0.1%); serum is plasma without fibrinogen.",
+      "Red cells: biconcave, no nucleus, haemoglobin with iron carries O₂; made in red marrow, live about 120 days, destroyed in spleen and liver.",
+      "White cells have nuclei and defend the body: phagocytes engulf microbes, lymphocytes give immunity and make antibodies.",
+      "Platelets are nucleus-free fragments that start clotting.",
+      "Clotting: thromboplastin + Ca²⁺ turn prothrombin into thrombin, which turns fibrinogen into fibrin threads. Haemophilia is an inherited clotting defect."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t08.f01",
+      "front": "Blood volume of an adult",
+      "back": "About 5 litres (7–8% of body mass)."
+    },
+    {
+      "id": "bio.body.t08.f02",
+      "front": "Plasma and formed elements",
+      "back": "About 55% and 45% of blood volume."
+    },
+    {
+      "id": "bio.body.t08.f03",
+      "front": "Composition of plasma",
+      "back": "About 90% water, 7% proteins, 0.9% salts, 0.1% glucose."
+    },
+    {
+      "id": "bio.body.t08.f04",
+      "front": "Serum",
+      "back": "Plasma without fibrinogen."
+    },
+    {
+      "id": "bio.body.t08.f05",
+      "front": "Physiological saline",
+      "back": "0.9% NaCl solution, same salt level as plasma."
+    },
+    {
+      "id": "bio.body.t08.f06",
+      "front": "Shape of red blood cells",
+      "back": "Biconcave discs without a nucleus, about 7–8 µm."
+    },
+    {
+      "id": "bio.body.t08.f07",
+      "front": "Red blood cell count",
+      "back": "About 4.5–5 million per mm³."
+    },
+    {
+      "id": "bio.body.t08.f08",
+      "front": "Haemoglobin",
+      "back": "Iron-containing protein that carries oxygen as oxyhaemoglobin."
+    },
+    {
+      "id": "bio.body.t08.f09",
+      "front": "Why carbon monoxide is poisonous",
+      "back": "It binds haemoglobin much more strongly than oxygen."
+    },
+    {
+      "id": "bio.body.t08.f10",
+      "front": "Lifespan of red blood cells",
+      "back": "About 120 days; destroyed in the spleen and liver."
+    },
+    {
+      "id": "bio.body.t08.f11",
+      "front": "White blood cell count",
+      "back": "About 4,000–9,000 per mm³."
+    },
+    {
+      "id": "bio.body.t08.f12",
+      "front": "Phagocytosis",
+      "back": "Engulfing and digesting microbes, by neutrophils and macrophages; discovered by Mechnikov."
+    },
+    {
+      "id": "bio.body.t08.f13",
+      "front": "Lymphocytes",
+      "back": "White cells of specific immunity; B cells make antibodies."
+    },
+    {
+      "id": "bio.body.t08.f14",
+      "front": "Platelets",
+      "back": "Nucleus-free cell fragments, 150,000–400,000 per mm³, start clotting."
+    },
+    {
+      "id": "bio.body.t08.f15",
+      "front": "Key steps of clotting",
+      "back": "Prothrombin → thrombin (needs Ca²⁺), then fibrinogen → fibrin."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t08.q01",
+      "type": "single",
+      "prompt": "About what fraction of blood volume is plasma?",
+      "options": [
+        {
+          "text": "About 55%",
+          "explanation": "Right."
+        },
+        {
+          "text": "About 10%",
+          "explanation": "Far too little."
+        },
+        {
+          "text": "About 90%",
+          "explanation": "Plasma is about 90% water, but it is only 55% of blood."
+        },
+        {
+          "text": "About 25%",
+          "explanation": "Too little."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Plasma is about 55% of blood; formed elements about 45%.",
+      "difficulty": 1,
+      "tags": ["plasma"]
+    },
+    {
+      "id": "bio.body.t08.q02",
+      "type": "true_false",
+      "prompt": "Serum is plasma from which fibrinogen has been removed.",
+      "answer": true,
+      "explanation": "True. When blood clots, fibrinogen is used up, and the liquid left is serum.",
+      "difficulty": 2,
+      "tags": ["plasma"]
+    },
+    {
+      "id": "bio.body.t08.q03",
+      "type": "matching",
+      "prompt": "Match each blood element to its main job.",
+      "pairs": [
+        {
+          "left": "Red blood cells",
+          "right": "Carry oxygen"
+        },
+        {
+          "left": "White blood cells",
+          "right": "Defend against infection"
+        },
+        {
+          "left": "Platelets",
+          "right": "Start blood clotting"
+        }
+      ],
+      "explanation": "Each formed element has its own role.",
+      "difficulty": 1,
+      "tags": ["blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q04",
+      "type": "multiple",
+      "prompt": "Which features help red blood cells carry oxygen? Select all that apply.",
+      "options": [
+        {
+          "text": "No nucleus, leaving more room for haemoglobin",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Biconcave shape with a large surface",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Flexibility to pass through narrow capillaries",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ability to engulf microbes",
+          "explanation": "No: that is white cells."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Shape and contents of red cells suit gas transport.",
+      "difficulty": 2,
+      "tags": ["red blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q05",
+      "type": "single",
+      "prompt": "Why is carbon monoxide poisoning dangerous?",
+      "options": [
+        {
+          "text": "CO binds haemoglobin much more strongly than oxygen, so less oxygen is carried",
+          "explanation": "Right."
+        },
+        {
+          "text": "CO destroys white blood cells",
+          "explanation": "That isn't how it acts."
+        },
+        {
+          "text": "CO makes blood clot",
+          "explanation": "No."
+        },
+        {
+          "text": "CO dissolves red blood cells",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Carboxyhaemoglobin is very stable, so haemoglobin is blocked from carrying oxygen.",
+      "difficulty": 2,
+      "tags": ["red blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q06",
+      "type": "fill_blank",
+      "prompt": "Haemoglobin contains the metal ___.",
+      "answer": ["iron", "Fe"],
+      "explanation": "Lack of iron in the diet is a common cause of anaemia.",
+      "difficulty": 1,
+      "tags": ["red blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q07",
+      "type": "ordering",
+      "prompt": "Put the life of a red blood cell in order.",
+      "items": [
+        "Formed in red bone marrow",
+        "Picks up oxygen in the lungs",
+        "Releases oxygen in the tissues",
+        "Destroyed in the spleen and liver after about 120 days"
+      ],
+      "explanation": "Red cells circulate for about four months.",
+      "difficulty": 2,
+      "tags": ["red blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q08",
+      "type": "single",
+      "prompt": "Who discovered phagocytosis?",
+      "options": [
+        {
+          "text": "I. I. Mechnikov",
+          "explanation": "Right."
+        },
+        {
+          "text": "Louis Pasteur",
+          "explanation": "He developed vaccines against rabies and anthrax."
+        },
+        {
+          "text": "William Harvey",
+          "explanation": "He described the circulation of blood."
+        },
+        {
+          "text": "Robert Hooke",
+          "explanation": "He named the cell."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mechnikov showed that some cells engulf and digest microbes.",
+      "difficulty": 2,
+      "tags": ["white blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q09",
+      "type": "true_false",
+      "prompt": "B lymphocytes make antibodies.",
+      "answer": true,
+      "explanation": "True. Antibodies bind specific foreign substances (antigens).",
+      "difficulty": 2,
+      "tags": ["white blood cells"]
+    },
+    {
+      "id": "bio.body.t08.q10",
+      "type": "ordering",
+      "prompt": "Put the steps of blood clotting in order.",
+      "items": [
+        "The damaged vessel narrows",
+        "Platelets form a plug",
+        "Thromboplastin is released",
+        "Prothrombin becomes thrombin",
+        "Fibrinogen becomes fibrin threads",
+        "A clot traps the blood cells"
+      ],
+      "explanation": "Thrombin is the enzyme that turns soluble fibrinogen into fibrin.",
+      "difficulty": 3,
+      "tags": ["clotting"]
+    },
+    {
+      "id": "bio.body.t08.q11",
+      "type": "multiple",
+      "prompt": "Which are needed for blood to clot normally? Select all that apply.",
+      "options": [
+        {
+          "text": "Calcium ions",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Vitamin K",
+          "explanation": "Yes: needed to make prothrombin."
+        },
+        {
+          "text": "Fibrinogen",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sodium citrate",
+          "explanation": "No: it prevents clotting by binding Ca²⁺."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Clotting needs Ca²⁺, clotting factors made with vitamin K, and fibrinogen.",
+      "difficulty": 2,
+      "tags": ["clotting"]
+    },
+    {
+      "id": "bio.body.t08.q12",
+      "type": "single",
+      "prompt": "What is haemophilia?",
+      "options": [
+        {
+          "text": "An inherited lack of a clotting factor, so bleeding lasts a long time",
+          "explanation": "Right."
+        },
+        {
+          "text": "Too many red blood cells",
+          "explanation": "That isn't haemophilia."
+        },
+        {
+          "text": "A lack of iron",
+          "explanation": "That causes anaemia."
+        },
+        {
+          "text": "An infection of the blood",
+          "explanation": "It is inherited, not infectious."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is carried on the X chromosome and affects almost only males.",
+      "difficulty": 2,
+      "tags": ["clotting"]
+    },
+    {
+      "id": "bio.body.t08.q13",
+      "type": "matching",
+      "prompt": "Match each blood element to its approximate count in 1 mm³ of blood.",
+      "pairs": [
+        {
+          "left": "Red blood cells",
+          "right": "4.5–5 million"
+        },
+        {
+          "left": "Platelets",
+          "right": "150,000–400,000"
+        },
+        {
+          "left": "White blood cells",
+          "right": "4,000–9,000"
+        }
+      ],
+      "explanation": "Red cells far outnumber platelets, which far outnumber white cells.",
+      "difficulty": 2,
+      "tags": ["numbers"]
+    }
+  ],
+  "sources": ["Blood:", "Blood cells.", "Blood clotting."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
