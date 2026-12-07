@@ -24,7 +24,12 @@
       },
       {
         "heading": "Morgan's experiments",
-        "body": "Morgan followed two genes on one chromosome: body colour, **grey (B)** dominant over **black (b)**, and wings, **normal (V)** dominant over **vestigial (v)**. He crossed pure-line flies to get an F1 dihybrid **BbVv**, which received **BV** on one homologue and **bv** on the other. Then he test-crossed it with a black, vestigial fly (bbvv).\n\n**F1 male × bbvv female.** Only **two** classes appeared, 1 grey normal : 1 black vestigial, the same as the parents. The genes stayed together: **complete linkage**. (Male fruit flies happen to have no crossing over.)\n\n**F1 female × bbvv male.** All **four** classes appeared, but not 1 : 1 : 1 : 1:\n\n- grey normal **41.5%** and black vestigial **41.5%** (parental types);\n- grey vestigial **8.5%** and black normal **8.5%** (**recombinant** types, 17% in total).\n\nThe recombinants arise from **crossing over** between homologous chromosomes in prophase I of meiosis in the female. Linkage that is broken by crossing over in part of the cells is **incomplete linkage**."
+        "body": "Morgan followed two genes on one chromosome: body colour, **grey (B)** dominant over **black (b)**, and wings, **normal (V)** dominant over **vestigial (v)**. He crossed pure-line flies to get an F1 dihybrid **BbVv**, which received **BV** on one homologue and **bv** on the other. Then he test-crossed it with a black, vestigial fly (bbvv).\n\n**F1 male × bbvv female.** Only **two** classes appeared, 1 grey normal : 1 black vestigial, the same as the parents. The genes stayed together: **complete linkage**. (Male fruit flies happen to have no crossing over.)\n\n**F1 female × bbvv male.** All **four** classes appeared, but not 1 : 1 : 1 : 1:\n\n- grey normal **41.5%** and black vestigial **41.5%** (parental types);\n- grey vestigial **8.5%** and black normal **8.5%** (**recombinant** types, 17% in total).\n\nThe recombinants arise from **crossing over** between homologous chromosomes in prophase I of meiosis in the female. Linkage that is broken by crossing over in part of the cells is **incomplete linkage**.",
+        "figure": {
+          "file": "bio.general.t40.crossing-over.svg",
+          "alt": "Three steps of crossing over. First, a pair of homologous chromosomes lies side by side: two chromatids carry B and V, the other two carry b and v. Second, the two inner chromatids cross between the two genes, forming a chiasma. Third, the four chromatids separate: B V and b v as before, plus two new combinations, B v and b V.",
+          "caption": "Crossing over between linked genes makes the recombinant chromatids Bv and bV."
+        }
       },
       {
         "heading": "Morgan's law and gene maps",
