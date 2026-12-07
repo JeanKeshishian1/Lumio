@@ -1,0 +1,205 @@
+{
+  "id": "bio.general.c04.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t10", "bio.general.t11", "bio.general.t12"],
+  "questions": [
+    {
+      "id": "bio.general.c04.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each organelle to its membrane type.",
+      "pairs": [
+        {
+          "left": "Chloroplast",
+          "right": "Double membrane"
+        },
+        {
+          "left": "Golgi apparatus",
+          "right": "Single membrane"
+        },
+        {
+          "left": "Ribosome",
+          "right": "No membrane"
+        },
+        {
+          "left": "Centriole",
+          "right": "No membrane"
+        }
+      ],
+      "explanation": "The three groups of organelles.",
+      "difficulty": 2,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q02",
+      "type": "single",
+      "prompt": "Which organelles make and process a protein that will be secreted?",
+      "options": [
+        {
+          "text": "Ribosomes on the rough ER, then the Golgi apparatus",
+          "explanation": "Right."
+        },
+        {
+          "text": "Lysosomes, then mitochondria",
+          "explanation": "No."
+        },
+        {
+          "text": "Centrioles, then microtubules",
+          "explanation": "No."
+        },
+        {
+          "text": "Chloroplasts, then vacuoles",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Exocytosis releases the finished product.",
+      "difficulty": 2,
+      "tags": ["protein synthesis"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which organelles contain their own DNA and ribosomes? Select all that apply.",
+      "options": [
+        {
+          "text": "Mitochondria",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chromoplasts",
+          "explanation": "Yes: all plastids do."
+        },
+        {
+          "text": "Lysosomes",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "They are semi-autonomous, with small, bacteria-like ribosomes.",
+      "difficulty": 3,
+      "tags": ["own DNA"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q04",
+      "type": "single",
+      "prompt": "Which structures are all built of microtubules?",
+      "options": [
+        {
+          "text": "Spindle, centrioles, cilia and flagella",
+          "explanation": "Right."
+        },
+        {
+          "text": "Ribosomes and lysosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "Grana and cristae",
+          "explanation": "Those are membranes."
+        },
+        {
+          "text": "Pseudopodia and microvilli",
+          "explanation": "Those depend on actin."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Tubulin builds them all.",
+      "difficulty": 2,
+      "tags": ["microtubules"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q05",
+      "type": "ordering",
+      "prompt": "Put these in the order they act when a white blood cell destroys a bacterium.",
+      "items": [
+        "Actin microfilaments form pseudopodia",
+        "Phagosome encloses the bacterium",
+        "Lysosome enzymes digest it",
+        "Remains leave by exocytosis"
+      ],
+      "explanation": "Movement, engulfing, digestion, removal.",
+      "difficulty": 2,
+      "tags": ["phagocytosis"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q06",
+      "type": "true_false",
+      "prompt": "Both chloroplasts and mitochondria have folded inner membrane systems that increase surface area.",
+      "answer": true,
+      "explanation": "True: thylakoids in chloroplasts and cristae in mitochondria.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q07",
+      "type": "single",
+      "prompt": "Colchicine stops cell division. Which structure does it affect?",
+      "options": [
+        {
+          "text": "Microtubules of the spindle",
+          "explanation": "Right."
+        },
+        {
+          "text": "Ribosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "Lysosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "The cell membrane",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without a spindle, chromosomes can't be separated.",
+      "difficulty": 3,
+      "tags": ["colchicine"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "Stacks of thylakoids in a chloroplast are called ___.",
+      "answer": ["grana", "granum"],
+      "explanation": "Chlorophyll sits in the thylakoid membranes.",
+      "difficulty": 2,
+      "tags": ["chloroplast"]
+    },
+    {
+      "id": "bio.general.c04.chapter.q09",
+      "type": "single",
+      "prompt": "A cell that secretes a lot of protein will have a lot of…",
+      "options": [
+        {
+          "text": "Rough ER and Golgi apparatus",
+          "explanation": "Right."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "No."
+        },
+        {
+          "text": "Centrioles",
+          "explanation": "No."
+        },
+        {
+          "text": "Leucoplasts",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Structure matches function.",
+      "difficulty": 2,
+      "tags": ["secretory cells"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4, 5 and 8)",
+    "reviewedAt": "2026-12-07"
+  }
+}
