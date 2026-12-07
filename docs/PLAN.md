@@ -417,6 +417,11 @@ with lots of white space, rounded cards and soft fills; plus a warm cream
   serif for big headings (e.g. Fraunces), like the summary-card reference.
 - **Illustrations**: simple line art with a single accent fill, recolored by the accent.
 - **Motion**: short, springy, subtle. All motion respects `prefers-reduced-motion`.
+- **Instant screens**: every signed-in screen has a `loading.tsx` that shows a
+  soft skeleton (`components/shell/PageSkeleton.tsx`) the moment a tab or link
+  is tapped, while its data loads. Layouts don't wait on data (the topic
+  layout's focus timer loads in its own Suspense), so the skeleton is never
+  held up.
 - **Accessibility**: AA contrast, 44px touch targets, full keyboard support, labels on all controls.
 
 ---
