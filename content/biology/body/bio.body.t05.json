@@ -1,0 +1,370 @@
+{
+  "id": "bio.body.t05",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c02",
+  "number": 5,
+  "title": "The ear",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Outer and middle ear",
+        "body": "The ear holds two analysers: **hearing** and **balance**. It has three parts.\n\nThe **outer ear** is the **pinna** (made of cartilage covered with skin), which collects sound, and the **ear canal**, about 2.5 cm long, whose glands make protective **earwax**. The canal ends at the **eardrum**, a thin membrane that vibrates when sound waves hit it.\n\nThe **middle ear** is a small air-filled cavity in the temporal bone. It holds the three smallest bones in the body, the **auditory ossicles**: the **hammer** (malleus), attached to the eardrum, the **anvil** (incus) and the **stirrup** (stapes), which presses on the **oval window** of the inner ear. Acting as levers, the ossicles **amplify** the vibrations.\n\nThe **auditory (Eustachian) tube** joins the middle ear to the throat. It keeps the air pressure on both sides of the eardrum equal; that is why swallowing helps when a plane takes off. Throat infections can spread through it and cause middle-ear inflammation (otitis)."
+      },
+      {
+        "heading": "Inner ear and hearing",
+        "body": "The **inner ear** lies deep in the temporal bone, in a fluid-filled bony **labyrinth**. Its hearing part is the **cochlea**, a coiled tube of about two and a half turns. Inside it, on the basilar membrane, lies the **organ of Corti** with sensitive **hair cells**, the receptors of hearing.\n\nHow we hear:\n\nsound waves → pinna → ear canal → eardrum vibrates → hammer, anvil, stirrup → oval window → waves in the cochlear fluid → hair cells bend and fire → **auditory nerve** → **temporal lobe** of the cortex.\n\nThe human ear hears sounds from about **20 to 20,000 Hz**. High-pitched sounds stimulate hair cells near the base of the cochlea, low-pitched ones near its tip. Because we have two ears, the brain can tell the direction a sound comes from."
+      },
+      {
+        "heading": "Balance",
+        "body": "The **vestibular apparatus** of the inner ear senses the position and movement of the head. It has two parts:\n\n- three **semicircular canals**, set in three planes at right angles to one another. When the head turns, the fluid in them lags behind and bends hair cells, signalling **rotation**;\n- the **vestibule**, with two small sacs whose hair cells are covered by a jelly carrying tiny crystals of calcium carbonate (**otoliths**). Gravity pulls on the otoliths, signalling the **position of the head** and straight-line speeding up or slowing down.\n\nSignals go through the vestibular nerve to the brain stem, cerebellum and cortex, which keep the body upright and the eyes steady. Too much stimulation of this system causes **motion sickness**."
+      },
+      {
+        "heading": "Caring for your ears",
+        "body": "- Loud noise, especially for long periods (above about 85 dB, as with loud headphones or concerts), can permanently damage the hair cells and cause hearing loss and ringing (tinnitus).\n- Don't poke objects into the ear canal; it can damage the eardrum. Earwax normally clears itself.\n- Treat colds and sore throats properly, since infection can reach the middle ear through the auditory tube.\n- Protect the ears from cold and water if prone to infections."
+      }
+    ],
+    "keyPoints": [
+      "Outer ear: pinna, ear canal, eardrum; middle ear: hammer, anvil, stirrup and the auditory tube; inner ear: cochlea and vestibular apparatus.",
+      "The ossicles amplify vibrations; the auditory tube equalises pressure on the eardrum.",
+      "Hearing receptors are hair cells of the organ of Corti in the cochlea; signals go by the auditory nerve to the temporal lobe.",
+      "Humans hear about 20 to 20,000 Hz.",
+      "Semicircular canals sense rotation; the vestibule's otolith organs sense head position and linear acceleration."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t05.f01",
+      "front": "Three parts of the ear",
+      "back": "Outer, middle and inner ear."
+    },
+    {
+      "id": "bio.body.t05.f02",
+      "front": "Eardrum",
+      "back": "Membrane at the end of the ear canal that vibrates with sound."
+    },
+    {
+      "id": "bio.body.t05.f03",
+      "front": "Auditory ossicles",
+      "back": "Hammer (malleus), anvil (incus), stirrup (stapes)."
+    },
+    {
+      "id": "bio.body.t05.f04",
+      "front": "Job of the ossicles",
+      "back": "Pass on and amplify the eardrum's vibrations."
+    },
+    {
+      "id": "bio.body.t05.f05",
+      "front": "Auditory (Eustachian) tube",
+      "back": "Joins the middle ear to the throat; equalises pressure."
+    },
+    {
+      "id": "bio.body.t05.f06",
+      "front": "Cochlea",
+      "back": "Coiled, fluid-filled part of the inner ear for hearing."
+    },
+    {
+      "id": "bio.body.t05.f07",
+      "front": "Organ of Corti",
+      "back": "Holds the hair cells, the receptors of hearing."
+    },
+    {
+      "id": "bio.body.t05.f08",
+      "front": "Hearing centre of the brain",
+      "back": "The temporal lobe."
+    },
+    {
+      "id": "bio.body.t05.f09",
+      "front": "Range of human hearing",
+      "back": "About 20 to 20,000 Hz."
+    },
+    {
+      "id": "bio.body.t05.f10",
+      "front": "Semicircular canals",
+      "back": "Three canals at right angles; sense rotation of the head."
+    },
+    {
+      "id": "bio.body.t05.f11",
+      "front": "Otoliths",
+      "back": "Calcium carbonate crystals in the vestibule that sense head position."
+    },
+    {
+      "id": "bio.body.t05.f12",
+      "front": "Motion sickness",
+      "back": "Caused by overstimulation of the vestibular apparatus."
+    },
+    {
+      "id": "bio.body.t05.f13",
+      "front": "Why swallowing helps on a plane",
+      "back": "It opens the auditory tube and equalises pressure."
+    },
+    {
+      "id": "bio.body.t05.f14",
+      "front": "Noise and hearing",
+      "back": "Long exposure to loud sound damages hair cells."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t05.q01",
+      "type": "ordering",
+      "prompt": "Put the path of sound through the ear in order.",
+      "items": [
+        "Pinna",
+        "Ear canal",
+        "Eardrum",
+        "Ossicles",
+        "Oval window",
+        "Cochlea"
+      ],
+      "explanation": "Air vibrations become bone vibrations, then waves in the cochlear fluid.",
+      "difficulty": 1,
+      "tags": ["hearing"]
+    },
+    {
+      "id": "bio.body.t05.q02",
+      "type": "ordering",
+      "prompt": "Put the ossicles in order, from the eardrum to the inner ear.",
+      "items": ["Hammer", "Anvil", "Stirrup"],
+      "explanation": "The hammer touches the eardrum; the stirrup presses on the oval window.",
+      "difficulty": 2,
+      "tags": ["ossicles"]
+    },
+    {
+      "id": "bio.body.t05.q03",
+      "type": "matching",
+      "prompt": "Match each structure to the part of the ear it belongs to.",
+      "pairs": [
+        {
+          "left": "Pinna",
+          "right": "Outer ear"
+        },
+        {
+          "left": "Anvil",
+          "right": "Middle ear"
+        },
+        {
+          "left": "Auditory tube",
+          "right": "Middle ear"
+        },
+        {
+          "left": "Cochlea",
+          "right": "Inner ear"
+        },
+        {
+          "left": "Semicircular canals",
+          "right": "Inner ear"
+        }
+      ],
+      "explanation": "The eardrum separates the outer and middle ear; the oval window leads to the inner ear.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.body.t05.q04",
+      "type": "single",
+      "prompt": "Where are the receptors of hearing?",
+      "options": [
+        {
+          "text": "In the organ of Corti in the cochlea",
+          "explanation": "Right: the hair cells."
+        },
+        {
+          "text": "In the eardrum",
+          "explanation": "The eardrum only vibrates."
+        },
+        {
+          "text": "In the semicircular canals",
+          "explanation": "They sense rotation."
+        },
+        {
+          "text": "In the ossicles",
+          "explanation": "Ossicles only transmit vibrations."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hair cells turn fluid waves into nerve impulses.",
+      "difficulty": 1,
+      "tags": ["hearing"]
+    },
+    {
+      "id": "bio.body.t05.q05",
+      "type": "single",
+      "prompt": "Why do your ears \"pop\" when you swallow during a plane's take-off?",
+      "options": [
+        {
+          "text": "The auditory tube opens and equalises pressure on both sides of the eardrum",
+          "explanation": "Right."
+        },
+        {
+          "text": "The ossicles move into place",
+          "explanation": "They don't move like that."
+        },
+        {
+          "text": "The cochlea fills with air",
+          "explanation": "The cochlea is full of fluid."
+        },
+        {
+          "text": "Earwax is pushed out",
+          "explanation": "Earwax isn't involved."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Unequal pressure pushes on the eardrum until air flows through the auditory tube.",
+      "difficulty": 2,
+      "tags": ["middle ear"]
+    },
+    {
+      "id": "bio.body.t05.q06",
+      "type": "true_false",
+      "prompt": "A throat infection can spread to the middle ear through the auditory tube.",
+      "answer": true,
+      "explanation": "True. That is how otitis often starts, especially in children.",
+      "difficulty": 2,
+      "tags": ["middle ear"]
+    },
+    {
+      "id": "bio.body.t05.q07",
+      "type": "fill_blank",
+      "prompt": "Humans hear sounds from about 20 to ___ Hz.",
+      "answer": ["20000", "20,000", "20 000"],
+      "explanation": "Sounds above that are ultrasound; below 20 Hz, infrasound.",
+      "difficulty": 1,
+      "tags": ["hearing"]
+    },
+    {
+      "id": "bio.body.t05.q08",
+      "type": "single",
+      "prompt": "Which lobe of the cortex processes sound?",
+      "options": [
+        {
+          "text": "Temporal",
+          "explanation": "Right."
+        },
+        {
+          "text": "Occipital",
+          "explanation": "That handles vision."
+        },
+        {
+          "text": "Parietal",
+          "explanation": "That handles touch."
+        },
+        {
+          "text": "Frontal",
+          "explanation": "That plans and controls movement."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The auditory nerve carries signals to the temporal lobe.",
+      "difficulty": 1,
+      "tags": ["hearing"]
+    },
+    {
+      "id": "bio.body.t05.q09",
+      "type": "matching",
+      "prompt": "Match each part of the vestibular apparatus to what it senses.",
+      "pairs": [
+        {
+          "left": "Semicircular canals",
+          "right": "Turning of the head"
+        },
+        {
+          "left": "Otolith organs",
+          "right": "Head position and linear acceleration"
+        },
+        {
+          "left": "Cochlea",
+          "right": "Sound (not balance)"
+        }
+      ],
+      "explanation": "Both balance organs use hair cells, but they respond to different movements.",
+      "difficulty": 2,
+      "tags": ["balance"]
+    },
+    {
+      "id": "bio.body.t05.q10",
+      "type": "single",
+      "prompt": "Why are there three semicircular canals?",
+      "options": [
+        {
+          "text": "They lie in three planes, so they detect turning in any direction",
+          "explanation": "Right."
+        },
+        {
+          "text": "One for each ossicle",
+          "explanation": "They aren't linked to the ossicles."
+        },
+        {
+          "text": "To hear three ranges of pitch",
+          "explanation": "They don't sense sound."
+        },
+        {
+          "text": "For left, right and centre hearing",
+          "explanation": "They sense rotation, not sound direction."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Any rotation of the head moves the fluid in at least one canal.",
+      "difficulty": 2,
+      "tags": ["balance"]
+    },
+    {
+      "id": "bio.body.t05.q11",
+      "type": "true_false",
+      "prompt": "Listening to very loud music for long periods can permanently damage hearing.",
+      "answer": true,
+      "explanation": "True. Hair cells damaged by noise don't grow back.",
+      "difficulty": 1,
+      "tags": ["hygiene"]
+    },
+    {
+      "id": "bio.body.t05.q12",
+      "type": "multiple",
+      "prompt": "Which structures take part in hearing? Select all that apply.",
+      "options": [
+        {
+          "text": "Eardrum",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ossicles",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cochlea",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Semicircular canals",
+          "explanation": "No: they sense balance."
+        },
+        {
+          "text": "Otoliths",
+          "explanation": "No: they sense head position."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The inner ear holds both analysers, but only the cochlea hears.",
+      "difficulty": 2,
+      "tags": ["functions"]
+    }
+  ],
+  "sources": ["Structure and physiology of human ear."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, section 14.1, and WHO guidance on safe listening)",
+    "reviewedAt": "2026-12-07"
+  }
+}
