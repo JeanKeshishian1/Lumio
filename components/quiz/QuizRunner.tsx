@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useRef, useState, useTransition } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
 import { ProgressBar } from "@/components/ui/ProgressBar";
-import { PASS_MARK, isPass, score } from "@/lib/quiz/draw";
+import { timeLeftMs } from "@/lib/domain/exams";
+import { PASS_MARK, isPass } from "@/lib/quiz/draw";
 import { grade, type Given, type Grade } from "@/lib/quiz/grade";
 import type { SubmittedAnswer } from "@/lib/quiz/given";
 
@@ -24,6 +25,9 @@ export type QuizOutcome = {
  * Runs a quiz one question at a time: answer, Check, and the explanation
  * shows right away (PLAN 3.2), then Next. At the end the answers go to
  * `onSubmit`, which grades them again on the server and saves them.
+ *
+ * With `timeLimitMinutes` it's a timed exam: a clock counts down, and when
+ * it runs out the answers so far are sent and the rest count as wrong.
  */
 export function QuizRunner({
   items,
@@ -31,16 +35,22 @@ export function QuizRunner({
   backHref,
   topicId,
   backLabel = "Back to the topic",
+  passTitle = "Quiz passed!",
+  timeLimitMinutes,
 }: {
   items: QuizItem[];
+  /** Gets the answers, when the quiz started and how many it asked. */
   onSubmit: (
     answers: SubmittedAnswer[],
     startedAt: string,
+    asked: number,
   ) => Promise<QuizOutcome>;
   backHref: string;
   /** The topic, when this is a topic quiz: celebrates completing it. */
   topicId?: string;
   backLabel?: string;
+  passTitle?: string;
+  timeLimitMinutes?: number;
 }) {
   const router = useRouter();
   const startedAt = useRef(new Date().toISOString());
@@ -52,14 +62,60 @@ export function QuizRunner({
   >([]);
   const [outcome, setOutcome] = useState<QuizOutcome | "failed">();
   const [saving, startSaving] = useTransition();
+  const [msLeft, setMsLeft] = useState<number | undefined>();
+  const [timeUp, setTimeUp] = useState(false);
+  const answersRef = useRef(answers);
+
+  const submit = (all: (SubmittedAnswer & { correct: boolean })[]) => {
+    startSaving(async () => {
+      try {
+        setOutcome(
+          await onSubmit(
+            all.map(({ questionId, given }) => ({ questionId, given })),
+            startedAt.current,
+            items.length,
+          ),
+        );
+      } catch {
+        setOutcome("failed");
+      }
+    });
+  };
+  const submitRef = useRef(submit);
+  // The timer reads these, so it always sends the latest answers.
+  useEffect(() => {
+    answersRef.current = answers;
+    submitRef.current = submit;
+  });
+
+  const finished = answers.length === items.length || timeUp;
+
+  useEffect(() => {
+    if (!timeLimitMinutes || finished) return;
+    const tick = () => {
+      const left = timeLeftMs(
+        Date.parse(startedAt.current),
+        Date.now(),
+        timeLimitMinutes,
+      );
+      setMsLeft(left);
+      if (left === 0) {
+        clearInterval(timer);
+        setTimeUp(true);
+        submitRef.current(answersRef.current);
+      }
+    };
+    const timer = setInterval(tick, 1000);
+    return () => clearInterval(timer);
+  }, [timeLimitMinutes, finished]);
 
   const item = items[index];
-  const finished = answers.length === items.length;
 
   if (finished) {
-    const fraction = score(answers.map((a) => a.correct));
-    const passed = isPass(fraction);
     const right = answers.filter((a) => a.correct).length;
+    // Unanswered questions count as wrong.
+    const fraction = right / items.length;
+    const passed = isPass(fraction);
     return (
       <section className="rounded-card bg-surface shadow-card flex flex-col items-center gap-4 p-8 text-center">
         {topicId && outcome !== "failed" && outcome?.completed ? (
@@ -69,9 +125,10 @@ export function QuizRunner({
           {Math.round(fraction * 100)}%
         </p>
         <h2 className="text-xl font-bold">
-          {passed ? "Quiz passed!" : "Almost there"}
+          {passed ? passTitle : "Almost there"}
         </h2>
         <p className="text-muted">
+          {timeUp ? "Time's up! " : ""}
           {right} of {items.length} right.{" "}
           {passed
             ? outcome !== "failed" && outcome?.completed
@@ -97,6 +154,8 @@ export function QuizRunner({
               setDraft(undefined);
               setChecked(undefined);
               setOutcome(undefined);
+              setTimeUp(false);
+              setMsLeft(undefined);
               startedAt.current = new Date().toISOString();
             }}
             className="border-border text-accent-strong min-h-11 rounded-full border px-6 font-semibold"
@@ -138,18 +197,7 @@ export function QuizRunner({
       setIndex(index + 1);
       return;
     }
-    startSaving(async () => {
-      try {
-        setOutcome(
-          await onSubmit(
-            all.map(({ questionId, given }) => ({ questionId, given })),
-            startedAt.current,
-          ),
-        );
-      } catch {
-        setOutcome("failed");
-      }
-    });
+    submit(all);
   };
 
   const { question } = item;
@@ -169,8 +217,15 @@ export function QuizRunner({
   return (
     <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-2">
-        <p className="text-muted text-sm font-semibold">
-          Question {index + 1} of {items.length}
+        <p className="text-muted flex justify-between text-sm font-semibold">
+          <span>
+            Question {index + 1} of {items.length}
+          </span>
+          {timeLimitMinutes ? (
+            <span role="timer" aria-label="Time left" className="tabular-nums">
+              {formatClock(msLeft ?? timeLimitMinutes * 60_000)}
+            </span>
+          ) : null}
         </p>
         <ProgressBar fraction={index / items.length} label="Quiz progress" />
       </div>
@@ -233,4 +288,10 @@ export function QuizRunner({
       </section>
     </div>
   );
+}
+
+/** 61_000 ms reads "1:01". */
+function formatClock(ms: number): string {
+  const seconds = Math.ceil(ms / 1000);
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 }
