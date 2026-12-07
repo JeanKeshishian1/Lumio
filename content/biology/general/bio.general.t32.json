@@ -1,0 +1,406 @@
+{
+  "id": "bio.general.t32",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c11",
+  "number": 32,
+  "title": "Main terms of genetics",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Genetics, heredity and variation",
+        "body": "**Genetics** is the science of **heredity and variation**. Its laws were first found by **Gregor Mendel**, who reported his experiments on peas in 1865. The name \"genetics\" was proposed by W. Bateson in 1905–1906, and the word \"gene\" by W. Johannsen in 1909.\n\n- **Heredity** is the property of organisms to pass their traits and type of development on to their offspring. It makes children resemble their parents and keeps each species recognisable.\n- **Variation** (variability) is the property of organisms to acquire **new traits** and differ from their parents and from each other. It arises from changes in genes (mutations), new combinations of genes and the influence of the environment.\n\nHeredity keeps what works; variation provides the new material for natural selection."
+      },
+      {
+        "heading": "Gene, genome, genotype, phenotype",
+        "body": "- A **gene** is a section of a DNA molecule that carries information about one trait, usually by coding for one protein (or an RNA). Each gene sits at a fixed place on a chromosome, its **locus**.\n- The **genome** is the complete set of genetic material of a species, usually counted for **one haploid set** of chromosomes. The human genome has about **3 billion** base pairs and about **20,000** protein-coding genes.\n- The **genotype** is the set of all **genes** (alleles) of an individual, or, in a problem, the alleles for the traits being studied, such as **Aa**.\n- The **phenotype** is the set of all **observable traits** of an individual: appearance, structure, biochemistry and behaviour, such as \"yellow seeds\" or \"blood group A\".\n\nThe phenotype is formed by the **genotype interacting with the environment**. Identical twins, with the same genotype, can differ in weight if they eat differently. The range of phenotypes one genotype can give in different conditions is its **norm of reaction**."
+      },
+      {
+        "heading": "Alleles and dominance",
+        "body": "**Allelic genes** (alleles) are **different forms of the same gene**. They lie at the **same locus** on **homologous chromosomes** and control **different variants of the same trait**, such as yellow or green seed colour in peas. Because a diploid body cell has two homologues, it carries **two alleles** of each gene, one from each parent.\n\n- A **dominant** allele shows its effect even when only one copy is present. It is written with a **capital letter**: **A**.\n- A **recessive** allele shows its effect only when **both copies** are recessive. It is written with a **small letter**: **a**.\n\nWhen alleles differ (Aa), the dominant one masks the recessive one. In peas, yellow seed colour (A) is dominant over green (a)."
+      },
+      {
+        "heading": "Homozygous and heterozygous",
+        "body": "- A **homozygous** organism has **two identical alleles** of a gene: **AA** (homozygous dominant) or **aa** (homozygous recessive). It forms only **one type** of gamete for this gene (all A, or all a). Organisms homozygous for a trait \"breed true\"; such a population is a **pure line**.\n- A **heterozygous** organism has **two different alleles**: **Aa**. It forms **two types** of gametes, A and a, in equal numbers. Heterozygous organisms are also called **hybrids**.\n\n| Genotype | Name | Pea seed phenotype |\n| --- | --- | --- |\n| AA | Homozygous dominant | Yellow |\n| Aa | Heterozygous | Yellow |\n| aa | Homozygous recessive | Green |\n\nSo two different genotypes (AA and Aa) can give the **same phenotype**. A recessive trait in the phenotype always tells you the genotype (aa); a dominant one doesn't."
+      }
+    ],
+    "keyPoints": [
+      "Genetics studies heredity (passing on traits) and variation (acquiring new traits); founded by Mendel (1865).",
+      "A gene is a DNA section coding for one trait; its place on a chromosome is the locus.",
+      "Genome: all genetic material of a haploid set; genotype: all genes of an individual; phenotype: all its traits.",
+      "Phenotype = genotype + environment; the range for one genotype is the norm of reaction.",
+      "Alleles are forms of one gene at the same locus of homologues; dominant (A) masks recessive (a).",
+      "Homozygous (AA, aa) gives one gamete type; heterozygous (Aa) gives two."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t32.f01",
+      "front": "Genetics",
+      "back": "Science of heredity and variation."
+    },
+    {
+      "id": "bio.general.t32.f02",
+      "front": "Heredity",
+      "back": "Passing traits on to offspring."
+    },
+    {
+      "id": "bio.general.t32.f03",
+      "front": "Variation",
+      "back": "Acquiring new traits; differences between individuals."
+    },
+    {
+      "id": "bio.general.t32.f04",
+      "front": "Gene",
+      "back": "DNA section carrying information about one trait."
+    },
+    {
+      "id": "bio.general.t32.f05",
+      "front": "Locus",
+      "back": "The place of a gene on a chromosome."
+    },
+    {
+      "id": "bio.general.t32.f06",
+      "front": "Genome",
+      "back": "Complete genetic material of a haploid set."
+    },
+    {
+      "id": "bio.general.t32.f07",
+      "front": "Genotype",
+      "back": "All the genes (alleles) of an individual."
+    },
+    {
+      "id": "bio.general.t32.f08",
+      "front": "Phenotype",
+      "back": "All observable traits of an individual."
+    },
+    {
+      "id": "bio.general.t32.f09",
+      "front": "Norm of reaction",
+      "back": "Range of phenotypes one genotype can give."
+    },
+    {
+      "id": "bio.general.t32.f10",
+      "front": "Allelic genes",
+      "back": "Forms of one gene at the same locus of homologous chromosomes."
+    },
+    {
+      "id": "bio.general.t32.f11",
+      "front": "Dominant allele",
+      "back": "Shows in a single copy; capital letter (A)."
+    },
+    {
+      "id": "bio.general.t32.f12",
+      "front": "Recessive allele",
+      "back": "Shows only in two copies; small letter (a)."
+    },
+    {
+      "id": "bio.general.t32.f13",
+      "front": "Homozygous",
+      "back": "Two identical alleles (AA or aa)."
+    },
+    {
+      "id": "bio.general.t32.f14",
+      "front": "Heterozygous",
+      "back": "Two different alleles (Aa)."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t32.q01",
+      "type": "matching",
+      "prompt": "Match each term to its definition.",
+      "pairs": [
+        {
+          "left": "Genotype",
+          "right": "All the genes of an individual"
+        },
+        {
+          "left": "Phenotype",
+          "right": "All observable traits"
+        },
+        {
+          "left": "Genome",
+          "right": "Genetic material of a haploid set"
+        },
+        {
+          "left": "Locus",
+          "right": "Position of a gene on a chromosome"
+        }
+      ],
+      "explanation": "Genotype is what you carry; phenotype is what shows.",
+      "difficulty": 2,
+      "tags": ["terms"]
+    },
+    {
+      "id": "bio.general.t32.q02",
+      "type": "single",
+      "prompt": "What is heredity?",
+      "options": [
+        {
+          "text": "The property of passing traits on to offspring",
+          "explanation": "Right."
+        },
+        {
+          "text": "The appearance of new traits",
+          "explanation": "That is variation."
+        },
+        {
+          "text": "A change in a gene",
+          "explanation": "That is a mutation."
+        },
+        {
+          "text": "The set of all traits",
+          "explanation": "That is the phenotype."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Heredity and variation are the two subjects of genetics.",
+      "difficulty": 1,
+      "tags": ["heredity"]
+    },
+    {
+      "id": "bio.general.t32.q03",
+      "type": "single",
+      "prompt": "What are allelic genes?",
+      "options": [
+        {
+          "text": "Forms of one gene at the same locus of homologous chromosomes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Genes on different chromosomes",
+          "explanation": "Those are non-allelic."
+        },
+        {
+          "text": "Two copies of a gene on one chromatid",
+          "explanation": "No."
+        },
+        {
+          "text": "Genes found only in gametes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They control variants of the same trait.",
+      "difficulty": 2,
+      "tags": ["alleles"]
+    },
+    {
+      "id": "bio.general.t32.q04",
+      "type": "matching",
+      "prompt": "Match each genotype to its name.",
+      "pairs": [
+        {
+          "left": "AA",
+          "right": "Homozygous dominant"
+        },
+        {
+          "left": "Aa",
+          "right": "Heterozygous"
+        },
+        {
+          "left": "aa",
+          "right": "Homozygous recessive"
+        }
+      ],
+      "explanation": "Homo = same, hetero = different.",
+      "difficulty": 2,
+      "tags": ["zygosity"]
+    },
+    {
+      "id": "bio.general.t32.q05",
+      "type": "numeric",
+      "prompt": "How many types of gametes does an Aa organism form for this gene?",
+      "answer": 2,
+      "unit": "types",
+      "tolerance": 0,
+      "check": "2",
+      "explanation": "A and a, in equal numbers.",
+      "difficulty": 2,
+      "tags": ["gametes", "calculation"]
+    },
+    {
+      "id": "bio.general.t32.q06",
+      "type": "true_false",
+      "prompt": "Two organisms with the same phenotype always have the same genotype.",
+      "answer": false,
+      "explanation": "False. AA and Aa both show the dominant trait.",
+      "difficulty": 2,
+      "tags": ["dominance"]
+    },
+    {
+      "id": "bio.general.t32.q07",
+      "type": "single",
+      "prompt": "A pea plant has green seeds (recessive). What is its genotype?",
+      "options": [
+        {
+          "text": "aa",
+          "explanation": "Right."
+        },
+        {
+          "text": "AA",
+          "explanation": "That gives yellow."
+        },
+        {
+          "text": "Aa",
+          "explanation": "That gives yellow."
+        },
+        {
+          "text": "It can't be known",
+          "explanation": "A recessive phenotype always means aa."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A recessive trait shows only when both alleles are recessive.",
+      "difficulty": 2,
+      "tags": ["dominance"]
+    },
+    {
+      "id": "bio.general.t32.q08",
+      "type": "fill_blank",
+      "prompt": "A dominant allele is written with a ___ letter.",
+      "answer": ["capital", "capital letter", "upper-case", "uppercase"],
+      "explanation": "Recessive alleles use small letters.",
+      "difficulty": 1,
+      "tags": ["notation"]
+    },
+    {
+      "id": "bio.general.t32.q09",
+      "type": "single",
+      "prompt": "What determines an organism's phenotype?",
+      "options": [
+        {
+          "text": "Its genotype interacting with the environment",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only its genotype",
+          "explanation": "The environment matters too."
+        },
+        {
+          "text": "Only the environment",
+          "explanation": "Genes matter too."
+        },
+        {
+          "text": "Only its mother's genes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Identical twins can differ in weight or skin tone.",
+      "difficulty": 2,
+      "tags": ["phenotype"]
+    },
+    {
+      "id": "bio.general.t32.q10",
+      "type": "single",
+      "prompt": "Who discovered the basic laws of heredity?",
+      "options": [
+        {
+          "text": "Gregor Mendel",
+          "explanation": "Right."
+        },
+        {
+          "text": "Charles Darwin",
+          "explanation": "He studied evolution."
+        },
+        {
+          "text": "Robert Hooke",
+          "explanation": "He described cells."
+        },
+        {
+          "text": "Louis Pasteur",
+          "explanation": "He studied microbes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "He reported his pea experiments in 1865.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t32.q11",
+      "type": "multiple",
+      "prompt": "Which genotypes are homozygous? Select all that apply.",
+      "options": [
+        {
+          "text": "AA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "aa",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Aa",
+          "explanation": "No: heterozygous."
+        },
+        {
+          "text": "BB",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Homozygous means both alleles are the same.",
+      "difficulty": 2,
+      "tags": ["homozygous"]
+    },
+    {
+      "id": "bio.general.t32.q12",
+      "type": "true_false",
+      "prompt": "The human genome contains about 20,000 protein-coding genes.",
+      "answer": true,
+      "explanation": "True, in about 3 billion base pairs.",
+      "difficulty": 2,
+      "tags": ["genome"]
+    },
+    {
+      "id": "bio.general.t32.q13",
+      "type": "single",
+      "prompt": "What is the norm of reaction?",
+      "options": [
+        {
+          "text": "The range of phenotypes a genotype can produce in different conditions",
+          "explanation": "Right."
+        },
+        {
+          "text": "The speed of a chemical reaction in a cell",
+          "explanation": "No."
+        },
+        {
+          "text": "The ratio of dominant to recessive offspring",
+          "explanation": "No."
+        },
+        {
+          "text": "The number of alleles of a gene",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is set by the genotype; the actual phenotype depends on conditions.",
+      "difficulty": 3,
+      "tags": ["norm"]
+    }
+  ],
+  "sources": [
+    "Main terminology of Genetics (heredity, variation, gen, genotype, phenotype, genome, allelic genes, homozygous, heterozygous, dominant and recessive genes)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and NIH NHGRI Talking Glossary of Genomic and Genetic Terms)",
+    "reviewedAt": "2026-12-07"
+  }
+}
