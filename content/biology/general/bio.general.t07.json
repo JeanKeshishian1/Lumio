@@ -1,0 +1,406 @@
+{
+  "id": "bio.general.t07",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c03",
+  "number": 7,
+  "title": "Plant and animal cells",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What plant and animal cells share",
+        "body": "Plant and animal cells are both **eukaryotic**, so they share the same basic plan:\n\n- a **cell membrane** (plasma membrane) around the cell;\n- **cytoplasm** with a **nucleus** holding the chromosomes;\n- **mitochondria** for respiration;\n- **endoplasmic reticulum**, **Golgi apparatus** and **ribosomes** for making and packing proteins and lipids.\n\nThis likeness is one of the main pieces of evidence that plants and animals share common ancestors."
+      },
+      {
+        "heading": "Features of the plant cell",
+        "body": "- **Cell wall** of **cellulose** outside the membrane. It is rigid, gives the cell a **fixed shape** and protects it. Neighbouring cells are joined through pores in the walls by thin strands of cytoplasm, **plasmodesmata**.\n- **Plastids**: green **chloroplasts** for **photosynthesis**, coloured **chromoplasts** (in petals and ripe fruit), colourless **leucoplasts** that store starch.\n- A large **central vacuole** filled with **cell sap** (water with sugars, salts, pigments, wastes). It can take up most of the cell's volume and keeps the cell firm by **turgor** pressure.\n- The storage carbohydrate is **starch**.\n- Most flowering plant cells have **no centrioles**.\n- At division, a **cell plate** forms across the middle of the cell and becomes the new wall.\n\nBecause chloroplasts let them make their own food from CO₂ and water, plants are **autotrophs**."
+      },
+      {
+        "heading": "Features of the animal cell",
+        "body": "- **No cell wall**: only the membrane, covered on the outside by a thin sugar-protein layer, the **glycocalyx**. So animal cells have **varied shapes** and some can move or change shape (amoeboid movement, phagocytosis).\n- **No plastids**: animals get organic substances from food and are **heterotrophs**.\n- **Vacuoles are small** and temporary (digestive vacuoles; contractile vacuoles in freshwater protists).\n- The storage carbohydrate is **glycogen**.\n- A **cell centre** with two **centrioles** helps organise division.\n- **Lysosomes** are typical.\n- At division, the cell is pinched in two by a **furrow** from outside."
+      },
+      {
+        "heading": "Comparison",
+        "body": "| Feature | Plant cell | Animal cell |\n|---|---|---|\n| Cell wall | Cellulose | None (glycocalyx) |\n| Plastids | Chloroplasts and others | None |\n| Vacuole | Large central, with cell sap | Small, temporary |\n| Stored carbohydrate | Starch | Glycogen |\n| Centrioles | Absent (higher plants) | Present |\n| Shape | Fixed | Variable |\n| Division of cytoplasm | Cell plate | Furrow |\n| Nutrition | Autotrophic | Heterotrophic |\n\n**Fungal cells** are a third type: a wall of **chitin**, **no plastids**, glycogen as the store, and heterotrophic nutrition."
+      },
+      {
+        "heading": "Turgor and plasmolysis",
+        "body": "A plant cell in **fresh water** takes up water by osmosis until the wall pushes back: the cell is **turgid**, which keeps leaves and young stems firm. In a **concentrated salt or sugar solution** the cell loses water, the vacuole shrinks and the cytoplasm pulls away from the wall: **plasmolysis**. Put back in water, it recovers (**deplasmolysis**). An animal cell in fresh water has no wall to resist and may **burst**."
+      }
+    ],
+    "keyPoints": [
+      "Plant and animal cells share a membrane, cytoplasm, nucleus, mitochondria, ER, Golgi and ribosomes.",
+      "Plant cells have a cellulose wall, plastids, a large central vacuole with cell sap, and store starch.",
+      "Animal cells have no wall (glycocalyx instead), no plastids, small vacuoles, centrioles, and store glycogen.",
+      "Plants are autotrophs; animals are heterotrophs. Fungal cells have chitin walls and store glycogen.",
+      "Plasmodesmata link plant cells; a cell plate divides them, while animal cells divide by a furrow.",
+      "Turgor keeps plant cells firm; in strong solutions they show plasmolysis."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t07.f01",
+      "front": "Structures in both plant and animal cells",
+      "back": "Membrane, cytoplasm, nucleus, mitochondria, ER, Golgi, ribosomes."
+    },
+    {
+      "id": "bio.general.t07.f02",
+      "front": "Plant cell wall material",
+      "back": "Cellulose."
+    },
+    {
+      "id": "bio.general.t07.f03",
+      "front": "Plasmodesmata",
+      "back": "Cytoplasm strands through pores linking plant cells."
+    },
+    {
+      "id": "bio.general.t07.f04",
+      "front": "Three kinds of plastids",
+      "back": "Chloroplasts (green), chromoplasts (coloured), leucoplasts (colourless, store starch)."
+    },
+    {
+      "id": "bio.general.t07.f05",
+      "front": "Cell sap",
+      "back": "Liquid in the plant vacuole: water, sugars, salts, pigments."
+    },
+    {
+      "id": "bio.general.t07.f06",
+      "front": "Storage carbohydrate: plants / animals",
+      "back": "Starch / glycogen."
+    },
+    {
+      "id": "bio.general.t07.f07",
+      "front": "Glycocalyx",
+      "back": "Sugar-protein coat on the outside of animal cell membranes."
+    },
+    {
+      "id": "bio.general.t07.f08",
+      "front": "Centrioles",
+      "back": "In animal cells; absent in higher plants."
+    },
+    {
+      "id": "bio.general.t07.f09",
+      "front": "Cytoplasm division: plant / animal",
+      "back": "Cell plate / furrow."
+    },
+    {
+      "id": "bio.general.t07.f10",
+      "front": "Autotroph vs heterotroph",
+      "back": "Makes its own organic food vs gets it from food."
+    },
+    {
+      "id": "bio.general.t07.f11",
+      "front": "Fungal cell wall",
+      "back": "Chitin."
+    },
+    {
+      "id": "bio.general.t07.f12",
+      "front": "Turgor",
+      "back": "Water pressure pushing the cell contents against the wall."
+    },
+    {
+      "id": "bio.general.t07.f13",
+      "front": "Plasmolysis",
+      "back": "Cytoplasm pulling away from the wall as the cell loses water."
+    },
+    {
+      "id": "bio.general.t07.f14",
+      "front": "Why plant cells don't burst in water",
+      "back": "The rigid wall resists."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t07.q01",
+      "type": "multiple",
+      "prompt": "Which structures are found only in plant cells (not animal cells)? Select all that apply.",
+      "options": [
+        {
+          "text": "Cellulose cell wall",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Large central vacuole with cell sap",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "No: both have them."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Plants need mitochondria too, for respiration.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t07.q02",
+      "type": "matching",
+      "prompt": "Match each feature to the cell type.",
+      "pairs": [
+        {
+          "left": "Stores glycogen, has centrioles",
+          "right": "Animal cell"
+        },
+        {
+          "left": "Stores starch, has plastids",
+          "right": "Plant cell"
+        },
+        {
+          "left": "Chitin wall, no plastids",
+          "right": "Fungal cell"
+        }
+      ],
+      "explanation": "Walls, plastids and stores tell the cell types apart.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t07.q03",
+      "type": "true_false",
+      "prompt": "Animal cells have a cell wall made of cellulose.",
+      "answer": false,
+      "explanation": "False. Animal cells have no wall; a glycocalyx covers the membrane.",
+      "difficulty": 1,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t07.q04",
+      "type": "single",
+      "prompt": "Which plastids store starch, for example in potato tubers?",
+      "options": [
+        {
+          "text": "Leucoplasts",
+          "explanation": "Right: colourless plastids."
+        },
+        {
+          "text": "Chloroplasts",
+          "explanation": "They photosynthesise."
+        },
+        {
+          "text": "Chromoplasts",
+          "explanation": "They hold coloured pigments."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "They are not plastids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Leucoplasts are colourless storage plastids.",
+      "difficulty": 2,
+      "tags": ["plastids"]
+    },
+    {
+      "id": "bio.general.t07.q05",
+      "type": "fill_blank",
+      "prompt": "Thin strands of cytoplasm that pass through pores in plant cell walls and link neighbouring cells are called ___.",
+      "answer": ["plasmodesmata", "plasmodesma"],
+      "explanation": "They let substances move from cell to cell.",
+      "difficulty": 2,
+      "tags": ["plant cell"]
+    },
+    {
+      "id": "bio.general.t07.q06",
+      "type": "single",
+      "prompt": "Why can animal cells change shape, for example to engulf food?",
+      "options": [
+        {
+          "text": "They have no rigid cell wall",
+          "explanation": "Right."
+        },
+        {
+          "text": "They have a large vacuole",
+          "explanation": "Their vacuoles are small."
+        },
+        {
+          "text": "They have chloroplasts",
+          "explanation": "They don't."
+        },
+        {
+          "text": "They have no nucleus",
+          "explanation": "They do have one."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only a flexible membrane surrounds them.",
+      "difficulty": 2,
+      "tags": ["animal cell"]
+    },
+    {
+      "id": "bio.general.t07.q07",
+      "type": "matching",
+      "prompt": "Match each plastid to where it is typically found.",
+      "pairs": [
+        {
+          "left": "Chloroplasts",
+          "right": "Leaf cells"
+        },
+        {
+          "left": "Chromoplasts",
+          "right": "Petals and ripe fruit"
+        },
+        {
+          "left": "Leucoplasts",
+          "right": "Potato tubers"
+        }
+      ],
+      "explanation": "Plastids can change from one type to another.",
+      "difficulty": 2,
+      "tags": ["plastids"]
+    },
+    {
+      "id": "bio.general.t07.q08",
+      "type": "single",
+      "prompt": "Which structure makes plant cells autotrophic?",
+      "options": [
+        {
+          "text": "Chloroplasts",
+          "explanation": "Right: they photosynthesise."
+        },
+        {
+          "text": "The cell wall",
+          "explanation": "It gives support."
+        },
+        {
+          "text": "The vacuole",
+          "explanation": "It stores cell sap."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "Animals have them too."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chloroplasts make sugars from CO₂ and water using light.",
+      "difficulty": 2,
+      "tags": ["nutrition"]
+    },
+    {
+      "id": "bio.general.t07.q09",
+      "type": "single",
+      "prompt": "How is the cytoplasm of a plant cell divided after nuclear division?",
+      "options": [
+        {
+          "text": "A cell plate forms in the middle",
+          "explanation": "Right."
+        },
+        {
+          "text": "A furrow pinches it from outside",
+          "explanation": "That is animal cells."
+        },
+        {
+          "text": "It isn't divided",
+          "explanation": "It is."
+        },
+        {
+          "text": "The vacuole bursts",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The rigid wall prevents pinching, so a new wall grows from inside.",
+      "difficulty": 2,
+      "tags": ["division"]
+    },
+    {
+      "id": "bio.general.t07.q10",
+      "type": "single",
+      "prompt": "What happens to a plant cell in a concentrated salt solution?",
+      "options": [
+        {
+          "text": "Plasmolysis: the cytoplasm pulls away from the wall",
+          "explanation": "Right."
+        },
+        {
+          "text": "It bursts",
+          "explanation": "Water leaves the cell, it doesn't enter."
+        },
+        {
+          "text": "It becomes more turgid",
+          "explanation": "That happens in fresh water."
+        },
+        {
+          "text": "Nothing",
+          "explanation": "Water moves out by osmosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In water again the cell recovers (deplasmolysis).",
+      "difficulty": 2,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t07.q11",
+      "type": "true_false",
+      "prompt": "Turgor pressure helps keep leaves and young stems firm.",
+      "answer": true,
+      "explanation": "True. Wilting is loss of turgor.",
+      "difficulty": 2,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t07.q12",
+      "type": "ordering",
+      "prompt": "Put the events in order for a plant cell moved from fresh water into a strong salt solution and back.",
+      "items": [
+        "Cell is turgid",
+        "Water leaves the vacuole",
+        "Plasmolysis",
+        "Back in water, deplasmolysis"
+      ],
+      "explanation": "Osmosis moves water towards the more concentrated side.",
+      "difficulty": 2,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t07.q13",
+      "type": "single",
+      "prompt": "What does the similarity of plant and animal cells suggest?",
+      "options": [
+        {
+          "text": "Plants and animals share a common origin",
+          "explanation": "Right."
+        },
+        {
+          "text": "Plants are animals",
+          "explanation": "No."
+        },
+        {
+          "text": "Cells arise from non-living matter",
+          "explanation": "No."
+        },
+        {
+          "text": "All cells photosynthesise",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Shared organelles point to shared ancestors.",
+      "difficulty": 1,
+      "tags": ["similarities"]
+    }
+  ],
+  "sources": ["Plant and animal cells."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 5)",
+    "reviewedAt": "2026-12-07"
+  }
+}
