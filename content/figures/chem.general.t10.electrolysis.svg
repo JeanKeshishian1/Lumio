@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+  <!-- Electrolysis of molten sodium chloride. -->
+  <!-- Power supply: short plate (−) on the left, long plate (+) on the right -->
+  <path d="M110 84V30H162M178 30H230V84"/>
+  <path class="bold" d="M164 20V40M176 12V48"/>
+  <text class="small" x="160" y="16" text-anchor="end">−</text>
+  <text class="small" x="182" y="16">+</text>
+  <!-- Container with the melt -->
+  <path class="butter no-line" d="M52 128H288V246Q288 256 278 256H62Q52 256 52 246Z"/>
+  <path d="M52 128H288"/>
+  <path d="M52 96V246Q52 256 62 256H278Q288 256 288 246V96"/>
+  <!-- Electrodes -->
+  <rect class="surface" x="102" y="84" width="16" height="150" rx="3"/>
+  <rect class="surface" x="222" y="84" width="16" height="150" rx="3"/>
+  <!-- Ions moving to the electrodes -->
+  <text x="164" y="170" text-anchor="middle">Na⁺</text>
+  <path class="sky-ink bold" d="M148 165H132"/>
+  <path class="sky-ink ink" d="M134 159L124 165L134 171Z"/>
+  <text x="176" y="214" text-anchor="middle">Cl⁻</text>
+  <path class="rose-ink bold" d="M192 209H208"/>
+  <path class="rose-ink ink" d="M206 203L216 209L206 215Z"/>
+  <!-- Products: sodium at the cathode, chlorine bubbles at the anode -->
+  <path class="peach" d="M118 196Q132 198 130 212Q128 226 118 226Z"/>
+  <text class="small" x="136" y="234">Na</text>
+  <circle class="surface thin" cx="246" cy="198" r="5"/>
+  <circle class="surface thin" cx="250" cy="170" r="4"/>
+  <circle class="surface thin" cx="246" cy="144" r="5"/>
+  <circle class="surface thin" cx="252" cy="112" r="4"/>
+  <text class="small" x="260" y="104">Cl₂ gas</text>
+  <text class="small muted" x="170" y="146" text-anchor="middle">molten NaCl</text>
+  <!-- Labels -->
+  <text class="small" x="110" y="276" text-anchor="middle">Cathode (−)</text>
+  <text class="small plain" x="110" y="292" text-anchor="middle">Na⁺ + e⁻ → Na</text>
+  <text class="small" x="230" y="276" text-anchor="middle">Anode (+)</text>
+  <text class="small plain" x="230" y="292" text-anchor="middle">2Cl⁻ − 2e⁻ → Cl₂</text>
+</svg>
