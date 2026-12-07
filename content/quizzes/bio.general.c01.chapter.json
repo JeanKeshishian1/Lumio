@@ -1,0 +1,206 @@
+{
+  "id": "bio.general.c01.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t01", "bio.general.t02", "bio.general.t03"],
+  "questions": [
+    {
+      "id": "bio.general.c01.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each polymer to its monomer.",
+      "pairs": [
+        {
+          "left": "Starch",
+          "right": "Glucose"
+        },
+        {
+          "left": "Protein",
+          "right": "Amino acid"
+        },
+        {
+          "left": "DNA",
+          "right": "Deoxyribonucleotide"
+        },
+        {
+          "left": "RNA",
+          "right": "Ribonucleotide"
+        }
+      ],
+      "explanation": "Every biological polymer is a chain of repeating monomers.",
+      "difficulty": 2,
+      "tags": ["monomers"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q02",
+      "type": "single",
+      "prompt": "Hydrogen bonds hold together the two chains of DNA. Which other structure is mainly held by hydrogen bonds?",
+      "options": [
+        {
+          "text": "The secondary structure of proteins",
+          "explanation": "Right: α-helix and β-sheet."
+        },
+        {
+          "text": "The primary structure of proteins",
+          "explanation": "That is held by peptide bonds."
+        },
+        {
+          "text": "The sugar-phosphate backbone of DNA",
+          "explanation": "That is held by covalent bonds."
+        },
+        {
+          "text": "Mineral salts in bone",
+          "explanation": "Those are ionic."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen bonds are weak, so they can be broken and remade: helices unwind and DNA chains separate.",
+      "difficulty": 2,
+      "tags": ["bonds"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which molecules contain the sugar ribose? Select all that apply.",
+      "options": [
+        {
+          "text": "RNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "ATP",
+          "explanation": "Yes."
+        },
+        {
+          "text": "DNA",
+          "explanation": "No: deoxyribose."
+        },
+        {
+          "text": "Glycogen",
+          "explanation": "No: glucose units."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Ribose is a pentose found in RNA and ATP.",
+      "difficulty": 2,
+      "tags": ["pentoses"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q04",
+      "type": "single",
+      "prompt": "Which element is part of nucleic acids, ATP and phospholipids?",
+      "options": [
+        {
+          "text": "Phosphorus",
+          "explanation": "Right: the phosphate groups."
+        },
+        {
+          "text": "Sulfur",
+          "explanation": "That is typical of proteins."
+        },
+        {
+          "text": "Iron",
+          "explanation": "That is in haemoglobin."
+        },
+        {
+          "text": "Iodine",
+          "explanation": "That is in thyroid hormones."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phosphate links nucleotides and forms membrane lipid heads.",
+      "difficulty": 2,
+      "tags": ["elements"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q05",
+      "type": "ordering",
+      "prompt": "Put these substances in order from the least to the most energy released per gram.",
+      "items": ["Water", "Glucose", "Fat"],
+      "explanation": "Water releases no energy; glucose about 17 kJ/g; fat about 39 kJ/g.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q06",
+      "type": "true_false",
+      "prompt": "Heat denatures proteins but doesn't destroy their primary structure.",
+      "answer": true,
+      "explanation": "True. Peptide bonds survive; weaker bonds of higher structure break.",
+      "difficulty": 2,
+      "tags": ["denaturation"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q07",
+      "type": "matching",
+      "prompt": "Match each molecule to its main role.",
+      "pairs": [
+        {
+          "left": "DNA",
+          "right": "Stores hereditary information"
+        },
+        {
+          "left": "ATP",
+          "right": "Carries energy"
+        },
+        {
+          "left": "Enzymes",
+          "right": "Speed up reactions"
+        },
+        {
+          "left": "Glycogen",
+          "right": "Stores glucose in animals"
+        },
+        {
+          "left": "Water",
+          "right": "Universal solvent"
+        }
+      ],
+      "explanation": "Each class of cell substance has its own main job.",
+      "difficulty": 3,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q08",
+      "type": "single",
+      "prompt": "What is released when monomers join into proteins, polysaccharides or nucleic acids?",
+      "options": [
+        {
+          "text": "Water",
+          "explanation": "Right: condensation."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "No."
+        },
+        {
+          "text": "Carbon dioxide",
+          "explanation": "No."
+        },
+        {
+          "text": "Ammonia",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One water molecule per new bond; hydrolysis adds it back.",
+      "difficulty": 2,
+      "tags": ["condensation"]
+    },
+    {
+      "id": "bio.general.c01.chapter.q09",
+      "type": "numeric",
+      "prompt": "Cytosine makes up 22% of a DNA molecule's nucleotides. What percentage is adenine?",
+      "answer": 28,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(100 - 2 * 22) / 2",
+      "explanation": "G = C = 22%, so A + T = 56% and A = 28%.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 2, 3 and 14)",
+    "reviewedAt": "2026-12-07"
+  }
+}
