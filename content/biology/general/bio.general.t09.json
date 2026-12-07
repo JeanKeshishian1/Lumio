@@ -1,0 +1,405 @@
+{
+  "id": "bio.general.t09",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c03",
+  "number": 9,
+  "title": "Cell membrane",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure: the fluid mosaic model",
+        "body": "The **cell membrane** (plasma membrane, plasmalemma) surrounds every cell. It is very thin, about **7–10 nm**, and visible only with an electron microscope. The accepted picture of its structure is the **fluid mosaic model** (Singer and Nicolson, 1972):\n\n- The base is a **bilayer of phospholipids**. Their **hydrophilic heads** face the water outside and inside the cell; their **hydrophobic tails** point inwards, forming an oily core that water-soluble substances can't easily cross.\n- **Proteins** are set into the bilayer like tiles in a mosaic: **integral** (transmembrane) proteins pass right through it, while **peripheral** proteins sit on its surface.\n- In animal cells, **cholesterol** between the phospholipids controls how fluid the membrane is.\n- On the outer surface, short **carbohydrate chains** attached to proteins and lipids (glycoproteins, glycolipids) form the **glycocalyx**.\n\nThe membrane is **fluid**: lipids and many proteins drift sideways within the layer, and small breaks reseal by themselves."
+      },
+      {
+        "heading": "Functions",
+        "body": "- **Barrier**: separates the cell's contents from its surroundings.\n- **Selective permeability**: lets some substances through and stops others, and so controls the cell's chemistry.\n- **Transport** of substances in and out (see below).\n- **Receptors**: proteins and the glycocalyx recognise hormones, other cells and foreign particles (for example, in immunity and blood groups).\n- **Contacts between cells**: membrane proteins join neighbouring cells in tissues.\n- **Enzymes**: some membrane proteins catalyse reactions.\n- **Electrical properties**: the uneven spread of ions across the membrane gives the **membrane potential** used by nerve and muscle cells."
+      },
+      {
+        "heading": "Passive transport",
+        "body": "Passive transport moves substances **down their concentration gradient** (from more to less concentrated) and **needs no energy (ATP)**.\n\n- **Simple diffusion** straight through the lipid bilayer: small and non-polar molecules such as **O₂, CO₂** and fat-soluble substances.\n- **Facilitated diffusion** through **channel** or **carrier proteins**: ions and polar molecules such as **glucose** and amino acids.\n- **Osmosis**: diffusion of **water** through a partly permeable membrane, from a dilute solution to a more concentrated one, much of it through water channel proteins (**aquaporins**).\n\nCompared with the inside of a cell, a solution can be **hypotonic** (more dilute: water flows in, animal cells swell and may burst), **isotonic** (equal: no net flow, like 0.9% NaCl for human cells) or **hypertonic** (more concentrated: water flows out, cells shrink)."
+      },
+      {
+        "heading": "Active transport and bulk transport",
+        "body": "**Active transport** moves substances **against their concentration gradient**, using carrier proteins (\"pumps\") and **energy from ATP**. The best-known example is the **sodium-potassium pump**: for each ATP used, it pushes **3 Na⁺ out** of the cell and brings **2 K⁺ in**. This keeps K⁺ high inside and Na⁺ high outside, which nerve impulses depend on. Root hair cells also take up mineral ions from the soil by active transport.\n\nLarge particles and drops of liquid cross by **bulk transport**, which also uses energy: the membrane folds in to take them in (**endocytosis**: phagocytosis and pinocytosis, covered in the next topic) or vesicles fuse with it to release their contents (**exocytosis**), as when gland cells secrete hormones or enzymes."
+      }
+    ],
+    "keyPoints": [
+      "Fluid mosaic model: a phospholipid bilayer with integral and peripheral proteins, cholesterol (animals) and a glycocalyx.",
+      "Hydrophilic heads face outwards, hydrophobic tails inwards; the membrane is 7–10 nm thick and fluid.",
+      "Functions: barrier, selective permeability, transport, receptors, cell contacts, enzymes, membrane potential.",
+      "Passive transport (diffusion, facilitated diffusion, osmosis) goes down the gradient and needs no ATP.",
+      "Hypotonic solutions swell cells, hypertonic ones shrink them; 0.9% NaCl is isotonic for human cells.",
+      "Active transport uses ATP to go against the gradient: the Na⁺/K⁺ pump moves 3 Na⁺ out and 2 K⁺ in."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t09.f01",
+      "front": "Fluid mosaic model",
+      "back": "Phospholipid bilayer with proteins floating in it (Singer and Nicolson, 1972)."
+    },
+    {
+      "id": "bio.general.t09.f02",
+      "front": "Thickness of the cell membrane",
+      "back": "About 7–10 nm."
+    },
+    {
+      "id": "bio.general.t09.f03",
+      "front": "Integral vs peripheral proteins",
+      "back": "Pass through the bilayer vs sit on its surface."
+    },
+    {
+      "id": "bio.general.t09.f04",
+      "front": "Role of cholesterol in membranes",
+      "back": "Controls fluidity (animal cells)."
+    },
+    {
+      "id": "bio.general.t09.f05",
+      "front": "Glycocalyx",
+      "back": "Carbohydrate chains on the outer surface: recognition."
+    },
+    {
+      "id": "bio.general.t09.f06",
+      "front": "Selective permeability",
+      "back": "Letting some substances through but not others."
+    },
+    {
+      "id": "bio.general.t09.f07",
+      "front": "Simple diffusion",
+      "back": "Small non-polar molecules (O₂, CO₂) straight through the bilayer."
+    },
+    {
+      "id": "bio.general.t09.f08",
+      "front": "Facilitated diffusion",
+      "back": "Through channel or carrier proteins, down the gradient, no ATP."
+    },
+    {
+      "id": "bio.general.t09.f09",
+      "front": "Osmosis",
+      "back": "Diffusion of water through a partly permeable membrane."
+    },
+    {
+      "id": "bio.general.t09.f10",
+      "front": "Hypotonic solution",
+      "back": "More dilute than the cell: water flows in."
+    },
+    {
+      "id": "bio.general.t09.f11",
+      "front": "Hypertonic solution",
+      "back": "More concentrated than the cell: water flows out."
+    },
+    {
+      "id": "bio.general.t09.f12",
+      "front": "Active transport",
+      "back": "Against the gradient, using ATP and carrier pumps."
+    },
+    {
+      "id": "bio.general.t09.f13",
+      "front": "Sodium-potassium pump",
+      "back": "3 Na⁺ out, 2 K⁺ in per ATP."
+    },
+    {
+      "id": "bio.general.t09.f14",
+      "front": "Exocytosis",
+      "back": "Vesicles fuse with the membrane to release their contents."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t09.q01",
+      "type": "single",
+      "prompt": "Which is the best description of the cell membrane's structure?",
+      "options": [
+        {
+          "text": "A phospholipid bilayer with proteins set into it",
+          "explanation": "Right: the fluid mosaic model."
+        },
+        {
+          "text": "A single layer of protein",
+          "explanation": "No."
+        },
+        {
+          "text": "A rigid wall of cellulose",
+          "explanation": "That is the plant cell wall."
+        },
+        {
+          "text": "Two protein layers with lipid between them",
+          "explanation": "That was an old, rejected model."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Singer and Nicolson, 1972.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.general.t09.q02",
+      "type": "single",
+      "prompt": "In the bilayer, which way do the phospholipid tails point?",
+      "options": [
+        {
+          "text": "Inwards, away from the water",
+          "explanation": "Right: they are hydrophobic."
+        },
+        {
+          "text": "Outwards, towards the water",
+          "explanation": "That is the heads."
+        },
+        {
+          "text": "Randomly",
+          "explanation": "They are ordered."
+        },
+        {
+          "text": "Into the nucleus",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Heads face water on both sides; tails form the oily core.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.general.t09.q03",
+      "type": "matching",
+      "prompt": "Match each membrane component to its role.",
+      "pairs": [
+        {
+          "left": "Phospholipid bilayer",
+          "right": "Basic barrier"
+        },
+        {
+          "left": "Channel proteins",
+          "right": "Let ions through"
+        },
+        {
+          "left": "Glycocalyx",
+          "right": "Cell recognition"
+        },
+        {
+          "left": "Cholesterol",
+          "right": "Controls fluidity"
+        }
+      ],
+      "explanation": "Each part adds a function to the membrane.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.general.t09.q04",
+      "type": "multiple",
+      "prompt": "Which are kinds of passive transport? Select all that apply.",
+      "options": [
+        {
+          "text": "Simple diffusion",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Facilitated diffusion",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Osmosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The sodium-potassium pump",
+          "explanation": "No: active, uses ATP."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Passive transport always goes down the gradient.",
+      "difficulty": 2,
+      "tags": ["passive"]
+    },
+    {
+      "id": "bio.general.t09.q05",
+      "type": "true_false",
+      "prompt": "Oxygen crosses the membrane by simple diffusion.",
+      "answer": true,
+      "explanation": "True. It is small and non-polar.",
+      "difficulty": 2,
+      "tags": ["passive"]
+    },
+    {
+      "id": "bio.general.t09.q06",
+      "type": "fill_blank",
+      "prompt": "The diffusion of water through a partly permeable membrane is called ___.",
+      "answer": ["osmosis"],
+      "explanation": "Water moves from the dilute side to the concentrated side.",
+      "difficulty": 1,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t09.q07",
+      "type": "matching",
+      "prompt": "Match each solution to what happens to a red blood cell in it.",
+      "pairs": [
+        {
+          "left": "Hypotonic (distilled water)",
+          "right": "Swells and bursts"
+        },
+        {
+          "left": "Isotonic (0.9% NaCl)",
+          "right": "No change"
+        },
+        {
+          "left": "Hypertonic (10% NaCl)",
+          "right": "Shrinks"
+        }
+      ],
+      "explanation": "Water follows the concentration of solutes.",
+      "difficulty": 2,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t09.q08",
+      "type": "single",
+      "prompt": "What makes active transport different from diffusion?",
+      "options": [
+        {
+          "text": "It moves substances against the gradient and needs ATP",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is always faster",
+          "explanation": "Not the defining feature."
+        },
+        {
+          "text": "It only moves water",
+          "explanation": "That is osmosis."
+        },
+        {
+          "text": "It needs no proteins",
+          "explanation": "It needs carrier pumps."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Energy is needed to go uphill.",
+      "difficulty": 2,
+      "tags": ["active"]
+    },
+    {
+      "id": "bio.general.t09.q09",
+      "type": "single",
+      "prompt": "How many ions does the sodium-potassium pump move per ATP?",
+      "options": [
+        {
+          "text": "3 Na⁺ out and 2 K⁺ in",
+          "explanation": "Right."
+        },
+        {
+          "text": "2 Na⁺ out and 3 K⁺ in",
+          "explanation": "Swapped."
+        },
+        {
+          "text": "1 Na⁺ out and 1 K⁺ in",
+          "explanation": "No."
+        },
+        {
+          "text": "3 K⁺ out and 2 Na⁺ in",
+          "explanation": "Wrong direction."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This keeps Na⁺ high outside and K⁺ high inside.",
+      "difficulty": 3,
+      "tags": ["active"]
+    },
+    {
+      "id": "bio.general.t09.q10",
+      "type": "true_false",
+      "prompt": "Exocytosis uses vesicles to release substances such as hormones from a cell.",
+      "answer": true,
+      "explanation": "True. Vesicles fuse with the membrane and empty outside.",
+      "difficulty": 2,
+      "tags": ["transport"]
+    },
+    {
+      "id": "bio.general.t09.q11",
+      "type": "ordering",
+      "prompt": "Put these in order from thinnest to thickest.",
+      "items": [
+        "Cell membrane (7–10 nm)",
+        "Bacterium (1–10 µm)",
+        "Human cell (10–100 µm)"
+      ],
+      "explanation": "The membrane is a thousand times thinner than a cell.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.t09.q12",
+      "type": "multiple",
+      "prompt": "Which are functions of the cell membrane? Select all that apply.",
+      "options": [
+        {
+          "text": "Selective permeability",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Receiving signals such as hormones",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Joining neighbouring cells",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Storing hereditary information",
+          "explanation": "No: that is DNA in the nucleus."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The membrane is far more than a simple wrapper.",
+      "difficulty": 2,
+      "tags": ["functions"]
+    },
+    {
+      "id": "bio.general.t09.q13",
+      "type": "single",
+      "prompt": "How does glucose usually enter red blood cells?",
+      "options": [
+        {
+          "text": "By facilitated diffusion through carrier proteins",
+          "explanation": "Right: down its gradient, no ATP."
+        },
+        {
+          "text": "By simple diffusion through the lipids",
+          "explanation": "It is too polar."
+        },
+        {
+          "text": "By phagocytosis",
+          "explanation": "That is for large particles."
+        },
+        {
+          "text": "By osmosis",
+          "explanation": "Osmosis moves water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Polar molecules need protein help to cross the oily core.",
+      "difficulty": 2,
+      "tags": ["passive"]
+    }
+  ],
+  "sources": ["Cell membrane. Structure and functions."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 5)",
+    "reviewedAt": "2026-12-07"
+  }
+}
