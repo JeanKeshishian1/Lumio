@@ -1,0 +1,226 @@
+{
+  "id": "bio.general.c16.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t46", "bio.general.t47", "bio.general.t48"],
+  "questions": [
+    {
+      "id": "bio.general.c16.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each form of variation to its source.",
+      "pairs": [
+        {
+          "left": "Modification",
+          "right": "The environment"
+        },
+        {
+          "left": "Recombinative",
+          "right": "New combinations of existing genes"
+        },
+        {
+          "left": "Mutation",
+          "right": "Changes in the genetic material"
+        }
+      ],
+      "explanation": "Only the last two are hereditary.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q02",
+      "type": "multiple",
+      "prompt": "Which types of variation are hereditary? Select all that apply.",
+      "options": [
+        {
+          "text": "Mutation variation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Recombinative variation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Modification variation",
+          "explanation": "No: it changes only the phenotype."
+        },
+        {
+          "text": "Seasonal coat change in a hare",
+          "explanation": "No: that is a modification."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Genotypic variation is hereditary.",
+      "difficulty": 2,
+      "tags": ["heredity"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q03",
+      "type": "single",
+      "prompt": "Which is the only source of truly new alleles?",
+      "options": [
+        {
+          "text": "Mutation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Crossing over",
+          "explanation": "It recombines existing alleles."
+        },
+        {
+          "text": "Random fertilisation",
+          "explanation": "It combines existing alleles."
+        },
+        {
+          "text": "Modification",
+          "explanation": "It doesn't change genes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Recombination then spreads them into new combinations.",
+      "difficulty": 2,
+      "tags": ["new alleles"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q04",
+      "type": "numeric",
+      "prompt": "A nondisjunction gives a human egg with 22 chromosomes. A normal sperm fertilises it. How many chromosomes does the zygote have?",
+      "answer": 45,
+      "unit": "",
+      "tolerance": 0,
+      "check": "22 + 23",
+      "explanation": "22 + 23 = 45, a monosomy.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q05",
+      "type": "single",
+      "prompt": "Which is a genome mutation?",
+      "options": [
+        {
+          "text": "Trisomy 21",
+          "explanation": "Right: a change in chromosome number."
+        },
+        {
+          "text": "Inversion",
+          "explanation": "That is chromosomal."
+        },
+        {
+          "text": "A nucleotide substitution",
+          "explanation": "That is a gene mutation."
+        },
+        {
+          "text": "A tan",
+          "explanation": "That is a modification."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Genome mutations change the number of chromosomes.",
+      "difficulty": 2,
+      "tags": ["mutations"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q06",
+      "type": "true_false",
+      "prompt": "Modifications are usually adaptive and reversible, while most mutations are harmful or neutral.",
+      "answer": true,
+      "explanation": "True. Modifications fit the organism to its conditions; mutations are undirected.",
+      "difficulty": 2,
+      "tags": ["modification"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q07",
+      "type": "single",
+      "prompt": "Which gene change keeps the reading frame?",
+      "options": [
+        {
+          "text": "Deletion of 3 nucleotides",
+          "explanation": "Right: a whole codon is removed."
+        },
+        {
+          "text": "Deletion of 1 nucleotide",
+          "explanation": "It shifts the frame."
+        },
+        {
+          "text": "Insertion of 2 nucleotides",
+          "explanation": "It shifts the frame."
+        },
+        {
+          "text": "Insertion of 4 nucleotides",
+          "explanation": "It shifts the frame."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Multiples of three keep the frame.",
+      "difficulty": 3,
+      "tags": ["frameshift"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q08",
+      "type": "matching",
+      "prompt": "Match each breeding method to the variation it uses.",
+      "pairs": [
+        {
+          "left": "Crossing two varieties",
+          "right": "Recombinative variation"
+        },
+        {
+          "left": "Colchicine treatment",
+          "right": "Mutation variation (polyploidy)"
+        },
+        {
+          "left": "Better feeding for higher milk yield",
+          "right": "Modification variation"
+        }
+      ],
+      "explanation": "Only the first two change what is inherited.",
+      "difficulty": 3,
+      "tags": ["breeding"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q09",
+      "type": "ordering",
+      "prompt": "Order these mutations from the smallest change to the largest.",
+      "items": [
+        "Substitution of one nucleotide",
+        "Deletion of a chromosome segment",
+        "Loss of a whole chromosome",
+        "Doubling of the whole chromosome set"
+      ],
+      "explanation": "Gene, chromosomal, then genome mutations.",
+      "difficulty": 2,
+      "tags": ["scale"]
+    },
+    {
+      "id": "bio.general.c16.chapter.q10",
+      "type": "single",
+      "prompt": "When modification variation of one trait is plotted, what does the variation curve usually look like?",
+      "options": [
+        {
+          "text": "Most values near the middle, few at the extremes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Most values at the extremes",
+          "explanation": "Opposite."
+        },
+        {
+          "text": "All values equal",
+          "explanation": "No."
+        },
+        {
+          "text": "Two equal peaks",
+          "explanation": "Not for a typical trait."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Average values are the most common.",
+      "difficulty": 3,
+      "tags": ["statistics"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 13, 14 and 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}
