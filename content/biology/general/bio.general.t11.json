@@ -41,7 +41,7 @@
       },
       {
         "heading": "Plastids",
-        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 3–10 µm across. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and leaves turn yellow in autumn or fruits ripen (chloroplasts → chromoplasts).",
+        "body": "**Plastids** are double-membrane organelles of **plant cells**, with their own DNA and ribosomes.\n\n**Chloroplasts** are green, lens-shaped, about 3–10 µm across. Inside the double membrane is a system of flat membrane sacs, **thylakoids**, stacked into **grana** (like piles of coins) and surrounded by a fluid, the **stroma**. The green pigment **chlorophyll** sits in the thylakoid membranes, where the **light reactions** of photosynthesis happen; sugars are built in the stroma.\n\n**Chromoplasts** contain yellow, orange and red **carotenoids**, colouring petals, ripe fruit (tomatoes) and carrots, and attracting pollinators and seed dispersers. **Leucoplasts** are colourless and **store** substances, mostly **starch** (in potato tubers and seeds).\n\nPlastids can change into one another: potato tubers turn green in light (leucoplasts → chloroplasts), and fruits change colour as they ripen (chloroplasts → chromoplasts). Leaves turn yellow in autumn because chlorophyll breaks down and unmasks the yellow carotenoids that were there all along.",
         "figure": {
           "file": "bio.general.t11.chloroplast.svg",
           "alt": "A chloroplast cut lengthwise. Inside a double membrane, flat sacs called thylakoids are stacked into grana, which are joined by single membranes and surrounded by the fluid stroma. The chloroplast has its own DNA.",
@@ -335,20 +335,20 @@
       "prompt": "Why do leaves turn yellow in autumn?",
       "options": [
         {
-          "text": "Chloroplasts turn into chromoplasts as chlorophyll breaks down",
+          "text": "Chlorophyll breaks down, unmasking the yellow carotenoids already there",
           "explanation": "Right."
         },
         {
           "text": "Leucoplasts fill with starch",
-          "explanation": "No."
+          "explanation": "Leucoplasts store starch in roots and tubers; they are colourless and do not colour leaves."
         },
         {
           "text": "Mitochondria multiply",
-          "explanation": "No."
+          "explanation": "Mitochondria make ATP and have no pigment, so they cannot change leaf colour."
         },
         {
           "text": "The cell wall changes colour",
-          "explanation": "No."
+          "explanation": "The cell wall is colourless; the colour comes from pigments in the plastids."
         }
       ],
       "answer": 0,
@@ -413,7 +413,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 4.3 and 4.4, Wikipedia's Lysosome and Chloroplast articles, Encyclopedia.com on Keith Porter and a Journal of Cell Biology paper on lysosomes in tadpole tail resorption)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Biology 2e, sections 4.3 and 4.4, Wikipedia's Lysosome and Chloroplast articles, Encyclopedia.com on Keith Porter and a Journal of Cell Biology paper on lysosomes in tadpole tail resorption, plus Wikipedia's Chromoplast article)",
     "reviewedAt": "2026-12-07"
   }
 }

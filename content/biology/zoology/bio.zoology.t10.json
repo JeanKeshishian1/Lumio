@@ -67,7 +67,7 @@
     {
       "id": "bio.zoology.t10.f05",
       "front": "How a frog fills its lungs",
-      "back": "By pumping with the floor of its mouth (it has no ribs)."
+      "back": "By pumping with the floor of its mouth (frogs generally have no ribs)."
     },
     {
       "id": "bio.zoology.t10.f06",
@@ -202,7 +202,7 @@
       "type": "true_false",
       "prompt": "A frog fills its lungs by moving its ribs, like a lizard.",
       "answer": false,
-      "explanation": "False. Frogs have no ribs; they pump air with the floor of the mouth.",
+      "explanation": "False. Frogs generally have no ribs; they pump air with the floor of the mouth.",
       "difficulty": 2,
       "tags": ["breathing"]
     },
