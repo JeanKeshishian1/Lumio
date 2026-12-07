@@ -70,22 +70,19 @@ export function FocusPicker({
             >
               <span aria-hidden="true">−</span>
             </button>
-            <div className="flex items-baseline gap-1">
-              <input
-                ref={input}
-                id={inputId}
-                type="number"
-                inputMode="numeric"
-                min={FOCUS_MIN_MINUTES}
-                max={FOCUS_MAX_MINUTES}
-                step={1}
-                value={text}
-                onChange={(event) => setText(event.target.value)}
-                onBlur={() => setText(String(minutes))}
-                className="border-border bg-surface min-h-11 w-16 rounded-xl border text-center text-2xl font-bold tabular-nums"
-              />
-              <span className="text-muted text-sm font-semibold">min</span>
-            </div>
+            <input
+              ref={input}
+              id={inputId}
+              type="number"
+              inputMode="numeric"
+              min={FOCUS_MIN_MINUTES}
+              max={FOCUS_MAX_MINUTES}
+              step={1}
+              value={text}
+              onChange={(event) => setText(event.target.value)}
+              onBlur={() => setText(String(minutes))}
+              className="border-border bg-surface min-h-12 w-20 [appearance:textfield] rounded-xl border p-0 text-center text-2xl font-bold tabular-nums [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+            />
             <button
               type="button"
               aria-label="5 minutes more"
