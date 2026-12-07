@@ -1,0 +1,168 @@
+{
+  "id": "chem.organic.c05.chapter",
+  "kind": "chapter",
+  "topicIds": [
+    "chem.organic.t38",
+    "chem.organic.t39",
+    "chem.organic.t40",
+    "chem.organic.t41"
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.c05.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each test to the substance it detects.",
+      "pairs": [
+        {
+          "left": "Iodine turns blue",
+          "right": "Starch"
+        },
+        {
+          "left": "Violet colour with CuSO₄ + NaOH",
+          "right": "Protein"
+        },
+        {
+          "left": "Yellow colour with conc. HNO₃",
+          "right": "Protein"
+        },
+        {
+          "left": "Silver mirror",
+          "right": "Glucose"
+        }
+      ],
+      "explanation": "Each class of natural compound has its own test.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q02",
+      "type": "single",
+      "prompt": "Which pair shows the products of complete hydrolysis correctly?",
+      "options": [
+        {
+          "text": "Protein → amino acids; starch → glucose",
+          "explanation": "Right."
+        },
+        {
+          "text": "Protein → glucose; starch → amino acids",
+          "explanation": "Swapped."
+        },
+        {
+          "text": "Sucrose → two glucose",
+          "explanation": "Sucrose gives glucose + fructose."
+        },
+        {
+          "text": "Cellulose → fructose",
+          "explanation": "It gives glucose."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hydrolysis returns the monomers.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which contain nitrogen? Select all that apply.",
+      "options": [
+        {
+          "text": "Aniline",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Proteins",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cellulose trinitrate",
+          "explanation": "Yes: nitrate groups."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "No: only C, H and O."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Carbohydrates contain only C, H and O, unless esterified with nitric acid.",
+      "difficulty": 3,
+      "tags": ["nitrogen"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q04",
+      "type": "single",
+      "prompt": "Which natural polymer is built from more than one kind of monomer?",
+      "options": [
+        {
+          "text": "Protein",
+          "explanation": "Right: up to 20 different amino acids."
+        },
+        {
+          "text": "Starch",
+          "explanation": "Only glucose."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "Only glucose."
+        },
+        {
+          "text": "Glycogen",
+          "explanation": "Only glucose."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The sequence of different amino acids makes each protein unique.",
+      "difficulty": 2,
+      "tags": ["polymers"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q05",
+      "type": "true_false",
+      "prompt": "Heating denatures proteins, but heating starch in water only makes a paste.",
+      "answer": true,
+      "explanation": "True. Starch is not denatured; it swells.",
+      "difficulty": 2,
+      "tags": ["denaturation"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q06",
+      "type": "ordering",
+      "prompt": "Put the steps in order to make aniline from benzene.",
+      "items": [
+        "Nitrate benzene with HNO₃ + H₂SO₄",
+        "Get nitrobenzene",
+        "Reduce it (Zinin reaction)",
+        "Get aniline"
+      ],
+      "explanation": "C₆H₆ → C₆H₅NO₂ → C₆H₅NH₂.",
+      "difficulty": 2,
+      "tags": ["synthesis"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q07",
+      "type": "fill_blank",
+      "prompt": "Proteins are held together in chains by ___ bonds, which the biuret reaction detects.",
+      "answer": ["peptide"],
+      "explanation": "–CO–NH– bonds give the violet colour.",
+      "difficulty": 2,
+      "tags": ["bonds"]
+    },
+    {
+      "id": "chem.organic.c05.chapter.q08",
+      "type": "numeric",
+      "prompt": "What mass of glucose is needed to make 4.6 g of ethanol by fermentation, if the yield is 100%? (M: C₆H₁₂O₆ 180, C₂H₅OH 46 g/mol)",
+      "answer": 9,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.6 / 46 / 2 * 180",
+      "explanation": "0.1 mol ethanol needs 0.05 mol glucose = 9 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 24 to 26, and OpenStax Biology 2e, chapter 3)",
+    "reviewedAt": "2026-12-07"
+  }
+}

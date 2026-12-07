@@ -1,0 +1,118 @@
+{
+  "id": "chem.organic.c05.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.organic.t38", "chem.organic.t39"],
+  "questions": [
+    {
+      "id": "chem.organic.c05.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each carbohydrate to its monomer or parts.",
+      "pairs": [
+        {
+          "left": "Starch",
+          "right": "α-glucose"
+        },
+        {
+          "left": "Cellulose",
+          "right": "β-glucose"
+        },
+        {
+          "left": "Sucrose",
+          "right": "Glucose + fructose"
+        }
+      ],
+      "explanation": "All three give glucose on hydrolysis.",
+      "difficulty": 2,
+      "tags": ["classes"]
+    },
+    {
+      "id": "chem.organic.c05.pair1.q02",
+      "type": "single",
+      "prompt": "Which of these gives a silver mirror?",
+      "options": [
+        {
+          "text": "Glucose",
+          "explanation": "Right: a free aldehyde group."
+        },
+        {
+          "text": "Sucrose",
+          "explanation": "Non-reducing."
+        },
+        {
+          "text": "Starch",
+          "explanation": "No free aldehyde groups to speak of."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only glucose (and maltose, lactose) reduce silver.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c05.pair1.q03",
+      "type": "multiple",
+      "prompt": "Which give a bright blue solution with fresh Cu(OH)₂ in the cold? Select all that apply.",
+      "options": [
+        {
+          "text": "Glucose",
+          "explanation": "Yes: several –OH groups."
+        },
+        {
+          "text": "Sucrose",
+          "explanation": "Yes: several –OH groups."
+        },
+        {
+          "text": "Glycerol",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ethanol",
+          "explanation": "No: only one –OH."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Neighbouring –OH groups dissolve Cu(OH)₂.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.c05.pair1.q04",
+      "type": "ordering",
+      "prompt": "Put these in order on the path from bread to wine-like ethanol.",
+      "items": ["Starch", "Maltose", "Glucose", "Ethanol"],
+      "explanation": "Hydrolysis to glucose, then alcoholic fermentation.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.organic.c05.pair1.q05",
+      "type": "true_false",
+      "prompt": "Glucose and fructose share one formula, and starch and cellulose share another.",
+      "answer": true,
+      "explanation": "True: C₆H₁₂O₆ and (C₆H₁₀O₅)ₙ.",
+      "difficulty": 2,
+      "tags": ["formulas"]
+    },
+    {
+      "id": "chem.organic.c05.pair1.q06",
+      "type": "numeric",
+      "prompt": "What mass of silver can be obtained from the glucose made by hydrolysing 16.2 g of starch? (M: C₆H₁₀O₅ unit 162, Ag 108 g/mol)",
+      "answer": 21.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "16.2 / 162 * 2 * 108",
+      "explanation": "0.1 mol units → 0.1 mol glucose → 0.2 mol Ag = 21.6 g.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 24 to 26, and OpenStax Biology 2e, chapter 3)",
+    "reviewedAt": "2026-12-07"
+  }
+}
