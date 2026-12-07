@@ -1,0 +1,186 @@
+{
+  "id": "bio.body.c01.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.body.t01", "bio.body.t02", "bio.body.t03"],
+  "questions": [
+    {
+      "id": "bio.body.c01.chapter.q01",
+      "type": "single",
+      "prompt": "How does nervous regulation differ from hormonal regulation?",
+      "options": [
+        {
+          "text": "Nervous signals are fast and targeted; hormones act more slowly and widely through the blood",
+          "explanation": "Right."
+        },
+        {
+          "text": "Hormones are faster than nerve impulses",
+          "explanation": "Nerve impulses are much faster."
+        },
+        {
+          "text": "Only nervous regulation uses chemical signals",
+          "explanation": "Both use chemicals: neurotransmitters and hormones."
+        },
+        {
+          "text": "They are completely independent",
+          "explanation": "They are linked by the hypothalamus."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The two systems complement each other and are linked through the hypothalamus.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q02",
+      "type": "single",
+      "prompt": "Which structure belongs both to the nervous system and to the control of hormones?",
+      "options": [
+        {
+          "text": "The hypothalamus",
+          "explanation": "Right: it is part of the brain and controls the pituitary."
+        },
+        {
+          "text": "The cerebellum",
+          "explanation": "It coordinates movement only."
+        },
+        {
+          "text": "The thyroid",
+          "explanation": "It is an endocrine gland, not part of the nervous system."
+        },
+        {
+          "text": "The spinal cord",
+          "explanation": "It doesn't control hormone release from the pituitary."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The hypothalamus is where nervous and hormonal control meet.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q03",
+      "type": "multiple",
+      "prompt": "In sudden danger, which work together to prepare the body for action? Select all that apply.",
+      "options": [
+        {
+          "text": "The sympathetic nervous system",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Adrenaline from the adrenal medulla",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The parasympathetic nervous system",
+          "explanation": "No: it calms the body."
+        },
+        {
+          "text": "Insulin",
+          "explanation": "No: glucose is raised, not lowered."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Sympathetic nerves and adrenaline both speed the heart and raise glucose.",
+      "difficulty": 2,
+      "tags": ["fight or flight"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q04",
+      "type": "matching",
+      "prompt": "Match each tissue to its role in a reflex such as pulling a hand away from a hot object.",
+      "pairs": [
+        {
+          "left": "Nervous tissue",
+          "right": "Carries the signal"
+        },
+        {
+          "left": "Skeletal muscle tissue",
+          "right": "Contracts to move the hand"
+        },
+        {
+          "left": "Epithelial tissue of the skin",
+          "right": "Holds the heat receptors"
+        }
+      ],
+      "explanation": "A reflex uses several tissue types working together.",
+      "difficulty": 2,
+      "tags": ["tissues", "nervous system"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q05",
+      "type": "true_false",
+      "prompt": "The adrenal medulla releases adrenaline when stimulated by sympathetic nerves.",
+      "answer": true,
+      "explanation": "True. This is a direct link between the nervous system and an endocrine gland.",
+      "difficulty": 2,
+      "tags": ["nervous system", "glands"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q06",
+      "type": "single",
+      "prompt": "Which tissue makes up the white matter of the brain and spinal cord?",
+      "options": [
+        {
+          "text": "Nervous tissue: axons wrapped in myelin",
+          "explanation": "Right."
+        },
+        {
+          "text": "Adipose (fat) tissue",
+          "explanation": "Myelin is fatty, but white matter is nervous tissue."
+        },
+        {
+          "text": "Epithelium",
+          "explanation": "Epithelium covers surfaces."
+        },
+        {
+          "text": "Cartilage",
+          "explanation": "Cartilage is a supporting tissue."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Myelin sheaths give the axons their white colour.",
+      "difficulty": 2,
+      "tags": ["tissues"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q07",
+      "type": "matching",
+      "prompt": "Match each sign to the most likely cause.",
+      "pairs": [
+        {
+          "left": "Loss of balance and coordination",
+          "right": "Cerebellum damage"
+        },
+        {
+          "left": "High blood sugar and thirst",
+          "right": "Lack of insulin"
+        },
+        {
+          "left": "Bulging eyes and fast heartbeat",
+          "right": "Too much thyroxine"
+        },
+        {
+          "left": "Loss of feeling below a back injury",
+          "right": "Spinal cord damage"
+        }
+      ],
+      "explanation": "Signs point to the part of the nervous or endocrine system involved.",
+      "difficulty": 3,
+      "tags": ["disorders"]
+    },
+    {
+      "id": "bio.body.c01.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "Chemical messengers carried in the blood from endocrine glands are called ___.",
+      "answer": ["hormones", "hormone"],
+      "explanation": "Hormones act on target cells that have matching receptors.",
+      "difficulty": 1,
+      "tags": ["regulation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}

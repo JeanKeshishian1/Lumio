@@ -1,0 +1,124 @@
+{
+  "id": "bio.body.c01.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.body.t01", "bio.body.t02"],
+  "questions": [
+    {
+      "id": "bio.body.c01.pair1.q01",
+      "type": "single",
+      "prompt": "Which tissue are endocrine glands made of?",
+      "options": [
+        {
+          "text": "Glandular epithelium",
+          "explanation": "Right: glands are formed by epithelium."
+        },
+        {
+          "text": "Smooth muscle",
+          "explanation": "Muscle tissue contracts; it doesn't secrete hormones."
+        },
+        {
+          "text": "Cartilage",
+          "explanation": "Cartilage is a supporting connective tissue."
+        },
+        {
+          "text": "Neuroglia",
+          "explanation": "Neuroglia support neurons."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both exocrine and endocrine glands are made of glandular epithelium.",
+      "difficulty": 2,
+      "tags": ["tissues", "glands"]
+    },
+    {
+      "id": "bio.body.c01.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each gland to how it releases its product.",
+      "pairs": [
+        {
+          "left": "Sweat gland",
+          "right": "Through a duct onto the skin"
+        },
+        {
+          "left": "Thyroid",
+          "right": "Into the blood, no duct"
+        },
+        {
+          "left": "Pancreas",
+          "right": "Both: juice through a duct, hormones into blood"
+        }
+      ],
+      "explanation": "Exocrine, endocrine and mixed glands.",
+      "difficulty": 2,
+      "tags": ["tissues", "glands"]
+    },
+    {
+      "id": "bio.body.c01.pair1.q03",
+      "type": "true_false",
+      "prompt": "Hormones are carried to their target cells by blood, which is itself a connective tissue.",
+      "answer": true,
+      "explanation": "True. Blood is connective tissue with liquid intercellular substance, and it carries hormones round the body.",
+      "difficulty": 1,
+      "tags": ["tissues", "glands"]
+    },
+    {
+      "id": "bio.body.c01.pair1.q04",
+      "type": "single",
+      "prompt": "Which hormone acts on smooth muscle of the uterus during childbirth?",
+      "options": [
+        {
+          "text": "Oxytocin",
+          "explanation": "Right: it makes the uterine wall contract."
+        },
+        {
+          "text": "Insulin",
+          "explanation": "It acts on glucose uptake."
+        },
+        {
+          "text": "Thyroxine",
+          "explanation": "It speeds up metabolism generally."
+        },
+        {
+          "text": "Melatonin",
+          "explanation": "It regulates sleep rhythm."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Oxytocin, released from the back of the pituitary, contracts the uterus.",
+      "difficulty": 2,
+      "tags": ["tissues", "glands"]
+    },
+    {
+      "id": "bio.body.c01.pair1.q05",
+      "type": "multiple",
+      "prompt": "Which hormones raise blood glucose? Select all that apply.",
+      "options": [
+        {
+          "text": "Glucagon",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Adrenaline",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cortisol",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Insulin",
+          "explanation": "No: insulin lowers it."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Only insulin lowers blood glucose; several hormones raise it.",
+      "difficulty": 2,
+      "tags": ["glands"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
