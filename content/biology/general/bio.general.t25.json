@@ -1,0 +1,407 @@
+{
+  "id": "bio.general.t25",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c09",
+  "number": 25,
+  "title": "Germ cells: ovum and sperm",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Germ cells",
+        "body": "**Germ cells** (gametes) are the sex cells: the female **egg** (ovum) and the male **sperm cell** (spermatozoon). They carry the parents' hereditary information to the next generation.\n\nCompared with body cells, gametes:\n\n- are **haploid** (n): human gametes have **23** chromosomes, one of each pair;\n- have a special, often unusual shape suited to their job;\n- don't divide any more; they only fuse at fertilisation;\n- have a nucleus-to-cytoplasm ratio unlike body cells: tiny cytoplasm in sperm, huge cytoplasm in the egg.\n\nEvery human egg carries **23,X**. A sperm carries either **23,X** or **23,Y**, so the sperm decides the sex of the child."
+      },
+      {
+        "heading": "The sperm cell",
+        "body": "A human sperm is one of the smallest cells in the body, about **50–60 µm** long. It is built for **movement** and for delivering its nucleus. Its parts:\n\n- **Head**: holds the haploid **nucleus** with tightly packed DNA. At its front is the **acrosome**, a cap formed from the **Golgi apparatus**. It contains **enzymes** (such as hyaluronidase and acrosin) that dissolve a path through the egg's coats.\n- **Neck**: holds the **centrioles**. The sperm's centriole enters the egg and helps form the spindle of the zygote's first division.\n- **Midpiece**: packed with **mitochondria** arranged in a spiral around the axial filament. They make the **ATP** that powers swimming.\n- **Tail** (flagellum): built from microtubules in a **9 + 2** pattern; its beating drives the sperm forward.\n\nA sperm has almost **no cytoplasm** and no food reserve. Millions are released at once, and they can survive in the female tract for a few days."
+      },
+      {
+        "heading": "The egg cell",
+        "body": "The egg is **large**, **round** and **immobile**. A human egg is about **0.1–0.15 mm** across, so it is just visible to the naked eye. It holds the nucleus and a large **cytoplasm** with nutrients (**yolk**), ribosomes, mRNA and organelles that support the first days of the embryo's development.\n\nThe egg is protected by **membranes**:\n\n- **Primary**: formed by the egg itself, the plasma membrane and vitelline (in mammals, the **zona pellucida**).\n- **Secondary**: formed by follicle cells of the ovary. In mammals these cells form the **corona radiata** around the egg.\n- **Tertiary**: added as the egg passes along the oviduct, for example the jelly coat of frog eggs, or the egg white, shell membranes and shell of a bird's egg.\n\nThe egg has **polarity**: the **animal pole** with the nucleus and less yolk, and the **vegetal pole** where yolk collects. Under the membrane lie **cortical granules**, which block the entry of extra sperm after fertilisation."
+      },
+      {
+        "heading": "Yolk and egg types",
+        "body": "Eggs differ in the **amount of yolk**, which depends on how long the embryo must feed on its own:\n\n| Yolk | Example |\n| --- | --- |\n| Very little (oligolecithal) | Lancelet, mammals including humans |\n| Moderate (mesolecithal) | Amphibians |\n| A lot (polylecithal) | Fish, reptiles, birds |\n\nMammal embryos are fed through the **placenta**, so the egg needs little yolk. Birds' eggs are huge because the yolk must feed the chick until hatching; the yellow \"yolk\" of a hen's egg is the egg cell itself.\n\n| | Sperm | Egg |\n| --- | --- | --- |\n| Size | Tiny | Large |\n| Movement | Swims (flagellum) | Immobile |\n| Cytoplasm | Almost none | Abundant, with yolk |\n| Number made | Millions | Few |\n| Sex chromosome (human) | X or Y | Always X |"
+      }
+    ],
+    "keyPoints": [
+      "Gametes are haploid (n = 23 in humans); the egg always has X, the sperm X or Y.",
+      "Sperm: head (nucleus + acrosome with enzymes), neck (centrioles), midpiece (mitochondria), tail (flagellum).",
+      "The acrosome comes from the Golgi apparatus and dissolves a path through the egg's coats.",
+      "The egg is large, immobile, rich in cytoplasm and yolk; human egg about 0.1–0.15 mm.",
+      "Egg membranes: primary (egg's own; zona pellucida), secondary (follicle cells; corona radiata), tertiary (from the oviduct).",
+      "Yolk amount depends on development: little in mammals, moderate in amphibians, a lot in birds and reptiles."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t25.f01",
+      "front": "Gametes",
+      "back": "Haploid sex cells: egg and sperm."
+    },
+    {
+      "id": "bio.general.t25.f02",
+      "front": "Human gamete chromosome number",
+      "back": "23."
+    },
+    {
+      "id": "bio.general.t25.f03",
+      "front": "Sex chromosomes of human gametes",
+      "back": "Egg: X. Sperm: X or Y."
+    },
+    {
+      "id": "bio.general.t25.f04",
+      "front": "Acrosome",
+      "back": "Cap on the sperm head with enzymes to penetrate the egg; from the Golgi."
+    },
+    {
+      "id": "bio.general.t25.f05",
+      "front": "Sperm neck",
+      "back": "Contains centrioles."
+    },
+    {
+      "id": "bio.general.t25.f06",
+      "front": "Sperm midpiece",
+      "back": "Spiral of mitochondria that supply ATP."
+    },
+    {
+      "id": "bio.general.t25.f07",
+      "front": "Sperm tail",
+      "back": "Flagellum (9 + 2 microtubules) for swimming."
+    },
+    {
+      "id": "bio.general.t25.f08",
+      "front": "Size of a human sperm",
+      "back": "About 50–60 µm long."
+    },
+    {
+      "id": "bio.general.t25.f09",
+      "front": "Size of a human egg",
+      "back": "About 0.1–0.15 mm across."
+    },
+    {
+      "id": "bio.general.t25.f10",
+      "front": "Zona pellucida",
+      "back": "Primary coat of the mammalian egg."
+    },
+    {
+      "id": "bio.general.t25.f11",
+      "front": "Corona radiata",
+      "back": "Secondary coat of follicle cells around the mammalian egg."
+    },
+    {
+      "id": "bio.general.t25.f12",
+      "front": "Tertiary egg membranes",
+      "back": "Added in the oviduct: jelly, egg white, shell."
+    },
+    {
+      "id": "bio.general.t25.f13",
+      "front": "Animal and vegetal poles",
+      "back": "Nucleus side and yolk side of the egg."
+    },
+    {
+      "id": "bio.general.t25.f14",
+      "front": "Why mammal eggs have little yolk",
+      "back": "The embryo is fed through the placenta."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t25.q01",
+      "type": "matching",
+      "prompt": "Match each part of the sperm to its content or role.",
+      "pairs": [
+        {
+          "left": "Acrosome",
+          "right": "Enzymes to penetrate the egg"
+        },
+        {
+          "left": "Head",
+          "right": "Haploid nucleus"
+        },
+        {
+          "left": "Midpiece",
+          "right": "Mitochondria for energy"
+        },
+        {
+          "left": "Tail",
+          "right": "Flagellum for swimming"
+        }
+      ],
+      "explanation": "Each part serves movement or delivery of the nucleus.",
+      "difficulty": 2,
+      "tags": ["sperm"]
+    },
+    {
+      "id": "bio.general.t25.q02",
+      "type": "single",
+      "prompt": "Which organelle forms the acrosome?",
+      "options": [
+        {
+          "text": "Golgi apparatus",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mitochondrion",
+          "explanation": "Mitochondria are in the midpiece."
+        },
+        {
+          "text": "Nucleolus",
+          "explanation": "No."
+        },
+        {
+          "text": "Ribosome",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is a large, specialised vesicle with enzymes.",
+      "difficulty": 2,
+      "tags": ["acrosome"]
+    },
+    {
+      "id": "bio.general.t25.q03",
+      "type": "single",
+      "prompt": "Why does the sperm midpiece contain many mitochondria?",
+      "options": [
+        {
+          "text": "To make ATP for the beating tail",
+          "explanation": "Right."
+        },
+        {
+          "text": "To store yolk",
+          "explanation": "Sperm have no yolk."
+        },
+        {
+          "text": "To make the acrosome",
+          "explanation": "The Golgi does that."
+        },
+        {
+          "text": "To hold the chromosomes",
+          "explanation": "The nucleus does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Swimming needs a lot of energy.",
+      "difficulty": 2,
+      "tags": ["midpiece"]
+    },
+    {
+      "id": "bio.general.t25.q04",
+      "type": "true_false",
+      "prompt": "In humans, the egg decides the sex of the child.",
+      "answer": false,
+      "explanation": "False. Every egg carries X; the sperm brings X (girl) or Y (boy).",
+      "difficulty": 2,
+      "tags": ["sex"]
+    },
+    {
+      "id": "bio.general.t25.q05",
+      "type": "fill_blank",
+      "prompt": "A human sperm cell contains ___ chromosomes.",
+      "answer": ["23"],
+      "explanation": "Gametes are haploid.",
+      "difficulty": 1,
+      "tags": ["haploid"]
+    },
+    {
+      "id": "bio.general.t25.q06",
+      "type": "multiple",
+      "prompt": "Which are features of the egg cell? Select all that apply.",
+      "options": [
+        {
+          "text": "Large and immobile",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rich in cytoplasm and nutrients",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Has a flagellum",
+          "explanation": "No: that is the sperm."
+        },
+        {
+          "text": "Has polarity (animal and vegetal poles)",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "The egg supplies the early embryo with materials.",
+      "difficulty": 2,
+      "tags": ["egg"]
+    },
+    {
+      "id": "bio.general.t25.q07",
+      "type": "matching",
+      "prompt": "Match each egg membrane to its origin.",
+      "pairs": [
+        {
+          "left": "Primary (zona pellucida)",
+          "right": "The egg itself"
+        },
+        {
+          "left": "Secondary (corona radiata)",
+          "right": "Follicle cells of the ovary"
+        },
+        {
+          "left": "Tertiary (egg white, shell)",
+          "right": "The oviduct"
+        }
+      ],
+      "explanation": "The further out, the later it is added.",
+      "difficulty": 3,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.t25.q08",
+      "type": "single",
+      "prompt": "Why does the human egg have very little yolk?",
+      "options": [
+        {
+          "text": "The embryo is fed by the mother through the placenta",
+          "explanation": "Right."
+        },
+        {
+          "text": "Humans don't need nutrients",
+          "explanation": "They do."
+        },
+        {
+          "text": "The sperm brings the yolk",
+          "explanation": "Sperm have no yolk."
+        },
+        {
+          "text": "Yolk would block fertilisation",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Bird eggs, with no placenta, are full of yolk.",
+      "difficulty": 2,
+      "tags": ["yolk"]
+    },
+    {
+      "id": "bio.general.t25.q09",
+      "type": "matching",
+      "prompt": "Match each animal to the amount of yolk in its eggs.",
+      "pairs": [
+        {
+          "left": "Human",
+          "right": "Very little"
+        },
+        {
+          "left": "Frog",
+          "right": "Moderate"
+        },
+        {
+          "left": "Chicken",
+          "right": "A lot"
+        }
+      ],
+      "explanation": "Yolk feeds the embryo until it can feed itself.",
+      "difficulty": 2,
+      "tags": ["yolk"]
+    },
+    {
+      "id": "bio.general.t25.q10",
+      "type": "single",
+      "prompt": "About how large is a human egg?",
+      "options": [
+        {
+          "text": "0.1–0.15 mm across",
+          "explanation": "Right."
+        },
+        {
+          "text": "1–2 cm across",
+          "explanation": "Far too big."
+        },
+        {
+          "text": "50–60 µm long, with a tail",
+          "explanation": "That describes a sperm."
+        },
+        {
+          "text": "1 nm",
+          "explanation": "Far too small."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It is just visible to the naked eye.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.t25.q11",
+      "type": "true_false",
+      "prompt": "The sperm brings a centriole into the egg.",
+      "answer": true,
+      "explanation": "True. It helps build the spindle for the zygote's first division.",
+      "difficulty": 2,
+      "tags": ["centrioles"]
+    },
+    {
+      "id": "bio.general.t25.q12",
+      "type": "single",
+      "prompt": "What do the cortical granules of the egg do?",
+      "options": [
+        {
+          "text": "Block other sperm from entering after fertilisation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Supply ATP for movement",
+          "explanation": "The egg doesn't swim."
+        },
+        {
+          "text": "Digest the zona pellucida for the sperm",
+          "explanation": "The acrosome does that."
+        },
+        {
+          "text": "Store chromosomes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Their contents change the egg's coat so only one sperm gets in.",
+      "difficulty": 3,
+      "tags": ["cortical"]
+    },
+    {
+      "id": "bio.general.t25.q13",
+      "type": "multiple",
+      "prompt": "Which statements about sperm compared with eggs are true? Select all that apply.",
+      "options": [
+        {
+          "text": "Sperm are made in far larger numbers",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sperm have much less cytoplasm",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sperm are larger",
+          "explanation": "No."
+        },
+        {
+          "text": "Sperm can move on their own",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Oogamy: small mobile sperm, large immobile egg.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    }
+  ],
+  "sources": ["Germ cells. Ovum and sperm cell. Structure."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 43, and OpenStax Anatomy and Physiology 2e, chapter 27)",
+    "reviewedAt": "2026-12-07"
+  }
+}
