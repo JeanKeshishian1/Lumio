@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 270">
+  <!-- A short stretch of DNA, untwisted into a ladder. -->
+  <path class="bold" d="M20 44H320M20 226H320"/>
+  <rect class="rose" x="35" y="56" width="30" height="62" rx="6"/>
+  <rect class="sky" x="35" y="152" width="30" height="62" rx="6"/>
+  <text x="50" y="93" text-anchor="middle">A</text>
+  <text x="50" y="189" text-anchor="middle">T</text>
+  <path class="thin dash" d="M44 120V150M56 120V150"/>
+  <path class="peach" d="M50 33L61 41L57 54H43L39 41Z"/>
+  <path class="peach" d="M50 215L61 223L57 236H43L39 223Z"/>
+  <rect class="mint" x="95" y="56" width="30" height="62" rx="6"/>
+  <rect class="lilac" x="95" y="152" width="30" height="62" rx="6"/>
+  <text x="110" y="93" text-anchor="middle">G</text>
+  <text x="110" y="189" text-anchor="middle">C</text>
+  <path class="thin dash" d="M101 120V150M110 120V150M119 120V150"/>
+  <path class="peach" d="M110 33L121 41L117 54H103L99 41Z"/>
+  <path class="peach" d="M110 215L121 223L117 236H103L99 223Z"/>
+  <rect class="lilac" x="155" y="56" width="30" height="62" rx="6"/>
+  <rect class="mint" x="155" y="152" width="30" height="62" rx="6"/>
+  <text x="170" y="93" text-anchor="middle">C</text>
+  <text x="170" y="189" text-anchor="middle">G</text>
+  <path class="thin dash" d="M161 120V150M170 120V150M179 120V150"/>
+  <path class="peach" d="M170 33L181 41L177 54H163L159 41Z"/>
+  <path class="peach" d="M170 215L181 223L177 236H163L159 223Z"/>
+  <rect class="sky" x="215" y="56" width="30" height="62" rx="6"/>
+  <rect class="rose" x="215" y="152" width="30" height="62" rx="6"/>
+  <text x="230" y="93" text-anchor="middle">T</text>
+  <text x="230" y="189" text-anchor="middle">A</text>
+  <path class="thin dash" d="M224 120V150M236 120V150"/>
+  <path class="peach" d="M230 33L241 41L237 54H223L219 41Z"/>
+  <path class="peach" d="M230 215L241 223L237 236H223L219 223Z"/>
+  <rect class="mint" x="275" y="56" width="30" height="62" rx="6"/>
+  <rect class="lilac" x="275" y="152" width="30" height="62" rx="6"/>
+  <text x="290" y="93" text-anchor="middle">G</text>
+  <text x="290" y="189" text-anchor="middle">C</text>
+  <path class="thin dash" d="M281 120V150M290 120V150M299 120V150"/>
+  <path class="peach" d="M290 33L301 41L297 54H283L279 41Z"/>
+  <path class="peach" d="M290 215L301 223L297 236H283L279 223Z"/>
+  <circle class="butter" cx="20" cy="44" r="7"/>
+  <circle class="butter" cx="20" cy="226" r="7"/>
+  <circle class="butter" cx="80" cy="44" r="7"/>
+  <circle class="butter" cx="80" cy="226" r="7"/>
+  <circle class="butter" cx="140" cy="44" r="7"/>
+  <circle class="butter" cx="140" cy="226" r="7"/>
+  <circle class="butter" cx="200" cy="44" r="7"/>
+  <circle class="butter" cx="200" cy="226" r="7"/>
+  <circle class="butter" cx="260" cy="44" r="7"/>
+  <circle class="butter" cx="260" cy="226" r="7"/>
+  <circle class="butter" cx="320" cy="44" r="7"/>
+  <circle class="butter" cx="320" cy="226" r="7"/>
+  <text class="small" x="8" y="20">5′</text>
+  <text class="small" x="342" y="20" text-anchor="end">3′</text>
+  <text class="small" x="8" y="262">3′</text>
+  <text class="small" x="342" y="262" text-anchor="end">5′</text>
+  <path class="lead" d="M110 31L110 22"/>
+  <text class="small" x="110" y="18" text-anchor="middle">Sugar</text>
+  <path class="lead" d="M200 35L204 22"/>
+  <text class="small" x="204" y="18" text-anchor="middle">Phosphate</text>
+  <path class="lead" d="M110 239V248"/>
+  <text class="small" x="110" y="262" text-anchor="middle">Sugar–phosphate backbone</text>
+  <text class="small" x="346" y="132" text-anchor="end">H-</text>
+  <text class="small" x="346" y="146" text-anchor="end">bonds</text>
+</svg>
