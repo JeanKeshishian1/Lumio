@@ -110,7 +110,8 @@ app/            routes and layouts; globals.css holds the theme tokens
 components/     UI components (ui/ has primitives such as ProgressBar and GoalRing; learn/
                 the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, Lumi, streak, level and badges; today/ the Today cards; pomodoro/ the focus timer; progress/ the Progress cards and charts; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
-                service worker registration, the install card and the reminders card)
+                service worker registration, the install card, the reminders card and
+                the offline note)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
                 the PNGs are exported from it)
 lib/theme/      color math, theme prefs and their tests

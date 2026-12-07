@@ -268,7 +268,7 @@ Inspired by the warm "summary card" reference:
   Lumi in the mood of the day (`lib/domain/today.ts`), exam countdown chips from
   the profile's exam dates, streak card, an "up next" card per subject (both run in
   parallel), review due card and the level card. Today's goal card (ring and target topics per subject) comes from the study
-  schedule (row 24); the next reminder time is still to add.
+  schedule (row 24); a chip shows the next reminder still to come today (row 27).
 
 ### 3.9 Practical tools
 - **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
@@ -582,6 +582,9 @@ Each phase ends in a working, deployed app and its own PR(s).
    sending, quick-question screen, streak saver, reminder settings.
 6. **Tools and polish**: pomodoro, study schedule with editable exam deadlines and daily targets, Progress screen
    charts, accessibility pass, empty states, offline handling.
+   Polish (row 27): an axe-core pass over every screen in light and dark mode
+   (fixed: labels on plain spans); an offline note in the app shell while the
+   device has no connection; friendly error and not-found screens with Lumi.
 7. **Content rollout**: generate and review the remaining topics in batches,
    in the order of the study schedule (3.10), always staying a few weeks ahead
    of where the learner is.
