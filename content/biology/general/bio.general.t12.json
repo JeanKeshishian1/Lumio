@@ -1,0 +1,407 @@
+{
+  "id": "bio.general.t12",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c04",
+  "number": 12,
+  "title": "Non-membranous organelles",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Ribosomes",
+        "body": "**Ribosomes** are tiny (about 20–30 nm) organelles **without a membrane**, found in every living cell, prokaryotic and eukaryotic. Each ribosome has **two subunits, a large and a small one**, built of **ribosomal RNA (rRNA) and proteins**. In eukaryotes the subunits are made in the **nucleolus** and leave the nucleus separately; they join only when protein synthesis begins.\n\n- **Job: protein synthesis** (translation). The ribosome reads the mRNA and joins amino acids brought by tRNA into a polypeptide chain.\n- **Free ribosomes** in the cytoplasm make proteins used inside the cell; ribosomes **on the rough ER** make proteins for export and for membranes.\n- Several ribosomes often work on one mRNA at once, forming a **polyribosome** (polysome).\n- Eukaryotic ribosomes (80S) are larger than prokaryotic ones (70S); mitochondria and chloroplasts have small, bacteria-like ribosomes."
+      },
+      {
+        "heading": "The cytoskeleton: microtubules and microfilaments",
+        "body": "The **cytoskeleton** is a network of protein fibres that supports the cell, gives it shape and moves things around inside it. Its parts can be quickly **assembled and taken apart** as needed.\n\n**Microtubules** are **hollow tubes** about **25 nm** across, built of the protein **tubulin**. They:\n\n- hold the cell's shape and act as **tracks** along which vesicles and organelles move;\n- form the **spindle fibres** that separate chromosomes during cell division (the drug **colchicine** stops spindle formation);\n- build **centrioles**, **cilia** and **flagella**.\n\n**Microfilaments** are thin solid threads about **7 nm** across, made mainly of the protein **actin**. Together with **myosin** they produce movement: **muscle contraction**, **amoeboid movement** and pseudopodia, **cytoplasmic streaming**, and pinching the cell in two at the end of animal cell division. They also support **microvilli**.\n\n(Intermediate filaments, about 10 nm, give extra mechanical strength, for example keratin in skin cells.)"
+      },
+      {
+        "heading": "The cell centre",
+        "body": "The **cell centre** (centrosome) lies near the nucleus of **animal cells**. It contains **two centrioles** set **at right angles** to each other. Each centriole is a short cylinder whose wall is made of **nine triplets of microtubules** (a 9 × 3 pattern, with none in the middle).\n\nBefore a cell divides, the centrioles **duplicate**, and the two pairs move to opposite poles, where they organise the **spindle**. Centrioles also give rise to the **basal bodies** at the base of cilia and flagella.\n\n**Higher plants** and most fungi have **no centrioles**, yet still build a spindle, so centrioles are not essential for it."
+      },
+      {
+        "heading": "Cilia and flagella",
+        "body": "**Cilia** and **flagella** are hair-like projections of the cell, covered by the cell membrane, that **beat to move** the cell or move fluid past it. Inside both there is the same pattern of microtubules: **nine pairs around two central ones (9 + 2)**, anchored in a **basal body**.\n\n- **Cilia** are **short and many**: they move a paramecium, and in humans they sweep mucus out of the **airways** and move the egg along the **oviduct**.\n- **Flagella** are **long and few** (often one): they drive **sperm** and protists such as euglena.\n\n(Bacterial flagella are built quite differently, from a protein called flagellin, and have no microtubules.)"
+      }
+    ],
+    "keyPoints": [
+      "Ribosomes: two subunits of rRNA and protein, no membrane; they make proteins; free or on rough ER; made in the nucleolus.",
+      "Microtubules (tubulin, hollow, 25 nm) shape the cell, act as tracks, and form spindle fibres, centrioles, cilia and flagella.",
+      "Microfilaments (actin, 7 nm) with myosin drive contraction, amoeboid movement and cytoplasmic streaming.",
+      "The cell centre has two centrioles at right angles, each 9 triplets of microtubules; they organise the spindle.",
+      "Higher plants lack centrioles but still form a spindle.",
+      "Cilia (short, many) and flagella (long, few) share a 9 + 2 microtubule pattern on a basal body."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t12.f01",
+      "front": "Ribosome structure",
+      "back": "Large + small subunit; rRNA and proteins; no membrane."
+    },
+    {
+      "id": "bio.general.t12.f02",
+      "front": "Where ribosome subunits are made",
+      "back": "In the nucleolus."
+    },
+    {
+      "id": "bio.general.t12.f03",
+      "front": "Job of ribosomes",
+      "back": "Protein synthesis (translation)."
+    },
+    {
+      "id": "bio.general.t12.f04",
+      "front": "Polysome",
+      "back": "Several ribosomes reading one mRNA at once."
+    },
+    {
+      "id": "bio.general.t12.f05",
+      "front": "Free vs ER-bound ribosomes",
+      "back": "Proteins for inside the cell vs for export and membranes."
+    },
+    {
+      "id": "bio.general.t12.f06",
+      "front": "Microtubules",
+      "back": "Hollow tubulin tubes, about 25 nm across."
+    },
+    {
+      "id": "bio.general.t12.f07",
+      "front": "Microfilaments",
+      "back": "Thin actin threads, about 7 nm across."
+    },
+    {
+      "id": "bio.general.t12.f08",
+      "front": "Spindle fibres are made of",
+      "back": "Microtubules."
+    },
+    {
+      "id": "bio.general.t12.f09",
+      "front": "Colchicine",
+      "back": "Drug that stops spindle formation."
+    },
+    {
+      "id": "bio.general.t12.f10",
+      "front": "Actin and myosin",
+      "back": "Proteins that together produce contraction and movement."
+    },
+    {
+      "id": "bio.general.t12.f11",
+      "front": "Centriole structure",
+      "back": "Cylinder of 9 triplets of microtubules (9 × 3)."
+    },
+    {
+      "id": "bio.general.t12.f12",
+      "front": "Arrangement of the two centrioles",
+      "back": "At right angles to each other."
+    },
+    {
+      "id": "bio.general.t12.f13",
+      "front": "Microtubule pattern of cilia and flagella",
+      "back": "9 + 2."
+    },
+    {
+      "id": "bio.general.t12.f14",
+      "front": "Cilia vs flagella",
+      "back": "Short and many vs long and few."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t12.q01",
+      "type": "single",
+      "prompt": "What is the job of ribosomes?",
+      "options": [
+        {
+          "text": "Protein synthesis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Making ATP",
+          "explanation": "That is mitochondria."
+        },
+        {
+          "text": "Digesting particles",
+          "explanation": "That is lysosomes."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "That is chloroplasts."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They join amino acids in the order set by mRNA.",
+      "difficulty": 1,
+      "tags": ["ribosomes"]
+    },
+    {
+      "id": "bio.general.t12.q02",
+      "type": "multiple",
+      "prompt": "Which statements about ribosomes are true? Select all that apply.",
+      "options": [
+        {
+          "text": "They have two subunits",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They contain rRNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They are found in bacteria too",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They have a double membrane",
+          "explanation": "No: no membrane at all."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Ribosomes are present in every living cell.",
+      "difficulty": 2,
+      "tags": ["ribosomes"]
+    },
+    {
+      "id": "bio.general.t12.q03",
+      "type": "fill_blank",
+      "prompt": "Ribosome subunits are made in the ___ of the nucleus.",
+      "answer": ["nucleolus"],
+      "explanation": "They then leave through the nuclear pores.",
+      "difficulty": 2,
+      "tags": ["ribosomes"]
+    },
+    {
+      "id": "bio.general.t12.q04",
+      "type": "matching",
+      "prompt": "Match each cytoskeleton fibre to its protein.",
+      "pairs": [
+        {
+          "left": "Microtubules",
+          "right": "Tubulin"
+        },
+        {
+          "left": "Microfilaments",
+          "right": "Actin"
+        },
+        {
+          "left": "Intermediate filaments in skin",
+          "right": "Keratin"
+        }
+      ],
+      "explanation": "Different proteins give different fibres.",
+      "difficulty": 2,
+      "tags": ["cytoskeleton"]
+    },
+    {
+      "id": "bio.general.t12.q05",
+      "type": "single",
+      "prompt": "What are spindle fibres made of?",
+      "options": [
+        {
+          "text": "Microtubules",
+          "explanation": "Right."
+        },
+        {
+          "text": "Microfilaments",
+          "explanation": "They pinch the cell in two."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "That is the plant wall."
+        },
+        {
+          "text": "DNA",
+          "explanation": "Chromosomes are DNA; the spindle moves them."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Colchicine stops them forming.",
+      "difficulty": 2,
+      "tags": ["microtubules"]
+    },
+    {
+      "id": "bio.general.t12.q06",
+      "type": "single",
+      "prompt": "Which structures produce amoeboid movement and muscle contraction?",
+      "options": [
+        {
+          "text": "Actin microfilaments (with myosin)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Ribosomes",
+          "explanation": "They make proteins."
+        },
+        {
+          "text": "Centrioles",
+          "explanation": "They organise the spindle."
+        },
+        {
+          "text": "Lysosomes",
+          "explanation": "They digest."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Actin and myosin slide against each other.",
+      "difficulty": 2,
+      "tags": ["microfilaments"]
+    },
+    {
+      "id": "bio.general.t12.q07",
+      "type": "single",
+      "prompt": "What is the structure of a centriole?",
+      "options": [
+        {
+          "text": "A cylinder of 9 triplets of microtubules",
+          "explanation": "Right: 9 × 3."
+        },
+        {
+          "text": "9 pairs around 2 central microtubules",
+          "explanation": "That is cilia and flagella."
+        },
+        {
+          "text": "A double-membrane vesicle",
+          "explanation": "Centrioles have no membrane."
+        },
+        {
+          "text": "Two subunits of RNA and protein",
+          "explanation": "That is ribosomes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Two centrioles sit at right angles in the cell centre.",
+      "difficulty": 2,
+      "tags": ["centrioles"]
+    },
+    {
+      "id": "bio.general.t12.q08",
+      "type": "true_false",
+      "prompt": "Cells of flowering plants have no centrioles but still form a spindle.",
+      "answer": true,
+      "explanation": "True. Centrioles are not essential for building a spindle.",
+      "difficulty": 2,
+      "tags": ["centrioles"]
+    },
+    {
+      "id": "bio.general.t12.q09",
+      "type": "matching",
+      "prompt": "Match each example to the structure that moves it.",
+      "pairs": [
+        {
+          "left": "Human sperm",
+          "right": "Flagellum"
+        },
+        {
+          "left": "Mucus in the airways",
+          "right": "Cilia"
+        },
+        {
+          "left": "Paramecium",
+          "right": "Cilia"
+        },
+        {
+          "left": "Amoeba",
+          "right": "Pseudopodia (actin)"
+        }
+      ],
+      "explanation": "Cilia are short and many; flagella long and few.",
+      "difficulty": 2,
+      "tags": ["cilia"]
+    },
+    {
+      "id": "bio.general.t12.q10",
+      "type": "single",
+      "prompt": "What is the microtubule pattern inside a cilium?",
+      "options": [
+        {
+          "text": "9 + 2",
+          "explanation": "Right: nine pairs around two central ones."
+        },
+        {
+          "text": "9 × 3 + 0",
+          "explanation": "That is centrioles and basal bodies."
+        },
+        {
+          "text": "2 + 2",
+          "explanation": "No."
+        },
+        {
+          "text": "None: cilia are made of actin",
+          "explanation": "They are made of microtubules."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cilia and flagella share this pattern.",
+      "difficulty": 3,
+      "tags": ["cilia"]
+    },
+    {
+      "id": "bio.general.t12.q11",
+      "type": "true_false",
+      "prompt": "Ribosomes, centrioles and microtubules have no membranes.",
+      "answer": true,
+      "explanation": "True. They are built of proteins (and rRNA in ribosomes).",
+      "difficulty": 2,
+      "tags": ["membranes"]
+    },
+    {
+      "id": "bio.general.t12.q12",
+      "type": "ordering",
+      "prompt": "Put these in order from thinnest to thickest.",
+      "items": [
+        "Microfilament (7 nm)",
+        "Intermediate filament (10 nm)",
+        "Microtubule (25 nm)"
+      ],
+      "explanation": "Microtubules are the thickest cytoskeleton fibres.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.t12.q13",
+      "type": "single",
+      "prompt": "What is a polysome?",
+      "options": [
+        {
+          "text": "Several ribosomes reading one mRNA",
+          "explanation": "Right: many copies of a protein at once."
+        },
+        {
+          "text": "A group of lysosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "A stack of Golgi sacs",
+          "explanation": "No."
+        },
+        {
+          "text": "A pair of centrioles",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It speeds up protein production.",
+      "difficulty": 2,
+      "tags": ["polysome"]
+    }
+  ],
+  "sources": [
+    "Non-membranous organelles (ribosome, microtubules, microfilaments, cell center). Structure and functions."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
