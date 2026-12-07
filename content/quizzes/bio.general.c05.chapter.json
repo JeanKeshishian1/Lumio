@@ -1,0 +1,174 @@
+{
+  "id": "bio.general.c05.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t13", "bio.general.t14", "bio.general.t15"],
+  "questions": [
+    {
+      "id": "bio.general.c05.chapter.q01",
+      "type": "ordering",
+      "prompt": "Put these in order from smallest to largest.",
+      "items": [
+        "DNA double helix (2 nm)",
+        "Nucleosome chain (11 nm)",
+        "Metaphase chromosome",
+        "Nucleus (5–10 µm)"
+      ],
+      "explanation": "DNA is packed many times over to fit in the nucleus.",
+      "difficulty": 2,
+      "tags": ["scale"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each term to its description.",
+      "pairs": [
+        {
+          "left": "Chromatin",
+          "right": "DNA and histones in a non-dividing nucleus"
+        },
+        {
+          "left": "Chromosome",
+          "right": "Condensed chromatin during division"
+        },
+        {
+          "left": "Chromatid",
+          "right": "One of two copies joined at the centromere"
+        }
+      ],
+      "explanation": "Same material, different states.",
+      "difficulty": 2,
+      "tags": ["chromatin"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q03",
+      "type": "single",
+      "prompt": "Which chromosome region is linked to the nucleolus?",
+      "options": [
+        {
+          "text": "The secondary constriction (nucleolar organiser)",
+          "explanation": "Right."
+        },
+        {
+          "text": "The telomere",
+          "explanation": "It protects the end."
+        },
+        {
+          "text": "The kinetochore",
+          "explanation": "Spindle fibres attach there."
+        },
+        {
+          "text": "Heterochromatin in general",
+          "explanation": "Not specifically."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It carries the genes for ribosomal RNA.",
+      "difficulty": 2,
+      "tags": ["nucleolus"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q04",
+      "type": "true_false",
+      "prompt": "The nucleolus disappears at the start of cell division as the chromatin condenses into chromosomes.",
+      "answer": true,
+      "explanation": "True. Both the nucleolus and the envelope re-form at the end.",
+      "difficulty": 2,
+      "tags": ["division"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q05",
+      "type": "multiple",
+      "prompt": "Which proteins must enter the nucleus through its pores? Select all that apply.",
+      "options": [
+        {
+          "text": "Histones",
+          "explanation": "Yes: they are made on ribosomes in the cytoplasm."
+        },
+        {
+          "text": "Enzymes for copying DNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ribosomal proteins",
+          "explanation": "Yes: they join rRNA in the nucleolus."
+        },
+        {
+          "text": "Glycogen",
+          "explanation": "No: not a protein, and it stays in the cytoplasm."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "All proteins are made in the cytoplasm, even those used in the nucleus.",
+      "difficulty": 3,
+      "tags": ["proteins"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q06",
+      "type": "single",
+      "prompt": "Which is a pigment inclusion in human cells?",
+      "options": [
+        {
+          "text": "Melanin",
+          "explanation": "Right."
+        },
+        {
+          "text": "Chromatin",
+          "explanation": "Stains well, but is not a pigment inclusion."
+        },
+        {
+          "text": "Chlorophyll",
+          "explanation": "Plants only, and part of chloroplasts."
+        },
+        {
+          "text": "Histone",
+          "explanation": "A protein of chromatin."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Melanin protects against UV.",
+      "difficulty": 2,
+      "tags": ["inclusions"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q07",
+      "type": "single",
+      "prompt": "A human cell at metaphase of mitosis has 46 chromosomes. How many chromatids does it have?",
+      "options": [
+        {
+          "text": "92",
+          "explanation": "Right: two per chromosome."
+        },
+        {
+          "text": "46",
+          "explanation": "Each chromosome has two chromatids."
+        },
+        {
+          "text": "23",
+          "explanation": "That is the number in a sex cell."
+        },
+        {
+          "text": "184",
+          "explanation": "Too many."
+        }
+      ],
+      "answer": 0,
+      "explanation": "DNA was copied before division.",
+      "difficulty": 3,
+      "tags": ["chromatids"]
+    },
+    {
+      "id": "bio.general.c05.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "Sister chromatids are held together at the ___.",
+      "answer": ["centromere"],
+      "explanation": "Also called the primary constriction.",
+      "difficulty": 2,
+      "tags": ["centromere"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4, 10 and 13)",
+    "reviewedAt": "2026-12-07"
+  }
+}
