@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270">
+  <!-- A kidney cut lengthwise; the notch (hilum) faces the spine, on the right. -->
+  <path class="tube" d="M196 98H352"/>
+  <path class="tube-sky" d="M196 98H352"/>
+  <path class="tube" d="M196 124H352"/>
+  <path class="tube-rose" d="M196 124H352"/>
+  <path class="tube" d="M200 150Q232 150 236 186V262"/>
+  <path class="tube-butter" d="M200 150Q232 150 236 186V262"/>
+  <path class="peach" d="M120 14C52 14 26 74 26 136C26 200 56 256 122 256C176 256 204 230 204 200C204 178 184 168 184 136C184 104 204 94 204 72C204 40 176 14 120 14Z"/>
+  <path class="rose thin" d="M152.0 166.0L109.8 209.3Q122.6 221.3 139.8 225.2Z"/>
+  <path class="rose thin" d="M138.6 153.0L79.8 167.3Q84.3 184.3 96.8 196.7Z"/>
+  <path class="rose thin" d="M134.0 136.0L76.0 119.0Q71.4 136.0 76.0 153.0Z"/>
+  <path class="rose thin" d="M138.6 119.0L96.8 75.3Q84.3 87.7 79.8 104.7Z"/>
+  <path class="rose thin" d="M152.0 106.0L139.8 46.8Q122.6 50.7 109.8 62.7Z"/>
+  <path class="butter" d="M146 96Q150 108 140 114Q148 124 136 136Q148 148 140 158Q150 164 146 176Q170 170 186 156L206 154V118L186 116Q170 102 146 96Z"/>
+  <path class="lead" d="M44 52L22 30"/>
+  <text class="small" x="8" y="24">Cortex</text>
+  <path class="lead" d="M132 62L214 40"/>
+  <text class="small" x="218" y="38">Pyramid</text>
+  <text class="small muted" x="218" y="53">of the medulla</text>
+  <path class="lead" d="M164 158L124 212"/>
+  <text class="small" x="112" y="230" text-anchor="middle">Renal pelvis</text>
+  <text class="small" x="244" y="84">Renal vein</text>
+  <text class="small" x="244" y="146">Renal artery</text>
+  <text class="small" x="246" y="236">Ureter</text>
+  <text class="small muted" x="246" y="252">to the bladder</text>
+</svg>
