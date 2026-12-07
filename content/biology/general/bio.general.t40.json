@@ -1,0 +1,431 @@
+{
+  "id": "bio.general.t40",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c14",
+  "number": 40,
+  "title": "Linked inheritance: Morgan's law",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Genes on the same chromosome",
+        "body": "An organism has thousands of genes but only a few chromosomes, so **each chromosome carries many genes**. Mendel's third law works only for genes on **different** chromosome pairs. Genes lying on the **same** chromosome tend to be **inherited together**; this is **linked inheritance**.\n\nAll the genes of one chromosome form a **linkage group**. The number of linkage groups equals the **haploid number** of chromosomes: 4 in the fruit fly (2n = 8), 7 in the pea, and 23 in human women (24 in men, since X and Y are counted separately).\n\nLinkage was studied by the American geneticist **Thomas Hunt Morgan** and his students in the 1910s, working with the fruit fly ***Drosophila melanogaster***, which breeds fast, has many visible traits and only four chromosome pairs. Morgan received the **Nobel Prize in 1933**."
+      },
+      {
+        "heading": "Morgan's experiments",
+        "body": "Morgan followed two genes on one chromosome: body colour, **grey (B)** dominant over **black (b)**, and wings, **normal (V)** dominant over **vestigial (v)**. He crossed pure-line flies to get an F1 dihybrid **BbVv**, which received **BV** on one homologue and **bv** on the other. Then he test-crossed it with a black, vestigial fly (bbvv).\n\n**F1 male × bbvv female.** Only **two** classes appeared, 1 grey normal : 1 black vestigial, the same as the parents. The genes stayed together: **complete linkage**. (Male fruit flies happen to have no crossing over.)\n\n**F1 female × bbvv male.** All **four** classes appeared, but not 1 : 1 : 1 : 1:\n\n- grey normal **41.5%** and black vestigial **41.5%** (parental types);\n- grey vestigial **8.5%** and black normal **8.5%** (**recombinant** types, 17% in total).\n\nThe recombinants arise from **crossing over** between homologous chromosomes in prophase I of meiosis in the female. Linkage that is broken by crossing over in part of the cells is **incomplete linkage**."
+      },
+      {
+        "heading": "Morgan's law and gene maps",
+        "body": "**Morgan's law** (law of linked inheritance): *genes located on the same chromosome are inherited together (linked).* Linkage is **broken by crossing over**, and the **farther apart** two genes lie, the **more often** crossing over separates them.\n\nThe **recombination frequency** is the share of recombinant offspring:\n\n**recombination frequency (%) = recombinants / all offspring × 100**\n\nIt is used as a measure of distance: **1% recombination = 1 centimorgan (cM)**, also called a morganid. In Morgan's flies, B and V were about **17 cM** apart. The frequency can't exceed **50%**: genes far apart behave as if unlinked.\n\nUsing such distances, Morgan's student **A. Sturtevant** drew the first **genetic map** in 1913, showing the order of genes along a chromosome. If A–B = 12 cM, B–C = 5 cM and A–C = 17 cM, then B lies between A and C."
+      },
+      {
+        "heading": "Chromosome theory of heredity",
+        "body": "Morgan's school summed up these findings in the **chromosome theory of heredity**:\n\n- genes lie in **chromosomes**, arranged **in a line**, each at its own **locus**;\n- genes of one chromosome form a **linkage group**, and the number of groups equals the haploid number;\n- linkage is broken by **crossing over** between homologues;\n- crossover frequency is **proportional to the distance** between genes.\n\nCrossing over is a major source of **combinative variation**, since it creates new combinations of alleles on one chromosome."
+      }
+    ],
+    "keyPoints": [
+      "Genes on one chromosome are inherited together (linked) and form a linkage group.",
+      "Number of linkage groups = haploid number (fruit fly 4; human women 23).",
+      "Morgan (Drosophila, 1910s): test cross of F1 males showed complete linkage; of F1 females, 17% recombinants.",
+      "Crossing over in prophase I breaks linkage, giving recombinant offspring (incomplete linkage).",
+      "Recombination frequency (%) = recombinants / total × 100; 1% = 1 centimorgan; maximum 50%.",
+      "Chromosome theory: genes are in a line in chromosomes; crossover frequency reflects distance; first map by Sturtevant (1913)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t40.f01",
+      "front": "Linked inheritance",
+      "back": "Genes on one chromosome inherited together."
+    },
+    {
+      "id": "bio.general.t40.f02",
+      "front": "Linkage group",
+      "back": "All genes of one chromosome."
+    },
+    {
+      "id": "bio.general.t40.f03",
+      "front": "Number of linkage groups",
+      "back": "The haploid chromosome number."
+    },
+    {
+      "id": "bio.general.t40.f04",
+      "front": "Morgan's organism",
+      "back": "Fruit fly Drosophila melanogaster (2n = 8)."
+    },
+    {
+      "id": "bio.general.t40.f05",
+      "front": "Complete linkage",
+      "back": "Only parental combinations appear."
+    },
+    {
+      "id": "bio.general.t40.f06",
+      "front": "Incomplete linkage",
+      "back": "Linkage partly broken by crossing over."
+    },
+    {
+      "id": "bio.general.t40.f07",
+      "front": "Recombinant offspring",
+      "back": "New allele combinations caused by crossing over."
+    },
+    {
+      "id": "bio.general.t40.f08",
+      "front": "Morgan's law",
+      "back": "Genes on one chromosome are linked; crossing over breaks linkage."
+    },
+    {
+      "id": "bio.general.t40.f09",
+      "front": "Recombination frequency",
+      "back": "Recombinants / total × 100%."
+    },
+    {
+      "id": "bio.general.t40.f10",
+      "front": "1 centimorgan",
+      "back": "1% recombination."
+    },
+    {
+      "id": "bio.general.t40.f11",
+      "front": "Maximum recombination frequency",
+      "back": "50%."
+    },
+    {
+      "id": "bio.general.t40.f12",
+      "front": "Distance B–V in Morgan's flies",
+      "back": "About 17 cM."
+    },
+    {
+      "id": "bio.general.t40.f13",
+      "front": "First genetic map",
+      "back": "A. Sturtevant, 1913."
+    },
+    {
+      "id": "bio.general.t40.f14",
+      "front": "Morgan's Nobel Prize",
+      "back": "1933."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t40.e01",
+      "prompt": "A test cross gives 1,000 offspring, of which 170 are recombinant. What is the distance between the two genes in centimorgans?",
+      "answer": 17,
+      "unit": "cM",
+      "tolerance": 0,
+      "check": "170 / 1000 * 100",
+      "hints": ["Distance = recombination frequency in %."],
+      "solution": "1. 170 / 1,000 × 100 = 17%.\n2. Distance = **17 cM**."
+    },
+    {
+      "id": "bio.general.t40.e02",
+      "prompt": "Two genes are 10 cM apart. A dihybrid AB/ab is test-crossed. What percentage of the offspring are expected to be Ab/ab?",
+      "answer": 5,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "10 / 2",
+      "hints": [
+        "Recombinants total 10%.",
+        "There are two recombinant classes of equal size."
+      ],
+      "solution": "1. Recombinants = 10%: Ab and aB.\n2. Each = 10 / 2 = **5%**."
+    },
+    {
+      "id": "bio.general.t40.e03",
+      "prompt": "In the same cross (genes 10 cM apart), what percentage of offspring are expected to be AB/ab?",
+      "answer": 45,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "(100 - 10) / 2",
+      "hints": ["Parental types share the remaining 90%."],
+      "solution": "1. Parental = 100 − 10 = 90%.\n2. AB/ab = 90 / 2 = **45%**."
+    },
+    {
+      "id": "bio.general.t40.e04",
+      "prompt": "A test cross gives 400 offspring: 182 AaBb, 178 aabb, 21 Aabb and 19 aaBb. What is the recombination frequency in %?",
+      "answer": 10,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "(21 + 19) / 400 * 100",
+      "hints": ["The two small classes are the recombinants."],
+      "solution": "1. Recombinants = 21 + 19 = 40.\n2. 40 / 400 × 100 = **10%**."
+    },
+    {
+      "id": "bio.general.t40.e05",
+      "prompt": "A dog has 2n = 78. How many linkage groups does a female dog have?",
+      "answer": 39,
+      "unit": "groups",
+      "tolerance": 0,
+      "check": "78 / 2",
+      "hints": ["Linkage groups = haploid number in the homogametic sex."],
+      "solution": "78 / 2 = **39** linkage groups."
+    },
+    {
+      "id": "bio.general.t40.e06",
+      "prompt": "On a genetic map, genes A and B are 12 cM apart and A and C are 17 cM apart. Gene B lies between A and C. How far apart are B and C?",
+      "answer": 5,
+      "unit": "cM",
+      "tolerance": 0,
+      "check": "17 - 12",
+      "hints": ["On a map, distances add up along the line."],
+      "solution": "1. A–C = A–B + B–C.\n2. B–C = 17 − 12 = **5 cM**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t40.q01",
+      "type": "single",
+      "prompt": "What is linked inheritance?",
+      "options": [
+        {
+          "text": "Joint inheritance of genes on the same chromosome",
+          "explanation": "Right."
+        },
+        {
+          "text": "Inheritance through the mother only",
+          "explanation": "That is cytoplasmic."
+        },
+        {
+          "text": "Independent inheritance of genes",
+          "explanation": "That is Mendel's third law."
+        },
+        {
+          "text": "Inheritance of sex",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Such genes travel together into gametes.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t40.q02",
+      "type": "numeric",
+      "prompt": "How many linkage groups does the fruit fly (2n = 8) have?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0,
+      "check": "8 / 2",
+      "explanation": "Equal to the haploid number.",
+      "difficulty": 2,
+      "tags": ["linkage groups"]
+    },
+    {
+      "id": "bio.general.t40.q03",
+      "type": "single",
+      "prompt": "What breaks gene linkage?",
+      "options": [
+        {
+          "text": "Crossing over in prophase I",
+          "explanation": "Right."
+        },
+        {
+          "text": "Independent assortment",
+          "explanation": "That applies to different chromosomes."
+        },
+        {
+          "text": "DNA replication",
+          "explanation": "No."
+        },
+        {
+          "text": "Fertilisation",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Homologues exchange segments.",
+      "difficulty": 2,
+      "tags": ["crossing over"]
+    },
+    {
+      "id": "bio.general.t40.q04",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Complete linkage",
+          "right": "Only parental types appear"
+        },
+        {
+          "left": "Incomplete linkage",
+          "right": "Some recombinant types appear"
+        },
+        {
+          "left": "Centimorgan",
+          "right": "1% recombination"
+        },
+        {
+          "left": "Linkage group",
+          "right": "Genes of one chromosome"
+        }
+      ],
+      "explanation": "Core vocabulary of linkage.",
+      "difficulty": 2,
+      "tags": ["terms"]
+    },
+    {
+      "id": "bio.general.t40.q05",
+      "type": "single",
+      "prompt": "Gene pairs A–B show 5% recombination and C–D show 30%. Which pair lies farther apart?",
+      "options": [
+        {
+          "text": "C and D",
+          "explanation": "Right: more recombination, more distance."
+        },
+        {
+          "text": "A and B",
+          "explanation": "Less recombination means closer."
+        },
+        {
+          "text": "They are equally far",
+          "explanation": "No."
+        },
+        {
+          "text": "It can't be told",
+          "explanation": "Frequency reflects distance."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Crossovers between distant genes are more frequent.",
+      "difficulty": 3,
+      "tags": ["distance"]
+    },
+    {
+      "id": "bio.general.t40.q06",
+      "type": "true_false",
+      "prompt": "Recombination frequency between two genes can be as high as 80%.",
+      "answer": false,
+      "explanation": "False. The maximum is 50%, which looks like independent assortment.",
+      "difficulty": 2,
+      "tags": ["limit"]
+    },
+    {
+      "id": "bio.general.t40.q07",
+      "type": "numeric",
+      "prompt": "Of 500 test-cross offspring, 40 are recombinant. What is the distance between the genes in cM?",
+      "answer": 8,
+      "unit": "cM",
+      "tolerance": 0,
+      "check": "40 / 500 * 100",
+      "explanation": "40 / 500 × 100 = 8%.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t40.q08",
+      "type": "single",
+      "prompt": "Why was Drosophila a good organism for Morgan's work?",
+      "options": [
+        {
+          "text": "It breeds fast, has visible traits and only 4 chromosome pairs",
+          "explanation": "Right."
+        },
+        {
+          "text": "It has no sex chromosomes",
+          "explanation": "It does."
+        },
+        {
+          "text": "It has 23 chromosome pairs",
+          "explanation": "That is humans."
+        },
+        {
+          "text": "It reproduces asexually",
+          "explanation": "It reproduces sexually."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Many generations can be studied in a year.",
+      "difficulty": 2,
+      "tags": ["Morgan"]
+    },
+    {
+      "id": "bio.general.t40.q09",
+      "type": "fill_blank",
+      "prompt": "The first genetic map was drawn in 1913 by Morgan's student Alfred ___.",
+      "answer": ["Sturtevant"],
+      "explanation": "He used recombination frequencies as distances.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t40.q10",
+      "type": "multiple",
+      "prompt": "Which are statements of the chromosome theory of heredity? Select all that apply.",
+      "options": [
+        {
+          "text": "Genes lie in a line along chromosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Genes of one chromosome form a linkage group",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Crossover frequency reflects distance between genes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "All genes are inherited independently",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "It was built by Morgan's school.",
+      "difficulty": 3,
+      "tags": ["theory"]
+    },
+    {
+      "id": "bio.general.t40.q11",
+      "type": "single",
+      "prompt": "An F1 male fruit fly BbVv (BV/bv) is test-crossed. Which offspring appear?",
+      "options": [
+        {
+          "text": "Only grey normal and black vestigial, 1 : 1",
+          "explanation": "Right: complete linkage in males."
+        },
+        {
+          "text": "Four classes 1 : 1 : 1 : 1",
+          "explanation": "That would mean independent genes."
+        },
+        {
+          "text": "Four classes with 17% recombinants",
+          "explanation": "That is the F1 female."
+        },
+        {
+          "text": "Only grey normal",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Male fruit flies don't cross over.",
+      "difficulty": 3,
+      "tags": ["experiment"]
+    },
+    {
+      "id": "bio.general.t40.q12",
+      "type": "true_false",
+      "prompt": "Crossing over is a source of combinative variation.",
+      "answer": true,
+      "explanation": "True. It creates new allele combinations on a chromosome.",
+      "difficulty": 2,
+      "tags": ["variation"]
+    }
+  ],
+  "sources": ["Linked inheritance. Morgan’s law."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and Griffiths, Introduction to Genetic Analysis, chapter 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
