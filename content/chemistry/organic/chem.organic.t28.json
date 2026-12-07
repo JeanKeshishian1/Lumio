@@ -1,0 +1,470 @@
+{
+  "id": "chem.organic.t28",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c01",
+  "number": 28,
+  "title": "Cycloalkanes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure of cycloalkanes",
+        "body": "**Cycloalkanes** are saturated hydrocarbons whose carbon atoms form a **ring**. Their general formula is **CₙH₂ₙ** (n ≥ 3), the same as for alkenes. The simplest are **cyclopropane** C₃H₆, **cyclobutane** C₄H₈, **cyclopentane** C₅H₁₀ and **cyclohexane** C₆H₁₂.\n\nAll ring carbons are sp³, so they \"want\" an angle of 109.5°. In the flat triangle of **cyclopropane** the angle is forced to **60°**, and in cyclobutane it is about 90°. These rings are **strained**: their bonds are weak and break easily. Larger rings are not flat. **Cyclohexane** folds into a **chair** shape in which every angle is close to 109.5°, so it is almost free of strain and as stable as an alkane.\n\nCyclopropane and cyclobutane are gases; cyclopentane and cyclohexane are liquids. Like alkanes, cycloalkanes are insoluble in water. Rings of five and six carbons (naphthenes) occur in oil. Cyclopropane was once used as an anaesthetic."
+      },
+      {
+        "heading": "Isomerism and naming",
+        "body": "Names use the prefix **cyclo-** with the name of the alkane with the same number of carbons. Substituents get the **lowest possible numbers**, for example **methylcyclopropane** or **1,2-dimethylcyclopentane**.\n\nCycloalkanes show several kinds of isomerism:\n\n- **Ring size**: C₅H₁₀ can be cyclopentane, methylcyclobutane, ethylcyclopropane or a dimethylcyclopropane.\n- **Position of substituents**: 1,1- and 1,2-dimethylcyclopropane.\n- **Between classes**: cycloalkanes and **alkenes** share the formula CₙH₂ₙ, so cyclobutane and but-1-ene are isomers.\n- **Cis–trans (geometric)**: groups can't rotate around a ring, so two substituents can be on the **same side** of the ring (**cis**) or on **opposite sides** (**trans**), as in cis- and trans-1,2-dimethylcyclopropane."
+      },
+      {
+        "heading": "How cycloalkanes are made",
+        "body": "- **From dihaloalkanes** with zinc (or sodium), closing the ring inside one molecule: Br–CH₂–CH₂–CH₂–Br + Zn → cyclopropane + ZnBr₂.\n- **Hydrogenation of benzene** over nickel or platinum on heating: C₆H₆ + 3H₂ → C₆H₁₂ (cyclohexane).\n- From **oil**, which contains cyclopentane and cyclohexane and their derivatives."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "**Small rings (C₃, C₄)**, being strained, react by **addition with ring opening**, a little like alkenes:\n\n- with hydrogen over Ni: cyclopropane + H₂ → CH₃–CH₂–CH₃ (propane); cyclobutane needs a higher temperature to give butane;\n- with bromine: cyclopropane + Br₂ → Br–CH₂–CH₂–CH₂–Br (1,3-dibromopropane);\n- with hydrogen bromide: cyclopropane + HBr → CH₃–CH₂–CH₂Br (1-bromopropane).\n\nUnlike alkenes, cyclopropane doesn't decolourise potassium permanganate solution.\n\n**Larger rings (C₅, C₆)** are unstrained and behave like **alkanes**: their typical reaction is **free-radical substitution**, for example C₆H₁₂ + Cl₂ → C₆H₁₁Cl + HCl (in light), giving chlorocyclohexane.\n\nOther reactions:\n\n- **Dehydrogenation** of cyclohexane gives benzene: C₆H₁₂ → C₆H₆ + 3H₂ (Pt or Pd, heat). This is how oil is turned into aromatic compounds.\n- **Combustion**: C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O."
+      }
+    ],
+    "keyPoints": [
+      "Cycloalkanes CₙH₂ₙ are saturated ring hydrocarbons, isomeric with alkenes.",
+      "Cyclopropane (60°) and cyclobutane are strained; cyclohexane takes a strain-free chair shape.",
+      "Isomerism: ring size, position of substituents, class (with alkenes) and cis–trans.",
+      "Made from dihaloalkanes with Zn or Na, by hydrogenating benzene, or from oil.",
+      "Small rings open by addition (H₂, Br₂, HBr); C₅ and C₆ rings undergo substitution like alkanes.",
+      "Cyclohexane dehydrogenates to benzene: C₆H₁₂ → C₆H₆ + 3H₂."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t28.f01",
+      "front": "General formula of cycloalkanes",
+      "back": "CₙH₂ₙ (n ≥ 3)."
+    },
+    {
+      "id": "chem.organic.t28.f02",
+      "front": "Smallest cycloalkane",
+      "back": "Cyclopropane, C₃H₆."
+    },
+    {
+      "id": "chem.organic.t28.f03",
+      "front": "Bond angle in cyclopropane",
+      "back": "60°: a strained ring."
+    },
+    {
+      "id": "chem.organic.t28.f04",
+      "front": "Shape of cyclohexane",
+      "back": "Chair, with angles near 109.5° (no strain)."
+    },
+    {
+      "id": "chem.organic.t28.f05",
+      "front": "Interclass isomers of cycloalkanes",
+      "back": "Alkenes (same formula CₙH₂ₙ)."
+    },
+    {
+      "id": "chem.organic.t28.f06",
+      "front": "Cis–trans isomers in rings",
+      "back": "Two groups on the same side (cis) or opposite sides (trans) of the ring."
+    },
+    {
+      "id": "chem.organic.t28.f07",
+      "front": "Cyclopropane from a dihaloalkane",
+      "back": "BrCH₂CH₂CH₂Br + Zn → C₃H₆ + ZnBr₂."
+    },
+    {
+      "id": "chem.organic.t28.f08",
+      "front": "Cyclohexane from benzene",
+      "back": "C₆H₆ + 3H₂ → C₆H₁₂ (Ni, heat)."
+    },
+    {
+      "id": "chem.organic.t28.f09",
+      "front": "Cyclopropane + H₂",
+      "back": "Propane (ring opens)."
+    },
+    {
+      "id": "chem.organic.t28.f10",
+      "front": "Cyclopropane + Br₂",
+      "back": "1,3-dibromopropane."
+    },
+    {
+      "id": "chem.organic.t28.f11",
+      "front": "Cyclopropane + HBr",
+      "back": "1-bromopropane."
+    },
+    {
+      "id": "chem.organic.t28.f12",
+      "front": "Typical reaction of cyclohexane",
+      "back": "Substitution: C₆H₁₂ + Cl₂ → C₆H₁₁Cl + HCl."
+    },
+    {
+      "id": "chem.organic.t28.f13",
+      "front": "Dehydrogenation of cyclohexane",
+      "back": "C₆H₁₂ → C₆H₆ + 3H₂ (Pt)."
+    },
+    {
+      "id": "chem.organic.t28.f14",
+      "front": "Cyclopropane and KMnO₄",
+      "back": "No reaction, unlike alkenes."
+    },
+    {
+      "id": "chem.organic.t28.f15",
+      "front": "Naphthenes",
+      "back": "Cyclopentane and cyclohexane compounds found in oil."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t28.e01",
+      "prompt": "What is the mass fraction of carbon in any cycloalkane? (Ar: C 12, H 1)",
+      "answer": 85.7,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "12 / 14 * 100",
+      "hints": ["For CₙH₂ₙ, each CH₂ unit has mass 14 and holds 12 of carbon."],
+      "solution": "ω(C) = 12n / 14n × 100% = 12 / 14 × 100% ≈ **85.7%**, whatever n is."
+    },
+    {
+      "id": "chem.organic.t28.e02",
+      "prompt": "A cycloalkane has a molar mass of 70 g/mol. How many carbon atoms are in its ring? (Ar: C 12, H 1)",
+      "answer": 5,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "70 / 14",
+      "hints": ["For CₙH₂ₙ, M = 14n."],
+      "solution": "14n = 70, so n = **5**: cyclopentane, C₅H₁₀."
+    },
+    {
+      "id": "chem.organic.t28.e03",
+      "prompt": "What volume of hydrogen (STP) is needed to turn 7.8 g of benzene into cyclohexane? (M(C₆H₆) = 78 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "7.8 / 78 * 3 * 22.4",
+      "hints": ["C₆H₆ + 3H₂ → C₆H₁₂."],
+      "solution": "n(C₆H₆) = 0.1 mol; n(H₂) = 0.3 mol; V = **6.72 L**."
+    },
+    {
+      "id": "chem.organic.t28.e04",
+      "prompt": "What volume of oxygen (STP) is needed to burn 8.4 g of cyclohexane? (M(C₆H₁₂) = 84 g/mol)",
+      "answer": 20.16,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "8.4 / 84 * 9 * 22.4",
+      "hints": ["C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O."],
+      "solution": "n(C₆H₁₂) = 0.1 mol; n(O₂) = 0.9 mol; V = **20.16 L**."
+    },
+    {
+      "id": "chem.organic.t28.e05",
+      "prompt": "What mass of 1,3-dibromopropane forms when 4.2 g of cyclopropane reacts with bromine? (M: C₃H₆ 42, C₃H₆Br₂ 202 g/mol)",
+      "answer": 20.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.2 / 42 * 202",
+      "hints": ["C₃H₆ + Br₂ → BrCH₂CH₂CH₂Br: 1 : 1."],
+      "solution": "n = 0.1 mol; m = 0.1 × 202 = **20.2 g**."
+    },
+    {
+      "id": "chem.organic.t28.e06",
+      "prompt": "What mass of cyclopropane can be made from 40.4 g of 1,3-dibromopropane and zinc? (M: C₃H₆Br₂ 202, C₃H₆ 42 g/mol)",
+      "answer": 8.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "40.4 / 202 * 42",
+      "hints": ["BrCH₂CH₂CH₂Br + Zn → C₃H₆ + ZnBr₂."],
+      "solution": "n = 0.2 mol; m = 0.2 × 42 = **8.4 g**."
+    },
+    {
+      "id": "chem.organic.t28.e07",
+      "prompt": "What volume of hydrogen (STP) is released when 16.8 g of cyclohexane is fully dehydrogenated to benzene? (M(C₆H₁₂) = 84 g/mol)",
+      "answer": 13.44,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "16.8 / 84 * 3 * 22.4",
+      "hints": ["C₆H₁₂ → C₆H₆ + 3H₂."],
+      "solution": "n(C₆H₁₂) = 0.2 mol; n(H₂) = 0.6 mol; V = **13.44 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t28.q01",
+      "type": "single",
+      "prompt": "What is the general formula of cycloalkanes?",
+      "options": [
+        {
+          "text": "CₙH₂ₙ",
+          "explanation": "Right."
+        },
+        {
+          "text": "CₙH₂ₙ₊₂",
+          "explanation": "That is alkanes."
+        },
+        {
+          "text": "CₙH₂ₙ₋₂",
+          "explanation": "That is alkynes and alkadienes."
+        },
+        {
+          "text": "CₙH₂ₙ₋₆",
+          "explanation": "That is benzene and its homologues."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Closing a ring removes two H atoms compared with the alkane.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t28.q02",
+      "type": "single",
+      "prompt": "Why does cyclopropane react much more easily than cyclohexane?",
+      "options": [
+        {
+          "text": "Its 60° angles strain the ring and weaken the bonds",
+          "explanation": "Right."
+        },
+        {
+          "text": "It contains a double bond",
+          "explanation": "It has only single bonds."
+        },
+        {
+          "text": "It is aromatic",
+          "explanation": "It isn't."
+        },
+        {
+          "text": "It has more hydrogen atoms",
+          "explanation": "It has fewer."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cyclohexane's chair shape keeps angles near 109.5°, so it has no such strain.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t28.q03",
+      "type": "true_false",
+      "prompt": "Cyclobutane and but-1-ene are isomers.",
+      "answer": true,
+      "explanation": "True. Both are C₄H₈: one is a ring, the other an alkene.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t28.q04",
+      "type": "multiple",
+      "prompt": "Which are isomers of cyclopentane? Select all that apply.",
+      "options": [
+        {
+          "text": "Methylcyclobutane",
+          "explanation": "Yes: C₅H₁₀."
+        },
+        {
+          "text": "Pent-1-ene",
+          "explanation": "Yes: C₅H₁₀."
+        },
+        {
+          "text": "Ethylcyclopropane",
+          "explanation": "Yes: C₅H₁₀."
+        },
+        {
+          "text": "Cyclohexane",
+          "explanation": "No: C₆H₁₂."
+        },
+        {
+          "text": "Pentane",
+          "explanation": "No: C₅H₁₂."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Isomers share the formula C₅H₁₀.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t28.q05",
+      "type": "single",
+      "prompt": "Why can 1,2-dimethylcyclopropane exist as cis and trans isomers?",
+      "options": [
+        {
+          "text": "Groups can't rotate around the ring, so they stay on the same or opposite sides",
+          "explanation": "Right."
+        },
+        {
+          "text": "It has a double bond",
+          "explanation": "It has none."
+        },
+        {
+          "text": "It has an asymmetric oxygen",
+          "explanation": "There is no oxygen."
+        },
+        {
+          "text": "The ring can open and close freely",
+          "explanation": "It doesn't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A ring, like a double bond, blocks rotation.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t28.q06",
+      "type": "matching",
+      "prompt": "Match each reaction of cyclopropane to its product.",
+      "pairs": [
+        {
+          "left": "+ H₂ (Ni)",
+          "right": "Propane"
+        },
+        {
+          "left": "+ Br₂",
+          "right": "1,3-dibromopropane"
+        },
+        {
+          "left": "+ HBr",
+          "right": "1-bromopropane"
+        }
+      ],
+      "explanation": "The strained ring opens and the reagent adds to the ends.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t28.q07",
+      "type": "single",
+      "prompt": "What is the typical reaction of cyclohexane with chlorine in light?",
+      "options": [
+        {
+          "text": "Substitution, giving chlorocyclohexane and HCl",
+          "explanation": "Right: like an alkane."
+        },
+        {
+          "text": "Addition with ring opening",
+          "explanation": "Six-membered rings are not strained."
+        },
+        {
+          "text": "No reaction at all",
+          "explanation": "It reacts in light."
+        },
+        {
+          "text": "Polymerisation",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Large, unstrained rings react like alkanes.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t28.q08",
+      "type": "fill_blank",
+      "prompt": "Dehydrogenation of cyclohexane gives ___.",
+      "answer": ["benzene", "C6H6", "C₆H₆"],
+      "explanation": "C₆H₁₂ → C₆H₆ + 3H₂ over platinum on heating.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t28.q09",
+      "type": "multiple",
+      "prompt": "Which reactions give a cycloalkane? Select all that apply.",
+      "options": [
+        {
+          "text": "BrCH₂CH₂CH₂Br + Zn",
+          "explanation": "Yes: cyclopropane."
+        },
+        {
+          "text": "C₆H₆ + 3H₂ (Ni)",
+          "explanation": "Yes: cyclohexane."
+        },
+        {
+          "text": "CH₃COONa + NaOH",
+          "explanation": "No: that gives methane."
+        },
+        {
+          "text": "Cyclohexane → benzene + H₂",
+          "explanation": "No: that destroys a cycloalkane."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Ring closure of a dihaloalkane and hydrogenation of benzene both give cycloalkanes.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t28.q10",
+      "type": "true_false",
+      "prompt": "Cyclopropane decolourises potassium permanganate solution, just like an alkene.",
+      "answer": false,
+      "explanation": "False. Cyclopropane adds bromine, but it doesn't react with KMnO₄; that is one way to tell it from propene.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t28.q11",
+      "type": "single",
+      "prompt": "What is the name of a five-carbon ring with one CH₃ group?",
+      "options": [
+        {
+          "text": "Methylcyclopentane",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cyclohexane",
+          "explanation": "That has six ring carbons and no branch."
+        },
+        {
+          "text": "Methylpentane",
+          "explanation": "That is an open chain."
+        },
+        {
+          "text": "Cyclopentene",
+          "explanation": "That has a double bond."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Substituent name + cyclo + parent ring name.",
+      "difficulty": 1,
+      "tags": ["nomenclature"]
+    },
+    {
+      "id": "chem.organic.t28.q12",
+      "type": "ordering",
+      "prompt": "Order these rings from most strained to least strained.",
+      "items": ["Cyclopropane", "Cyclobutane", "Cyclopentane", "Cyclohexane"],
+      "explanation": "Strain falls as the angles approach 109.5°.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t28.q13",
+      "type": "numeric",
+      "prompt": "What is the molar mass of cyclohexane, C₆H₁₂? (Ar: C 12, H 1)",
+      "answer": 84,
+      "unit": "g/mol",
+      "tolerance": 0.1,
+      "check": "6 * 12 + 12",
+      "explanation": "M = 6 × 12 + 12 × 1 = 84 g/mol.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Cycloalkanes. Structure, isomerism, nomenclature. Preparing methods and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 4, and IUPAC nomenclature rules; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
