@@ -1,0 +1,133 @@
+{
+  "id": "bio.general.c04.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t10", "bio.general.t11"],
+  "questions": [
+    {
+      "id": "bio.general.c04.pair1.q01",
+      "type": "single",
+      "prompt": "A macrophage engulfs a bacterium. Which two organelles' membranes fuse to digest it?",
+      "options": [
+        {
+          "text": "The phagosome and a lysosome",
+          "explanation": "Right: forming a digestive vacuole."
+        },
+        {
+          "text": "The nucleus and the ER",
+          "explanation": "No."
+        },
+        {
+          "text": "Two mitochondria",
+          "explanation": "No."
+        },
+        {
+          "text": "The Golgi apparatus and a chloroplast",
+          "explanation": "Animal cells have no chloroplasts."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Lysosome enzymes then digest the bacterium.",
+      "difficulty": 2,
+      "tags": ["phagocytosis", "lysosomes"]
+    },
+    {
+      "id": "bio.general.c04.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each process to the organelle mainly involved.",
+      "pairs": [
+        {
+          "left": "Exocytosis of enzymes",
+          "right": "Golgi apparatus"
+        },
+        {
+          "left": "Digesting engulfed bacteria",
+          "right": "Lysosome"
+        },
+        {
+          "left": "Supplying ATP for endocytosis",
+          "right": "Mitochondrion"
+        }
+      ],
+      "explanation": "Bulk transport needs several organelles working together.",
+      "difficulty": 2,
+      "tags": ["organelles"]
+    },
+    {
+      "id": "bio.general.c04.pair1.q03",
+      "type": "true_false",
+      "prompt": "Lysosomes are made by the Golgi apparatus.",
+      "answer": true,
+      "explanation": "True. They bud off its sacs filled with enzymes.",
+      "difficulty": 2,
+      "tags": ["origin"]
+    },
+    {
+      "id": "bio.general.c04.pair1.q04",
+      "type": "multiple",
+      "prompt": "Which processes use ATP made by mitochondria? Select all that apply.",
+      "options": [
+        {
+          "text": "Phagocytosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pinocytosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Exocytosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Simple diffusion of O₂",
+          "explanation": "No: passive."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Bulk transport moves the membrane, which takes energy.",
+      "difficulty": 2,
+      "tags": ["energy"]
+    },
+    {
+      "id": "bio.general.c04.pair1.q05",
+      "type": "single",
+      "prompt": "How do the processes in lysosomes after phagocytosis and in autophagy differ?",
+      "options": [
+        {
+          "text": "Phagocytosis digests material from outside; autophagy digests the cell's own parts",
+          "explanation": "Right."
+        },
+        {
+          "text": "Autophagy happens only in plants",
+          "explanation": "No."
+        },
+        {
+          "text": "Phagocytosis uses no enzymes",
+          "explanation": "It uses lysosome enzymes."
+        },
+        {
+          "text": "They are the same",
+          "explanation": "The source of the material differs."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both use lysosome enzymes.",
+      "difficulty": 3,
+      "tags": ["autophagy"]
+    },
+    {
+      "id": "bio.general.c04.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "The fluid inside the inner mitochondrial membrane, holding DNA and ribosomes, is the ___.",
+      "answer": ["matrix"],
+      "explanation": "In chloroplasts the matching space is the stroma.",
+      "difficulty": 2,
+      "tags": ["mitochondria"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4, 5 and 8)",
+    "reviewedAt": "2026-12-07"
+  }
+}
