@@ -112,7 +112,8 @@ self.addEventListener("push", (event) => {
       body: message.body,
       tag: message.tag,
       icon: "/icons/icon-192.png",
-      badge: "/icons/icon-192.png",
+      // A white silhouette: Android draws the badge from its alpha only.
+      badge: "/icons/badge-96.png",
       data: { url: message.url },
     }),
   );
