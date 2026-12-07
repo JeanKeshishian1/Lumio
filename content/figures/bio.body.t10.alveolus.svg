@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250">
+  <!-- One alveolus with a capillary running round it, much enlarged. -->
+  <!-- Bronchiole leading in -->
+  <path class="tube" d="M170 8V60"/>
+  <path class="tube-sky" d="M170 8V60"/>
+  <!-- Capillary: oxygen-poor blood comes in, oxygen-rich blood leaves -->
+  <path class="tube" d="M10 220Q60 220 80 170Q96 126 92 110"/>
+  <path class="tube-sky" d="M10 220Q60 220 80 170Q96 126 92 110"/>
+  <path class="tube" d="M92 110Q96 70 170 66Q244 70 248 110Q244 126 260 170Q280 220 330 220"/>
+  <path class="tube-rose" d="M92 110Q96 70 170 66Q244 70 248 110Q244 126 260 170Q280 220 330 220"/>
+  <!-- Alveolus (air sac), wall one cell thick -->
+  <circle class="surface" cx="170" cy="140" r="70"/>
+  <circle class="thin" cx="170" cy="140" r="64"/>
+  <path class="surface no-line" d="M160 60H180V80H160Z"/>
+  <path d="M160 66V78M180 66V78"/>
+  <!-- Diffusion arrows -->
+  <path class="sky-ink bold" d="M150 128L102 128"/>
+  <path class="sky-ink ink" d="M106 122L96 128L106 134Z"/>
+  <path class="rose-ink bold" d="M100 160L146 160"/>
+  <path class="rose-ink ink" d="M142 154L152 160L142 166Z"/>
+  <text x="130" y="120" text-anchor="middle">O₂</text>
+  <text x="126" y="186" text-anchor="middle">CO₂</text>
+  <text class="small" x="192" y="136" text-anchor="middle">Air in</text>
+  <text class="small" x="192" y="151" text-anchor="middle">the alveolus</text>
+  <!-- Labels -->
+  <text class="small" x="182" y="22">Bronchiole</text>
+  <text class="small" x="8" y="244">Blood in: low O₂</text>
+  <text class="small" x="332" y="244" text-anchor="end">Blood out: rich in O₂</text>
+  <path class="lead" d="M230 116L282 96"/>
+  <text class="small" x="284" y="80">Wall,</text>
+  <text class="small" x="284" y="94">one cell</text>
+  <text class="small" x="284" y="108">thick</text>
+  <path class="lead" d="M96 100L60 70"/>
+  <text class="small" x="8" y="62">Capillary</text>
+</svg>
