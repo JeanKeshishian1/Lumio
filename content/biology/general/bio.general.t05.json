@@ -1,0 +1,412 @@
+{
+  "id": "bio.general.t05",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c02",
+  "number": 5,
+  "title": "Viruses and bacteriophages",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Discovery and nature of viruses",
+        "body": "In **1892** the Russian botanist **Dmitri Ivanovsky** showed that **tobacco mosaic disease** is passed on by sap even after it has gone through a filter that stops all bacteria. The agent was something far smaller. In 1898 **Martinus Beijerinck** called it a **virus** (Latin for \"poison\").\n\nViruses are **non-cellular** forms of life:\n\n- they are tiny, mostly **20–300 nm**, so they can only be seen with an **electron microscope**;\n- they contain **only one kind of nucleic acid, DNA or RNA**, never both;\n- they have **no metabolism of their own**: no ribosomes, no enzymes for making energy;\n- they reproduce **only inside living cells**, so all viruses are **obligate intracellular parasites**.\n\nOutside a cell a virus is an inert particle (a **virion**); some can even be crystallised, like a chemical. Inside a cell it behaves as a living thing, which is why viruses sit on the border between living and non-living."
+      },
+      {
+        "heading": "Structure",
+        "body": "A simple virus is a **nucleic acid** (its genome) wrapped in a protein coat, the **capsid**, built from many repeating protein units (**capsomeres**). The capsid protects the genome and helps the virus attach to the right cells.\n\nMany viruses (influenza, HIV, herpes) also have an **envelope**: a lipid membrane taken from the host cell as they leave it, studded with viral proteins that recognise new host cells.\n\nViruses are very **specific**: each one infects only certain organisms and cell types, because its surface proteins must fit **receptors** on the host cell."
+      },
+      {
+        "heading": "How a virus multiplies",
+        "body": "1. **Attachment** to receptors on the host cell.\n2. **Entry** of the virus or its nucleic acid (by injection, by endocytosis or by fusing its envelope with the membrane).\n3. **Release of the genome** from the capsid.\n4. **Copying**: the cell's own ribosomes, enzymes, nucleotides and amino acids are used to copy the viral nucleic acid and make viral proteins.\n5. **Assembly** of new virus particles.\n6. **Exit** of tens to thousands of new viruses, either by bursting the cell (**lysis**) or by **budding** through its membrane.\n\n**Retroviruses**, such as **HIV**, have RNA. Their enzyme **reverse transcriptase** copies this RNA into DNA, which is built into the host's DNA. HIV attacks **helper T lymphocytes**, weakening immunity and leading to **AIDS**."
+      },
+      {
+        "heading": "Bacteriophages",
+        "body": "**Bacteriophages** (\"bacteria eaters\"), discovered by Frederick Twort (1915) and Félix d'Hérelle (1917), are viruses that infect **bacteria**. The best studied, **phage T4**, has:\n\n- a **head** (a many-sided protein capsid) containing **DNA**;\n- a hollow **tail** with a contractile **sheath**;\n- a **base plate** with **tail fibres** that grip the bacterial wall.\n\nThe phage attaches to the bacterium, an enzyme in its tail makes a hole in the wall, the sheath contracts and **only the DNA is injected**, like a syringe; the empty protein coat stays outside. In the **lytic cycle**, the bacterium makes new phages and **bursts** within about half an hour, releasing a hundred or more. In the **lysogenic cycle**, the phage DNA is built into the bacterial chromosome and copied with it for many generations before turning lytic.\n\nPhages are used to **treat** some bacterial infections (phage therapy) and as tools in genetic engineering."
+      },
+      {
+        "heading": "Viruses and disease",
+        "body": "Viral diseases of humans include **influenza, measles, mumps, chickenpox, polio, rabies, hepatitis, AIDS** and **COVID-19**; of plants, **tobacco mosaic**; of animals, foot-and-mouth disease.\n\n**Antibiotics don't work against viruses**, because viruses have none of the bacterial structures antibiotics attack. Viral diseases are prevented by **vaccination** (the first vaccine, against smallpox, was Edward Jenner's in 1796; smallpox was declared eradicated in 1980) and by hygiene, and some are treated with **antiviral drugs**. Infected cells also make **interferons**, proteins that help neighbouring cells resist viruses."
+      }
+    ],
+    "keyPoints": [
+      "Viruses were discovered by Ivanovsky (1892) in tobacco mosaic disease; they pass through bacterial filters.",
+      "Viruses are non-cellular, 20–300 nm, contain DNA or RNA (never both), and reproduce only inside cells.",
+      "A virus = nucleic acid + protein capsid; some also have a lipid envelope from the host.",
+      "Cycle: attach, enter, release genome, copy using the host's machinery, assemble, exit (lysis or budding).",
+      "Bacteriophages infect bacteria; T4 injects only its DNA through its tail; lytic vs lysogenic cycles.",
+      "HIV is a retrovirus (reverse transcriptase); antibiotics don't work on viruses, vaccines prevent them."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t05.f01",
+      "front": "Who discovered viruses",
+      "back": "Dmitri Ivanovsky, 1892 (tobacco mosaic disease)."
+    },
+    {
+      "id": "bio.general.t05.f02",
+      "front": "Size of viruses",
+      "back": "Mostly 20–300 nm: electron microscope only."
+    },
+    {
+      "id": "bio.general.t05.f03",
+      "front": "Nucleic acid of a virus",
+      "back": "Either DNA or RNA, never both."
+    },
+    {
+      "id": "bio.general.t05.f04",
+      "front": "Capsid",
+      "back": "The protein coat around the viral genome, made of capsomeres."
+    },
+    {
+      "id": "bio.general.t05.f05",
+      "front": "Viral envelope",
+      "back": "A lipid membrane taken from the host cell, with viral proteins."
+    },
+    {
+      "id": "bio.general.t05.f06",
+      "front": "Why viruses are obligate parasites",
+      "back": "They have no metabolism or ribosomes of their own."
+    },
+    {
+      "id": "bio.general.t05.f07",
+      "front": "Steps of viral reproduction",
+      "back": "Attach, enter, uncoat, copy, assemble, exit."
+    },
+    {
+      "id": "bio.general.t05.f08",
+      "front": "Retrovirus",
+      "back": "RNA virus that makes DNA with reverse transcriptase (e.g. HIV)."
+    },
+    {
+      "id": "bio.general.t05.f09",
+      "front": "Cells HIV attacks",
+      "back": "Helper T lymphocytes."
+    },
+    {
+      "id": "bio.general.t05.f10",
+      "front": "Bacteriophage",
+      "back": "A virus that infects bacteria."
+    },
+    {
+      "id": "bio.general.t05.f11",
+      "front": "Parts of phage T4",
+      "back": "Head with DNA, tail with sheath, base plate, tail fibres."
+    },
+    {
+      "id": "bio.general.t05.f12",
+      "front": "What a phage injects",
+      "back": "Only its DNA; the protein coat stays outside."
+    },
+    {
+      "id": "bio.general.t05.f13",
+      "front": "Lytic vs lysogenic cycle",
+      "back": "Bacterium bursts quickly vs phage DNA hides in the chromosome."
+    },
+    {
+      "id": "bio.general.t05.f14",
+      "front": "Why antibiotics don't cure flu",
+      "back": "Viruses lack the bacterial targets antibiotics attack."
+    },
+    {
+      "id": "bio.general.t05.f15",
+      "front": "First vaccine",
+      "back": "Jenner's smallpox vaccine, 1796."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t05.q01",
+      "type": "single",
+      "prompt": "Who discovered viruses, studying tobacco mosaic disease in 1892?",
+      "options": [
+        {
+          "text": "Dmitri Ivanovsky",
+          "explanation": "Right."
+        },
+        {
+          "text": "Louis Pasteur",
+          "explanation": "He worked on rabies and microbes, not on this discovery."
+        },
+        {
+          "text": "Robert Hooke",
+          "explanation": "He named cells in 1665."
+        },
+        {
+          "text": "Edward Jenner",
+          "explanation": "He made the first vaccine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The agent passed through filters that stop bacteria.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t05.q02",
+      "type": "multiple",
+      "prompt": "Which statements about viruses are true? Select all that apply.",
+      "options": [
+        {
+          "text": "They have no cells",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They reproduce only inside living cells",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They contain either DNA or RNA",
+          "explanation": "Yes, never both."
+        },
+        {
+          "text": "They have their own ribosomes",
+          "explanation": "No: they use the host's."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Without ribosomes or metabolism they depend completely on a host.",
+      "difficulty": 2,
+      "tags": ["nature"]
+    },
+    {
+      "id": "bio.general.t05.q03",
+      "type": "true_false",
+      "prompt": "Viruses can be seen with an ordinary light microscope.",
+      "answer": false,
+      "explanation": "False. At 20–300 nm they are below its 0.2 µm limit.",
+      "difficulty": 1,
+      "tags": ["nature"]
+    },
+    {
+      "id": "bio.general.t05.q04",
+      "type": "fill_blank",
+      "prompt": "The protein coat that surrounds a virus's nucleic acid is called the ___.",
+      "answer": ["capsid"],
+      "explanation": "It is built from many capsomeres.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "bio.general.t05.q05",
+      "type": "ordering",
+      "prompt": "Put the steps of viral reproduction in order.",
+      "items": [
+        "Attachment to the host cell",
+        "Entry of the genome",
+        "Copying of nucleic acid and making of proteins",
+        "Assembly of new viruses",
+        "Release from the cell"
+      ],
+      "explanation": "The host cell's machinery does the copying.",
+      "difficulty": 2,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.general.t05.q06",
+      "type": "single",
+      "prompt": "Why does a given virus infect only certain kinds of cells?",
+      "options": [
+        {
+          "text": "Its surface proteins must fit receptors on the host cell",
+          "explanation": "Right."
+        },
+        {
+          "text": "It can only swim to nearby cells",
+          "explanation": "Viruses don't swim."
+        },
+        {
+          "text": "Other cells have no DNA",
+          "explanation": "Most cells have DNA."
+        },
+        {
+          "text": "It is too large to enter most cells",
+          "explanation": "Size is not the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Like a key in a lock, attachment needs matching receptors.",
+      "difficulty": 2,
+      "tags": ["specificity"]
+    },
+    {
+      "id": "bio.general.t05.q07",
+      "type": "matching",
+      "prompt": "Match each part of phage T4 to its job.",
+      "pairs": [
+        {
+          "left": "Head",
+          "right": "Holds the DNA"
+        },
+        {
+          "left": "Tail sheath",
+          "right": "Contracts to inject the DNA"
+        },
+        {
+          "left": "Tail fibres",
+          "right": "Grip the bacterial wall"
+        }
+      ],
+      "explanation": "The phage works like a tiny syringe.",
+      "difficulty": 2,
+      "tags": ["phage"]
+    },
+    {
+      "id": "bio.general.t05.q08",
+      "type": "single",
+      "prompt": "What enters the bacterium when phage T4 infects it?",
+      "options": [
+        {
+          "text": "Only the DNA",
+          "explanation": "Right: the protein coat stays outside."
+        },
+        {
+          "text": "The whole phage",
+          "explanation": "Only the DNA goes in."
+        },
+        {
+          "text": "Only the protein coat",
+          "explanation": "The coat stays outside."
+        },
+        {
+          "text": "RNA and ribosomes",
+          "explanation": "T4 has DNA and no ribosomes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This showed that DNA, not protein, carries the genetic instructions.",
+      "difficulty": 2,
+      "tags": ["phage"]
+    },
+    {
+      "id": "bio.general.t05.q09",
+      "type": "matching",
+      "prompt": "Match each phage cycle to what happens.",
+      "pairs": [
+        {
+          "left": "Lytic cycle",
+          "right": "New phages are made and the bacterium bursts"
+        },
+        {
+          "left": "Lysogenic cycle",
+          "right": "Phage DNA is built into the bacterial chromosome"
+        },
+        {
+          "left": "Phage therapy",
+          "right": "Phages are used to kill disease bacteria"
+        }
+      ],
+      "explanation": "Lysogenic phages can later switch to the lytic cycle.",
+      "difficulty": 3,
+      "tags": ["phage"]
+    },
+    {
+      "id": "bio.general.t05.q10",
+      "type": "single",
+      "prompt": "What does the enzyme reverse transcriptase of HIV do?",
+      "options": [
+        {
+          "text": "Copies the viral RNA into DNA",
+          "explanation": "Right: the reverse of transcription."
+        },
+        {
+          "text": "Copies DNA into RNA",
+          "explanation": "That is normal transcription."
+        },
+        {
+          "text": "Digests the cell membrane",
+          "explanation": "Not its job."
+        },
+        {
+          "text": "Makes the protein coat",
+          "explanation": "Ribosomes make proteins."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The DNA copy is then built into the host's chromosome.",
+      "difficulty": 3,
+      "tags": ["HIV"]
+    },
+    {
+      "id": "bio.general.t05.q11",
+      "type": "true_false",
+      "prompt": "Antibiotics cure influenza.",
+      "answer": false,
+      "explanation": "False. Influenza is a viral disease; antibiotics act on bacteria.",
+      "difficulty": 1,
+      "tags": ["disease"]
+    },
+    {
+      "id": "bio.general.t05.q12",
+      "type": "multiple",
+      "prompt": "Which diseases are caused by viruses? Select all that apply.",
+      "options": [
+        {
+          "text": "Measles",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rabies",
+          "explanation": "Yes."
+        },
+        {
+          "text": "AIDS",
+          "explanation": "Yes: HIV."
+        },
+        {
+          "text": "Tuberculosis",
+          "explanation": "No: a bacterial disease."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Tuberculosis is caused by Mycobacterium tuberculosis.",
+      "difficulty": 2,
+      "tags": ["disease"]
+    },
+    {
+      "id": "bio.general.t05.q13",
+      "type": "single",
+      "prompt": "What is the main way to prevent viral diseases such as measles and polio?",
+      "options": [
+        {
+          "text": "Vaccination",
+          "explanation": "Right."
+        },
+        {
+          "text": "Antibiotics",
+          "explanation": "They don't act on viruses."
+        },
+        {
+          "text": "Vitamin C only",
+          "explanation": "Not a reliable prevention."
+        },
+        {
+          "text": "Bacteriophages",
+          "explanation": "Phages infect bacteria, not human viruses."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Vaccination wiped out smallpox by 1980.",
+      "difficulty": 2,
+      "tags": ["prevention"]
+    }
+  ],
+  "sources": ["Non-cellular forms of life (viruses and bacteriophages)."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 21, and OpenStax Microbiology, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
