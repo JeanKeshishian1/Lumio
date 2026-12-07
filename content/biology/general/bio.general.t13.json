@@ -1,0 +1,414 @@
+{
+  "id": "bio.general.t13",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c05",
+  "number": 13,
+  "title": "Cell inclusions",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What inclusions are",
+        "body": "**Inclusions** are **non-permanent** parts of the cytoplasm: substances that a cell **stores, secretes or gets rid of**. Unlike organelles, they have no fixed structure of their own and do no work; they **appear and disappear** depending on the cell's metabolism. A liver cell fills with glycogen after a meal and uses it up during fasting.\n\nInclusions are usually seen as **granules, droplets or crystals**. They are grouped by their role into **storage**, **secretory**, **excretory** and **pigment** inclusions."
+      },
+      {
+        "heading": "Storage inclusions",
+        "body": "Storage inclusions are **reserves of nutrients** the cell can use later.\n\n- **Carbohydrates.** Plant cells store **starch grains**, usually inside leucoplasts. Their shape and layered pattern differ between species (potato, wheat, rice), so starch grains can be identified under a microscope. Iodine stains them blue. Animal and fungal cells store **glycogen granules**, mostly in **liver** and **muscle** cells.\n- **Lipids.** **Fat droplets** fill the cells of fat tissue (adipocytes) and are common in oily seeds (sunflower, flax) and in many protists.\n- **Proteins.** Seeds store protein as **aleurone grains** (for example in the outer layer of wheat and other cereal grains); egg cells store **yolk granules**, which feed the developing embryo."
+      },
+      {
+        "heading": "Secretory and excretory inclusions",
+        "body": "**Secretory inclusions** are products the cell has made **for export**, waiting in vesicles to be released by exocytosis. Examples are the **zymogen granules** of pancreas cells (digestive enzymes not yet active), granules of **hormones** in endocrine cells, and **mucus** droplets in goblet cells.\n\n**Excretory inclusions** are **wastes** of metabolism that the cell can't use. Plant cells have no excretory organs, so they often lay down wastes as **crystals**, for example **calcium oxalate** crystals (needle-like or star-shaped) in the vacuoles of leaves and stems. Animal cells usually pass wastes out quickly, so such inclusions are less common."
+      },
+      {
+        "heading": "Pigment inclusions",
+        "body": "**Pigments** give cells colour:\n\n- **melanin**, the dark brown pigment of skin, hair and the iris, protects against ultraviolet light;\n- **lipofuscin**, the yellow-brown \"age pigment\", builds up in long-lived cells such as nerve and heart muscle cells as they grow old;\n- in plants, pigments like **anthocyanins** dissolved in the cell sap colour flowers, fruits and beetroot red, blue or violet.\n\n(Chlorophyll and carotenoids are not inclusions: they are part of plastids, which are organelles.)"
+      },
+      {
+        "heading": "Inclusions versus organelles",
+        "body": "| | Organelles | Inclusions |\n|---|---|---|\n| Permanence | Permanent | Temporary |\n| Structure | Organised, often with membranes | Simple granules, droplets, crystals |\n| Role | Carry out functions | Stored, secreted or waste substances |\n| Examples | Mitochondria, ribosomes, Golgi | Starch grains, fat droplets, glycogen, melanin |"
+      }
+    ],
+    "keyPoints": [
+      "Inclusions are temporary substances in the cytoplasm that appear and disappear with metabolism.",
+      "Storage: starch grains (plants), glycogen (animals, fungi), fat droplets, protein (aleurone, yolk).",
+      "Secretory inclusions wait for export, like zymogen granules and hormone granules.",
+      "Excretory inclusions are wastes, such as calcium oxalate crystals in plant cells.",
+      "Pigments include melanin, lipofuscin and anthocyanins in cell sap.",
+      "Organelles are permanent structures that do work; inclusions are what the cell stores or discards."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t13.f01",
+      "front": "Cell inclusions",
+      "back": "Temporary substances in the cytoplasm: stores, secretions, wastes, pigments."
+    },
+    {
+      "id": "bio.general.t13.f02",
+      "front": "Storage carbohydrate inclusions in plants",
+      "back": "Starch grains."
+    },
+    {
+      "id": "bio.general.t13.f03",
+      "front": "Storage carbohydrate inclusions in animals",
+      "back": "Glycogen granules (liver, muscle)."
+    },
+    {
+      "id": "bio.general.t13.f04",
+      "front": "Lipid inclusions",
+      "back": "Fat droplets, e.g. in fat cells and oily seeds."
+    },
+    {
+      "id": "bio.general.t13.f05",
+      "front": "Protein inclusions in seeds",
+      "back": "Aleurone grains."
+    },
+    {
+      "id": "bio.general.t13.f06",
+      "front": "Protein inclusions in eggs",
+      "back": "Yolk granules."
+    },
+    {
+      "id": "bio.general.t13.f07",
+      "front": "Zymogen granules",
+      "back": "Stored, inactive digestive enzymes in pancreas cells."
+    },
+    {
+      "id": "bio.general.t13.f08",
+      "front": "Excretory inclusions in plants",
+      "back": "Calcium oxalate crystals."
+    },
+    {
+      "id": "bio.general.t13.f09",
+      "front": "Melanin",
+      "back": "Dark pigment of skin and hair; protects against UV."
+    },
+    {
+      "id": "bio.general.t13.f10",
+      "front": "Lipofuscin",
+      "back": "\"Age pigment\" that builds up in old long-lived cells."
+    },
+    {
+      "id": "bio.general.t13.f11",
+      "front": "Anthocyanins",
+      "back": "Red, blue, violet pigments in plant cell sap."
+    },
+    {
+      "id": "bio.general.t13.f12",
+      "front": "Why starch grains help identify plants",
+      "back": "Their shape differs between species."
+    },
+    {
+      "id": "bio.general.t13.f13",
+      "front": "Organelle vs inclusion",
+      "back": "Permanent, does work vs temporary, stored or waste substance."
+    },
+    {
+      "id": "bio.general.t13.f14",
+      "front": "Iodine test on starch grains",
+      "back": "They turn blue."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t13.q01",
+      "type": "single",
+      "prompt": "What are cell inclusions?",
+      "options": [
+        {
+          "text": "Temporary substances stored, secreted or discarded by the cell",
+          "explanation": "Right."
+        },
+        {
+          "text": "Permanent organelles with membranes",
+          "explanation": "That describes organelles."
+        },
+        {
+          "text": "Parts of the nucleus",
+          "explanation": "They are in the cytoplasm."
+        },
+        {
+          "text": "Viruses inside the cell",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They appear and disappear with the cell's metabolism.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t13.q02",
+      "type": "matching",
+      "prompt": "Match each inclusion to its type.",
+      "pairs": [
+        {
+          "left": "Glycogen granules",
+          "right": "Storage"
+        },
+        {
+          "left": "Zymogen granules",
+          "right": "Secretory"
+        },
+        {
+          "left": "Calcium oxalate crystals",
+          "right": "Excretory"
+        },
+        {
+          "left": "Melanin",
+          "right": "Pigment"
+        }
+      ],
+      "explanation": "Inclusions are grouped by their role.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t13.q03",
+      "type": "single",
+      "prompt": "In which cells are glycogen granules most plentiful?",
+      "options": [
+        {
+          "text": "Liver and muscle cells",
+          "explanation": "Right."
+        },
+        {
+          "text": "Leaf cells",
+          "explanation": "Plants store starch."
+        },
+        {
+          "text": "Red blood cells",
+          "explanation": "No."
+        },
+        {
+          "text": "Bacteria",
+          "explanation": "Not a typical answer."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Glycogen is the animal store of glucose.",
+      "difficulty": 2,
+      "tags": ["storage"]
+    },
+    {
+      "id": "bio.general.t13.q04",
+      "type": "true_false",
+      "prompt": "Starch grains of potato and wheat look different under the microscope.",
+      "answer": true,
+      "explanation": "True. Their shape and layers are typical of each species.",
+      "difficulty": 2,
+      "tags": ["storage"]
+    },
+    {
+      "id": "bio.general.t13.q05",
+      "type": "multiple",
+      "prompt": "Which are storage inclusions? Select all that apply.",
+      "options": [
+        {
+          "text": "Starch grains",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fat droplets",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Yolk granules",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Ribosomes",
+          "explanation": "No: an organelle."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Storage inclusions are reserves of carbohydrate, fat or protein.",
+      "difficulty": 2,
+      "tags": ["storage"]
+    },
+    {
+      "id": "bio.general.t13.q06",
+      "type": "fill_blank",
+      "prompt": "Protein grains stored in seeds, such as cereal grains, are called ___ grains.",
+      "answer": ["aleurone"],
+      "explanation": "They feed the seedling when the seed germinates.",
+      "difficulty": 2,
+      "tags": ["storage"]
+    },
+    {
+      "id": "bio.general.t13.q07",
+      "type": "single",
+      "prompt": "Why do plant cells often store wastes as crystals?",
+      "options": [
+        {
+          "text": "Plants have no excretory organs",
+          "explanation": "Right."
+        },
+        {
+          "text": "Crystals make photosynthesis faster",
+          "explanation": "No."
+        },
+        {
+          "text": "Crystals are a food store",
+          "explanation": "They are wastes."
+        },
+        {
+          "text": "Animal cells do this more",
+          "explanation": "Plants do it more."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Calcium oxalate is a common example.",
+      "difficulty": 2,
+      "tags": ["excretory"]
+    },
+    {
+      "id": "bio.general.t13.q08",
+      "type": "single",
+      "prompt": "Which pigment protects skin cells from ultraviolet light?",
+      "options": [
+        {
+          "text": "Melanin",
+          "explanation": "Right."
+        },
+        {
+          "text": "Chlorophyll",
+          "explanation": "A plant pigment in chloroplasts."
+        },
+        {
+          "text": "Lipofuscin",
+          "explanation": "The age pigment."
+        },
+        {
+          "text": "Anthocyanin",
+          "explanation": "A plant cell sap pigment."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Melanin absorbs UV.",
+      "difficulty": 2,
+      "tags": ["pigment"]
+    },
+    {
+      "id": "bio.general.t13.q09",
+      "type": "true_false",
+      "prompt": "Chlorophyll is a pigment inclusion.",
+      "answer": false,
+      "explanation": "False. Chlorophyll is part of chloroplasts, which are organelles.",
+      "difficulty": 3,
+      "tags": ["pigment"]
+    },
+    {
+      "id": "bio.general.t13.q10",
+      "type": "single",
+      "prompt": "Zymogen granules in pancreas cells are…",
+      "options": [
+        {
+          "text": "Stored digestive enzymes waiting for secretion",
+          "explanation": "Right."
+        },
+        {
+          "text": "Fat reserves",
+          "explanation": "No."
+        },
+        {
+          "text": "Waste crystals",
+          "explanation": "No."
+        },
+        {
+          "text": "Pigments",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They leave the cell by exocytosis.",
+      "difficulty": 2,
+      "tags": ["secretory"]
+    },
+    {
+      "id": "bio.general.t13.q11",
+      "type": "matching",
+      "prompt": "Match each inclusion to where it is typically found.",
+      "pairs": [
+        {
+          "left": "Fat droplets",
+          "right": "Fat tissue cells"
+        },
+        {
+          "left": "Yolk granules",
+          "right": "Egg cells"
+        },
+        {
+          "left": "Lipofuscin",
+          "right": "Ageing nerve and heart cells"
+        },
+        {
+          "left": "Anthocyanins",
+          "right": "Beetroot cell sap"
+        }
+      ],
+      "explanation": "Each cell stores what its role needs.",
+      "difficulty": 2,
+      "tags": ["examples"]
+    },
+    {
+      "id": "bio.general.t13.q12",
+      "type": "ordering",
+      "prompt": "Put the changes in a liver cell in order, starting after a meal.",
+      "items": [
+        "Blood glucose rises",
+        "Glycogen granules build up",
+        "Fasting: blood glucose falls",
+        "Glycogen granules are used up"
+      ],
+      "explanation": "Inclusions come and go with the body's needs.",
+      "difficulty": 2,
+      "tags": ["dynamics"]
+    },
+    {
+      "id": "bio.general.t13.q13",
+      "type": "single",
+      "prompt": "How can starch grains in a cell be made visible?",
+      "options": [
+        {
+          "text": "Stain with iodine: they turn blue",
+          "explanation": "Right."
+        },
+        {
+          "text": "Add bromine water",
+          "explanation": "No."
+        },
+        {
+          "text": "Heat the cell",
+          "explanation": "No."
+        },
+        {
+          "text": "Add salt",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The same test used in chemistry.",
+      "difficulty": 1,
+      "tags": ["test"]
+    }
+  ],
+  "sources": ["Cell inclusions."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 3 and 4, and OpenStax Anatomy and Physiology 2e, chapters 3 and 5)",
+    "reviewedAt": "2026-12-07"
+  }
+}
