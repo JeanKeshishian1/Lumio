@@ -1,0 +1,373 @@
+{
+  "id": "bio.general.t55",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c19",
+  "number": 55,
+  "title": "Main paths of evolution",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Biological progress and regress",
+        "body": "The Russian biologist **A. N. Severtsov** described the directions of evolution. A group is in **biological progress** when it does well: the number of individuals grows, its **range** widens and it splits into more and more species and subgroups. Insects, flowering plants and rodents are in biological progress today.\n\nA group is in **biological regress** when the opposite happens: fewer individuals, a shrinking range and fewer species, ending in the risk of **extinction**. Horsetails and club mosses, once huge forests, are in regress; so are many species pushed back by humans.\n\nSevertsov and **I. I. Schmalhausen** showed that biological progress can be reached by three main **paths**: **aromorphosis**, **idioadaptation** and **general degeneration**."
+      },
+      {
+        "heading": "Aromorphoses",
+        "body": "An **aromorphosis** is a major change in structure that **raises the level of organisation** and makes the whole body work more intensively. It is a broad improvement, not a narrow adaptation, and it often lets a group move into a **new environment**. Aromorphoses are **rare** and give rise to large groups such as classes and phyla.\n\nIn animals:\n\n- multicellularity and the sexual process;\n- bilateral symmetry and three germ layers;\n- the notochord of chordates, then **jaws** in vertebrates;\n- **lungs** and the five-fingered limb, which allowed life on land;\n- the **four-chambered heart** and **warm-bloodedness** of birds and mammals;\n- the **placenta** and a large cerebral cortex in mammals.\n\nIn plants:\n\n- photosynthesis and multicellularity;\n- tissues, including **conducting tissue**, and organs (roots, stems, leaves);\n- the **seed**;\n- the **flower**, double fertilisation and the fruit."
+      },
+      {
+        "heading": "Idioadaptations",
+        "body": "An **idioadaptation** is a smaller change that adapts organisms to **particular conditions** without changing their level of organisation. Idioadaptations create the **diversity** within a group, at the level of species, genera and families.\n\n- The flat body and changing colour of the flounder, which lies on the sea floor.\n- The forelimbs of mammals: digging in the mole, flippers in the whale, wings in the bat.\n- Bird beaks shaped for seeds, insects, nectar or fish.\n- Flowers shaped for pollination by wind, bees or birds.\n- Leaves turned into spines in desert cacti.\n\nAfter an aromorphosis opens new possibilities, many idioadaptations usually follow, as the new group spreads into different habitats."
+      },
+      {
+        "heading": "General degeneration",
+        "body": "**General degeneration** is a **simplification** of the body that comes with a **parasitic** or **sedentary** way of life. Organs that are no longer needed are lost, but the group can still be in biological progress, because it often leaves huge numbers of offspring.\n\n- **Tapeworms** lost their digestive system and most sense organs; they absorb food through the body surface, hold on with hooks and suckers, and produce enormous numbers of eggs.\n- **Dodder**, a parasitic plant, lost its roots, leaves and almost all its chlorophyll and takes food from its host.\n- **Sea squirts** (ascidians) have a free-swimming larva with a notochord and nerve tube, but the adult is attached to the sea floor and loses them.\n\nSo evolution doesn't always lead to more complex organisms. The three paths combine: rare aromorphoses, many idioadaptations, and degeneration in some branches."
+      }
+    ],
+    "keyPoints": [
+      "Biological progress: more individuals, a wider range, more species. Biological regress: the opposite, towards extinction.",
+      "Severtsov and Schmalhausen described three paths to progress: aromorphosis, idioadaptation, general degeneration.",
+      "Aromorphosis: a major change that raises the level of organisation (lungs, four-chambered heart, seed, flower).",
+      "Idioadaptation: a specific adaptation without raising organisation (flounder shape, bird beaks).",
+      "General degeneration: simplification with parasitic or sedentary life (tapeworm, dodder, sea squirt).",
+      "Rare aromorphoses are followed by many idioadaptations."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t55.f01",
+      "front": "Biological progress",
+      "back": "More individuals, wider range, more species."
+    },
+    {
+      "id": "bio.general.t55.f02",
+      "front": "Biological regress",
+      "back": "Fewer individuals and species, shrinking range; risk of extinction."
+    },
+    {
+      "id": "bio.general.t55.f03",
+      "front": "Three paths to biological progress",
+      "back": "Aromorphosis, idioadaptation, general degeneration."
+    },
+    {
+      "id": "bio.general.t55.f04",
+      "front": "Aromorphosis",
+      "back": "Major change raising the level of organisation."
+    },
+    {
+      "id": "bio.general.t55.f05",
+      "front": "Animal aromorphoses",
+      "back": "Jaws, lungs, four-chambered heart, warm-bloodedness, placenta."
+    },
+    {
+      "id": "bio.general.t55.f06",
+      "front": "Plant aromorphoses",
+      "back": "Tissues and organs, seed, flower and fruit."
+    },
+    {
+      "id": "bio.general.t55.f07",
+      "front": "Idioadaptation",
+      "back": "Adaptation to specific conditions, no rise in organisation."
+    },
+    {
+      "id": "bio.general.t55.f08",
+      "front": "Idioadaptation examples",
+      "back": "Flounder body, bird beaks, mole forelimbs, cactus spines."
+    },
+    {
+      "id": "bio.general.t55.f09",
+      "front": "General degeneration",
+      "back": "Simplification with parasitic or sedentary life."
+    },
+    {
+      "id": "bio.general.t55.f10",
+      "front": "Tapeworm degeneration",
+      "back": "No digestive system; hooks, suckers, huge egg numbers."
+    },
+    {
+      "id": "bio.general.t55.f11",
+      "front": "Dodder",
+      "back": "Parasitic plant without roots, leaves or most chlorophyll."
+    },
+    {
+      "id": "bio.general.t55.f12",
+      "front": "Who described the paths",
+      "back": "A. N. Severtsov and I. I. Schmalhausen."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t55.q01",
+      "type": "multiple",
+      "prompt": "Which are signs of biological progress? Select all that apply.",
+      "options": [
+        {
+          "text": "The number of individuals grows",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The range widens",
+          "explanation": "Yes."
+        },
+        {
+          "text": "New species form within the group",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The range shrinks",
+          "explanation": "No: that is regress."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Success measured by numbers, area and diversity.",
+      "difficulty": 2,
+      "tags": ["progress"]
+    },
+    {
+      "id": "bio.general.t55.q02",
+      "type": "matching",
+      "prompt": "Match each example to the path of evolution.",
+      "pairs": [
+        {
+          "left": "Four-chambered heart",
+          "right": "Aromorphosis"
+        },
+        {
+          "left": "Flat body of the flounder",
+          "right": "Idioadaptation"
+        },
+        {
+          "left": "Loss of the gut in tapeworms",
+          "right": "General degeneration"
+        }
+      ],
+      "explanation": "Raise, adapt, or simplify.",
+      "difficulty": 2,
+      "tags": ["paths"]
+    },
+    {
+      "id": "bio.general.t55.q03",
+      "type": "single",
+      "prompt": "Which change is an aromorphosis?",
+      "options": [
+        {
+          "text": "The appearance of the seed in plants",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cactus leaves turned into spines",
+          "explanation": "That is an idioadaptation."
+        },
+        {
+          "text": "The different beaks of finches",
+          "explanation": "Idioadaptations."
+        },
+        {
+          "text": "Loss of roots in dodder",
+          "explanation": "Degeneration."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Seeds raised the level of plant organisation.",
+      "difficulty": 2,
+      "tags": ["aromorphosis"]
+    },
+    {
+      "id": "bio.general.t55.q04",
+      "type": "true_false",
+      "prompt": "A group whose body has become simpler by degeneration cannot be in biological progress.",
+      "answer": false,
+      "explanation": "False. Tapeworms are simplified but numerous and widespread.",
+      "difficulty": 2,
+      "tags": ["degeneration"]
+    },
+    {
+      "id": "bio.general.t55.q05",
+      "type": "single",
+      "prompt": "What is an idioadaptation?",
+      "options": [
+        {
+          "text": "An adaptation to specific conditions that doesn't raise the level of organisation",
+          "explanation": "Right."
+        },
+        {
+          "text": "A major change that raises organisation",
+          "explanation": "That is aromorphosis."
+        },
+        {
+          "text": "A simplification of the body",
+          "explanation": "That is degeneration."
+        },
+        {
+          "text": "A decline in numbers",
+          "explanation": "That is regress."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It creates diversity within a group.",
+      "difficulty": 2,
+      "tags": ["idioadaptation"]
+    },
+    {
+      "id": "bio.general.t55.q06",
+      "type": "multiple",
+      "prompt": "Which are aromorphoses in vertebrate evolution? Select all that apply.",
+      "options": [
+        {
+          "text": "Jaws",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Lungs",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Warm-bloodedness",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A mole's digging forelimbs",
+          "explanation": "No: an idioadaptation."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Each raised the level of organisation.",
+      "difficulty": 3,
+      "tags": ["aromorphosis"]
+    },
+    {
+      "id": "bio.general.t55.q07",
+      "type": "fill_blank",
+      "prompt": "The concepts of biological progress and regress were developed by A. N. ___.",
+      "answer": ["Severtsov", "Severtzov"],
+      "explanation": "Together with Schmalhausen.",
+      "difficulty": 2,
+      "tags": ["people"]
+    },
+    {
+      "id": "bio.general.t55.q08",
+      "type": "single",
+      "prompt": "What usually causes general degeneration?",
+      "options": [
+        {
+          "text": "A parasitic or sedentary way of life",
+          "explanation": "Right."
+        },
+        {
+          "text": "Moving onto land",
+          "explanation": "That needed aromorphoses."
+        },
+        {
+          "text": "Living in many different habitats",
+          "explanation": "That drives idioadaptation."
+        },
+        {
+          "text": "Warm-bloodedness",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Unneeded organs are reduced.",
+      "difficulty": 2,
+      "tags": ["degeneration"]
+    },
+    {
+      "id": "bio.general.t55.q09",
+      "type": "single",
+      "prompt": "The sea squirt larva has a notochord but the adult doesn't. What does this show?",
+      "options": [
+        {
+          "text": "General degeneration linked to a sedentary adult life",
+          "explanation": "Right."
+        },
+        {
+          "text": "An aromorphosis",
+          "explanation": "No: organisation is simplified."
+        },
+        {
+          "text": "An atavism",
+          "explanation": "No."
+        },
+        {
+          "text": "Biological regress",
+          "explanation": "Not necessarily."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The larva reveals its chordate ancestry.",
+      "difficulty": 3,
+      "tags": ["sea squirt"]
+    },
+    {
+      "id": "bio.general.t55.q10",
+      "type": "ordering",
+      "prompt": "Order these plant aromorphoses from earliest to latest.",
+      "items": [
+        "Photosynthesis",
+        "Multicellularity",
+        "Conducting tissue and organs",
+        "Seed",
+        "Flower and fruit"
+      ],
+      "explanation": "Each opened new possibilities.",
+      "difficulty": 2,
+      "tags": ["plants"]
+    },
+    {
+      "id": "bio.general.t55.q11",
+      "type": "true_false",
+      "prompt": "Aromorphoses are rare, and each is usually followed by many idioadaptations.",
+      "answer": true,
+      "explanation": "True. A new group spreads into many habitats.",
+      "difficulty": 2,
+      "tags": ["pattern"]
+    },
+    {
+      "id": "bio.general.t55.q12",
+      "type": "single",
+      "prompt": "Which group is an example of biological regress?",
+      "options": [
+        {
+          "text": "Horsetails",
+          "explanation": "Right: once forest-forming, now few species."
+        },
+        {
+          "text": "Insects",
+          "explanation": "In progress."
+        },
+        {
+          "text": "Flowering plants",
+          "explanation": "In progress."
+        },
+        {
+          "text": "Rodents",
+          "explanation": "In progress."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fewer species and a smaller range.",
+      "difficulty": 2,
+      "tags": ["regress"]
+    }
+  ],
+  "sources": [
+    "Main paths of evolution. Aromorphoses. Idioadaptation. Degeneration."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 25, 26 and 29, and Severtsov's and Schmalhausen's descriptions of the paths of evolution)",
+    "reviewedAt": "2026-12-07"
+  }
+}
