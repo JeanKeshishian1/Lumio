@@ -1,0 +1,461 @@
+{
+  "id": "chem.organic.t40",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c05",
+  "number": 40,
+  "title": "Amines and aniline",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What amines are",
+        "body": "**Amines** are organic derivatives of **ammonia**, NH₃, in which one or more hydrogen atoms are replaced by hydrocarbon radicals. The functional group of primary amines is the **amino group, –NH₂**.\n\n| Type | General form | Example |\n|---|---|---|\n| **Primary** | R–NH₂ | methylamine CH₃NH₂ |\n| **Secondary** | R₂NH | dimethylamine (CH₃)₂NH |\n| **Tertiary** | R₃N | trimethylamine (CH₃)₃N |\n\nSaturated primary amines have the formula **CₙH₂ₙ₊₁NH₂**. The simplest **aromatic amine** is **aniline** (phenylamine), **C₆H₅NH₂**.\n\nThe lower amines (methylamine, dimethylamine, trimethylamine, ethylamine) are **gases** that dissolve well in water and smell of ammonia or fish; trimethylamine gives rotting fish its smell. **Aniline** is a colourless, oily, **toxic** liquid, slightly soluble in water, that darkens in air as it oxidises."
+      },
+      {
+        "heading": "Amines are organic bases",
+        "body": "The nitrogen atom has a **lone pair of electrons** that can accept a proton (H⁺), just as in ammonia. So amines are **bases**:\n\n- **with water**: CH₃NH₂ + H₂O ⇌ [CH₃NH₃]⁺ + OH⁻; the solution turns litmus **blue**;\n- **with acids**, they form **salts**: CH₃NH₂ + HCl → [CH₃NH₃]Cl (methylammonium chloride). Alkalis release the amine again.\n\n**Basicity**: aliphatic amines > ammonia > aniline. Alkyl groups push electrons towards nitrogen and strengthen it as a base. In aniline the benzene ring **draws the lone pair into the ring**, so aniline is a **very weak base**: its solution **doesn't turn litmus blue**, but it still reacts with strong acids:\n\nC₆H₅NH₂ + HCl → [C₆H₅NH₃]Cl (phenylammonium chloride)\n\n**Combustion**: amines burn, releasing **nitrogen gas**: 4CH₃NH₂ + 9O₂ → 4CO₂ + 10H₂O + 2N₂."
+      },
+      {
+        "heading": "Aniline: the ring and the amino group",
+        "body": "In aniline, as in phenol, the two parts of the molecule affect each other:\n\n- the **ring weakens the basicity** of –NH₂ (see above);\n- the **–NH₂ group activates the ring** at the ortho and para positions. With **bromine water**, aniline at once gives a **white precipitate** of **2,4,6-tribromoaniline**, with no catalyst:\n\nC₆H₅NH₂ + 3Br₂ → C₆H₂Br₃NH₂↓ + 3HBr\n\nThis is a test for aniline."
+      },
+      {
+        "heading": "Preparation and uses",
+        "body": "**Zinin reaction** (Nikolai Zinin, 1842): **reduction of nitrobenzene** to aniline. Today it is done with hydrogen on a catalyst, or with iron and hydrochloric acid:\n\nC₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O\n\nThis made aniline cheap and started the **synthetic dye industry**.\n\nAliphatic amines can be made by heating **haloalkanes with ammonia**: CH₃Cl + 2NH₃ → CH₃NH₂ + NH₄Cl.\n\n**Uses of aniline**: **aniline dyes**, medicines (sulfonamide drugs, paracetamol), polymers (polyurethanes) and rubber chemicals. Amino groups are also found throughout nature: in **amino acids and proteins**, in many alkaloids and in hormones such as adrenaline."
+      }
+    ],
+    "keyPoints": [
+      "Amines are derivatives of NH₃: primary R–NH₂, secondary R₂NH, tertiary R₃N; aniline is C₆H₅NH₂.",
+      "The N lone pair accepts H⁺, so amines are bases: their solutions turn litmus blue and they form salts with acids.",
+      "Basicity: aliphatic amines > ammonia > aniline (the ring draws away the lone pair).",
+      "Amines burn to CO₂, H₂O and N₂.",
+      "–NH₂ activates the ring: aniline + bromine water gives white 2,4,6-tribromoaniline.",
+      "Zinin reaction: nitrobenzene + 3H₂ → aniline + 2H₂O; aniline is used for dyes and medicines."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t40.f01",
+      "front": "Amines",
+      "back": "Derivatives of ammonia with H replaced by hydrocarbon radicals."
+    },
+    {
+      "id": "chem.organic.t40.f02",
+      "front": "Amino group",
+      "back": "–NH₂."
+    },
+    {
+      "id": "chem.organic.t40.f03",
+      "front": "Primary, secondary, tertiary amine",
+      "back": "R–NH₂, R₂NH, R₃N."
+    },
+    {
+      "id": "chem.organic.t40.f04",
+      "front": "Aniline",
+      "back": "Phenylamine, C₆H₅NH₂."
+    },
+    {
+      "id": "chem.organic.t40.f05",
+      "front": "Why amines are bases",
+      "back": "The N lone pair accepts a proton."
+    },
+    {
+      "id": "chem.organic.t40.f06",
+      "front": "Methylamine + HCl",
+      "back": "[CH₃NH₃]Cl, methylammonium chloride."
+    },
+    {
+      "id": "chem.organic.t40.f07",
+      "front": "Basicity order",
+      "back": "Aliphatic amines > ammonia > aniline."
+    },
+    {
+      "id": "chem.organic.t40.f08",
+      "front": "Why aniline is a weak base",
+      "back": "The ring draws in the N lone pair."
+    },
+    {
+      "id": "chem.organic.t40.f09",
+      "front": "Aniline + bromine water",
+      "back": "White 2,4,6-tribromoaniline precipitate."
+    },
+    {
+      "id": "chem.organic.t40.f10",
+      "front": "Zinin reaction",
+      "back": "C₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O."
+    },
+    {
+      "id": "chem.organic.t40.f11",
+      "front": "Combustion of methylamine",
+      "back": "4CH₃NH₂ + 9O₂ → 4CO₂ + 10H₂O + 2N₂."
+    },
+    {
+      "id": "chem.organic.t40.f12",
+      "front": "Smell of trimethylamine",
+      "back": "Rotting fish."
+    },
+    {
+      "id": "chem.organic.t40.f13",
+      "front": "Main use of aniline",
+      "back": "Making dyes (and medicines)."
+    },
+    {
+      "id": "chem.organic.t40.f14",
+      "front": "General formula of saturated primary amines",
+      "back": "CₙH₂ₙ₊₁NH₂."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t40.e01",
+      "prompt": "What mass of aniline can be made from 24.6 g of nitrobenzene? (M: C₆H₅NO₂ 123, C₆H₅NH₂ 93 g/mol)",
+      "answer": 18.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "24.6 / 123 * 93",
+      "hints": ["C₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O: 1 : 1."],
+      "solution": "n = 0.2 mol; m = 0.2 × 93 = **18.6 g**."
+    },
+    {
+      "id": "chem.organic.t40.e02",
+      "prompt": "Reducing 61.5 g of nitrobenzene gave 37.2 g of aniline. What was the yield? (M: C₆H₅NO₂ 123, C₆H₅NH₂ 93 g/mol)",
+      "answer": 80,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "37.2 / (61.5 / 123 * 93) * 100",
+      "hints": ["Theoretical: 0.5 mol × 93."],
+      "solution": "1. Theory: 0.5 × 93 = 46.5 g.\n2. 37.2 / 46.5 × 100% = **80%**."
+    },
+    {
+      "id": "chem.organic.t40.e03",
+      "prompt": "What mass of 2,4,6-tribromoaniline precipitates from 9.3 g of aniline with excess bromine water? (M: C₆H₅NH₂ 93, C₆H₂Br₃NH₂ 330 g/mol)",
+      "answer": 33,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "9.3 / 93 * 330",
+      "hints": ["1 : 1."],
+      "solution": "n = 0.1 mol; m = 0.1 × 330 = **33 g**."
+    },
+    {
+      "id": "chem.organic.t40.e04",
+      "prompt": "What volume of hydrogen chloride (STP) reacts with 18.6 g of aniline? (M(C₆H₅NH₂) = 93 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "18.6 / 93 * 22.4",
+      "hints": ["C₆H₅NH₂ + HCl → [C₆H₅NH₃]Cl: 1 : 1."],
+      "solution": "n = 0.2 mol; V = 0.2 × 22.4 = **4.48 L**."
+    },
+    {
+      "id": "chem.organic.t40.e05",
+      "prompt": "What volume of nitrogen (STP) forms when 6.2 g of methylamine burns? (M(CH₃NH₂) = 31 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "6.2 / 31 / 2 * 22.4",
+      "hints": ["4CH₃NH₂ → 2N₂: 2 mol amine give 1 mol N₂."],
+      "solution": "n(amine) = 0.2 mol; n(N₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.organic.t40.e06",
+      "prompt": "What volume of hydrogen (STP) is needed to reduce 12.3 g of nitrobenzene to aniline? (M(C₆H₅NO₂) = 123 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "12.3 / 123 * 3 * 22.4",
+      "hints": ["3 mol H₂ per mol nitrobenzene."],
+      "solution": "n = 0.1 mol; n(H₂) = 0.3 mol; V = **6.72 L**."
+    },
+    {
+      "id": "chem.organic.t40.e07",
+      "prompt": "A saturated primary amine CₙH₂ₙ₊₁NH₂ contains 23.73% nitrogen by mass. How many carbon atoms does it have? (Ar: C 12, H 1, N 14)",
+      "answer": 3,
+      "unit": "",
+      "tolerance": 0.05,
+      "check": "(14 / 0.2373 - 17) / 14",
+      "hints": [
+        "One N per molecule: M = 14 / 0.2373.",
+        "M(CₙH₂ₙ₊₁NH₂) = 14n + 17."
+      ],
+      "solution": "1. M = 14 / 0.2373 ≈ 59 g/mol.\n2. 14n + 17 = 59, n = **3**: propylamine, C₃H₇NH₂."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t40.q01",
+      "type": "matching",
+      "prompt": "Match each amine to its type.",
+      "pairs": [
+        {
+          "left": "CH₃NH₂",
+          "right": "Primary"
+        },
+        {
+          "left": "(CH₃)₂NH",
+          "right": "Secondary"
+        },
+        {
+          "left": "(CH₃)₃N",
+          "right": "Tertiary"
+        },
+        {
+          "left": "C₆H₅NH₂",
+          "right": "Aromatic (primary)"
+        }
+      ],
+      "explanation": "Count the radicals on nitrogen.",
+      "difficulty": 2,
+      "tags": ["classification"]
+    },
+    {
+      "id": "chem.organic.t40.q02",
+      "type": "single",
+      "prompt": "Why are amines bases?",
+      "options": [
+        {
+          "text": "The nitrogen atom has a lone pair that accepts H⁺",
+          "explanation": "Right."
+        },
+        {
+          "text": "They contain OH⁻ ions",
+          "explanation": "They make OH⁻ by taking H⁺ from water."
+        },
+        {
+          "text": "They contain a carboxyl group",
+          "explanation": "That is acids."
+        },
+        {
+          "text": "They are metals",
+          "explanation": "They are organic molecules."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Just like ammonia.",
+      "difficulty": 2,
+      "tags": ["basicity"]
+    },
+    {
+      "id": "chem.organic.t40.q03",
+      "type": "true_false",
+      "prompt": "A solution of methylamine turns litmus blue.",
+      "answer": true,
+      "explanation": "True. CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻.",
+      "difficulty": 2,
+      "tags": ["basicity"]
+    },
+    {
+      "id": "chem.organic.t40.q04",
+      "type": "ordering",
+      "prompt": "Put these in order from the strongest to the weakest base.",
+      "items": ["Methylamine", "Ammonia", "Aniline"],
+      "explanation": "Alkyl groups strengthen nitrogen's basicity; the ring weakens it.",
+      "difficulty": 3,
+      "tags": ["basicity"]
+    },
+    {
+      "id": "chem.organic.t40.q05",
+      "type": "fill_blank",
+      "prompt": "Aniline reacts with hydrochloric acid to give phenylammonium ___.",
+      "answer": ["chloride"],
+      "explanation": "C₆H₅NH₂ + HCl → [C₆H₅NH₃]Cl.",
+      "difficulty": 2,
+      "tags": ["salts"]
+    },
+    {
+      "id": "chem.organic.t40.q06",
+      "type": "single",
+      "prompt": "What is seen when bromine water is added to aniline?",
+      "options": [
+        {
+          "text": "A white precipitate forms",
+          "explanation": "Right: 2,4,6-tribromoaniline."
+        },
+        {
+          "text": "Nothing happens",
+          "explanation": "The activated ring reacts at once."
+        },
+        {
+          "text": "A violet colour",
+          "explanation": "That is phenol with FeCl₃."
+        },
+        {
+          "text": "A silver mirror",
+          "explanation": "That is aldehydes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The –NH₂ group activates the ring.",
+      "difficulty": 2,
+      "tags": ["aniline"]
+    },
+    {
+      "id": "chem.organic.t40.q07",
+      "type": "single",
+      "prompt": "What does the Zinin reaction make?",
+      "options": [
+        {
+          "text": "Aniline, by reducing nitrobenzene",
+          "explanation": "Right."
+        },
+        {
+          "text": "Nitrobenzene, by nitrating benzene",
+          "explanation": "That is nitration."
+        },
+        {
+          "text": "Acetaldehyde, from acetylene",
+          "explanation": "That is the Kucherov reaction."
+        },
+        {
+          "text": "Benzene, from acetylene",
+          "explanation": "That is trimerisation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "C₆H₅NO₂ + 3H₂ → C₆H₅NH₂ + 2H₂O.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t40.q08",
+      "type": "multiple",
+      "prompt": "Which react with aniline? Select all that apply.",
+      "options": [
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "Yes: a salt."
+        },
+        {
+          "text": "Bromine water",
+          "explanation": "Yes: a white precipitate."
+        },
+        {
+          "text": "Oxygen (burning)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sodium hydroxide",
+          "explanation": "No: a base doesn't react with a base."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "NaOH is used to release aniline from its salts.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t40.q09",
+      "type": "true_false",
+      "prompt": "Aniline turns litmus blue.",
+      "answer": false,
+      "explanation": "False. It is too weak a base, though it still reacts with strong acids.",
+      "difficulty": 2,
+      "tags": ["basicity"]
+    },
+    {
+      "id": "chem.organic.t40.q10",
+      "type": "single",
+      "prompt": "Which gas forms when amines burn, but not when hydrocarbons burn?",
+      "options": [
+        {
+          "text": "Nitrogen, N₂",
+          "explanation": "Right."
+        },
+        {
+          "text": "Carbon dioxide",
+          "explanation": "Both give CO₂."
+        },
+        {
+          "text": "Water vapour",
+          "explanation": "Both give water."
+        },
+        {
+          "text": "Ammonia",
+          "explanation": "Amines burn to N₂."
+        }
+      ],
+      "answer": 0,
+      "explanation": "4CH₃NH₂ + 9O₂ → 4CO₂ + 10H₂O + 2N₂.",
+      "difficulty": 2,
+      "tags": ["combustion"]
+    },
+    {
+      "id": "chem.organic.t40.q11",
+      "type": "matching",
+      "prompt": "Match each compound to how the ring changes its functional group.",
+      "pairs": [
+        {
+          "left": "Phenol",
+          "right": "Ring makes –OH more acidic"
+        },
+        {
+          "left": "Aniline",
+          "right": "Ring makes –NH₂ less basic"
+        },
+        {
+          "left": "Toluene",
+          "right": "Ring lets CH₃ be oxidised"
+        }
+      ],
+      "explanation": "In all three the group, in turn, activates the ring.",
+      "difficulty": 2,
+      "tags": ["mutual influence"]
+    },
+    {
+      "id": "chem.organic.t40.q12",
+      "type": "multiple",
+      "prompt": "What is aniline used to make? Select all that apply.",
+      "options": [
+        {
+          "text": "Dyes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Medicines",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Polymers",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Table sugar",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Aniline started the synthetic dye industry.",
+      "difficulty": 1,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t40.q13",
+      "type": "numeric",
+      "prompt": "How many grams of aniline form from 0.4 mol of nitrobenzene? (M(C₆H₅NH₂) = 93 g/mol)",
+      "answer": 37.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.4 * 93",
+      "explanation": "1 : 1, so 0.4 × 93 = 37.2 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Amines. Aniline, preparing methods and properties."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 24, and OpenStax Chemistry 2e, section 20.4; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
