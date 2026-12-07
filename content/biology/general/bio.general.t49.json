@@ -24,7 +24,12 @@
       },
       {
         "heading": "Genealogical method",
-        "body": "The **genealogical** method is the study of **pedigrees** (family trees). It was introduced by **Francis Galton** in the 19th century. A pedigree is drawn with standard symbols: a **square** for a male, a **circle** for a female, a **filled** symbol for an affected person, and an **arrow** pointing to the **proband**, the person whose family is being studied.\n\nThe pattern in the tree shows the **type of inheritance**:\n\n| Type | Typical pattern | Examples |\n| --- | --- | --- |\n| Autosomal dominant | In every generation; both sexes; an affected child has an affected parent | Polydactyly, Marfan syndrome |\n| Autosomal recessive | Skips generations; healthy carrier parents; more common in cousin marriages | Albinism, phenylketonuria |\n| X-linked recessive | Mostly males, via carrier mothers; never father to son | Haemophilia, colour blindness |\n| Y-linked | From father to all sons only | Rare |\n\nThe method also lets doctors estimate the **risk** for future children in medical genetic counselling."
+        "body": "The **genealogical** method is the study of **pedigrees** (family trees). It was introduced by **Francis Galton** in the 19th century. A pedigree is drawn with standard symbols: a **square** for a male, a **circle** for a female, a **filled** symbol for an affected person, and an **arrow** pointing to the **proband**, the person whose family is being studied.\n\nThe pattern in the tree shows the **type of inheritance**:\n\n| Type | Typical pattern | Examples |\n| --- | --- | --- |\n| Autosomal dominant | In every generation; both sexes; an affected child has an affected parent | Polydactyly, Marfan syndrome |\n| Autosomal recessive | Skips generations; healthy carrier parents; more common in cousin marriages | Albinism, phenylketonuria |\n| X-linked recessive | Mostly males, via carrier mothers; never father to son | Haemophilia, colour blindness |\n| Y-linked | From father to all sons only | Rare |\n\nThe method also lets doctors estimate the **risk** for future children in medical genetic counselling.",
+        "figure": {
+          "file": "bio.general.t49.pedigree.svg",
+          "alt": "A small pedigree. Generation I: a man drawn as a square and a woman drawn as a circle, joined by a marriage line. A line down from it leads to generation II, three siblings: a son, an affected daughter drawn as a filled circle, and a healthy daughter. An arrow points to the affected daughter, the proband.",
+          "caption": "Pedigree symbols. Healthy parents with an affected child suggest a recessive trait."
+        }
       },
       {
         "heading": "Twin method",

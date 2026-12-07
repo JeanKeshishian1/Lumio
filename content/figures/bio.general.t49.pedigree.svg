@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 236">
+  <!-- A small pedigree: healthy parents with one affected daughter, the proband. -->
+  <text x="8" y="66">I</text>
+  <text x="8" y="166">II</text>
+  <rect x="45" y="45" width="30" height="30"/>
+  <circle cx="215" cy="60" r="15"/>
+  <path d="M75 60H200M130 60V100M40 100H220M40 100V145M130 100V145M220 100V145"/>
+  <rect x="25" y="145" width="30" height="30"/>
+  <circle class="ink" cx="130" cy="160" r="15"/>
+  <circle cx="220" cy="160" r="15"/>
+  <path d="M90 206L114 178M114 178H104M114 178V188"/>
+  <text class="small" x="60" y="32" text-anchor="middle">Male</text>
+  <text class="small" x="215" y="32" text-anchor="middle">Female</text>
+  <text class="small" x="130" y="52" text-anchor="middle">Marriage</text>
+  <text class="small" x="236" y="104">Siblings</text>
+  <path class="lead" d="M144 166L252 190"/>
+  <text class="small" x="256" y="194">Affected</text>
+  <text class="small" x="86" y="222" text-anchor="end">Proband</text>
+</svg>
