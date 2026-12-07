@@ -1,0 +1,470 @@
+{
+  "id": "chem.organic.t34",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c03",
+  "number": 34,
+  "title": "Diols, triols and phenol",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Diols and triols",
+        "body": "**Polyhydric alcohols** have two or more –OH groups, each on a different carbon.\n\n- **Ethylene glycol** (ethane-1,2-diol), HO–CH₂–CH₂–OH, is a **diol**.\n- **Glycerol** (propane-1,2,3-triol), HO–CH₂–CH(OH)–CH₂–OH, is a **triol**.\n\nBoth are colourless, **viscous**, sweet-tasting liquids that mix with water in any ratio; their many –OH groups give lots of hydrogen bonds and high boiling points. **Ethylene glycol is poisonous**. Glycerol is not, and is **hygroscopic** (it holds water).\n\n**Preparation**:\n\n- ethylene glycol by **mild oxidation of ethene** with aqueous KMnO₄ (Wagner reaction): 3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3HOCH₂CH₂OH + 2MnO₂ + 2KOH;\n- ethylene glycol by **hydrolysis of 1,2-dichloroethane**: ClCH₂CH₂Cl + 2NaOH → HOCH₂CH₂OH + 2NaCl;\n- glycerol by the **hydrolysis of fats** (and in industry from propene)."
+      },
+      {
+        "heading": "Properties and uses of diols and triols",
+        "body": "They react like monohydric alcohols, but at every –OH group:\n\n- **with sodium**: 2C₃H₅(OH)₃ + 6Na → 2C₃H₅(ONa)₃ + 3H₂;\n- **with hydrogen halides**, replacing –OH by halogen;\n- **esterification**: glycerol + 3HNO₃ → **glyceryl trinitrate** (\"nitroglycerin\") C₃H₅(ONO₂)₃ + 3H₂O (conc. H₂SO₄).\n\nNeighbouring –OH groups make them **slightly more acidic** than monohydric alcohols. This gives the **test for polyhydric alcohols**: freshly made blue **Cu(OH)₂ precipitate dissolves**, giving a **bright blue solution** (a copper complex). Monohydric alcohols don't do this.\n\n**Uses**: ethylene glycol in **antifreeze** and for making polyester fibre; glycerol in cosmetics, medicines, foods and leather, and for making **nitroglycerin**, an explosive (dynamite) and a heart medicine."
+      },
+      {
+        "heading": "Phenol",
+        "body": "**Phenols** have an –OH group bonded **directly to a benzene ring**. The simplest is **phenol**, C₆H₅OH (old name **carbolic acid**).\n\nPhenol forms colourless crystals (melting at about 41 °C) with a typical smell, which turn **pink** in air as they oxidise. It dissolves a little in cold water and well in hot. It is **toxic** and burns the skin, and was one of the first antiseptics.\n\n**Preparation**: from **coal tar**; from chlorobenzene and NaOH at high temperature and pressure (C₆H₅Cl + NaOH → C₆H₅OH + NaCl); and by the **cumene process**, oxidising isopropylbenzene to phenol and acetone."
+      },
+      {
+        "heading": "Properties of phenol: the ring and –OH affect each other",
+        "body": "**The ring strengthens the acidity of –OH.** Phenol is a weak acid, stronger than alcohols and water but too weak to change litmus. Unlike alcohols it reacts with **alkalis** as well as sodium:\n\n- 2C₆H₅OH + 2Na → 2C₆H₅ONa + H₂;\n- C₆H₅OH + NaOH → C₆H₅ONa + H₂O (sodium phenoxide).\n\nPhenol is **weaker than carbonic acid**, so CO₂ releases it from phenoxide: C₆H₅ONa + CO₂ + H₂O → C₆H₅OH + NaHCO₃.\n\n**The –OH activates the ring** (positions ortho and para), so substitution is much easier than in benzene:\n\n- **bromine water** with no catalyst gives a **white precipitate** of 2,4,6-tribromophenol: C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ + 3HBr;\n- nitration gives nitrophenols, and with concentrated HNO₃ **2,4,6-trinitrophenol** (picric acid).\n\nOther reactions: with **FeCl₃** phenol gives a **violet** colour (a test); with **formaldehyde** it gives **phenol-formaldehyde resins** (plastics). Phenol is used for these resins, dyes, medicines (aspirin) and disinfectants."
+      }
+    ],
+    "keyPoints": [
+      "Ethylene glycol (a diol) and glycerol (a triol) are viscous, sweet, water-miscible liquids; ethylene glycol is poisonous.",
+      "Test for polyhydric alcohols: fresh Cu(OH)₂ dissolves to a bright blue solution.",
+      "Glycerol + 3HNO₃ gives nitroglycerin; ethylene glycol is antifreeze.",
+      "Phenol C₆H₅OH: –OH directly on the ring; a weak acid that reacts with NaOH, but weaker than carbonic acid.",
+      "The –OH activates the ring: bromine water gives white 2,4,6-tribromophenol without a catalyst.",
+      "Phenol gives a violet colour with FeCl₃ and resins with formaldehyde."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t34.f01",
+      "front": "Ethylene glycol",
+      "back": "Ethane-1,2-diol, HOCH₂CH₂OH; poisonous, used as antifreeze."
+    },
+    {
+      "id": "chem.organic.t34.f02",
+      "front": "Glycerol",
+      "back": "Propane-1,2,3-triol, HOCH₂CH(OH)CH₂OH; non-toxic, hygroscopic."
+    },
+    {
+      "id": "chem.organic.t34.f03",
+      "front": "Wagner reaction",
+      "back": "Mild oxidation of ethene by aqueous KMnO₄ to ethylene glycol."
+    },
+    {
+      "id": "chem.organic.t34.f04",
+      "front": "Test for polyhydric alcohols",
+      "back": "Fresh Cu(OH)₂ dissolves to a bright blue solution."
+    },
+    {
+      "id": "chem.organic.t34.f05",
+      "front": "Glycerol + Na",
+      "back": "2C₃H₅(OH)₃ + 6Na → 2C₃H₅(ONa)₃ + 3H₂."
+    },
+    {
+      "id": "chem.organic.t34.f06",
+      "front": "Nitroglycerin",
+      "back": "Glyceryl trinitrate, C₃H₅(ONO₂)₃: an ester of glycerol and nitric acid."
+    },
+    {
+      "id": "chem.organic.t34.f07",
+      "front": "Phenol",
+      "back": "C₆H₅OH: –OH bonded directly to a benzene ring."
+    },
+    {
+      "id": "chem.organic.t34.f08",
+      "front": "Phenol + NaOH",
+      "back": "C₆H₅OH + NaOH → C₆H₅ONa + H₂O."
+    },
+    {
+      "id": "chem.organic.t34.f09",
+      "front": "Phenol vs carbonic acid",
+      "back": "Phenol is weaker: CO₂ releases it from phenoxide."
+    },
+    {
+      "id": "chem.organic.t34.f10",
+      "front": "Phenol + bromine water",
+      "back": "White precipitate of 2,4,6-tribromophenol."
+    },
+    {
+      "id": "chem.organic.t34.f11",
+      "front": "Phenol + FeCl₃",
+      "back": "Violet colour."
+    },
+    {
+      "id": "chem.organic.t34.f12",
+      "front": "Picric acid",
+      "back": "2,4,6-trinitrophenol."
+    },
+    {
+      "id": "chem.organic.t34.f13",
+      "front": "Cumene process",
+      "back": "Isopropylbenzene → phenol + acetone."
+    },
+    {
+      "id": "chem.organic.t34.f14",
+      "front": "Phenol + formaldehyde",
+      "back": "Phenol-formaldehyde resins."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t34.e01",
+      "prompt": "What mass of 2,4,6-tribromophenol precipitates when 9.4 g of phenol reacts with excess bromine water? (M: C₆H₅OH 94, C₆H₂Br₃OH 331 g/mol)",
+      "answer": 33.1,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "9.4 / 94 * 331",
+      "hints": ["C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr: 1 : 1."],
+      "solution": "n = 0.1 mol; m = 0.1 × 331 = **33.1 g**."
+    },
+    {
+      "id": "chem.organic.t34.e02",
+      "prompt": "Excess bromine water added to a phenol solution gave 66.2 g of precipitate. What mass of phenol was in the solution? (M: C₆H₅OH 94, C₆H₂Br₃OH 331 g/mol)",
+      "answer": 18.8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "66.2 / 331 * 94",
+      "hints": ["Moles of precipitate = moles of phenol."],
+      "solution": "n = 66.2 / 331 = 0.2 mol; m = 0.2 × 94 = **18.8 g**."
+    },
+    {
+      "id": "chem.organic.t34.e03",
+      "prompt": "What volume of hydrogen (STP) is released when 6.2 g of ethylene glycol reacts with excess sodium? (M(C₂H₄(OH)₂) = 62 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "6.2 / 62 * 22.4",
+      "hints": ["Two –OH groups: 1 mol of diol gives 1 mol H₂."],
+      "solution": "n = 0.1 mol, so n(H₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.organic.t34.e04",
+      "prompt": "What volume of hydrogen (STP) is released when 9.2 g of glycerol reacts with excess sodium? (M(C₃H₅(OH)₃) = 92 g/mol)",
+      "answer": 3.36,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "9.2 / 92 * 1.5 * 22.4",
+      "hints": [
+        "2C₃H₅(OH)₃ + 6Na → 2C₃H₅(ONa)₃ + 3H₂: 1 mol glycerol gives 1.5 mol H₂."
+      ],
+      "solution": "n = 0.1 mol; n(H₂) = 0.15 mol; V = **3.36 L**."
+    },
+    {
+      "id": "chem.organic.t34.e05",
+      "prompt": "What mass of sodium hydroxide reacts with 18.8 g of phenol? (M: C₆H₅OH 94, NaOH 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "18.8 / 94 * 40",
+      "hints": ["C₆H₅OH + NaOH → C₆H₅ONa + H₂O: 1 : 1."],
+      "solution": "n = 0.2 mol; m(NaOH) = 0.2 × 40 = **8 g**."
+    },
+    {
+      "id": "chem.organic.t34.e06",
+      "prompt": "What mass of nitroglycerin can be made from 46 g of glycerol? (M: C₃H₅(OH)₃ 92, C₃H₅(ONO₂)₃ 227 g/mol)",
+      "answer": 113.5,
+      "unit": "g",
+      "tolerance": 0.1,
+      "check": "46 / 92 * 227",
+      "hints": ["1 mol glycerol gives 1 mol glyceryl trinitrate."],
+      "solution": "n = 0.5 mol; m = 0.5 × 227 = **113.5 g**."
+    },
+    {
+      "id": "chem.organic.t34.e07",
+      "prompt": "14 g of a mixture of phenol and ethanol was treated with excess bromine water, giving 33.1 g of precipitate. What is the mass percentage of phenol in the mixture? (M: C₆H₅OH 94, C₆H₂Br₃OH 331 g/mol)",
+      "answer": 67.1,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "33.1 / 331 * 94 / 14 * 100",
+      "hints": [
+        "Only phenol reacts with bromine water.",
+        "Find the mass of phenol, then divide by 14 g."
+      ],
+      "solution": "1. n(precipitate) = 0.1 mol, so m(phenol) = 9.4 g.\n2. 9.4 / 14 × 100% = **67.1%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t34.q01",
+      "type": "single",
+      "prompt": "Which formula is glycerol?",
+      "options": [
+        {
+          "text": "HOCH₂–CH(OH)–CH₂OH",
+          "explanation": "Right: propane-1,2,3-triol."
+        },
+        {
+          "text": "HOCH₂–CH₂OH",
+          "explanation": "That is ethylene glycol."
+        },
+        {
+          "text": "CH₃–CH(OH)–CH₃",
+          "explanation": "That is propan-2-ol."
+        },
+        {
+          "text": "C₆H₅OH",
+          "explanation": "That is phenol."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Glycerol has three –OH groups on three carbons.",
+      "difficulty": 1,
+      "tags": ["polyhydric alcohols"]
+    },
+    {
+      "id": "chem.organic.t34.q02",
+      "type": "single",
+      "prompt": "How can glycerol be told apart from ethanol?",
+      "options": [
+        {
+          "text": "Add fresh Cu(OH)₂: only glycerol gives a bright blue solution",
+          "explanation": "Right: the test for polyhydric alcohols."
+        },
+        {
+          "text": "Add sodium: only glycerol releases hydrogen",
+          "explanation": "Both release hydrogen."
+        },
+        {
+          "text": "Add litmus: only glycerol turns it red",
+          "explanation": "Neither changes litmus."
+        },
+        {
+          "text": "Add water: only glycerol dissolves",
+          "explanation": "Both mix with water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Neighbouring –OH groups dissolve Cu(OH)₂ as a blue complex.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t34.q03",
+      "type": "true_false",
+      "prompt": "Ethylene glycol is poisonous and is used in antifreeze.",
+      "answer": true,
+      "explanation": "True. It lowers the freezing point of water.",
+      "difficulty": 1,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t34.q04",
+      "type": "fill_blank",
+      "prompt": "Ethylene glycol forms when ___ is mildly oxidised by aqueous KMnO₄.",
+      "answer": ["ethene", "ethylene"],
+      "explanation": "The Wagner reaction adds an –OH to each carbon of the double bond.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t34.q05",
+      "type": "single",
+      "prompt": "What kind of compound is nitroglycerin?",
+      "options": [
+        {
+          "text": "An ester of glycerol and nitric acid",
+          "explanation": "Right: glyceryl trinitrate."
+        },
+        {
+          "text": "A nitro compound with C–NO₂ bonds",
+          "explanation": "Its NO₂ groups are bonded through oxygen."
+        },
+        {
+          "text": "A salt of glycerol",
+          "explanation": "It is not a salt."
+        },
+        {
+          "text": "An aromatic hydrocarbon",
+          "explanation": "It has no ring."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Glycerol + 3HNO₃ → C₃H₅(ONO₂)₃ + 3H₂O.",
+      "difficulty": 2,
+      "tags": ["esters"]
+    },
+    {
+      "id": "chem.organic.t34.q06",
+      "type": "single",
+      "prompt": "Which reacts with sodium hydroxide solution?",
+      "options": [
+        {
+          "text": "Phenol",
+          "explanation": "Right: the ring makes its –OH more acidic."
+        },
+        {
+          "text": "Ethanol",
+          "explanation": "Alcohols are too weak acids."
+        },
+        {
+          "text": "Ethylene glycol",
+          "explanation": "Still too weak an acid for NaOH."
+        },
+        {
+          "text": "Benzene",
+          "explanation": "It has no acidic hydrogen."
+        }
+      ],
+      "answer": 0,
+      "explanation": "C₆H₅OH + NaOH → C₆H₅ONa + H₂O.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.t34.q07",
+      "type": "multiple",
+      "prompt": "Which react with phenol? Select all that apply.",
+      "options": [
+        {
+          "text": "Sodium",
+          "explanation": "Yes: gives phenoxide and H₂."
+        },
+        {
+          "text": "Sodium hydroxide",
+          "explanation": "Yes: a neutralisation."
+        },
+        {
+          "text": "Bromine water",
+          "explanation": "Yes: a white precipitate."
+        },
+        {
+          "text": "Sodium hydrogencarbonate",
+          "explanation": "No: phenol is weaker than carbonic acid."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Phenol is too weak an acid to release CO₂ from hydrogencarbonate.",
+      "difficulty": 3,
+      "tags": ["phenol"]
+    },
+    {
+      "id": "chem.organic.t34.q08",
+      "type": "true_false",
+      "prompt": "Phenol is a stronger acid than carbonic acid.",
+      "answer": false,
+      "explanation": "False. CO₂ and water release phenol from sodium phenoxide.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.t34.q09",
+      "type": "matching",
+      "prompt": "Match each test to what is seen.",
+      "pairs": [
+        {
+          "left": "Phenol + FeCl₃",
+          "right": "Violet colour"
+        },
+        {
+          "left": "Phenol + bromine water",
+          "right": "White precipitate"
+        },
+        {
+          "left": "Glycerol + fresh Cu(OH)₂",
+          "right": "Bright blue solution"
+        },
+        {
+          "left": "Ethanol + hot CuO wire",
+          "right": "Black wire turns red"
+        }
+      ],
+      "explanation": "These four tests tell the hydroxyl compounds apart.",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t34.q10",
+      "type": "ordering",
+      "prompt": "Put these in order from the weakest to the strongest acid.",
+      "items": ["Ethanol", "Phenol", "Carbonic acid"],
+      "explanation": "The ring makes phenol more acidic than ethanol, but carbonic acid still displaces it.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.t34.q11",
+      "type": "single",
+      "prompt": "Why does phenol react with bromine water without a catalyst, while benzene doesn't?",
+      "options": [
+        {
+          "text": "The –OH group activates the ring at ortho and para positions",
+          "explanation": "Right."
+        },
+        {
+          "text": "Phenol has double bonds outside the ring",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "Phenol is an alkene",
+          "explanation": "It is aromatic."
+        },
+        {
+          "text": "Bromine reacts with the –OH group",
+          "explanation": "Substitution happens on the ring."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Three H atoms (2, 4, 6) are replaced: C₆H₂Br₃OH.",
+      "difficulty": 3,
+      "tags": ["mutual influence"]
+    },
+    {
+      "id": "chem.organic.t34.q12",
+      "type": "single",
+      "prompt": "Phenol and formaldehyde together are used to make…",
+      "options": [
+        {
+          "text": "Phenol-formaldehyde resins",
+          "explanation": "Right: plastics."
+        },
+        {
+          "text": "Antifreeze",
+          "explanation": "That is ethylene glycol."
+        },
+        {
+          "text": "Nitroglycerin",
+          "explanation": "That comes from glycerol."
+        },
+        {
+          "text": "Soap",
+          "explanation": "That comes from fats."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Polycondensation gives hard resins.",
+      "difficulty": 2,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t34.q13",
+      "type": "numeric",
+      "prompt": "What mass of NaOH (in g) reacts with 0.3 mol of phenol? (M(NaOH) = 40 g/mol)",
+      "answer": 12,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.3 * 40",
+      "explanation": "1 : 1, so 0.3 mol × 40 g/mol = 12 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Di- and tri- atomic alcohols. Preparing methods, chemical properties and uses. Phenol."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 17, and OpenStax Chemistry 2e, section 20.2; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
