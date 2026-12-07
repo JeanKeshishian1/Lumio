@@ -21,11 +21,11 @@
       },
       {
         "heading": "Chemical properties",
-        "body": "Metals are **reducing agents**: M − ne⁻ → Mⁿ⁺. How strongly they react is shown by the **activity (electrochemical) series**:\n\nLi K Ba Ca Na Mg Al Mn Zn Cr Fe Ni Sn Pb **(H)** Cu Hg Ag Pt Au\n\nMetals react with:\n\n- **Non-metals**: 2Mg + O₂ → 2MgO; 2Fe + 3Cl₂ → 2FeCl₃; Fe + S → FeS.\n- **Water**: the most active metals at room temperature, 2Na + 2H₂O → 2NaOH + H₂↑; magnesium with hot water; iron only with steam when red hot, 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Metals after hydrogen don't react with water.\n- **Acids** (HCl, dilute H₂SO₄): metals **before hydrogen** displace it, Zn + 2HCl → ZnCl₂ + H₂↑. Copper, silver and gold don't.\n- **Oxidising acids** (HNO₃ of any strength, concentrated H₂SO₄) react differently: the acid's N or S is reduced, and **no hydrogen** is released, for example Cu + 2H₂SO₄(conc) → CuSO₄ + SO₂↑ + 2H₂O. Cold concentrated HNO₃ and H₂SO₄ **passivate** iron, aluminium and chromium (a thin oxide film stops the reaction), so these acids can be carried in steel tanks.\n- **Salt solutions**: a more active metal displaces a less active one, Fe + CuSO₄ → FeSO₄ + Cu."
+        "body": "Metals are **reducing agents**: M − ne⁻ → Mⁿ⁺. How strongly they react is shown by the **activity (electrochemical) series**:\n\nLi K Ba Ca Na Mg Al Mn Zn Cr Fe Ni Sn Pb **(H)** Cu Hg Ag Pt Au\n\nMetals react with:\n\n- **Non-metals**: 2Mg + O₂ → 2MgO; 2Fe + 3Cl₂ → 2FeCl₃; Fe + S → FeS.\n- **Water**: the most active metals at room temperature, 2Na + 2H₂O → 2NaOH + H₂↑; magnesium with hot water; iron only with steam when red hot, 3Fe + 4H₂O → Fe₃O₄ + 4H₂. Metals after hydrogen don't react with water.\n- **Acids** (HCl, dilute H₂SO₄): metals **before hydrogen** displace it, Zn + 2HCl → ZnCl₂ + H₂↑. Copper, silver and gold don't.\n- **Oxidising acids** (HNO₃ of any strength, concentrated H₂SO₄) react differently: the acid's N or S is reduced, and normally **no hydrogen** is released, for example Cu + 2H₂SO₄(conc) → CuSO₄ + SO₂↑ + 2H₂O. Cold concentrated HNO₃ and H₂SO₄ **passivate** iron, aluminium and chromium (a thin protective film stops the reaction), so these acids can be carried in steel tanks.\n- **Salt solutions**: a more active metal displaces a less active one, Fe + CuSO₄ → FeSO₄ + Cu."
       },
       {
         "heading": "Corrosion and how to prevent it",
-        "body": "**Corrosion** is the spontaneous destruction of metals by their surroundings. **Chemical corrosion** happens with dry gases or at high temperature (scale on hot iron). **Electrochemical corrosion** happens in contact with water or other electrolytes, and is faster when two different metals touch: the **more active** metal is destroyed.\n\nRusting of iron needs both **water and oxygen**: 4Fe + 3O₂ + 2nH₂O → 2Fe₂O₃·nH₂O (rust). Salt speeds it up.\n\nWays to protect metals:\n\n- **Coatings**: paint, oil, enamel or plastic; or a layer of another metal, such as zinc (**galvanised** iron) or tin (tinplate). Zinc is more active than iron, so it keeps protecting even when scratched; tin is less active, so a scratched tin can rusts faster.\n- **Alloys**: stainless steel contains chromium and nickel.\n- **Sacrificial protection**: blocks of zinc or magnesium fixed to ship hulls and pipes corrode instead of the iron.\n- **Inhibitors**: substances added to the liquid that slow corrosion."
+        "body": "**Corrosion** is the spontaneous destruction of metals by their surroundings. **Chemical corrosion** happens with dry gases or at high temperature (scale on hot iron). **Electrochemical corrosion** happens in contact with water or other electrolytes, and is faster when two different metals touch: the **more active** metal is destroyed.\n\nRusting of iron needs both **water and oxygen**: 4Fe + 3O₂ + 2nH₂O → 2Fe₂O₃·nH₂O (rust). Salt speeds it up.\n\nWays to protect metals:\n\n- **Coatings**: paint, oil, enamel or plastic; or a layer of another metal, such as zinc (**galvanised** iron) or tin (tinplate). Zinc is more active than iron, so it keeps protecting even when scratched; tin is less active, so a scratched tin can rusts faster.\n- **Alloys**: stainless steel contains chromium and nickel.\n- **Sacrificial protection**: blocks of zinc or aluminium fixed to ship hulls and pipelines corrode instead of the iron.\n- **Inhibitors**: substances added to the liquid that slow corrosion."
       }
     ],
     "keyPoints": [
@@ -33,7 +33,7 @@
       "Free electrons give lustre, electrical and thermal conductivity, malleability and ductility. Silver conducts best.",
       "Extremes: Hg melts at −39 °C, W at about 3420 °C; Li is the lightest, Os the densest, Cr the hardest metal.",
       "Metals are reducers; the activity series predicts reactions with water, acids and salt solutions.",
-      "Metals before H displace hydrogen from HCl and dilute H₂SO₄; HNO₃ and concentrated H₂SO₄ release no H₂ and passivate Fe, Al, Cr.",
+      "Metals before H displace hydrogen from HCl and dilute H₂SO₄; HNO₃ and concentrated H₂SO₄ normally release no H₂ and passivate Fe, Al, Cr.",
       "Rusting needs water and oxygen; coatings, alloys, sacrificial metals and inhibitors protect against corrosion."
     ]
   },
@@ -101,7 +101,7 @@
     {
       "id": "chem.inorganic.t22.f13",
       "front": "Passivation",
-      "back": "Cold concentrated HNO₃ or H₂SO₄ covers Fe, Al, Cr with a protective oxide film."
+      "back": "Cold concentrated HNO₃ or H₂SO₄ covers Fe, Al, Cr with a protective film."
     },
     {
       "id": "chem.inorganic.t22.f14",
@@ -503,7 +503,7 @@
   "sources": ["Metallic bond. Physical and chemical properties."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 10, 17 and 18, and the CRC Handbook of Chemistry and Physics element data; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Electrical resistivity and conductivity, Nitric acid, Galvanization and Galvanic anode articles, an IPT review on steel tanks for sulfuric acid, and Oxford's VR Chemistry page on corrosion)",
     "reviewedAt": "2026-12-07"
   }
 }

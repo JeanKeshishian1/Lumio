@@ -117,7 +117,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t22-t23; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

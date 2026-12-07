@@ -18,7 +18,7 @@
         },
         {
           "left": "HNO₃",
-          "right": "Oxidiser that never gives H₂ with metals"
+          "right": "Strong oxidiser even when dilute"
         },
         {
           "left": "H₃PO₄",
@@ -152,16 +152,16 @@
     {
       "id": "chem.inorganic.c02.chapter.q08",
       "type": "true_false",
-      "prompt": "Unlike nitric acid, phosphoric acid gives hydrogen with zinc.",
+      "prompt": "Unlike nitric acid, dilute phosphoric acid gives hydrogen with iron.",
       "answer": true,
-      "explanation": "True. H₃PO₄ is not an oxidiser, so metals before hydrogen displace H₂ from it.",
+      "explanation": "True. H₃PO₄ is not an oxidiser, so metals before hydrogen displace H₂ from it; nitric acid oxidises iron through its nitrogen instead.",
       "difficulty": 2,
       "tags": ["acids", "metals"]
     }
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for topics t16-t18; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

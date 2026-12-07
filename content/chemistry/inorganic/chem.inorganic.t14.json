@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "The halogens",
-        "body": "The **halogens** are the elements of group VIIA (17): fluorine, chlorine, bromine, iodine and astatine. Their atoms have **seven outer electrons** (ns²np⁵), so they readily gain one electron and are strong **oxidising agents**. They form diatomic molecules: F₂, Cl₂, Br₂, I₂.\n\n| Halogen | At room temperature |\n|---|---|\n| F₂ | pale yellow gas |\n| Cl₂ | yellow-green gas |\n| Br₂ | red-brown liquid |\n| I₂ | dark grey-violet solid that sublimes |\n\nGoing **down the group**, atoms get larger, and electronegativity and oxidising power **fall**. Fluorine is the most electronegative element and has only the oxidation state −1 in compounds. Chlorine, bromine and iodine also show positive states, up to +7 (as in HClO₄).\n\nSo a more active halogen **displaces** a less active one from its salts: Cl₂ + 2KBr → 2KCl + Br₂ and Cl₂ + 2KI → 2KCl + I₂. The freed iodine turns starch blue."
+        "body": "The **halogens** are the elements of group VIIA (17): fluorine, chlorine, bromine, iodine and astatine. Their atoms have **seven outer electrons** (ns²np⁵), so they readily gain one electron and are strong **oxidising agents**. They form diatomic molecules: F₂, Cl₂, Br₂, I₂.\n\n| Halogen | At room temperature |\n|---|---|\n| F₂ | pale yellow gas |\n| Cl₂ | yellow-green gas |\n| Br₂ | red-brown liquid |\n| I₂ | grey-black solid that sublimes into a violet vapour |\n\nGoing **down the group**, atoms get larger, and electronegativity and oxidising power **fall**. Fluorine is the most electronegative element and has only the oxidation state −1 in compounds. Chlorine, bromine and iodine also show positive states, up to +7 (as in HClO₄).\n\nSo a more active halogen **displaces** a less active one from its salts: Cl₂ + 2KBr → 2KCl + Br₂ and Cl₂ + 2KI → 2KCl + I₂. The freed iodine turns starch blue."
       },
       {
         "heading": "Chlorine: preparation",
@@ -29,7 +29,7 @@
       },
       {
         "heading": "Chlorine: chemical properties",
-        "body": "Chlorine is a strong oxidising agent:\n\n- **with metals**, giving chlorides in their highest usual state: 2Na + Cl₂ → 2NaCl; 2Fe + 3Cl₂ → 2FeCl₃ (iron(III), not iron(II)); Cu + Cl₂ → CuCl₂;\n- **with hydrogen**: H₂ + Cl₂ → 2HCl, explosively in bright light;\n- **with water**, partly: Cl₂ + H₂O ⇌ HCl + HClO. **Hypochlorous acid**, HClO, breaks down and releases active oxygen, which bleaches dyes and kills bacteria. That is why chlorine is used to disinfect drinking water;\n- **with alkalis**: in the cold, Cl₂ + 2NaOH → NaCl + NaClO + H₂O (bleach); when hot, 3Cl₂ + 6KOH → 5KCl + KClO₃ + 3H₂O (potassium chlorate, Berthollet's salt). With slaked lime it gives bleaching powder.\n\nIn the reactions with water and alkalis, chlorine is both oxidised and reduced at the same time."
+        "body": "Chlorine is a strong oxidising agent:\n\n- **with metals**, giving chlorides in their highest usual state: 2Na + Cl₂ → 2NaCl; 2Fe + 3Cl₂ → 2FeCl₃ (iron(III), not iron(II)); Cu + Cl₂ → CuCl₂;\n- **with hydrogen**: H₂ + Cl₂ → 2HCl, explosively in bright light;\n- **with water**, partly: Cl₂ + H₂O ⇌ HCl + HClO. **Hypochlorous acid**, HClO, is a stronger oxidiser than chlorine itself: it bleaches dyes and kills bacteria. That is why chlorine is used to disinfect drinking water;\n- **with alkalis**: in the cold, Cl₂ + 2NaOH → NaCl + NaClO + H₂O (bleach); when hot, 3Cl₂ + 6KOH → 5KCl + KClO₃ + 3H₂O (potassium chlorate, Berthollet's salt). With slaked lime it gives bleaching powder.\n\nIn the reactions with water and alkalis, chlorine is both oxidised and reduced at the same time."
       },
       {
         "heading": "Hydrogen chloride and chlorides",
@@ -98,7 +98,7 @@
     {
       "id": "chem.inorganic.t14.f11",
       "front": "Why chlorine water bleaches",
-      "back": "Hypochlorous acid, HClO, releases active oxygen."
+      "back": "Hypochlorous acid, HClO, a strong oxidiser."
     },
     {
       "id": "chem.inorganic.t14.f12",
@@ -212,7 +212,7 @@
         },
         {
           "left": "Iodine",
-          "right": "Grey-violet solid"
+          "right": "Grey-black solid"
         }
       ],
       "explanation": "Melting and boiling points rise down the group, from gases to a liquid to a solid.",
@@ -310,7 +310,7 @@
       "prompt": "What makes chlorine water a bleach and disinfectant?",
       "options": [
         {
-          "text": "Hypochlorous acid, HClO, which releases active oxygen",
+          "text": "Hypochlorous acid, HClO, a strong oxidiser",
           "explanation": "Right."
         },
         {
@@ -327,7 +327,7 @@
         }
       ],
       "answer": 0,
-      "explanation": "Cl₂ + H₂O ⇌ HCl + HClO; HClO breaks down and oxidises dyes and microbes.",
+      "explanation": "Cl₂ + H₂O ⇌ HCl + HClO; HClO oxidises dyes and the proteins of microbes.",
       "difficulty": 2,
       "tags": ["chlorine"]
     },
@@ -452,7 +452,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.11; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 18.11, and Wikipedia's Chlorine, Hypochlorous acid, Potassium chlorate and Iron(III) chloride articles)",
     "reviewedAt": "2026-12-07"
   }
 }

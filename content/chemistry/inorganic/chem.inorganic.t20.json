@@ -25,11 +25,11 @@
       },
       {
         "heading": "Chemical properties and silicides",
-        "body": "At room temperature silicon is fairly inert (it reacts only with fluorine). When heated:\n\n- it is a **reducing agent** with oxygen and other non-metals: Si + O₂ → SiO₂; Si + 2Cl₂ → SiCl₄; with carbon it gives very hard silicon carbide (carborundum), Si + C → SiC;\n- it is an **oxidising agent** with active metals, giving **silicides** in which silicon is −4: 2Mg + Si → Mg₂Si.\n\nSilicon dissolves in **alkali** solutions, releasing hydrogen: Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂↑. It does not react with ordinary acids.\n\nSilicides react with acids to give **silane**, SiH₄: Mg₂Si + 4HCl → 2MgCl₂ + SiH₄↑. Unlike methane, silane catches fire by itself in air: SiH₄ + 2O₂ → SiO₂ + 2H₂O."
+        "body": "At room temperature silicon is fairly inert, protected by a thin oxide film. When heated:\n\n- it is a **reducing agent** with oxygen and other non-metals: Si + O₂ → SiO₂; Si + 2Cl₂ → SiCl₄; with carbon it gives very hard silicon carbide (carborundum), Si + C → SiC;\n- it is an **oxidising agent** with active metals, giving **silicides** in which silicon is −4: 2Mg + Si → Mg₂Si.\n\nSilicon dissolves in **alkali** solutions, releasing hydrogen: Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂↑. It does not react with ordinary acids.\n\nSilicides react with acids to give **silane**, SiH₄: Mg₂Si + 4HCl → 2MgCl₂ + SiH₄↑. Unlike methane, silane catches fire by itself in air: SiH₄ + 2O₂ → SiO₂ + 2H₂O."
       },
       {
         "heading": "Silicon dioxide and silicic acid",
-        "body": "**Silicon dioxide**, SiO₂, forms a giant **atomic lattice**, so it is hard, melts at a very high temperature (about 1700 °C) and does not dissolve in water. It is an **acidic oxide**, but it does **not react with water**. It reacts:\n\n- with alkalis and basic oxides when fused: SiO₂ + 2NaOH → Na₂SiO₃ + H₂O; SiO₂ + CaO → CaSiO₃;\n- with carbonates when fused, driving out CO₂: SiO₂ + Na₂CO₃ → Na₂SiO₃ + CO₂↑;\n- with only one acid, **hydrofluoric acid**: SiO₂ + 4HF → SiF₄ + 2H₂O, which is used to etch glass.\n\n**Silicic acid**, H₂SiO₃, is very weak and insoluble; it forms a jelly-like precipitate. It cannot be made from SiO₂ and water, only from silicates and a stronger acid: Na₂SiO₃ + 2HCl → 2NaCl + H₂SiO₃↓. Even carbonic acid is stronger: Na₂SiO₃ + CO₂ + H₂O → Na₂CO₃ + H₂SiO₃↓."
+        "body": "**Silicon dioxide**, SiO₂, forms a giant **atomic lattice**, so it is hard, melts at a very high temperature (quartz above 1600 °C) and does not dissolve in water. It is an **acidic oxide**, but it does **not react with water**. It reacts:\n\n- with alkalis and basic oxides when fused: SiO₂ + 2NaOH → Na₂SiO₃ + H₂O; SiO₂ + CaO → CaSiO₃;\n- with carbonates when fused, driving out CO₂: SiO₂ + Na₂CO₃ → Na₂SiO₃ + CO₂↑;\n- with only one acid, **hydrofluoric acid**: SiO₂ + 4HF → SiF₄ + 2H₂O, which is used to etch glass.\n\n**Silicic acid**, H₂SiO₃, is very weak and insoluble; it forms a jelly-like precipitate. It cannot be made from SiO₂ and water, only from silicates and a stronger acid: Na₂SiO₃ + 2HCl → 2NaCl + H₂SiO₃↓. Even carbonic acid is stronger: Na₂SiO₃ + CO₂ + H₂O → Na₂CO₃ + H₂SiO₃↓."
       },
       {
         "heading": "Silicates and their uses",
@@ -425,7 +425,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.3; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 18.3, and Wikipedia's Silicon and Silane articles)",
     "reviewedAt": "2026-12-07"
   }
 }

@@ -32,7 +32,7 @@
       },
       {
         "heading": "Iron compounds and tests for iron ions",
-        "body": "| | Iron(II) | Iron(III) |\n|---|---|---|\n| Oxide | FeO, black, basic | Fe₂O₃, red-brown, weakly amphoteric |\n| Hydroxide | Fe(OH)₂, greenish-white | Fe(OH)₃, red-brown |\n| Made by | FeSO₄ + 2NaOH → Fe(OH)₂↓ + Na₂SO₄ | FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl |\n\nIron(II) compounds are **reducing agents** and are slowly oxidised in air; the greenish precipitate turns brown: 4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃.\n\n**Tests** for the ions:\n\n- **Fe²⁺** with K₃[Fe(CN)₆] (red prussiate) gives a dark blue precipitate (Turnbull's blue).\n- **Fe³⁺** with K₄[Fe(CN)₆] (yellow prussiate) gives **Prussian blue**.\n- **Fe³⁺** with thiocyanate (KSCN) gives a **blood-red** colour."
+        "body": "| | Iron(II) | Iron(III) |\n|---|---|---|\n| Oxide | FeO, black, basic | Fe₂O₃, red-brown, weakly amphoteric |\n| Hydroxide | Fe(OH)₂, greenish-white | Fe(OH)₃, red-brown |\n| Made by | FeSO₄ + 2NaOH → Fe(OH)₂↓ + Na₂SO₄ | FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl |\n\nIron(II) compounds are **reducing agents** and are slowly oxidised in air; the greenish precipitate turns brown: 4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃.\n\n**Tests** for the ions:\n\n- **Fe²⁺** with K₃[Fe(CN)₆] (red prussiate) gives a dark blue precipitate (Turnbull's blue, which X-ray studies show is the same compound as Prussian blue).\n- **Fe³⁺** with K₄[Fe(CN)₆] (yellow prussiate) gives **Prussian blue**.\n- **Fe³⁺** with thiocyanate (KSCN) gives a **blood-red** colour."
       }
     ],
     "keyPoints": [
@@ -362,7 +362,7 @@
         },
         {
           "text": "Hydrogen",
-          "explanation": "Nitric acid never releases hydrogen with metals."
+          "explanation": "Nitric acid oxidises through its nitrogen, so no hydrogen forms here."
         },
         {
           "text": "Oxygen",
@@ -483,7 +483,7 @@
   "sources": ["Aluminum and iron. Chemical properties."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19, and Greenwood and Earnshaw, Chemistry of the Elements, chapters 7 and 25; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Aluminium, Hall–Héroult process, Iron, Prussian blue and Nitric acid articles)",
     "reviewedAt": "2026-12-07"
   }
 }

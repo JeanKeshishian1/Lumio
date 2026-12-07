@@ -473,7 +473,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.10; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, section 18.10, Wikipedia's Sulfur, Sulfuric acid and Contact process articles, an IPT review on carbon-steel tanks for concentrated sulfuric acid, and the Wisconsin Department of Health Services on mercury spills)",
     "reviewedAt": "2026-12-07"
   }
 }

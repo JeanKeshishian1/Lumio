@@ -21,11 +21,11 @@
     "sections": [
       {
         "heading": "Group IIA metals",
-        "body": "Group IIA holds **beryllium Be, magnesium Mg, calcium Ca, strontium Sr, barium Ba** and radioactive radium Ra. In a narrow sense, \"alkaline-earth metals\" means only Ca, Sr, Ba and Ra, but the whole group is often called by that name. Their atoms have **two outer electrons** (ns²), and in compounds they are always **+2**. They are strong reducers, a little weaker than the alkali metals in the same period, and their activity grows from Be to Ba.\n\nThey are silvery metals, **harder, denser and higher melting** than the alkali metals (Mg melts at 650 °C, Ca at 842 °C). Calcium, strontium and barium are kept away from air, like alkali metals. Flame colours: **calcium brick red, strontium crimson, barium yellow-green**.\n\nIn nature: limestone, chalk and marble **CaCO₃**, gypsum **CaSO₄·2H₂O**, fluorite CaF₂, dolomite CaCO₃·MgCO₃, magnesite MgCO₃, barite BaSO₄. Calcium is about 4% of the Earth's crust. In living things, calcium builds bones and teeth, and magnesium sits at the centre of chlorophyll."
+        "body": "Group IIA holds **beryllium Be, magnesium Mg, calcium Ca, strontium Sr, barium Ba** and radioactive radium Ra. The whole group is called the **alkaline earth metals** (some older books use the name only for Ca, Sr, Ba and Ra). Their atoms have **two outer electrons** (ns²), and in compounds they are always **+2**. They are strong reducers, a little weaker than the alkali metals in the same period, and their activity grows from Be to Ba.\n\nThey are silvery metals, **harder, denser and higher melting** than the alkali metals (Mg melts at 650 °C, Ca at 842 °C). Calcium, strontium and barium are kept away from air, like alkali metals. Flame colours: **calcium brick red, strontium crimson, barium yellow-green**.\n\nIn nature: limestone, chalk and marble **CaCO₃**, gypsum **CaSO₄·2H₂O**, fluorite CaF₂, dolomite CaCO₃·MgCO₃, magnesite MgCO₃, barite BaSO₄. Calcium is about 4% of the Earth's crust. In living things, calcium builds bones and teeth, and magnesium sits at the centre of chlorophyll."
       },
       {
         "heading": "Chemical properties and preparation",
-        "body": "- **Oxygen**: 2Mg + O₂ → 2MgO; magnesium burns with a dazzling white flame. Barium also forms the peroxide BaO₂.\n- **Water**: Ca, Sr and Ba react with cold water: Ca + 2H₂O → Ca(OH)₂ + H₂↑. Magnesium reacts with **hot** water: Mg + 2H₂O → Mg(OH)₂ + H₂↑. Beryllium doesn't react, protected by its oxide film.\n- **Nitrogen**, on heating: 3Mg + N₂ → Mg₃N₂. Nitrides react with water: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃↑.\n- **Other non-metals**: Ca + Cl₂ → CaCl₂; Ca + H₂ → CaH₂ (on heating).\n- **Acids**: Mg + 2HCl → MgCl₂ + H₂↑.\n- Magnesium even burns in **carbon dioxide**: 2Mg + CO₂ → 2MgO + C, so burning magnesium can't be put out with CO₂ extinguishers.\n- Beryllium is **amphoteric** and dissolves in alkali: Be + 2NaOH + 2H₂O → Na₂[Be(OH)₄] + H₂↑.\n\n**Preparation**: mainly by **electrolysis of molten chlorides**, CaCl₂ → Ca + Cl₂, MgCl₂ → Mg + Cl₂. Some are made by metallothermy, for example barium with aluminium: 3BaO + 2Al → 3Ba + Al₂O₃."
+        "body": "- **Oxygen**: 2Mg + O₂ → 2MgO; magnesium burns with a dazzling white flame. Barium also forms the peroxide BaO₂.\n- **Water**: Ca, Sr and Ba react with cold water: Ca + 2H₂O → Ca(OH)₂ + H₂↑. Magnesium reacts with **hot** water: Mg + 2H₂O → Mg(OH)₂ + H₂↑. Beryllium doesn't react, protected by its oxide film.\n- **Nitrogen**, on heating: 3Mg + N₂ → Mg₃N₂. Nitrides react with water: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃↑.\n- **Other non-metals**: Ca + Cl₂ → CaCl₂; Ca + H₂ → CaH₂ (on heating).\n- **Acids**: Mg + 2HCl → MgCl₂ + H₂↑.\n- Magnesium even burns in **carbon dioxide**: 2Mg + CO₂ → 2MgO + C, so burning magnesium can't be put out with CO₂ extinguishers.\n- Beryllium is **amphoteric** and dissolves in alkali: Be + 2NaOH + 2H₂O → Na₂[Be(OH)₄] + H₂↑.\n\n**Preparation**: by **electrolysis of molten chlorides**, CaCl₂ → Ca + Cl₂, MgCl₂ → Mg + Cl₂, or by **metallothermy**, reducing the oxide with a more active or cheaper reducer at high temperature. Most magnesium today comes from reducing MgO with silicon (the Pidgeon process), and calcium is made either way. Barium is made with aluminium: 3BaO + 2Al → 3Ba + Al₂O₃."
       },
       {
         "heading": "Oxides",
@@ -84,7 +84,7 @@
     {
       "id": "chem.inorganic.t24.f08",
       "front": "How calcium and magnesium are obtained",
-      "back": "Electrolysis of molten CaCl₂ or MgCl₂."
+      "back": "Electrolysis of molten CaCl₂ or MgCl₂, or reducing the oxide at high temperature (Mg with silicon, Ca with aluminium)."
     },
     {
       "id": "chem.inorganic.t24.f09",
@@ -217,7 +217,7 @@
         },
         {
           "text": "−2",
-          "explanation": "Metals don't have negative states."
+          "explanation": "Metals don't take negative states in their salts."
         }
       ],
       "answer": 0,
@@ -308,27 +308,27 @@
     {
       "id": "chem.inorganic.t24.q06",
       "type": "single",
-      "prompt": "How are calcium and magnesium usually obtained?",
+      "prompt": "Why can't calcium be obtained by electrolysis of calcium chloride solution?",
       "options": [
         {
-          "text": "By electrolysis of their molten chlorides",
-          "explanation": "Right."
+          "text": "Water is reduced at the cathode instead of Ca²⁺, so hydrogen forms",
+          "explanation": "Right: only a melt (or a chemical reducer at high temperature) gives calcium metal."
         },
         {
-          "text": "By electrolysis of their chloride solutions",
-          "explanation": "Water would be reduced instead."
+          "text": "Calcium chloride doesn't dissolve in water",
+          "explanation": "It dissolves very well."
         },
         {
-          "text": "By heating their carbonates",
-          "explanation": "That gives the oxides."
+          "text": "The solution doesn't conduct electricity",
+          "explanation": "It is an electrolyte, so it conducts."
         },
         {
-          "text": "They are mined as native metals",
-          "explanation": "They never occur native."
+          "text": "Calcium is more stable as a metal than as an ion",
+          "explanation": "It is the other way round: Ca loses electrons very easily."
         }
       ],
       "answer": 0,
-      "explanation": "CaCl₂ → Ca + Cl₂ and MgCl₂ → Mg + Cl₂ in the melt.",
+      "explanation": "Water is easier to reduce than Ca²⁺. Any calcium that did form would react with the water at once.",
       "difficulty": 2,
       "tags": ["preparation"]
     },
@@ -457,7 +457,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18, and Greenwood and Earnshaw, Chemistry of the Elements, chapter 5; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Alkaline earth metal, Magnesium, Calcium, Carbon dioxide and Abundance of elements in Earth's crust articles)",
     "reviewedAt": "2026-12-07"
   }
 }

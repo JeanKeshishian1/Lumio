@@ -21,7 +21,7 @@
     "sections": [
       {
         "heading": "Phosphorus: forms and occurrence",
-        "body": "Phosphorus is too reactive to occur free. It is found in **phosphorites** and **apatites**, minerals based on calcium phosphate Ca₃(PO₄)₂, and it is vital for life: it is in **bones and teeth**, in DNA and RNA, and in **ATP**, the cell's energy carrier.\n\nIts main **allotropes** are very different:\n\n| | White phosphorus | Red phosphorus |\n|---|---|---|\n| Structure | P₄ molecules | long chains (polymer) |\n| Reactivity | very high; can catch fire in air and glows in the dark | much lower; stable in air |\n| Toxicity | highly poisonous | not poisonous |\n| Storage, use | kept under water | match-box striking surface |\n\nBlack phosphorus, made under high pressure, is layered like graphite.\n\nIn industry phosphorus is made by heating calcium phosphate with sand and coke in an electric furnace: Ca₃(PO₄)₂ + 3SiO₂ + 5C → 3CaSiO₃ + 2P + 5CO."
+        "body": "Phosphorus is too reactive to occur free. It is found in **phosphorites** and **apatites**, minerals based on calcium phosphate Ca₃(PO₄)₂, and it is vital for life: it is in **bones and teeth**, in DNA and RNA, and in **ATP**, the cell's energy carrier.\n\nIts main **allotropes** are very different:\n\n| | White phosphorus | Red phosphorus |\n|---|---|---|\n| Structure | P₄ molecules | polymer network |\n| Reactivity | very high; can catch fire in air and glows in the dark | much lower; stable in air |\n| Toxicity | highly poisonous | relatively non-toxic |\n| Storage, use | kept under water | match-box striking surface |\n\nBlack phosphorus, made under high pressure, is layered like graphite.\n\nIn industry phosphorus is made by heating calcium phosphate with sand and coke in an electric furnace: Ca₃(PO₄)₂ + 3SiO₂ + 5C → 3CaSiO₃ + 2P + 5CO."
       },
       {
         "heading": "Chemical properties",
@@ -64,7 +64,7 @@
     {
       "id": "chem.inorganic.t18.f04",
       "front": "Red phosphorus",
-      "back": "Polymer chains; stable in air, not poisonous; used on match-boxes."
+      "back": "A polymer network; stable in air, relatively non-toxic; used on match-boxes."
     },
     {
       "id": "chem.inorganic.t18.f05",
@@ -213,7 +213,7 @@
           "right": "Red"
         },
         {
-          "left": "Not poisonous",
+          "left": "Relatively non-toxic",
           "right": "Red"
         }
       ],
@@ -434,7 +434,7 @@
   "sources": ["Phosphorus, compounds."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.7; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Phosphorus and Allotropes of phosphorus articles)",
     "reviewedAt": "2026-12-07"
   }
 }

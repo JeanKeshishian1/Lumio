@@ -21,11 +21,11 @@
     "sections": [
       {
         "heading": "The alkali metals",
-        "body": "The **alkali metals** are the elements of group IA: **lithium Li, sodium Na, potassium K, rubidium Rb, caesium Cs** and radioactive francium Fr. Their atoms have **one outer electron** (ns¹), the largest radii in their periods and the lowest ionisation energies, so they are the **strongest reducing agents** among metals. In compounds they are always **+1**. Activity grows from Li to Cs.\n\nThey are silvery, **soft** (cut with a knife) and **light**: Li, Na and K float on water. Melting points are low and fall down the group, from 181 °C for lithium to 28 °C for caesium. Because they react with air and water, they are stored under **kerosene** (lithium, which floats on it, in petroleum jelly or under argon).\n\nTheir compounds colour a flame: **lithium crimson red, sodium yellow, potassium violet**.\n\nIn nature they occur only as compounds: rock salt **NaCl**, sylvite **KCl**, Glauber's salt Na₂SO₄·10H₂O, Chile saltpetre NaNO₃. They are obtained by **electrolysis of molten** chlorides or hydroxides: 2NaCl → 2Na + Cl₂."
+        "body": "The **alkali metals** are the elements of group IA: **lithium Li, sodium Na, potassium K, rubidium Rb, caesium Cs** and radioactive francium Fr. Their atoms have **one outer electron** (ns¹), the largest radii in their periods and the lowest ionisation energies, so they are the **strongest reducing agents** among metals. In compounds they are always **+1**. Activity grows from Li to Cs.\n\nThey are silvery, **soft** (cut with a knife) and **light**: Li, Na and K float on water. Melting points are low and fall down the group, from 181 °C for lithium to 28 °C for caesium. Because they react with air and water, they are stored under **kerosene** (lithium, which floats on it, in petroleum jelly or under argon).\n\nTheir compounds colour a flame: **lithium crimson red, sodium yellow, potassium violet**.\n\nIn nature they occur only as compounds: rock salt **NaCl**, sylvite **KCl**, Glauber's salt Na₂SO₄·10H₂O, Chile saltpetre NaNO₃. Lithium and sodium are obtained by **electrolysis of molten** chlorides: 2NaCl → 2Na + Cl₂ (potassium is now mostly made by reducing molten KCl with sodium)."
       },
       {
         "heading": "Chemical properties",
-        "body": "- **Water**: 2M + 2H₂O → 2MOH + H₂↑. Lithium reacts calmly, sodium melts into a running ball, potassium catches fire, and caesium explodes.\n- **Oxygen**: only lithium forms a normal oxide, 4Li + O₂ → 2Li₂O. Sodium burns to the **peroxide**, 2Na + O₂ → Na₂O₂, and potassium to the **superoxide**, K + O₂ → KO₂.\n- **Halogens and sulfur**: 2Na + Cl₂ → 2NaCl; 2Na + S → Na₂S.\n- **Hydrogen**, when heated: 2Na + H₂ → 2NaH (a hydride, where hydrogen is −1).\n- **Nitrogen**: only lithium, at room temperature: 6Li + N₂ → 2Li₃N.\n- **Acids**: very violent, so it is never done in practice."
+        "body": "- **Water**: 2M + 2H₂O → 2MOH + H₂↑. Lithium reacts calmly, sodium melts into a running ball, potassium catches fire, and caesium explodes.\n- **Oxygen**: only lithium forms a normal oxide, 4Li + O₂ → 2Li₂O. Sodium burns mainly to the **peroxide**, 2Na + O₂ → Na₂O₂, and potassium mainly to the **superoxide**, K + O₂ → KO₂.\n- **Halogens and sulfur**: 2Na + Cl₂ → 2NaCl; 2Na + S → Na₂S.\n- **Hydrogen**, when heated: 2Na + H₂ → 2NaH (a hydride, where hydrogen is −1).\n- **Nitrogen**: only lithium, at room temperature: 6Li + N₂ → 2Li₃N.\n- **Acids**: very violent, so it is never done in practice."
       },
       {
         "heading": "Oxides and peroxides",
@@ -462,7 +462,7 @@
   "sources": ["Alkaline metals. Oxides and hydroxides."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18, and Greenwood and Earnshaw, Chemistry of the Elements, chapter 4; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against Wikipedia's Alkali metal, Potassium and Lithium hydroxide articles)",
     "reviewedAt": "2026-12-07"
   }
 }

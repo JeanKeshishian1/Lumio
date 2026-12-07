@@ -21,11 +21,11 @@
     "sections": [
       {
         "heading": "The nitrogen group and nitrogen",
-        "body": "Group VA (15) holds nitrogen, phosphorus, arsenic, antimony and bismuth. Their atoms have **five outer electrons** (ns²np³) and show states from **−3** to **+5**. Non-metallic character falls down the group; bismuth is a metal.\n\n**Nitrogen**, N₂, makes up **78% of air** by volume. It is a colourless, odourless gas. Its molecule has a very strong **triple bond** (N≡N), so nitrogen is unreactive at room temperature. It is obtained by fractional distillation of liquid air, or in the lab by heating ammonium nitrite: NH₄NO₂ → N₂ + 2H₂O.\n\nNitrogen reacts only under harsh conditions (except with lithium):\n\n- with metals, giving nitrides: 6Li + N₂ → 2Li₃N (room temperature); 3Mg + N₂ → Mg₃N₂ (heating);\n- with hydrogen: N₂ + 3H₂ ⇌ 2NH₃ (iron catalyst, high pressure, about 450 °C);\n- with oxygen, only in lightning or very hot engines: N₂ + O₂ ⇌ 2NO."
+        "body": "Group VA (15) holds nitrogen, phosphorus, arsenic, antimony and bismuth. Their atoms have **five outer electrons** (ns²np³) and show states from **−3** to **+5**. Non-metallic character falls down the group; bismuth is a metal.\n\n**Nitrogen**, N₂, makes up **78% of air** by volume. It is a colourless, odourless gas. Its molecule has a very strong **triple bond** (N≡N), so nitrogen is unreactive at room temperature. It is obtained by fractional distillation of liquid air, or in the lab by heating ammonium nitrite: NH₄NO₂ → N₂ + 2H₂O.\n\nNitrogen reacts only under harsh conditions (except with lithium):\n\n- with metals, giving nitrides: 6Li + N₂ → 2Li₃N (room temperature); 3Mg + N₂ → Mg₃N₂ (heating);\n- with hydrogen: N₂ + 3H₂ ⇌ 2NH₃ (iron catalyst, high pressure, about 400–500 °C);\n- with oxygen, only in lightning or very hot engines: N₂ + O₂ ⇌ 2NO."
       },
       {
         "heading": "Ammonia and ammonium salts",
-        "body": "**Ammonia**, NH₃, is a colourless gas with a sharp smell, lighter than air, and extremely soluble in water (about 700 volumes in 1 volume of water). Its solution is a **weak base**: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, so it turns phenolphthalein crimson.\n\n- Lab preparation: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃↑ + 2H₂O (heating). Industry: the Haber process.\n- With acids it forms **ammonium salts**: NH₃ + HCl → NH₄Cl (white smoke).\n- Nitrogen in NH₃ is −3, so ammonia is a **reducing agent**: it burns in oxygen, 4NH₃ + 3O₂ → 2N₂ + 6H₂O; over a platinum catalyst it gives NO, 4NH₃ + 5O₂ → 4NO + 6H₂O; it reduces copper oxide, 2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O.\n\n**Ammonium salts** decompose on heating (NH₄Cl → NH₃ + HCl). The test for NH₄⁺: warm with an alkali; ammonia is released and turns moist red litmus **blue**."
+        "body": "**Ammonia**, NH₃, is a colourless gas with a sharp smell, lighter than air, and extremely soluble in water (about 650 volumes in 1 volume of water). Its solution is a **weak base**: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, so it turns phenolphthalein crimson.\n\n- Lab preparation: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃↑ + 2H₂O (heating). Industry: the Haber process.\n- With acids it forms **ammonium salts**: NH₃ + HCl → NH₄Cl (white smoke).\n- Nitrogen in NH₃ is −3, so ammonia is a **reducing agent**: it burns in oxygen, 4NH₃ + 3O₂ → 2N₂ + 6H₂O; over a platinum catalyst it gives NO, 4NH₃ + 5O₂ → 4NO + 6H₂O; it reduces copper oxide, 2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O.\n\n**Ammonium salts** decompose on heating (NH₄Cl → NH₃ + HCl). The test for NH₄⁺: warm with an alkali; ammonia is released and turns moist red litmus **blue**."
       },
       {
         "heading": "Nitrogen oxides",
@@ -33,7 +33,7 @@
       },
       {
         "heading": "Nitric acid and nitrates",
-        "body": "**Nitric acid**, HNO₃, is made industrially from ammonia: NH₃ → NO → NO₂ → HNO₃. In the lab: NaNO₃ + H₂SO₄(conc.) → NaHSO₄ + HNO₃ (heating). Light turns it yellow as it decomposes: 4HNO₃ → 4NO₂ + O₂ + 2H₂O.\n\nIt is a strong acid and, because nitrogen is +5, a strong **oxidising agent**. With metals it gives **no hydrogen**; nitrogen is reduced instead:\n\n- concentrated: Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O (brown gas);\n- dilute: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O.\n\nConcentrated nitric acid **passivates** iron, aluminium and chromium. A 1 : 3 mix with hydrochloric acid (**aqua regia**) dissolves gold.\n\n**Nitrates** (saltpetres) are important fertilisers. On heating they decompose according to the metal:\n\n- active metals (K, Na): 2KNO₃ → 2KNO₂ + O₂;\n- metals from Mg to Cu: 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂;\n- metals after Cu (Ag, Hg): 2AgNO₃ → 2Ag + 2NO₂ + O₂."
+        "body": "**Nitric acid**, HNO₃, is made industrially from ammonia: NH₃ → NO → NO₂ → HNO₃. In the lab: NaNO₃ + H₂SO₄(conc.) → NaHSO₄ + HNO₃ (heating). Light turns it yellow as it decomposes: 4HNO₃ → 4NO₂ + O₂ + 2H₂O.\n\nIt is a strong acid and, because nitrogen is +5, a strong **oxidising agent**. With metals it normally gives **no hydrogen**; nitrogen is reduced instead (only very dilute acid with a few active metals, such as magnesium, releases some H₂):\n\n- concentrated: Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O (brown gas);\n- dilute: 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O.\n\nConcentrated nitric acid **passivates** iron, aluminium and chromium. A 1 : 3 mix with hydrochloric acid (**aqua regia**) dissolves gold.\n\n**Nitrates** (saltpetres) are important fertilisers. On heating they decompose according to the metal:\n\n- active metals (K, Na): 2KNO₃ → 2KNO₂ + O₂;\n- metals from Mg to Cu: 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂;\n- metals after Cu (Ag, Hg): 2AgNO₃ → 2Ag + 2NO₂ + O₂."
       }
     ],
     "keyPoints": [
@@ -362,7 +362,7 @@
         },
         {
           "text": "H₂",
-          "explanation": "Nitric acid never gives hydrogen with metals."
+          "explanation": "Nitric acid oxidises through its nitrogen, so no hydrogen forms here."
         },
         {
           "text": "NO",
@@ -381,9 +381,9 @@
     {
       "id": "chem.inorganic.t17.q08",
       "type": "true_false",
-      "prompt": "Zinc and dilute nitric acid give hydrogen gas.",
+      "prompt": "Copper and dilute nitric acid give hydrogen gas.",
       "answer": false,
-      "explanation": "False. Nitric acid oxidises through nitrogen (+5), so nitrogen compounds such as NO, N₂O, N₂ or NH₄NO₃ form, not H₂.",
+      "explanation": "False. Copper is after hydrogen, and nitric acid oxidises through its nitrogen (+5): 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.",
       "difficulty": 2,
       "tags": ["nitric acid"]
     },
@@ -472,7 +472,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.8; every equation re-balanced)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against OpenStax Chemistry 2e, sections 18.5 and 18.8 (via LibreTexts), and Wikipedia's Nitric acid article)",
     "reviewedAt": "2026-12-07"
   }
 }
