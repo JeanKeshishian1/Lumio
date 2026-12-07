@@ -86,6 +86,8 @@ it to `lib/content/registry.ts`. Copy `id`, `chapterId`, `number`, `title` and
 - Re-solve every numeric answer by hand and read each question as the learner
   would: is exactly one answer right (or exactly the listed ones)?
 - Fact-check every statement and answer against a standard textbook or
-  reference (for example OpenStax, IUPAC, NIST), fix what doesn't hold, then
-  set `review.status` to `"reviewed"` with `reviewedAt` and a `reviewedBy`
-  that names who checked it and against what.
+  reference you actually open (for example OpenStax, IUPAC, NIST), fix what
+  doesn't hold, then set `review.status` to `"reviewed"` with `reviewedAt` and
+  a `reviewedBy` that names who checked it and only the sources opened.
+- Read every flashcard, question, option explanation and exercise line by
+  line, not just the lesson text: they must agree with the corrected lesson.
