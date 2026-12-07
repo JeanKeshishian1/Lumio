@@ -1,0 +1,489 @@
+{
+  "id": "chem.inorganic.t25",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c04",
+  "number": 25,
+  "title": "Aluminum and iron",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Aluminium",
+        "body": "**Aluminium** Al (group IIIA, 3s²3p¹) is always **+3** in compounds. It is the **most abundant metal** in the Earth's crust. It is a light (2.7 g/cm³), silvery metal that melts at 660 °C and conducts electricity well. In air it is instantly covered by a thin, tough **film of Al₂O₃**, which protects it and makes it look less active than it really is.\n\nAluminium reacts:\n\n- with **non-metals**: 4Al + 3O₂ → 2Al₂O₃; 2Al + 3Cl₂ → 2AlCl₃; 2Al + 3S → Al₂S₃ (on heating);\n- with **water**, only once the oxide film is removed: 2Al + 6H₂O → 2Al(OH)₃ + 3H₂↑;\n- with **acids**: 2Al + 6HCl → 2AlCl₃ + 3H₂↑. Cold concentrated HNO₃ and H₂SO₄ **passivate** it;\n- with **alkalis**, because it is amphoteric: 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂↑;\n- with **metal oxides** (aluminothermy): 2Al + Fe₂O₃ → Al₂O₃ + 2Fe. This \"thermite\" reaction is hot enough to weld rails.\n\nAluminium is made by **electrolysis of Al₂O₃** (from bauxite) dissolved in molten **cryolite** Na₃AlF₆, which lowers the melting temperature to about 950 °C."
+      },
+      {
+        "heading": "Aluminium oxide and hydroxide",
+        "body": "**Al₂O₃** and **Al(OH)₃** are **amphoteric**: they react with both acids and alkalis.\n\n- Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O\n- Al(OH)₃ + NaOH → Na[Al(OH)₄] (in solution)\n- Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O (when fused)\n\nAl(OH)₃ is a white, jelly-like precipitate, made from an aluminium salt and alkali: AlCl₃ + 3NaOH → Al(OH)₃↓ + 3NaCl. Excess alkali dissolves it again, so the alkali is added carefully (or ammonia solution is used). Al₂O₃ occurs as the very hard mineral corundum; ruby and sapphire are coloured forms of it."
+      },
+      {
+        "heading": "Iron",
+        "body": "**Iron** Fe (element 26, a d-element of group VIIIB, [Ar]3d⁶4s²) shows oxidation states **+2** and **+3**. It is the second most abundant metal in the crust, a silvery, fairly soft metal when pure, melting at 1538 °C and strongly **magnetic**.\n\nWhich state iron takes depends on its partner: **strong oxidisers give Fe³⁺, weak ones Fe²⁺**.\n\n- **Oxygen**: burning gives iron scale, 3Fe + 2O₂ → Fe₃O₄ (FeO·Fe₂O₃). Rusting is covered in topic 22.\n- **Chlorine**: 2Fe + 3Cl₂ → 2FeCl₃. **Sulfur**: Fe + S → FeS.\n- **Steam** at red heat: 3Fe + 4H₂O → Fe₃O₄ + 4H₂.\n- **Non-oxidising acids**: Fe + 2HCl → FeCl₂ + H₂↑ (iron(II), not iron(III)).\n- **Dilute nitric acid**: Fe + 4HNO₃ → Fe(NO₃)₃ + NO↑ + 2H₂O. Cold **concentrated** HNO₃ and H₂SO₄ passivate iron; hot concentrated H₂SO₄ oxidises it to Fe₂(SO₄)₃ with SO₂.\n- **Salts of less active metals**: Fe + CuSO₄ → FeSO₄ + Cu.\n\nIn the blast furnace iron ore is reduced by carbon monoxide (Fe₂O₃ + 3CO → 2Fe + 3CO₂) to cast iron, which is turned into steel by burning off part of the carbon. In the body, Fe²⁺ in **haemoglobin** carries oxygen."
+      },
+      {
+        "heading": "Iron compounds and tests for iron ions",
+        "body": "| | Iron(II) | Iron(III) |\n|---|---|---|\n| Oxide | FeO, black, basic | Fe₂O₃, red-brown, weakly amphoteric |\n| Hydroxide | Fe(OH)₂, greenish-white | Fe(OH)₃, red-brown |\n| Made by | FeSO₄ + 2NaOH → Fe(OH)₂↓ + Na₂SO₄ | FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl |\n\nIron(II) compounds are **reducing agents** and are slowly oxidised in air; the greenish precipitate turns brown: 4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃.\n\n**Tests** for the ions:\n\n- **Fe²⁺** with K₃[Fe(CN)₆] (red prussiate) gives a dark blue precipitate (Turnbull's blue).\n- **Fe³⁺** with K₄[Fe(CN)₆] (yellow prussiate) gives **Prussian blue**.\n- **Fe³⁺** with thiocyanate (KSCN) gives a **blood-red** colour."
+      }
+    ],
+    "keyPoints": [
+      "Aluminium (+3) is the most abundant metal; an Al₂O₃ film protects it. It reacts with acids and, being amphoteric, with alkalis, releasing H₂.",
+      "Aluminothermy (2Al + Fe₂O₃ → Al₂O₃ + 2Fe) uses aluminium as a reducer; Al is made by electrolysis of Al₂O₃ in molten cryolite.",
+      "Al₂O₃ and Al(OH)₃ are amphoteric; Al(OH)₃ dissolves in excess alkali as Na[Al(OH)₄].",
+      "Iron is +2 with weak oxidisers (HCl, S) and +3 with strong ones (Cl₂, HNO₃); cold concentrated HNO₃ and H₂SO₄ passivate Fe and Al.",
+      "Fe(OH)₂ is greenish and turns brown Fe(OH)₃ in air. Tests: Fe²⁺ with K₃[Fe(CN)₆]; Fe³⁺ with K₄[Fe(CN)₆] or KSCN (blood red)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t25.f01",
+      "front": "Why aluminium seems unreactive",
+      "back": "A thin protective Al₂O₃ film covers it."
+    },
+    {
+      "id": "chem.inorganic.t25.f02",
+      "front": "Aluminium with hydrochloric acid",
+      "back": "2Al + 6HCl → 2AlCl₃ + 3H₂."
+    },
+    {
+      "id": "chem.inorganic.t25.f03",
+      "front": "Aluminium with sodium hydroxide solution",
+      "back": "2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂."
+    },
+    {
+      "id": "chem.inorganic.t25.f04",
+      "front": "Thermite reaction",
+      "back": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe."
+    },
+    {
+      "id": "chem.inorganic.t25.f05",
+      "front": "How aluminium is produced",
+      "back": "Electrolysis of Al₂O₃ dissolved in molten cryolite Na₃AlF₆."
+    },
+    {
+      "id": "chem.inorganic.t25.f06",
+      "front": "Al(OH)₃ with alkali",
+      "back": "Al(OH)₃ + NaOH → Na[Al(OH)₄] (it is amphoteric)."
+    },
+    {
+      "id": "chem.inorganic.t25.f07",
+      "front": "Corundum",
+      "back": "Natural Al₂O₃; ruby and sapphire are coloured forms."
+    },
+    {
+      "id": "chem.inorganic.t25.f08",
+      "front": "Oxidation states of iron",
+      "back": "+2 and +3."
+    },
+    {
+      "id": "chem.inorganic.t25.f09",
+      "front": "Iron with chlorine",
+      "back": "2Fe + 3Cl₂ → 2FeCl₃ (iron(III))."
+    },
+    {
+      "id": "chem.inorganic.t25.f10",
+      "front": "Iron with hydrochloric acid",
+      "back": "Fe + 2HCl → FeCl₂ + H₂ (iron(II))."
+    },
+    {
+      "id": "chem.inorganic.t25.f11",
+      "front": "Iron scale",
+      "back": "Fe₃O₄, formed when iron burns."
+    },
+    {
+      "id": "chem.inorganic.t25.f12",
+      "front": "Fe(OH)₂ in air",
+      "back": "4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃ (green to brown)."
+    },
+    {
+      "id": "chem.inorganic.t25.f13",
+      "front": "Test for Fe²⁺",
+      "back": "K₃[Fe(CN)₆] gives a dark blue precipitate (Turnbull's blue)."
+    },
+    {
+      "id": "chem.inorganic.t25.f14",
+      "front": "Tests for Fe³⁺",
+      "back": "K₄[Fe(CN)₆] gives Prussian blue; KSCN gives blood red."
+    },
+    {
+      "id": "chem.inorganic.t25.f15",
+      "front": "Iron in the body",
+      "back": "Fe²⁺ in haemoglobin carries oxygen."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t25.e01",
+      "prompt": "What volume of hydrogen (STP) is released when 2.7 g of aluminium dissolves in sodium hydroxide solution? (Ar(Al) = 27)",
+      "answer": 3.36,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.7 / 27 * 3 / 2 * 22.4",
+      "hints": ["2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂."],
+      "solution": "n(Al) = 0.1 mol; n(H₂) = 0.1 × 3/2 = 0.15 mol; V = **3.36 L**."
+    },
+    {
+      "id": "chem.inorganic.t25.e02",
+      "prompt": "What mass of iron is obtained from 16 g of Fe₂O₃ by the thermite reaction? (M(Fe₂O₃) = 160 g/mol, Ar(Fe) = 56)",
+      "answer": 11.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "16 / 160 * 2 * 56",
+      "hints": ["2Al + Fe₂O₃ → Al₂O₃ + 2Fe."],
+      "solution": "n(Fe₂O₃) = 0.1 mol; n(Fe) = 0.2 mol; m = **11.2 g**."
+    },
+    {
+      "id": "chem.inorganic.t25.e03",
+      "prompt": "What mass of aluminium can be obtained by electrolysis of 51 g of aluminium oxide? (M(Al₂O₃) = 102 g/mol, Ar(Al) = 27)",
+      "answer": 27,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "51 / 102 * 2 * 27",
+      "hints": ["2Al₂O₃ → 4Al + 3O₂: n(Al) = 2 n(Al₂O₃)."],
+      "solution": "n(Al₂O₃) = 0.5 mol; n(Al) = 1 mol; m = **27 g**."
+    },
+    {
+      "id": "chem.inorganic.t25.e04",
+      "prompt": "10 g of an aluminium–copper alloy was treated with excess NaOH solution, releasing 6.72 L of hydrogen (STP). What is the mass fraction of aluminium? (Ar(Al) = 27)",
+      "answer": 54,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "6.72 / 22.4 * 2 / 3 * 27 / 10 * 100",
+      "hints": ["Only aluminium reacts with alkali.", "n(Al) = 2/3 n(H₂)."],
+      "solution": "1. n(H₂) = 0.3 mol; n(Al) = 0.2 mol = 5.4 g.\n2. ω(Al) = 5.4 / 10 × 100% = **54%**."
+    },
+    {
+      "id": "chem.inorganic.t25.e05",
+      "prompt": "What mass of iron(III) chloride forms when 5.6 g of iron burns in chlorine? (Ar: Fe 56, Cl 35.5)",
+      "answer": 16.25,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 56 * 162.5",
+      "hints": [
+        "2Fe + 3Cl₂ → 2FeCl₃: n(FeCl₃) = n(Fe).",
+        "M(FeCl₃) = 56 + 3 × 35.5 = 162.5 g/mol."
+      ],
+      "solution": "n(Fe) = 0.1 mol = n(FeCl₃); m = 0.1 × 162.5 = **16.25 g**."
+    },
+    {
+      "id": "chem.inorganic.t25.e06",
+      "prompt": "What mass of precipitate forms when excess NaOH is added to a solution of 32.5 g of FeCl₃? (M: FeCl₃ 162.5, Fe(OH)₃ 107 g/mol)",
+      "answer": 21.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "32.5 / 162.5 * 107",
+      "hints": ["FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl."],
+      "solution": "n(FeCl₃) = 0.2 mol = n(Fe(OH)₃); m = 0.2 × 107 = **21.4 g**."
+    },
+    {
+      "id": "chem.inorganic.t25.e07",
+      "prompt": "11 g of an iron–aluminium mixture gives 6.72 L of hydrogen (STP) with excess NaOH solution. What volume of hydrogen (STP) would the same mixture give with excess hydrochloric acid? (Ar: Al 27, Fe 56)",
+      "answer": 8.96,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "((11 - 6.72 / 22.4 * 2 / 3 * 27) / 56 + 6.72 / 22.4) * 22.4",
+      "hints": [
+        "With NaOH only aluminium reacts: find its mass.",
+        "With HCl both react: Fe + 2HCl → FeCl₂ + H₂."
+      ],
+      "solution": "1. With NaOH: n(H₂) = 0.3 mol, so n(Al) = 0.2 mol = 5.4 g.\n2. m(Fe) = 11 − 5.4 = 5.6 g = 0.1 mol.\n3. With HCl: Al gives 0.3 mol H₂ and Fe gives 0.1 mol, total 0.4 mol.\n4. V = 0.4 × 22.4 = **8.96 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t25.q01",
+      "type": "single",
+      "prompt": "Why doesn't an aluminium pan react with water in everyday use?",
+      "options": [
+        {
+          "text": "It is covered by a thin protective film of Al₂O₃",
+          "explanation": "Right."
+        },
+        {
+          "text": "Aluminium is less active than hydrogen",
+          "explanation": "It stands well before hydrogen in the activity series."
+        },
+        {
+          "text": "Aluminium is a noble metal",
+          "explanation": "It isn't."
+        },
+        {
+          "text": "Water is a reducing agent",
+          "explanation": "That doesn't explain it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Once the film is removed (for example with mercury salts), aluminium reacts with water.",
+      "difficulty": 1,
+      "tags": ["aluminium"]
+    },
+    {
+      "id": "chem.inorganic.t25.q02",
+      "type": "multiple",
+      "prompt": "Which substances release hydrogen from aluminium? Select all that apply.",
+      "options": [
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Sodium hydroxide solution",
+          "explanation": "Yes: aluminium is amphoteric."
+        },
+        {
+          "text": "Dilute sulfuric acid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cold concentrated nitric acid",
+          "explanation": "No: it passivates aluminium."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Aluminium dissolves in non-oxidising acids and in alkalis with release of H₂.",
+      "difficulty": 2,
+      "tags": ["aluminium"]
+    },
+    {
+      "id": "chem.inorganic.t25.q03",
+      "type": "single",
+      "prompt": "Why is cryolite used in making aluminium?",
+      "options": [
+        {
+          "text": "It dissolves Al₂O₃ and lowers the melting temperature for electrolysis",
+          "explanation": "Right: to about 950 °C instead of over 2000 °C."
+        },
+        {
+          "text": "It reduces Al₂O₃ chemically",
+          "explanation": "The electric current does the reducing."
+        },
+        {
+          "text": "It is the main aluminium ore",
+          "explanation": "That is bauxite."
+        },
+        {
+          "text": "It protects aluminium from corrosion",
+          "explanation": "That is the oxide film."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Electrolysis of Al₂O₃ in molten cryolite saves a great deal of energy.",
+      "difficulty": 2,
+      "tags": ["aluminium"]
+    },
+    {
+      "id": "chem.inorganic.t25.q04",
+      "type": "true_false",
+      "prompt": "Aluminium hydroxide dissolves in both hydrochloric acid and sodium hydroxide solution.",
+      "answer": true,
+      "explanation": "True. Al(OH)₃ is amphoteric: with HCl it gives AlCl₃, with NaOH Na[Al(OH)₄].",
+      "difficulty": 2,
+      "tags": ["aluminium"]
+    },
+    {
+      "id": "chem.inorganic.t25.q05",
+      "type": "single",
+      "prompt": "What do you see when sodium hydroxide solution is added drop by drop to AlCl₃ solution, and then in excess?",
+      "options": [
+        {
+          "text": "A white jelly-like precipitate forms, then dissolves",
+          "explanation": "Right: Al(OH)₃ forms, then Na[Al(OH)₄]."
+        },
+        {
+          "text": "A brown precipitate forms and stays",
+          "explanation": "That is Fe(OH)₃ from iron(III) salts."
+        },
+        {
+          "text": "Hydrogen bubbles appear",
+          "explanation": "No metal is present to release hydrogen."
+        },
+        {
+          "text": "Nothing happens",
+          "explanation": "A precipitate forms first."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Amphoteric Al(OH)₃ dissolves in excess alkali.",
+      "difficulty": 2,
+      "tags": ["aluminium"]
+    },
+    {
+      "id": "chem.inorganic.t25.q06",
+      "type": "matching",
+      "prompt": "Match each reagent to the iron compound it forms with iron metal.",
+      "pairs": [
+        {
+          "left": "Chlorine",
+          "right": "FeCl₃"
+        },
+        {
+          "left": "Hydrochloric acid",
+          "right": "FeCl₂"
+        },
+        {
+          "left": "Sulfur",
+          "right": "FeS"
+        },
+        {
+          "left": "Oxygen (burning)",
+          "right": "Fe₃O₄"
+        }
+      ],
+      "explanation": "Strong oxidisers give iron(III), weak ones iron(II); Fe₃O₄ contains both.",
+      "difficulty": 2,
+      "tags": ["iron"]
+    },
+    {
+      "id": "chem.inorganic.t25.q07",
+      "type": "true_false",
+      "prompt": "Iron reacts with hydrochloric acid to form iron(III) chloride.",
+      "answer": false,
+      "explanation": "False. HCl is a weak oxidiser (H⁺ only), so Fe + 2HCl → FeCl₂ + H₂.",
+      "difficulty": 2,
+      "tags": ["iron"]
+    },
+    {
+      "id": "chem.inorganic.t25.q08",
+      "type": "single",
+      "prompt": "Which gas is released when iron reacts with dilute nitric acid?",
+      "options": [
+        {
+          "text": "Nitrogen monoxide, NO",
+          "explanation": "Right: Fe + 4HNO₃ → Fe(NO₃)₃ + NO + 2H₂O."
+        },
+        {
+          "text": "Hydrogen",
+          "explanation": "Nitric acid never releases hydrogen with metals."
+        },
+        {
+          "text": "Oxygen",
+          "explanation": "No."
+        },
+        {
+          "text": "Chlorine",
+          "explanation": "There is no chlorine present."
+        }
+      ],
+      "answer": 0,
+      "explanation": "In nitric acid, nitrogen (+5) is the oxidiser and is reduced.",
+      "difficulty": 2,
+      "tags": ["iron"]
+    },
+    {
+      "id": "chem.inorganic.t25.q09",
+      "type": "single",
+      "prompt": "A greenish-white precipitate slowly turns brown in air. What is happening?",
+      "options": [
+        {
+          "text": "Fe(OH)₂ is being oxidised to Fe(OH)₃",
+          "explanation": "Right: 4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃."
+        },
+        {
+          "text": "Fe(OH)₃ is being reduced to Fe(OH)₂",
+          "explanation": "It is the other way round."
+        },
+        {
+          "text": "Al(OH)₃ is dissolving",
+          "explanation": "Al(OH)₃ is white and doesn't turn brown."
+        },
+        {
+          "text": "Copper is being deposited",
+          "explanation": "That gives a red-brown metal coating, not a precipitate change."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Iron(II) compounds are reducing agents and oxidise in air.",
+      "difficulty": 2,
+      "tags": ["iron compounds"]
+    },
+    {
+      "id": "chem.inorganic.t25.q10",
+      "type": "matching",
+      "prompt": "Match each test to the result.",
+      "pairs": [
+        {
+          "left": "Fe³⁺ + KSCN",
+          "right": "Blood-red colour"
+        },
+        {
+          "left": "Fe³⁺ + K₄[Fe(CN)₆]",
+          "right": "Prussian blue precipitate"
+        },
+        {
+          "left": "Fe²⁺ + K₃[Fe(CN)₆]",
+          "right": "Turnbull's blue precipitate"
+        },
+        {
+          "left": "Fe³⁺ + NaOH",
+          "right": "Red-brown precipitate"
+        }
+      ],
+      "explanation": "These qualitative reactions tell iron(II) from iron(III).",
+      "difficulty": 3,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.inorganic.t25.q11",
+      "type": "multiple",
+      "prompt": "Which statements are true for both iron and aluminium? Select all that apply.",
+      "options": [
+        {
+          "text": "They are passivated by cold concentrated nitric acid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They release hydrogen from hydrochloric acid",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They dissolve in sodium hydroxide solution",
+          "explanation": "No: only aluminium is amphoteric."
+        },
+        {
+          "text": "They show oxidation states +2 and +3",
+          "explanation": "No: aluminium is only +3."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Both are passivated and both displace hydrogen, but only Al is amphoteric and only Fe has two common states.",
+      "difficulty": 2,
+      "tags": ["iron", "aluminium"]
+    },
+    {
+      "id": "chem.inorganic.t25.q12",
+      "type": "fill_blank",
+      "prompt": "The red blood protein that carries oxygen contains iron in the ___ oxidation state.",
+      "answer": ["+2", "2", "II"],
+      "explanation": "Haemoglobin holds Fe²⁺; oxidised Fe³⁺ (in methaemoglobin) can't carry oxygen.",
+      "difficulty": 1,
+      "tags": ["iron"]
+    },
+    {
+      "id": "chem.inorganic.t25.q13",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) is released when 11.2 g of iron dissolves in excess hydrochloric acid? (Ar(Fe) = 56)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "11.2 / 56 * 22.4",
+      "explanation": "Fe + 2HCl → FeCl₂ + H₂: n = 0.2 mol, V = 0.2 × 22.4 = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Aluminum and iron. Chemical properties."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19, and Greenwood and Earnshaw, Chemistry of the Elements, chapters 7 and 25; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
