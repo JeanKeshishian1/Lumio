@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280">
+  <!-- A gilled cap mushroom: fruiting body above ground, mycelium below. -->
+  <!-- Soil -->
+  <path class="peach no-line" d="M0 200H340V280H0Z"/>
+  <path d="M0 200H340"/>
+  <!-- Mycelium: a web of hyphae in the soil -->
+  <path class="thin" d="M156 214Q120 230 80 226Q50 222 24 240M160 216Q140 250 104 262M176 216Q200 240 244 236Q280 232 316 250M184 214Q220 220 252 210Q290 202 320 214M168 218V270M100 228L92 252M244 236L252 262M120 230L132 252M210 228L196 258"/>
+  <!-- Stalk -->
+  <path class="surface" d="M154 104Q150 160 150 200Q158 216 170 216Q182 216 190 200Q190 160 186 104Z"/>
+  <!-- Cap with gills on the underside -->
+  <path class="rose" d="M64 104Q72 32 170 26Q268 32 276 104Z"/>
+  <path class="butter" d="M70 104H270Q262 120 170 120Q78 120 70 104Z"/>
+  <path class="thin" d="M86 106L96 118M106 106L112 119M126 106L130 120M146 106L148 120M194 106L192 120M214 106L210 120M234 106L228 119M254 106L244 118"/>
+  <!-- Labels -->
+  <path class="lead" d="M96 56L40 28"/>
+  <text class="small" x="8" y="24">Cap</text>
+  <path class="lead" d="M100 116L64 132"/>
+  <text class="small" x="8" y="146">Gills</text>
+  <text class="small muted" x="8" y="160">spores form here</text>
+  <path class="lead" d="M150 176L60 186"/>
+  <text class="small" x="8" y="190">Stalk</text>
+  <path class="lead" d="M286 26H300V198H290"/>
+  <text class="small" x="336" y="18" text-anchor="end">Fruiting body</text>
+  <path class="lead" d="M60 230L50 258"/>
+  <text class="small" x="8" y="272">Mycelium in the soil</text>
+</svg>
