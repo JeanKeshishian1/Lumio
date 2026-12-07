@@ -79,6 +79,8 @@ export const topicFiles: Record<string, Loader> = {
     import("@/content/chemistry/inorganic/chem.inorganic.t17.json"),
   "chem.inorganic.t18": () =>
     import("@/content/chemistry/inorganic/chem.inorganic.t18.json"),
+  "chem.inorganic.t19": () =>
+    import("@/content/chemistry/inorganic/chem.inorganic.t19.json"),
 };
 
 export const quizBankFiles: Record<string, Loader> = {
