@@ -112,8 +112,9 @@ components/     UI components (ui/ has primitives such as ProgressBar and GoalRi
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration, the install card, the reminders card and
                 the offline note)
-public/         sw.js (service worker) and icons/ (icon.svg is the source;
-                the PNGs are exported from it)
+public/         sw.js (service worker) and icons/ (icon.svg is the source of
+                the app icons; badge.svg of the white notification badge,
+                badge-96.png)
 lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, quizzes/ (pair, chapter and exam banks)
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
