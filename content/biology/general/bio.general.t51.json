@@ -1,0 +1,417 @@
+{
+  "id": "bio.general.t51",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c17",
+  "number": 51,
+  "title": "Species and populations",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What a species is",
+        "body": "A **species** is a group of individuals that are **similar** in structure and function, can **interbreed** freely and produce **fertile** offspring, occupy a certain **range** (area) and are **reproductively isolated** from other such groups.\n\nThe term was used by John Ray in the 17th century, and **Carl Linnaeus** made the species the basic unit of classification, naming each one with two Latin words (binomial nomenclature), such as *Homo sapiens*.\n\nIn evolutionary theory a species is a real, **closed genetic system**: its gene pool doesn't mix with the gene pools of other species. A **mule** (horse × donkey) is sterile, so horses and donkeys stay separate species."
+      },
+      {
+        "heading": "Species criteria",
+        "body": "**Criteria** are the features used to tell one species from another:\n\n| Criterion | Based on |\n| --- | --- |\n| Morphological | External and internal structure |\n| Physiological | Life processes, especially reproduction and the ability to interbreed |\n| Biochemical | Proteins, DNA and other substances |\n| Genetic | The **karyotype**: number, size and shape of chromosomes |\n| Ecological | The conditions a species lives in and its role in the community |\n| Geographical | The **range** the species occupies |\n\n**No single criterion is enough.** **Sibling species** look almost identical: several mosquito species once counted as the one malaria mosquito differ in their chromosomes and ecology. Males and females of one species can look very different. The ranges of different species often overlap. So a species is identified by a **combination** of criteria. The genetic criterion is among the most reliable: humans have 46 chromosomes, chimpanzees 48."
+      },
+      {
+        "heading": "The population",
+        "body": "A species rarely lives evenly across its range. It is split into **populations**. A **population** is a group of individuals of one species that live for a long time in one part of the range, **interbreed** freely with one another and are **partly isolated** from other populations of the same species.\n\nThe population is the **elementary unit of evolution**: it is the smallest group that can change over generations. A single individual can't evolve, because its genotype stays the same for its whole life. The species is the main **qualitative stage** of evolution."
+      },
+      {
+        "heading": "Features of a population",
+        "body": "- **Size** (abundance): the number of individuals.\n- **Density**: the number per unit of area or volume.\n- **Age structure**: the shares of young, mature and old individuals.\n- **Sex structure**: the ratio of males to females.\n- **Spatial structure**: how individuals are spread across the area.\n- **Gene pool**: all the alleles of all its members.\n\nPopulation size rises and falls with seasons, food and predators. S. S. Chetverikov called these changes **population waves** (\"waves of life\"). By chance they can change allele frequencies, especially in small populations."
+      },
+      {
+        "heading": "Allele frequencies in a population",
+        "body": "In a large population with random mating, and with no mutation, selection or migration, allele and genotype frequencies stay **constant** from generation to generation. This is the **Hardy–Weinberg law**. If *p* is the frequency of allele A and *q* of allele a:\n\n- *p* + *q* = 1;\n- *p*² + 2*pq* + *q*² = 1, where *p*² is AA, 2*pq* is Aa and *q*² is aa.\n\nReal populations never meet all the conditions, so their gene pools slowly change; that change is the start of evolution. The law also lets doctors estimate how many **carriers** of a recessive disease there are from the number of affected people."
+      }
+    ],
+    "keyPoints": [
+      "A species: similar individuals that interbreed and give fertile offspring, with a range, isolated from other species.",
+      "Species criteria: morphological, physiological, biochemical, genetic, ecological, geographical.",
+      "No single criterion is enough (sibling species, sexual dimorphism, overlapping ranges).",
+      "A population is a partly isolated, freely interbreeding group of one species; it is the elementary unit of evolution.",
+      "Population features: size, density, age and sex structure, spatial structure, gene pool.",
+      "Hardy–Weinberg: p + q = 1 and p² + 2pq + q² = 1 in an ideal population."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t51.f01",
+      "front": "Species",
+      "back": "Similar individuals that interbreed, give fertile offspring and are isolated from other species."
+    },
+    {
+      "id": "bio.general.t51.f02",
+      "front": "Binomial nomenclature",
+      "back": "Two-word Latin names (Linnaeus)."
+    },
+    {
+      "id": "bio.general.t51.f03",
+      "front": "Six species criteria",
+      "back": "Morphological, physiological, biochemical, genetic, ecological, geographical."
+    },
+    {
+      "id": "bio.general.t51.f04",
+      "front": "Genetic criterion",
+      "back": "The karyotype: number, size and shape of chromosomes."
+    },
+    {
+      "id": "bio.general.t51.f05",
+      "front": "Geographical criterion",
+      "back": "The species' range."
+    },
+    {
+      "id": "bio.general.t51.f06",
+      "front": "Sibling species",
+      "back": "Look almost the same but are separate species."
+    },
+    {
+      "id": "bio.general.t51.f07",
+      "front": "Why the mule matters",
+      "back": "It is sterile: horse and donkey are separate species."
+    },
+    {
+      "id": "bio.general.t51.f08",
+      "front": "Population",
+      "back": "A partly isolated, freely interbreeding group of one species."
+    },
+    {
+      "id": "bio.general.t51.f09",
+      "front": "Elementary unit of evolution",
+      "back": "The population."
+    },
+    {
+      "id": "bio.general.t51.f10",
+      "front": "Gene pool",
+      "back": "All the alleles of a population."
+    },
+    {
+      "id": "bio.general.t51.f11",
+      "front": "Population waves",
+      "back": "Rises and falls in population size (Chetverikov)."
+    },
+    {
+      "id": "bio.general.t51.f12",
+      "front": "Hardy–Weinberg equations",
+      "back": "p + q = 1; p² + 2pq + q² = 1."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t51.e01",
+      "prompt": "A forest of 120 km² holds 360 deer. What is their population density, in deer per km²?",
+      "answer": 3,
+      "unit": "deer/km²",
+      "tolerance": 0,
+      "check": "360 / 120",
+      "hints": ["Density = number / area."],
+      "solution": "360 / 120 = **3 deer per km²**."
+    },
+    {
+      "id": "bio.general.t51.e02",
+      "prompt": "A population of 240 animals includes 90 males. What percentage are females? Give one decimal.",
+      "answer": 62.5,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "(240 - 90) / 240 * 100",
+      "hints": ["Females = 240 − 90."],
+      "solution": "1. Females: 240 − 90 = 150.\n2. 150 / 240 × 100 = **62.5%**."
+    },
+    {
+      "id": "bio.general.t51.e03",
+      "prompt": "In a population, 360 individuals are AA, 480 are Aa and 160 are aa. What is the frequency of allele A?",
+      "answer": 0.6,
+      "unit": "",
+      "tolerance": 0.005,
+      "check": "(2 * 360 + 480) / 2000",
+      "hints": [
+        "There are 1,000 individuals, so 2,000 alleles.",
+        "AA has two A alleles, Aa has one."
+      ],
+      "solution": "1. A alleles: 2 × 360 + 480 = 1,200.\n2. All alleles: 2 × 1,000 = 2,000.\n3. p = 1,200 / 2,000 = **0.6**."
+    },
+    {
+      "id": "bio.general.t51.e04",
+      "prompt": "Albinism (aa) occurs in 1 in 10,000 people. Find q, the frequency of allele a.",
+      "answer": 0.01,
+      "unit": "",
+      "tolerance": 0.0005,
+      "check": "sqrt(1 / 10000)",
+      "hints": ["q² = 1/10,000.", "Take the square root."],
+      "solution": "q = √0.0001 = **0.01**."
+    },
+    {
+      "id": "bio.general.t51.e05",
+      "prompt": "With q = 0.01 for albinism, what percentage of people are heterozygous carriers (2pq)? Give two decimals.",
+      "answer": 1.98,
+      "unit": "%",
+      "tolerance": 0.005,
+      "check": "2 * (1 - 0.01) * 0.01 * 100",
+      "hints": ["p = 1 − q = 0.99.", "2pq = 2 × 0.99 × 0.01."],
+      "solution": "1. p = 0.99.\n2. 2pq = 2 × 0.99 × 0.01 = 0.0198.\n3. That is **1.98%**, about 1 person in 50."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t51.q01",
+      "type": "single",
+      "prompt": "Which feature is essential for individuals to belong to one species?",
+      "options": [
+        {
+          "text": "They interbreed and produce fertile offspring",
+          "explanation": "Right."
+        },
+        {
+          "text": "They live in the same place",
+          "explanation": "Different species share places."
+        },
+        {
+          "text": "They look exactly alike",
+          "explanation": "Sexes and sibling species complicate this."
+        },
+        {
+          "text": "They eat the same food",
+          "explanation": "Many species do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Reproductive isolation separates species.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t51.q02",
+      "type": "matching",
+      "prompt": "Match each criterion to what it uses.",
+      "pairs": [
+        {
+          "left": "Morphological",
+          "right": "Structure"
+        },
+        {
+          "left": "Genetic",
+          "right": "Karyotype"
+        },
+        {
+          "left": "Geographical",
+          "right": "Range"
+        },
+        {
+          "left": "Ecological",
+          "right": "Living conditions and role in the community"
+        }
+      ],
+      "explanation": "Six criteria are used together.",
+      "difficulty": 2,
+      "tags": ["criteria"]
+    },
+    {
+      "id": "bio.general.t51.q03",
+      "type": "true_false",
+      "prompt": "One criterion is enough to identify a species reliably.",
+      "answer": false,
+      "explanation": "False. A combination of criteria is needed.",
+      "difficulty": 2,
+      "tags": ["criteria"]
+    },
+    {
+      "id": "bio.general.t51.q04",
+      "type": "single",
+      "prompt": "Sibling species of malaria mosquitoes show that which criterion alone is not enough?",
+      "options": [
+        {
+          "text": "Morphological",
+          "explanation": "Right: they look almost identical."
+        },
+        {
+          "text": "Genetic",
+          "explanation": "That one tells them apart."
+        },
+        {
+          "text": "Ecological",
+          "explanation": "It helps tell them apart."
+        },
+        {
+          "text": "Biochemical",
+          "explanation": "It helps tell them apart."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Look-alikes need other criteria.",
+      "difficulty": 2,
+      "tags": ["criteria"]
+    },
+    {
+      "id": "bio.general.t51.q05",
+      "type": "single",
+      "prompt": "Why are the horse and the donkey separate species?",
+      "options": [
+        {
+          "text": "Their hybrid, the mule, is sterile",
+          "explanation": "Right."
+        },
+        {
+          "text": "They can't produce any hybrids",
+          "explanation": "They do produce mules."
+        },
+        {
+          "text": "They live on different continents",
+          "explanation": "Not the reason."
+        },
+        {
+          "text": "They eat different food",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "No fertile offspring means no shared gene pool.",
+      "difficulty": 2,
+      "tags": ["mule"]
+    },
+    {
+      "id": "bio.general.t51.q06",
+      "type": "single",
+      "prompt": "What is the elementary unit of evolution?",
+      "options": [
+        {
+          "text": "The population",
+          "explanation": "Right."
+        },
+        {
+          "text": "The individual",
+          "explanation": "Its genotype doesn't change in its life."
+        },
+        {
+          "text": "The gene",
+          "explanation": "Genes mutate, but evolution is change in a population."
+        },
+        {
+          "text": "The ecosystem",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Allele frequencies change in populations.",
+      "difficulty": 2,
+      "tags": ["population"]
+    },
+    {
+      "id": "bio.general.t51.q07",
+      "type": "multiple",
+      "prompt": "Which are features of a population? Select all that apply.",
+      "options": [
+        {
+          "text": "Density",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Age structure",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Gene pool",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Food chains",
+          "explanation": "No: that is a feature of an ecosystem."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Also size, sex structure and spatial structure.",
+      "difficulty": 2,
+      "tags": ["population"]
+    },
+    {
+      "id": "bio.general.t51.q08",
+      "type": "fill_blank",
+      "prompt": "All the alleles of all members of a population make up its gene ___.",
+      "answer": ["pool"],
+      "explanation": "Evolution changes the gene pool.",
+      "difficulty": 1,
+      "tags": ["gene pool"]
+    },
+    {
+      "id": "bio.general.t51.q09",
+      "type": "numeric",
+      "prompt": "In a population, the frequency of allele a is 0.3. What is the frequency of allele A?",
+      "answer": 0.7,
+      "unit": "",
+      "tolerance": 0.005,
+      "check": "1 - 0.3",
+      "explanation": "p = 1 − q = 0.7.",
+      "difficulty": 2,
+      "tags": ["Hardy-Weinberg"]
+    },
+    {
+      "id": "bio.general.t51.q10",
+      "type": "numeric",
+      "prompt": "If p = 0.7 and q = 0.3, what fraction of the population is heterozygous Aa?",
+      "answer": 0.42,
+      "unit": "",
+      "tolerance": 0.005,
+      "check": "2 * 0.7 * 0.3",
+      "explanation": "2pq = 2 × 0.7 × 0.3 = 0.42.",
+      "difficulty": 3,
+      "tags": ["Hardy-Weinberg"]
+    },
+    {
+      "id": "bio.general.t51.q11",
+      "type": "multiple",
+      "prompt": "Which conditions does the Hardy–Weinberg law assume? Select all that apply.",
+      "options": [
+        {
+          "text": "A large population",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Random mating",
+          "explanation": "Yes."
+        },
+        {
+          "text": "No selection, mutation or migration",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Strong natural selection",
+          "explanation": "No: selection changes frequencies."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Real populations break these, so they evolve.",
+      "difficulty": 3,
+      "tags": ["Hardy-Weinberg"]
+    },
+    {
+      "id": "bio.general.t51.q12",
+      "type": "true_false",
+      "prompt": "Population waves are rises and falls in the number of individuals in a population.",
+      "answer": true,
+      "explanation": "True. Chetverikov called them waves of life.",
+      "difficulty": 2,
+      "tags": ["waves"]
+    }
+  ],
+  "sources": [
+    "Species as a unit of evolution. Species criteria. Population as a structural unit of a species."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 18, 19 and 45)",
+    "reviewedAt": "2026-12-07"
+  }
+}
