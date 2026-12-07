@@ -21,7 +21,12 @@
     "sections": [
       {
         "heading": "What meiosis is",
-        "body": "**Meiosis** is a special cell division that **halves the chromosome number**: a diploid cell (2n) gives **four haploid cells** (n). In animals it forms the **gametes**; in plants and fungi it forms **spores**.\n\nIt consists of **two divisions in a row**, meiosis I and meiosis II, with **only one DNA replication** before them (in the S phase of interphase). The cell enters meiosis with the formula **2n4c**.\n\n- **Meiosis I** is the **reduction division**: homologous chromosomes are separated, so the number of chromosomes is halved (2n4c → n2c).\n- **Meiosis II** is the **equational division**, like mitosis: sister chromatids are separated (n2c → nc).\n\nThe short pause between them is **interkinesis**; no DNA is copied in it."
+        "body": "**Meiosis** is a special cell division that **halves the chromosome number**: a diploid cell (2n) gives **four haploid cells** (n). In animals it forms the **gametes**; in plants and fungi it forms **spores**.\n\nIt consists of **two divisions in a row**, meiosis I and meiosis II, with **only one DNA replication** before them (in the S phase of interphase). The cell enters meiosis with the formula **2n4c**.\n\n- **Meiosis I** is the **reduction division**: homologous chromosomes are separated, so the number of chromosomes is halved (2n4c → n2c).\n- **Meiosis II** is the **equational division**, like mitosis: sister chromatids are separated (n2c → nc).\n\nThe short pause between them is **interkinesis**; no DNA is copied in it.",
+        "figure": {
+          "file": "bio.general.t27.meiosis.svg",
+          "alt": "A diploid cell with two pairs of homologous chromosomes, one long and one short, shown in two colours. The long pair has swapped tips by crossing over. Meiosis I separates the homologues into two cells, each with one long and one short chromosome of two chromatids. Meiosis II separates the sister chromatids, giving four cells with one chromatid of each chromosome, each with a different mix of colours.",
+          "caption": "Meiosis: one diploid cell gives four haploid cells, all genetically different."
+        }
       },
       {
         "heading": "Meiosis I",

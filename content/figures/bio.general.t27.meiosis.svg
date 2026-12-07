@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 332">
+  <!-- Meiosis of a cell with 2n = 4: one long and one short pair of homologues, with one crossover. -->
+  <ellipse class="butter" cx="175" cy="50" rx="62" ry="40"/>
+  <path class="rose-ink bold" d="M145.4 35.0L145.4 65.0"/>
+  <path class="rose-ink bold" d="M150.6 35.0L150.6 56.0"/>
+  <path class="sky-ink bold" d="M150.6 56.0L150.6 65.0"/>
+  <circle class="ink no-line" cx="148.0" cy="50.0" r="2.6"/>
+  <path class="sky-ink bold" d="M159.4 35.0L159.4 56.0"/>
+  <path class="rose-ink bold" d="M159.4 56.0L159.4 65.0"/>
+  <path class="sky-ink bold" d="M164.6 35.0L164.6 65.0"/>
+  <circle class="ink no-line" cx="162.0" cy="50.0" r="2.6"/>
+  <path class="rose-ink bold" d="M185.4 41.0L185.4 59.0"/>
+  <path class="rose-ink bold" d="M190.6 41.0L190.6 59.0"/>
+  <circle class="ink no-line" cx="188.0" cy="50.0" r="2.6"/>
+  <path class="sky-ink bold" d="M199.4 41.0L199.4 59.0"/>
+  <path class="sky-ink bold" d="M204.6 41.0L204.6 59.0"/>
+  <circle class="ink no-line" cx="202.0" cy="50.0" r="2.6"/>
+  <text class="small" x="20" y="46">2n4c</text>
+  <text class="small muted" x="20" y="62">Bivalents</text>
+  <path class="thin" d="M140 86L102 120M210 86L248 120"/>
+  <text class="small" x="175" y="112" text-anchor="middle">Meiosis I</text>
+  <ellipse class="butter" cx="95" cy="158" rx="52" ry="36"/>
+  <ellipse class="butter" cx="255" cy="158" rx="52" ry="36"/>
+  <path class="rose-ink bold" d="M80.4 143.0L80.4 173.0"/>
+  <path class="rose-ink bold" d="M85.6 143.0L85.6 164.0"/>
+  <path class="sky-ink bold" d="M85.6 164.0L85.6 173.0"/>
+  <circle class="ink no-line" cx="83.0" cy="158.0" r="2.6"/>
+  <path class="sky-ink bold" d="M105.4 149.0L105.4 167.0"/>
+  <path class="sky-ink bold" d="M110.6 149.0L110.6 167.0"/>
+  <circle class="ink no-line" cx="108.0" cy="158.0" r="2.6"/>
+  <path class="sky-ink bold" d="M240.4 143.0L240.4 164.0"/>
+  <path class="rose-ink bold" d="M240.4 164.0L240.4 173.0"/>
+  <path class="sky-ink bold" d="M245.6 143.0L245.6 173.0"/>
+  <circle class="ink no-line" cx="243.0" cy="158.0" r="2.6"/>
+  <path class="rose-ink bold" d="M265.4 149.0L265.4 167.0"/>
+  <path class="rose-ink bold" d="M270.6 149.0L270.6 167.0"/>
+  <circle class="ink no-line" cx="268.0" cy="158.0" r="2.6"/>
+  <text class="small" x="175" y="163" text-anchor="middle">n2c</text>
+  <path class="thin" d="M70 192L52 230M120 192L132 230M230 192L218 230M280 192L298 230"/>
+  <text class="small" x="175" y="222" text-anchor="middle">Meiosis II</text>
+  <circle class="butter" cx="44" cy="266" r="34"/>
+  <path class="rose-ink bold" d="M36.0 251.0L36.0 281.0"/>
+  <circle class="ink no-line" cx="36" cy="266" r="2.6"/>
+  <path class="sky-ink bold" d="M54.0 257.0L54.0 275.0"/>
+  <circle class="ink no-line" cx="54" cy="266" r="2.6"/>
+  <circle class="butter" cx="132" cy="266" r="34"/>
+  <path class="rose-ink bold" d="M124.0 251.0L124.0 272.0"/>
+  <path class="sky-ink bold" d="M124.0 272.0L124.0 281.0"/>
+  <circle class="ink no-line" cx="124" cy="266" r="2.6"/>
+  <path class="sky-ink bold" d="M142.0 257.0L142.0 275.0"/>
+  <circle class="ink no-line" cx="142" cy="266" r="2.6"/>
+  <circle class="butter" cx="218" cy="266" r="34"/>
+  <path class="sky-ink bold" d="M210.0 251.0L210.0 272.0"/>
+  <path class="rose-ink bold" d="M210.0 272.0L210.0 281.0"/>
+  <circle class="ink no-line" cx="210" cy="266" r="2.6"/>
+  <path class="rose-ink bold" d="M228.0 257.0L228.0 275.0"/>
+  <circle class="ink no-line" cx="228" cy="266" r="2.6"/>
+  <circle class="butter" cx="306" cy="266" r="34"/>
+  <path class="sky-ink bold" d="M298.0 251.0L298.0 281.0"/>
+  <circle class="ink no-line" cx="298" cy="266" r="2.6"/>
+  <path class="rose-ink bold" d="M316.0 257.0L316.0 275.0"/>
+  <circle class="ink no-line" cx="316" cy="266" r="2.6"/>
+  <text class="small" x="175" y="322" text-anchor="middle">Four haploid cells (nc), all different</text>
+</svg>
