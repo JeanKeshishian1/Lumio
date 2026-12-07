@@ -1,0 +1,225 @@
+{
+  "id": "bio.body.c03.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.body.t07", "bio.body.t08", "bio.body.t09"],
+  "questions": [
+    {
+      "id": "bio.body.c03.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each muscle tissue to how it is controlled.",
+      "pairs": [
+        {
+          "left": "Skeletal muscle",
+          "right": "Voluntary, by somatic nerves"
+        },
+        {
+          "left": "Smooth muscle",
+          "right": "Involuntary, by autonomic nerves and hormones"
+        },
+        {
+          "left": "Cardiac muscle",
+          "right": "Involuntary, beats on its own from a pacemaker"
+        }
+      ],
+      "explanation": "Only skeletal muscle is under our will.",
+      "difficulty": 2,
+      "tags": ["muscle types"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q02",
+      "type": "single",
+      "prompt": "Why doesn't the heart muscle tire, even though it never stops?",
+      "options": [
+        {
+          "text": "In each cycle its chambers rest longer than they contract",
+          "explanation": "Right: diastole lasts 0.4 s of 0.8 s."
+        },
+        {
+          "text": "It works only at night",
+          "explanation": "It works all the time."
+        },
+        {
+          "text": "It is made of smooth muscle",
+          "explanation": "It is cardiac muscle."
+        },
+        {
+          "text": "It gets no blood",
+          "explanation": "It gets a rich supply through the coronary arteries."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Regular rest in every cycle and a rich blood supply keep the heart working.",
+      "difficulty": 2,
+      "tags": ["heart"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q03",
+      "type": "ordering",
+      "prompt": "Follow a red blood cell from the lungs to a leg muscle. Put the stops in order.",
+      "items": [
+        "Lung capillaries",
+        "Pulmonary veins",
+        "Left atrium",
+        "Left ventricle",
+        "Aorta",
+        "Capillaries of the leg muscle"
+      ],
+      "explanation": "Oxygen-rich blood returns from the lungs to the left heart and is pumped through the systemic circuit.",
+      "difficulty": 3,
+      "tags": ["circulation", "blood"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q04",
+      "type": "multiple",
+      "prompt": "Which carry oxygen-rich blood? Select all that apply.",
+      "options": [
+        {
+          "text": "Pulmonary veins",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The aorta",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Pulmonary arteries",
+          "explanation": "No: they carry oxygen-poor blood to the lungs."
+        },
+        {
+          "text": "Venae cavae",
+          "explanation": "No: they bring oxygen-poor blood back from the body."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "The left side of the heart and the systemic arteries hold oxygen-rich blood.",
+      "difficulty": 2,
+      "tags": ["blood", "circulation"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q05",
+      "type": "single",
+      "prompt": "How do skeletal muscles help the circulation?",
+      "options": [
+        {
+          "text": "Contracting leg muscles squeeze veins and, with the vein valves, push blood towards the heart",
+          "explanation": "Right."
+        },
+        {
+          "text": "They make blood cells",
+          "explanation": "That is bone marrow."
+        },
+        {
+          "text": "They pump blood instead of the heart",
+          "explanation": "They only help venous return."
+        },
+        {
+          "text": "They make the blood clot",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "This 'muscle pump' is why moving helps blood return from the legs.",
+      "difficulty": 2,
+      "tags": ["vessels", "muscle"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q06",
+      "type": "true_false",
+      "prompt": "Exchange of oxygen and nutrients between blood and tissues happens in the capillaries.",
+      "answer": true,
+      "explanation": "True. Their walls are one cell thick and blood flows slowly there.",
+      "difficulty": 2,
+      "tags": ["blood", "vessels"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q07",
+      "type": "matching",
+      "prompt": "Match each kind of bleeding to its sign.",
+      "pairs": [
+        {
+          "left": "Arterial",
+          "right": "Bright red blood spurting in time with the pulse"
+        },
+        {
+          "left": "Venous",
+          "right": "Dark red blood flowing steadily"
+        },
+        {
+          "left": "Capillary",
+          "right": "Blood oozing slowly from a graze"
+        }
+      ],
+      "explanation": "The kind of bleeding decides the first aid.",
+      "difficulty": 2,
+      "tags": ["first aid", "blood"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q08",
+      "type": "single",
+      "prompt": "During a sprint, what happens to the heart and why?",
+      "options": [
+        {
+          "text": "It beats faster, driven by sympathetic nerves and adrenaline, to bring more oxygen to muscles",
+          "explanation": "Right."
+        },
+        {
+          "text": "It slows, because the vagus nerve is activated",
+          "explanation": "The vagus slows the heart at rest."
+        },
+        {
+          "text": "It stops between strides",
+          "explanation": "It never stops."
+        },
+        {
+          "text": "It doesn't change",
+          "explanation": "Rate and stroke volume both rise."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Working muscles need more oxygen, so heart output rises.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q09",
+      "type": "fill_blank",
+      "prompt": "The arteries that supply the heart muscle itself are the ___ arteries.",
+      "answer": ["coronary"],
+      "explanation": "A blocked coronary artery causes a heart attack.",
+      "difficulty": 1,
+      "tags": ["heart"]
+    },
+    {
+      "id": "bio.body.c03.chapter.q10",
+      "type": "multiple",
+      "prompt": "Which habits keep the heart and vessels healthy? Select all that apply.",
+      "options": [
+        {
+          "text": "Regular exercise",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Not smoking",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Eating less salt",
+          "explanation": "Yes: it helps keep blood pressure normal."
+        },
+        {
+          "text": "Sitting still all day",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Exercise strengthens the heart, and avoiding smoking and excess salt protects the vessels.",
+      "difficulty": 2,
+      "tags": ["health"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
