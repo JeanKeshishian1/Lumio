@@ -1,0 +1,405 @@
+{
+  "id": "bio.general.t01",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c01",
+  "number": 1,
+  "title": "Chemical composition of the cell",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Elements of living things",
+        "body": "About **80 chemical elements** have been found in living organisms, and **every one of them also occurs in non-living nature**: there are no special \"living\" elements. This is evidence that living and non-living nature share a common basis. What differs is the **proportions**: living things are rich in a few light elements.\n\nBy their amount in the cell, elements are grouped as:\n\n- **Macroelements**, present in large amounts. Four of them, **oxygen, carbon, hydrogen and nitrogen**, make up about **98%** of the mass of a cell (in the human body roughly O 65%, C 18%, H 10%, N 3%). They are the main elements of all organic compounds. The others, **P, S, K, Na, Ca, Mg, Cl and Fe**, together make up most of the remaining 2%. (Some references count iron as a trace element, since the body holds only a few grams.)\n- **Microelements (trace elements)**, needed in tiny amounts: **Zn, Cu, I, F, Mn, Co, Mo, B** and others.\n- **Ultramicroelements**, found in even smaller traces (for example Au, Ag, Hg, Ra); the role of many is still unclear.\n\nA trace element is not less important because it is scarce: lacking **iodine** causes thyroid disease (goitre), lacking **iron** causes anaemia."
+      },
+      {
+        "heading": "What the elements do",
+        "body": "| Element | Main roles |\n|---|---|\n| **C, H, O, N** | Build all organic molecules (proteins, nucleic acids, carbohydrates, lipids) |\n| **P** | Nucleic acids, ATP, phospholipids of membranes; calcium phosphate of bones and teeth |\n| **S** | Some amino acids (cysteine, methionine) and so most proteins |\n| **Ca** | Bones, teeth and shells; blood clotting; muscle contraction |\n| **Mg** | Chlorophyll; activates many enzymes |\n| **Fe** | Haemoglobin and myoglobin; enzymes of respiration |\n| **K, Na** | Nerve impulses, membrane potential, water balance |\n| **Cl** | Main anion outside cells; HCl of the stomach |\n| **I** | Thyroid hormones (thyroxine) |\n| **F** | Tooth enamel |\n| **Zn** | Insulin and many enzymes |\n| **Cu** | Some enzymes; haemocyanin, the blood pigment of molluscs |\n| **Co** | Vitamin B₁₂ |"
+      },
+      {
+        "heading": "Water",
+        "body": "**Water** is the most abundant substance in a cell, usually **70–80%** of its mass. Young and active tissues hold more (an embryo over 90%, the brain about 85%); bone and tooth enamel much less.\n\nA water molecule is **polar**: the oxygen end is slightly negative and the hydrogen ends slightly positive. Neighbouring molecules join by **hydrogen bonds**. This explains its key properties:\n\n- **A universal solvent.** Ions and polar molecules (salts, sugars, amino acids) dissolve: they are **hydrophilic**. Non-polar substances (fats, oils) don't: they are **hydrophobic**.\n- **The medium and a reactant.** Most reactions of the cell happen in water, and water takes part in **hydrolysis** and in **photosynthesis**, where it is split to release oxygen.\n- **Transport**: blood, lymph and plant sap carry dissolved substances; **cohesion** between molecules lets water rise in plant vessels.\n- **High heat capacity** keeps temperatures steady, and evaporation of sweat or from leaves takes away a lot of heat, which **cools** the body.\n- **Shape and support**: water pressure inside plant cells (**turgor**) keeps them firm.\n- **Ice is less dense than water**, so it floats and insulates the water below it in winter."
+      },
+      {
+        "heading": "Mineral salts",
+        "body": "Most mineral salts in a cell are **dissolved as ions**. The main cations are **K⁺, Na⁺, Ca²⁺ and Mg²⁺**; the main anions are **Cl⁻, HPO₄²⁻, H₂PO₄⁻ and HCO₃⁻**.\n\n- **K⁺ is concentrated inside cells and Na⁺ outside them.** This difference, kept up by the cell membrane, creates the **membrane potential** needed for nerve impulses and muscle contraction.\n- **Buffer systems** keep the pH almost constant: the **phosphate buffer** (H₂PO₄⁻/HPO₄²⁻) inside cells and the **bicarbonate buffer** (H₂CO₃/HCO₃⁻) in blood plasma, which stays near **pH 7.4**.\n- Salts set the **osmotic** balance. Body fluids match a **0.9% NaCl** solution (**physiological saline**). In pure water red blood cells swell and burst (**haemolysis**); in a strong salt solution they lose water and shrink.\n\nSome salts are **insoluble** and build hard parts: **calcium phosphate** in bones and teeth, **calcium carbonate** in mollusc shells and eggshells."
+      }
+    ],
+    "keyPoints": [
+      "About 80 elements occur in living things; none is unique to life.",
+      "O, C, H and N make up about 98% of a cell's mass; P, S, K, Na, Ca, Mg, Cl and Fe are the other macroelements.",
+      "Trace elements (Zn, Cu, I, F, Mn, Co...) are needed in tiny amounts but are vital: iodine for thyroid hormones, iron for haemoglobin.",
+      "Water (70–80% of cell mass) is polar and hydrogen-bonded: a solvent, reaction medium, reactant, transport medium and temperature buffer.",
+      "Salts work as ions: K⁺ inside and Na⁺ outside cells give the membrane potential; phosphate and bicarbonate buffers hold the pH.",
+      "Physiological saline is 0.9% NaCl; insoluble calcium salts build bones, teeth and shells."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t01.f01",
+      "front": "Four elements that make up ~98% of a cell",
+      "back": "Oxygen, carbon, hydrogen, nitrogen."
+    },
+    {
+      "id": "bio.general.t01.f02",
+      "front": "Other macroelements",
+      "back": "P, S, K, Na, Ca, Mg, Cl, Fe."
+    },
+    {
+      "id": "bio.general.t01.f03",
+      "front": "Examples of trace elements",
+      "back": "Zn, Cu, I, F, Mn, Co, Mo, B."
+    },
+    {
+      "id": "bio.general.t01.f04",
+      "front": "Iron in the body",
+      "back": "Part of haemoglobin; lack causes anaemia."
+    },
+    {
+      "id": "bio.general.t01.f05",
+      "front": "Iodine in the body",
+      "back": "Part of thyroid hormones; lack causes goitre."
+    },
+    {
+      "id": "bio.general.t01.f06",
+      "front": "Magnesium in plants",
+      "back": "Centre of the chlorophyll molecule."
+    },
+    {
+      "id": "bio.general.t01.f07",
+      "front": "Cobalt",
+      "back": "Part of vitamin B₁₂."
+    },
+    {
+      "id": "bio.general.t01.f08",
+      "front": "Share of water in a cell",
+      "back": "Usually 70–80% of its mass."
+    },
+    {
+      "id": "bio.general.t01.f09",
+      "front": "Hydrophilic vs hydrophobic",
+      "back": "Dissolve in water (salts, sugars) vs don't (fats, oils)."
+    },
+    {
+      "id": "bio.general.t01.f10",
+      "front": "Why water is a good solvent",
+      "back": "Its molecules are polar."
+    },
+    {
+      "id": "bio.general.t01.f11",
+      "front": "Why water steadies temperature",
+      "back": "High heat capacity; evaporation takes away heat."
+    },
+    {
+      "id": "bio.general.t01.f12",
+      "front": "K⁺ and Na⁺ across the membrane",
+      "back": "K⁺ higher inside, Na⁺ higher outside: the membrane potential."
+    },
+    {
+      "id": "bio.general.t01.f13",
+      "front": "Buffer of blood plasma",
+      "back": "Bicarbonate (H₂CO₃/HCO₃⁻), pH ≈ 7.4."
+    },
+    {
+      "id": "bio.general.t01.f14",
+      "front": "Buffer inside cells",
+      "back": "Phosphate (H₂PO₄⁻/HPO₄²⁻)."
+    },
+    {
+      "id": "bio.general.t01.f15",
+      "front": "Physiological saline",
+      "back": "0.9% NaCl solution, isotonic with body fluids."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t01.q01",
+      "type": "single",
+      "prompt": "Which four elements make up about 98% of a cell's mass?",
+      "options": [
+        {
+          "text": "O, C, H, N",
+          "explanation": "Right."
+        },
+        {
+          "text": "C, H, O, P",
+          "explanation": "P is a macroelement but far less abundant than N."
+        },
+        {
+          "text": "O, C, Ca, Fe",
+          "explanation": "Ca and Fe are much rarer."
+        },
+        {
+          "text": "C, H, N, S",
+          "explanation": "Oxygen, the most abundant, is missing."
+        }
+      ],
+      "answer": 0,
+      "explanation": "These four build every organic molecule, and oxygen and hydrogen also make up water.",
+      "difficulty": 1,
+      "tags": ["elements"]
+    },
+    {
+      "id": "bio.general.t01.q02",
+      "type": "true_false",
+      "prompt": "Some chemical elements are found only in living organisms.",
+      "answer": false,
+      "explanation": "False. Every element in living things also occurs in non-living nature.",
+      "difficulty": 1,
+      "tags": ["elements"]
+    },
+    {
+      "id": "bio.general.t01.q03",
+      "type": "matching",
+      "prompt": "Match each element to a molecule it is part of.",
+      "pairs": [
+        {
+          "left": "Iron",
+          "right": "Haemoglobin"
+        },
+        {
+          "left": "Magnesium",
+          "right": "Chlorophyll"
+        },
+        {
+          "left": "Iodine",
+          "right": "Thyroxine"
+        },
+        {
+          "left": "Cobalt",
+          "right": "Vitamin B₁₂"
+        }
+      ],
+      "explanation": "A trace of the right element can be essential for a whole molecule to work.",
+      "difficulty": 2,
+      "tags": ["elements"]
+    },
+    {
+      "id": "bio.general.t01.q04",
+      "type": "multiple",
+      "prompt": "Which are trace elements (microelements)? Select all that apply.",
+      "options": [
+        {
+          "text": "Zinc",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Iodine",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Copper",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Potassium",
+          "explanation": "No: a macroelement."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "K, Na, Ca, Mg, Cl, P, S and Fe are macroelements.",
+      "difficulty": 2,
+      "tags": ["elements"]
+    },
+    {
+      "id": "bio.general.t01.q05",
+      "type": "single",
+      "prompt": "Why does water dissolve salts and sugars well?",
+      "options": [
+        {
+          "text": "Its molecules are polar",
+          "explanation": "Right: they attract ions and polar groups."
+        },
+        {
+          "text": "It has a high heat capacity",
+          "explanation": "That steadies temperature, not solubility."
+        },
+        {
+          "text": "Ice floats on it",
+          "explanation": "That is about density."
+        },
+        {
+          "text": "It is hydrophobic",
+          "explanation": "Water defines hydrophilic."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Partial charges on O and H surround and separate ions.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "bio.general.t01.q06",
+      "type": "fill_blank",
+      "prompt": "Substances that dissolve well in water, such as salts and sugars, are called ___.",
+      "answer": ["hydrophilic"],
+      "explanation": "Fats and oils, which don't dissolve, are hydrophobic.",
+      "difficulty": 1,
+      "tags": ["water"]
+    },
+    {
+      "id": "bio.general.t01.q07",
+      "type": "multiple",
+      "prompt": "Which are functions of water in living things? Select all that apply.",
+      "options": [
+        {
+          "text": "Solvent and medium for reactions",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Reactant in hydrolysis and photosynthesis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cooling by evaporation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Main source of energy",
+          "explanation": "No: water releases no energy when used."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Energy comes from organic molecules, not water.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "bio.general.t01.q08",
+      "type": "single",
+      "prompt": "Which tissue holds the least water?",
+      "options": [
+        {
+          "text": "Tooth enamel",
+          "explanation": "Right: it is mostly mineral."
+        },
+        {
+          "text": "Brain",
+          "explanation": "About 85% water."
+        },
+        {
+          "text": "Embryo",
+          "explanation": "Over 90%."
+        },
+        {
+          "text": "Blood",
+          "explanation": "Mostly water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Active, young tissues hold the most water; hard tissues the least.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "bio.general.t01.q09",
+      "type": "true_false",
+      "prompt": "Inside a cell, the K⁺ concentration is higher and the Na⁺ concentration lower than outside.",
+      "answer": true,
+      "explanation": "True. This difference creates the membrane potential.",
+      "difficulty": 2,
+      "tags": ["ions"]
+    },
+    {
+      "id": "bio.general.t01.q10",
+      "type": "matching",
+      "prompt": "Match each salt or ion to its role.",
+      "pairs": [
+        {
+          "left": "HCO₃⁻",
+          "right": "Buffer of blood plasma"
+        },
+        {
+          "left": "H₂PO₄⁻ / HPO₄²⁻",
+          "right": "Buffer inside cells"
+        },
+        {
+          "left": "Calcium phosphate",
+          "right": "Hardness of bones"
+        },
+        {
+          "left": "Calcium carbonate",
+          "right": "Mollusc shells"
+        }
+      ],
+      "explanation": "Dissolved ions buffer; insoluble calcium salts build hard parts.",
+      "difficulty": 2,
+      "tags": ["ions"]
+    },
+    {
+      "id": "bio.general.t01.q11",
+      "type": "single",
+      "prompt": "What happens to red blood cells placed in distilled water?",
+      "options": [
+        {
+          "text": "They swell and burst",
+          "explanation": "Right: water rushes in (haemolysis)."
+        },
+        {
+          "text": "They shrink",
+          "explanation": "That happens in a strong salt solution."
+        },
+        {
+          "text": "Nothing changes",
+          "explanation": "That happens in 0.9% NaCl."
+        },
+        {
+          "text": "They divide",
+          "explanation": "Red blood cells don't divide."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water moves into the cell, where the salt concentration is higher.",
+      "difficulty": 2,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t01.q12",
+      "type": "fill_blank",
+      "prompt": "Physiological saline is a ___% solution of NaCl.",
+      "answer": ["0.9", "0,9"],
+      "explanation": "It has the same salt concentration as body fluids.",
+      "difficulty": 1,
+      "tags": ["osmosis"]
+    },
+    {
+      "id": "bio.general.t01.q13",
+      "type": "single",
+      "prompt": "Lack of which element causes goitre?",
+      "options": [
+        {
+          "text": "Iodine",
+          "explanation": "Right: the thyroid can't make its hormones."
+        },
+        {
+          "text": "Iron",
+          "explanation": "That causes anaemia."
+        },
+        {
+          "text": "Calcium",
+          "explanation": "That weakens bones."
+        },
+        {
+          "text": "Fluorine",
+          "explanation": "That weakens tooth enamel."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Iodised salt prevents iodine deficiency.",
+      "difficulty": 1,
+      "tags": ["elements"]
+    }
+  ],
+  "sources": [
+    "Chemical composition of living organisms. Chemical elements of the cell. Inorganic substances of the cell."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 2 and 3, and OpenStax Anatomy and Physiology 2e, chapter 26)",
+    "reviewedAt": "2026-12-07"
+  }
+}
