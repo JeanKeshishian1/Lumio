@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 280">
+  <!-- A block of skin cut through, surface at the top. -->
+  <!-- Layers -->
+  <path class="butter" d="M70 196H262V268H70Z"/>
+  <path class="rose" d="M70 62H262V196H70Z"/>
+  <path class="peach" d="M70 44Q102 38 134 44Q166 50 198 44Q230 38 262 44V62H70Z"/>
+  <path class="thin dash" d="M70 50Q102 44 134 50Q166 56 198 50Q230 44 262 50"/>
+  <!-- Fat cells -->
+  <g class="thin">
+    <circle cx="90" cy="214" r="12"/><circle cx="118" cy="222" r="14"/><circle cx="94" cy="246" r="13"/>
+    <circle cx="124" cy="252" r="11"/><circle cx="180" cy="214" r="12"/><circle cx="168" cy="244" r="14"/>
+    <circle cx="200" cy="232" r="11"/><circle cx="246" cy="214" r="11"/><circle cx="240" cy="246" r="13"/>
+  </g>
+  <!-- Blood vessel with a capillary loop up to the epidermis -->
+  <path class="tube" d="M70 150H112Q118 150 118 140V86Q118 74 126 86V150H262"/>
+  <path class="tube-rose" d="M70 150H112Q118 150 118 140V86Q118 74 126 86V150H262"/>
+  <!-- Hair follicle, hair, sebaceous gland and hair muscle -->
+  <path class="surface" d="M148 44L150 168Q150 186 160 186Q172 186 170 168L164 44Z"/>
+  <path class="bold" d="M148 6Q154 24 156 44L159 178"/>
+  <path class="butter" d="M164 90Q182 78 190 90Q198 106 180 110Q166 112 164 100Z"/>
+  <path class="peach thin" d="M168 132L214 66L220 70L172 140Z"/>
+  <!-- Sweat gland: coiled deep down, duct to a pore -->
+  <path d="M232 44V160Q232 172 224 172Q214 172 216 182Q220 192 232 188Q244 184 240 174Q236 166 226 170Q214 176 220 186"/>
+  <!-- Layer labels -->
+  <path class="lead" d="M64 40V64"/>
+  <text class="small" x="60" y="56" text-anchor="end">Epidermis</text>
+  <path class="lead" d="M64 68V192"/>
+  <text class="small" x="60" y="134" text-anchor="end">Dermis</text>
+  <path class="lead" d="M64 200V266"/>
+  <text class="small" x="60" y="228" text-anchor="end">Fat</text>
+  <text class="small muted" x="60" y="242" text-anchor="end">layer</text>
+  <!-- Part labels -->
+  <text class="small" x="164" y="16">Hair</text>
+  <path class="lead" d="M234 40L270 24"/>
+  <text class="small" x="272" y="24">Sweat pore</text>
+  <path class="lead" d="M194 96L270 82"/>
+  <text class="small" x="272" y="78">Sebaceous</text>
+  <text class="small" x="272" y="92">gland</text>
+  <path class="lead" d="M206 82L270 118"/>
+  <text class="small" x="272" y="118">Hair</text>
+  <text class="small" x="272" y="132">muscle</text>
+  <path class="lead" d="M244 180L270 172"/>
+  <text class="small" x="272" y="168">Sweat</text>
+  <text class="small" x="272" y="182">gland</text>
+  <path class="lead" d="M168 178L270 210"/>
+  <text class="small" x="272" y="206">Hair</text>
+  <text class="small" x="272" y="220">follicle</text>
+  <path class="lead" d="M96 150L100 172"/>
+  <text class="small" x="96" y="184" text-anchor="middle">Blood vessel</text>
+</svg>
