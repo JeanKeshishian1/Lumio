@@ -1,0 +1,435 @@
+{
+  "id": "bio.general.t34",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c12",
+  "number": 34,
+  "title": "Monohybrid cross: Mendel's first and second laws",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Mendel's method",
+        "body": "**Gregor Mendel** worked out the laws of heredity by crossing garden **peas** (*Pisum sativum*) and reported them in **1865**. His **hybridological method** succeeded because:\n\n- he used **pure lines** (homozygous plants that breed true), which peas easily give because they self-pollinate;\n- he followed **one pair of contrasting traits** at a time (such as yellow vs green seeds), seven pairs in all;\n- he **counted** large numbers of offspring and analysed them with mathematics.\n\nA **monohybrid cross** is a cross between parents that differ in **one pair** of contrasting traits, controlled by one gene.\n\nGenetic notation: **P** = parents, **F1** = first generation of offspring (hybrids), **F2** = second generation (from crossing F1 with F1), **×** = cross, **♀** = female, **♂** = male, **G** = gametes."
+      },
+      {
+        "heading": "Mendel's first law: uniformity of F1",
+        "body": "Mendel crossed pure-line yellow-seeded peas (AA) with pure-line green-seeded peas (aa).\n\n- P: AA (yellow) × aa (green)\n- G: A and a\n- F1: **Aa**, all **yellow**\n\nAll F1 plants were alike and showed only one parent's trait. This is the **law of uniformity of first-generation hybrids** (also called the law of dominance): *when two homozygous parents differing in one trait are crossed, all F1 offspring are uniform in genotype and phenotype.*\n\nThe trait that shows in F1 is **dominant** (yellow); the one that is hidden is **recessive** (green)."
+      },
+      {
+        "heading": "Mendel's second law: segregation",
+        "body": "Mendel then let the F1 plants self-pollinate: Aa × Aa. Each F1 plant makes **two types of gametes**, A and a, in equal numbers. A **Punnett square** shows all combinations:\n\n| | A | a |\n| --- | --- | --- |\n| **A** | AA | Aa |\n| **a** | Aa | aa |\n\nIn **F2**, the recessive trait reappears:\n\n- **phenotype** ratio **3 : 1** (3 yellow : 1 green); Mendel counted 6,022 yellow and 2,001 green seeds;\n- **genotype** ratio **1 : 2 : 1** (1 AA : 2 Aa : 1 aa).\n\nThis is the **law of segregation**: *when F1 hybrids are crossed, the offspring split (segregate) in a 3 : 1 phenotype ratio and a 1 : 2 : 1 genotype ratio.*\n\nTo explain it, Mendel proposed that hereditary factors don't blend: the two alleles stay separate in the hybrid and part in gamete formation. This is the **law (hypothesis) of purity of gametes**: *each gamete carries only one allele of each gene.*"
+      },
+      {
+        "heading": "Cytological basis and limits",
+        "body": "The behaviour of chromosomes in **meiosis** explains these laws. The two alleles lie on **homologous chromosomes**, which separate in **anaphase I**, so each gamete gets one homologue and therefore one allele. Random fertilisation then gives the 1 : 2 : 1 genotypes.\n\nThe 3 : 1 ratio is **statistical**. It appears clearly only when:\n\n- dominance is complete;\n- all genotypes survive equally well;\n- large numbers of offspring are counted.\n\nIn a small family, chance can give any result. Each child of two carriers (Aa × Aa) has a **1 in 4 (25%)** chance of being aa, whatever their brothers and sisters are like."
+      }
+    ],
+    "keyPoints": [
+      "A monohybrid cross follows one pair of contrasting traits; Mendel used pure lines of peas and counted offspring.",
+      "First law (uniformity): AA × aa gives F1 all Aa, all showing the dominant trait.",
+      "Second law (segregation): Aa × Aa gives F2 3 : 1 phenotypes and 1 : 2 : 1 genotypes.",
+      "Purity of gametes: each gamete carries only one allele of a gene.",
+      "Cytological basis: homologous chromosomes with the alleles separate in anaphase I.",
+      "Ratios are statistical: each child of Aa × Aa has a 25% chance of being aa."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t34.f01",
+      "front": "Monohybrid cross",
+      "back": "Cross of parents differing in one pair of traits."
+    },
+    {
+      "id": "bio.general.t34.f02",
+      "front": "P, F1, F2",
+      "back": "Parents, first generation, second generation."
+    },
+    {
+      "id": "bio.general.t34.f03",
+      "front": "Pure line",
+      "back": "Homozygous organisms that breed true."
+    },
+    {
+      "id": "bio.general.t34.f04",
+      "front": "Mendel's first law",
+      "back": "Uniformity of F1: AA × aa gives all Aa."
+    },
+    {
+      "id": "bio.general.t34.f05",
+      "front": "Mendel's second law",
+      "back": "Segregation: F2 gives 3 : 1 phenotypes."
+    },
+    {
+      "id": "bio.general.t34.f06",
+      "front": "F2 genotype ratio (monohybrid)",
+      "back": "1 AA : 2 Aa : 1 aa."
+    },
+    {
+      "id": "bio.general.t34.f07",
+      "front": "F2 phenotype ratio (complete dominance)",
+      "back": "3 dominant : 1 recessive."
+    },
+    {
+      "id": "bio.general.t34.f08",
+      "front": "Purity of gametes",
+      "back": "Each gamete carries one allele of each gene."
+    },
+    {
+      "id": "bio.general.t34.f09",
+      "front": "Punnett square",
+      "back": "Grid showing all combinations of gametes."
+    },
+    {
+      "id": "bio.general.t34.f10",
+      "front": "Cytological basis of segregation",
+      "back": "Homologues separate in anaphase I of meiosis."
+    },
+    {
+      "id": "bio.general.t34.f11",
+      "front": "Mendel's F2 seed counts",
+      "back": "6,022 yellow : 2,001 green."
+    },
+    {
+      "id": "bio.general.t34.f12",
+      "front": "Chance of aa from Aa × Aa",
+      "back": "1/4 (25%)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t34.e01",
+      "prompt": "Two heterozygous yellow-seeded peas (Aa × Aa) give 800 offspring. About how many have green seeds?",
+      "answer": 200,
+      "unit": "plants",
+      "tolerance": 0,
+      "check": "800 / 4",
+      "hints": [
+        "Draw a Punnett square for Aa × Aa.",
+        "Green (aa) is 1 of 4 boxes."
+      ],
+      "solution": "1. Aa × Aa gives 1 AA : 2 Aa : 1 aa.\n2. Green = aa = 1/4.\n3. 800 × 1/4 = **200** plants."
+    },
+    {
+      "id": "bio.general.t34.e02",
+      "prompt": "In the same F2 of 800 plants, how many are expected to be heterozygous?",
+      "answer": 400,
+      "unit": "plants",
+      "tolerance": 0,
+      "check": "800 / 2",
+      "hints": ["Heterozygous = Aa.", "Aa is 2 of the 4 boxes."],
+      "solution": "1. Aa = 2/4 = 1/2.\n2. 800 × 1/2 = **400** plants."
+    },
+    {
+      "id": "bio.general.t34.e03",
+      "prompt": "Two brown-eyed parents (Bb × Bb) have a child. What is the probability, in %, that the child has blue eyes (bb)?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "hints": ["Each parent gives b with probability 1/2."],
+      "solution": "1. P(bb) = 1/2 × 1/2 = 1/4.\n2. 1/4 = **25%**."
+    },
+    {
+      "id": "bio.general.t34.e04",
+      "prompt": "Among the yellow-seeded F2 plants from Aa × Aa, what percentage are homozygous (AA)? Round to one decimal.",
+      "answer": 33.3,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "100 / 3",
+      "hints": [
+        "Yellow plants are AA or Aa.",
+        "Count only the yellow boxes: 1 AA and 2 Aa."
+      ],
+      "solution": "1. Yellow = 1 AA + 2 Aa = 3 boxes.\n2. AA = 1 of 3 = **33.3%**."
+    },
+    {
+      "id": "bio.general.t34.e05",
+      "prompt": "In an F2 generation, 3,600 plants have the dominant trait. About how many plants show the recessive trait?",
+      "answer": 1200,
+      "unit": "plants",
+      "tolerance": 0,
+      "check": "3600 / 3",
+      "hints": ["The phenotype ratio is 3 : 1."],
+      "solution": "1. Dominant : recessive = 3 : 1.\n2. Recessive = 3,600 / 3 = **1,200** plants."
+    },
+    {
+      "id": "bio.general.t34.e06",
+      "prompt": "A pure-line tall pea (TT) is crossed with a pure-line dwarf pea (tt), giving 120 F1 plants. How many of them are dwarf?",
+      "answer": 0,
+      "unit": "plants",
+      "tolerance": 0,
+      "check": "120 * 0",
+      "hints": ["Use Mendel's first law."],
+      "solution": "1. TT × tt gives only Tt.\n2. Tt is tall, so **0** plants are dwarf."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t34.q01",
+      "type": "single",
+      "prompt": "What does Mendel's first law state?",
+      "options": [
+        {
+          "text": "F1 hybrids of two pure lines are uniform",
+          "explanation": "Right."
+        },
+        {
+          "text": "F2 splits 3 : 1",
+          "explanation": "That is the second law."
+        },
+        {
+          "text": "Genes on one chromosome are inherited together",
+          "explanation": "That is Morgan's law."
+        },
+        {
+          "text": "Traits are inherited independently",
+          "explanation": "That is the third law."
+        }
+      ],
+      "answer": 0,
+      "explanation": "AA × aa gives all Aa.",
+      "difficulty": 1,
+      "tags": ["first law"]
+    },
+    {
+      "id": "bio.general.t34.q02",
+      "type": "matching",
+      "prompt": "Match each cross or generation to its result.",
+      "pairs": [
+        {
+          "left": "AA × aa",
+          "right": "All Aa"
+        },
+        {
+          "left": "F2 phenotypes",
+          "right": "3 : 1"
+        },
+        {
+          "left": "F2 genotypes",
+          "right": "1 : 2 : 1"
+        }
+      ],
+      "explanation": "These are the core monohybrid ratios.",
+      "difficulty": 2,
+      "tags": ["ratios"]
+    },
+    {
+      "id": "bio.general.t34.q03",
+      "type": "single",
+      "prompt": "What is the F2 genotype ratio in a monohybrid cross?",
+      "options": [
+        {
+          "text": "1 AA : 2 Aa : 1 aa",
+          "explanation": "Right."
+        },
+        {
+          "text": "3 AA : 1 aa",
+          "explanation": "That mixes genotype and phenotype."
+        },
+        {
+          "text": "1 AA : 1 aa",
+          "explanation": "No Aa? No."
+        },
+        {
+          "text": "All Aa",
+          "explanation": "That is F1."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The phenotype ratio is 3 : 1.",
+      "difficulty": 2,
+      "tags": ["second law"]
+    },
+    {
+      "id": "bio.general.t34.q04",
+      "type": "numeric",
+      "prompt": "Aa × Aa gives 400 offspring. About how many show the recessive trait?",
+      "answer": 100,
+      "unit": "",
+      "tolerance": 0,
+      "check": "400 / 4",
+      "explanation": "1/4 of 400 = 100.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t34.q05",
+      "type": "fill_blank",
+      "prompt": "According to the law of purity of gametes, each gamete carries ___ allele of each gene.",
+      "answer": ["one", "1"],
+      "explanation": "Alleles separate when gametes form.",
+      "difficulty": 2,
+      "tags": ["purity"]
+    },
+    {
+      "id": "bio.general.t34.q06",
+      "type": "single",
+      "prompt": "Which event of meiosis explains the law of segregation?",
+      "options": [
+        {
+          "text": "Separation of homologous chromosomes in anaphase I",
+          "explanation": "Right."
+        },
+        {
+          "text": "DNA replication",
+          "explanation": "That doesn't separate alleles."
+        },
+        {
+          "text": "Crossing over",
+          "explanation": "It recombines genes on one chromosome."
+        },
+        {
+          "text": "Cytokinesis in mitosis",
+          "explanation": "Mitosis doesn't make gametes."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each gamete gets one homologue, so one allele.",
+      "difficulty": 3,
+      "tags": ["cytology"]
+    },
+    {
+      "id": "bio.general.t34.q07",
+      "type": "true_false",
+      "prompt": "If two carrier parents already have one child with a recessive disease, their next child is certain to be healthy.",
+      "answer": false,
+      "explanation": "False. Each child independently has a 25% chance.",
+      "difficulty": 2,
+      "tags": ["probability"]
+    },
+    {
+      "id": "bio.general.t34.q08",
+      "type": "multiple",
+      "prompt": "Why did Mendel's experiments succeed? Select all that apply.",
+      "options": [
+        {
+          "text": "He used pure lines",
+          "explanation": "Yes."
+        },
+        {
+          "text": "He studied one pair of traits at a time",
+          "explanation": "Yes."
+        },
+        {
+          "text": "He counted large numbers of offspring",
+          "explanation": "Yes."
+        },
+        {
+          "text": "He knew about DNA",
+          "explanation": "No: DNA's role was found much later."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "This is the hybridological method.",
+      "difficulty": 2,
+      "tags": ["method"]
+    },
+    {
+      "id": "bio.general.t34.q09",
+      "type": "single",
+      "prompt": "In F1 of yellow (AA) × green (aa) peas, all seeds are yellow. What does this show?",
+      "options": [
+        {
+          "text": "Yellow is dominant",
+          "explanation": "Right."
+        },
+        {
+          "text": "Green is dominant",
+          "explanation": "Then F1 would be green."
+        },
+        {
+          "text": "The alleles blended",
+          "explanation": "Green reappears in F2, so they didn't blend."
+        },
+        {
+          "text": "Green was lost",
+          "explanation": "It reappears in F2."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The recessive allele is hidden, not lost.",
+      "difficulty": 2,
+      "tags": ["dominance"]
+    },
+    {
+      "id": "bio.general.t34.q10",
+      "type": "true_false",
+      "prompt": "The 3 : 1 ratio is seen most reliably when large numbers of offspring are counted.",
+      "answer": true,
+      "explanation": "True. Ratios are statistical.",
+      "difficulty": 2,
+      "tags": ["ratio"]
+    },
+    {
+      "id": "bio.general.t34.q11",
+      "type": "single",
+      "prompt": "What does F2 mean?",
+      "options": [
+        {
+          "text": "Offspring of crossing F1 with F1",
+          "explanation": "Right."
+        },
+        {
+          "text": "The parents",
+          "explanation": "That is P."
+        },
+        {
+          "text": "The first hybrids",
+          "explanation": "That is F1."
+        },
+        {
+          "text": "A female",
+          "explanation": "That is ♀."
+        }
+      ],
+      "answer": 0,
+      "explanation": "F stands for filial (offspring).",
+      "difficulty": 2,
+      "tags": ["notation"]
+    },
+    {
+      "id": "bio.general.t34.q12",
+      "type": "single",
+      "prompt": "Which gametes does an F1 hybrid Aa produce?",
+      "options": [
+        {
+          "text": "A and a, in equal numbers",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only A",
+          "explanation": "That would be AA."
+        },
+        {
+          "text": "Only Aa",
+          "explanation": "Gametes carry one allele."
+        },
+        {
+          "text": "A and a in a 3 : 1 ratio",
+          "explanation": "They are 1 : 1."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Purity of gametes.",
+      "difficulty": 3,
+      "tags": ["gametes"]
+    }
+  ],
+  "sources": ["Monohybrid cross. First and second laws of Mendel."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Mendel's 1866 paper in translation)",
+    "reviewedAt": "2026-12-07"
+  }
+}
