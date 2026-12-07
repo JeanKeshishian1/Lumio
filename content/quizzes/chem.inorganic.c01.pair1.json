@@ -1,0 +1,99 @@
+{
+  "id": "chem.inorganic.c01.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.inorganic.t13", "chem.inorganic.t14"],
+  "questions": [
+    {
+      "id": "chem.inorganic.c01.pair1.q01",
+      "type": "numeric",
+      "prompt": "5.6 L of hydrogen (STP) reacts with excess chlorine. What mass of hydrogen chloride forms? (M(HCl) = 36.5 g/mol)",
+      "answer": 18.25,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 22.4 * 2 * 36.5",
+      "explanation": "n(H₂) = 0.25 mol; H₂ + Cl₂ → 2HCl gives 0.5 mol HCl = 0.5 × 36.5 = 18.25 g.",
+      "difficulty": 2,
+      "tags": ["hydrogen", "chlorine"]
+    },
+    {
+      "id": "chem.inorganic.c01.pair1.q02",
+      "type": "single",
+      "prompt": "Hydrochloric acid is used to make both hydrogen and chlorine in the lab. In which reaction is it a reducing agent?",
+      "options": [
+        {
+          "text": "MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O",
+          "explanation": "Right: Cl⁻ is oxidised to Cl₂."
+        },
+        {
+          "text": "Zn + 2HCl → ZnCl₂ + H₂",
+          "explanation": "Here H⁺ is reduced, so HCl is the oxidising agent."
+        },
+        {
+          "text": "NaOH + HCl → NaCl + H₂O",
+          "explanation": "Not a redox reaction."
+        },
+        {
+          "text": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+          "explanation": "Not a redox reaction."
+        }
+      ],
+      "answer": 0,
+      "explanation": "With metals, the H⁺ of the acid is the oxidiser; with strong oxidisers, its Cl⁻ is the reducer.",
+      "difficulty": 3,
+      "tags": ["hydrogen", "chlorine", "redox"]
+    },
+    {
+      "id": "chem.inorganic.c01.pair1.q03",
+      "type": "single",
+      "prompt": "Electrolysis of sodium chloride solution gives both hydrogen and chlorine. Where does each form?",
+      "options": [
+        {
+          "text": "Hydrogen at the cathode, chlorine at the anode",
+          "explanation": "Right."
+        },
+        {
+          "text": "Hydrogen at the anode, chlorine at the cathode",
+          "explanation": "It's the other way round."
+        },
+        {
+          "text": "Both at the cathode",
+          "explanation": "Chlorine forms by oxidation, at the anode."
+        },
+        {
+          "text": "Both at the anode",
+          "explanation": "Hydrogen forms by reduction, at the cathode."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Water is reduced to H₂ at the cathode; Cl⁻ is oxidised to Cl₂ at the anode.",
+      "difficulty": 1,
+      "tags": ["hydrogen", "chlorine", "electrolysis"]
+    },
+    {
+      "id": "chem.inorganic.c01.pair1.q04",
+      "type": "true_false",
+      "prompt": "Hydrogen peroxide and chlorine water can both bleach, because both are oxidising agents.",
+      "answer": true,
+      "explanation": "True. Both oxidise coloured substances and microbes; that is why both are used as bleaches and disinfectants.",
+      "difficulty": 1,
+      "tags": ["peroxide", "chlorine"]
+    },
+    {
+      "id": "chem.inorganic.c01.pair1.q05",
+      "type": "numeric",
+      "prompt": "What mass of iodine is freed from potassium iodide solution by 1.12 L of chlorine (STP)? (M(I₂) = 254 g/mol)",
+      "answer": 12.7,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "1.12 / 22.4 * 254",
+      "explanation": "Cl₂ + 2KI → 2KCl + I₂: n(I₂) = n(Cl₂) = 0.05 mol = 12.7 g.",
+      "difficulty": 2,
+      "tags": ["chlorine", "halogens"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
