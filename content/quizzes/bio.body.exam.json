@@ -1,0 +1,354 @@
+{
+  "id": "bio.body.exam",
+  "kind": "exam",
+  "topicIds": [
+    "bio.body.t01",
+    "bio.body.t02",
+    "bio.body.t03",
+    "bio.body.t04",
+    "bio.body.t05",
+    "bio.body.t06",
+    "bio.body.t07",
+    "bio.body.t08",
+    "bio.body.t09",
+    "bio.body.t10",
+    "bio.body.t11",
+    "bio.body.t12",
+    "bio.body.t13",
+    "bio.body.t14"
+  ],
+  "questions": [
+    {
+      "id": "bio.body.exam.q01",
+      "type": "matching",
+      "prompt": "Match each tissue to an example.",
+      "pairs": [
+        {
+          "left": "Epithelial",
+          "right": "Epidermis of the skin"
+        },
+        {
+          "left": "Connective",
+          "right": "Blood"
+        },
+        {
+          "left": "Muscle",
+          "right": "Wall of the heart"
+        },
+        {
+          "left": "Nervous",
+          "right": "Spinal cord"
+        }
+      ],
+      "explanation": "All organs are built from these four tissue types.",
+      "difficulty": 2,
+      "tags": ["tissues"]
+    },
+    {
+      "id": "bio.body.exam.q02",
+      "type": "matching",
+      "prompt": "Match each hormone to the gland that makes it.",
+      "pairs": [
+        {
+          "left": "Insulin",
+          "right": "Pancreas"
+        },
+        {
+          "left": "Thyroxine",
+          "right": "Thyroid"
+        },
+        {
+          "left": "Adrenaline",
+          "right": "Adrenal glands"
+        },
+        {
+          "left": "Growth hormone",
+          "right": "Pituitary"
+        }
+      ],
+      "explanation": "Endocrine glands release hormones into the blood.",
+      "difficulty": 2,
+      "tags": ["hormones"]
+    },
+    {
+      "id": "bio.body.exam.q03",
+      "type": "single",
+      "prompt": "Which part of the brain contains the centres for breathing and heartbeat?",
+      "options": [
+        {
+          "text": "The medulla oblongata",
+          "explanation": "Right."
+        },
+        {
+          "text": "The cerebellum",
+          "explanation": "It coordinates movement and balance."
+        },
+        {
+          "text": "The frontal lobe",
+          "explanation": "It plans and controls voluntary movement."
+        },
+        {
+          "text": "The occipital lobe",
+          "explanation": "It handles vision."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Damage to the medulla oblongata is life-threatening.",
+      "difficulty": 2,
+      "tags": ["nervous system"]
+    },
+    {
+      "id": "bio.body.exam.q04",
+      "type": "matching",
+      "prompt": "Match each receptor to its sense organ.",
+      "pairs": [
+        {
+          "left": "Rods and cones",
+          "right": "Eye"
+        },
+        {
+          "left": "Hair cells of the cochlea",
+          "right": "Ear (hearing)"
+        },
+        {
+          "left": "Hair cells of the semicircular canals",
+          "right": "Ear (balance)"
+        }
+      ],
+      "explanation": "Receptors turn stimuli into nerve impulses.",
+      "difficulty": 2,
+      "tags": ["senses"]
+    },
+    {
+      "id": "bio.body.exam.q05",
+      "type": "single",
+      "prompt": "How many bones does an adult skeleton have?",
+      "options": [
+        {
+          "text": "About 206",
+          "explanation": "Right."
+        },
+        {
+          "text": "About 106",
+          "explanation": "Too few."
+        },
+        {
+          "text": "About 300",
+          "explanation": "That is closer to a newborn, before bones fuse."
+        },
+        {
+          "text": "About 600",
+          "explanation": "That is the number of skeletal muscles."
+        }
+      ],
+      "answer": 0,
+      "explanation": "About 206 bones are moved by more than 600 muscles.",
+      "difficulty": 2,
+      "tags": ["skeleton"]
+    },
+    {
+      "id": "bio.body.exam.q06",
+      "type": "multiple",
+      "prompt": "Which are features of skeletal muscle? Select all that apply.",
+      "options": [
+        {
+          "text": "Striated",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Voluntary",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fibres with many nuclei",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Found in the walls of blood vessels",
+          "explanation": "No: that is smooth muscle."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Skeletal muscle moves bones under our control.",
+      "difficulty": 2,
+      "tags": ["muscles"]
+    },
+    {
+      "id": "bio.body.exam.q07",
+      "type": "ordering",
+      "prompt": "Put the steps of blood clotting in order.",
+      "items": [
+        "Platelets form a plug",
+        "Prothrombin becomes thrombin",
+        "Fibrinogen becomes fibrin",
+        "A clot traps blood cells"
+      ],
+      "explanation": "Clotting needs calcium ions and vitamin K.",
+      "difficulty": 2,
+      "tags": ["clotting"]
+    },
+    {
+      "id": "bio.body.exam.q08",
+      "type": "ordering",
+      "prompt": "Put the pulmonary circulation in order.",
+      "items": [
+        "Right ventricle",
+        "Pulmonary arteries",
+        "Lung capillaries",
+        "Pulmonary veins",
+        "Left atrium"
+      ],
+      "explanation": "Oxygen-poor blood goes to the lungs and returns oxygen-rich.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.body.exam.q09",
+      "type": "single",
+      "prompt": "Where does gas exchange in the lungs take place?",
+      "options": [
+        {
+          "text": "In the alveoli",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the trachea",
+          "explanation": "It only carries air."
+        },
+        {
+          "text": "In the bronchi",
+          "explanation": "They only carry air."
+        },
+        {
+          "text": "In the pleura",
+          "explanation": "It is a covering membrane."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Alveoli have walls one cell thick, wrapped in capillaries.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.body.exam.q10",
+      "type": "matching",
+      "prompt": "Match each digestive juice to where it acts.",
+      "pairs": [
+        {
+          "left": "Saliva",
+          "right": "Mouth"
+        },
+        {
+          "left": "Gastric juice",
+          "right": "Stomach"
+        },
+        {
+          "left": "Pancreatic juice",
+          "right": "Duodenum"
+        },
+        {
+          "left": "Bile",
+          "right": "Duodenum, on fats"
+        }
+      ],
+      "explanation": "Digestion is finished in the small intestine.",
+      "difficulty": 2,
+      "tags": ["digestion"]
+    },
+    {
+      "id": "bio.body.exam.q11",
+      "type": "true_false",
+      "prompt": "Normal final urine contains glucose.",
+      "answer": false,
+      "explanation": "False. All filtered glucose is reabsorbed in the kidney tubules; glucose in urine suggests diabetes.",
+      "difficulty": 2,
+      "tags": ["excretion"]
+    },
+    {
+      "id": "bio.body.exam.q12",
+      "type": "single",
+      "prompt": "How does the skin help us lose heat on a hot day?",
+      "options": [
+        {
+          "text": "Vessels widen and sweat evaporates",
+          "explanation": "Right."
+        },
+        {
+          "text": "Vessels narrow and hairs rise",
+          "explanation": "That saves heat in the cold."
+        },
+        {
+          "text": "The horny layer thickens",
+          "explanation": "That doesn't control temperature."
+        },
+        {
+          "text": "Melanin is made",
+          "explanation": "That protects from UV."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The hypothalamus controls these responses.",
+      "difficulty": 2,
+      "tags": ["skin"]
+    },
+    {
+      "id": "bio.body.exam.q13",
+      "type": "single",
+      "prompt": "Where does fertilisation usually take place?",
+      "options": [
+        {
+          "text": "In the oviduct",
+          "explanation": "Right."
+        },
+        {
+          "text": "In the ovary",
+          "explanation": "The egg is released from the ovary first."
+        },
+        {
+          "text": "In the uterus",
+          "explanation": "The embryo implants there later."
+        },
+        {
+          "text": "In the vagina",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The zygote reaches the uterus about a week later.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.body.exam.q14",
+      "type": "multiple",
+      "prompt": "Which are controlled by the hypothalamus, directly or through the pituitary? Select all that apply.",
+      "options": [
+        {
+          "text": "Body temperature",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Water reabsorption in the kidneys (antidiuretic hormone)",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The menstrual cycle",
+          "explanation": "Yes: through pituitary hormones."
+        },
+        {
+          "text": "The knee-jerk reflex",
+          "explanation": "No: it is a spinal reflex."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The hypothalamus links the nervous and endocrine systems.",
+      "difficulty": 3,
+      "tags": ["regulation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
