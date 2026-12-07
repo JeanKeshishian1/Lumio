@@ -1,0 +1,402 @@
+{
+  "id": "bio.general.t04",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c02",
+  "number": 4,
+  "title": "The cell as the unit of life",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Discovering the cell",
+        "body": "Cells are too small to see without a microscope, so their story follows the microscope's.\n\n- **1665, Robert Hooke** looked at a thin slice of **cork** and saw tiny empty boxes, which he called **cells**. He was seeing the dead walls of plant cells.\n- **1670s, Antonie van Leeuwenhoek** made strong single-lens microscopes and was the first to see **living cells**: single-celled organisms in pond water, bacteria, red blood cells and sperm.\n- **1831, Robert Brown** described the **nucleus** in plant cells.\n- **1838–1839, Matthias Schleiden** (plants) and **Theodor Schwann** (animals) concluded that **all plants and animals are made of cells**, and Schwann formulated the **cell theory**.\n- **1855, Rudolf Virchow** added: ***omnis cellula e cellula***, \"every cell comes from a cell\".\n\nThe **electron microscope** (from the 1930s) later revealed the fine structure inside cells, far beyond the light microscope's limit of about 0.2 µm."
+      },
+      {
+        "heading": "The modern cell theory",
+        "body": "1. The **cell is the smallest unit of life**: the basic unit of the **structure, function and development** of all living organisms. Nothing smaller can live independently.\n2. The cells of all organisms are **similar** in structure, chemical composition and the basic processes of metabolism. This points to the **common origin** of all life.\n3. **New cells arise only by division of existing cells.**\n4. In **multicellular** organisms, cells are **specialised** for different jobs and grouped into **tissues**, organs and systems that work together under nervous and hormonal control.\n5. Cells carry **hereditary information** in DNA and pass it on when they divide.\n\nViruses, which have no cells, are the only exception to \"all life is cellular\", and they can reproduce only inside cells."
+      },
+      {
+        "heading": "Unit of structure, function and development",
+        "body": "- **Structure.** Every organism is built of cells: a bacterium or an amoeba is a single cell; a human has tens of trillions.\n- **Function.** All the processes of life happen in cells: **metabolism** (taking in substances and energy, building and breaking down molecules), **response to stimuli**, **growth**, **reproduction** and **heredity**. A body works because its cells work.\n- **Development.** A multicellular organism develops from **one cell**, the fertilised egg (**zygote**). Repeated **division** increases the number of cells, and **differentiation** makes them different from each other (nerve, muscle, blood cells), although they carry the same genes."
+      },
+      {
+        "heading": "Cell size and diversity",
+        "body": "Most cells are **10–100 µm** (micrometres; 1 µm = 0.001 mm) across; **bacteria** are usually 1–10 µm. Some cells are huge: the **yolk of a bird's egg** is a single cell, and the processes of some **nerve cells** reach over a metre.\n\nCells stay small because of the **surface-area-to-volume ratio**: as a cell grows, its volume rises faster than its surface, so the membrane could no longer supply enough food and oxygen or remove wastes fast enough.\n\nCell **shape** fits function: long thin nerve cells carry signals, disc-shaped red blood cells carry oxygen, flat epithelial cells cover surfaces.\n\nThe cell is one of the **levels of organisation** of life: molecular, **cellular**, tissue, organ, organism, population-species, ecosystem and biosphere."
+      }
+    ],
+    "keyPoints": [
+      "Hooke named cells (1665, cork); Leeuwenhoek first saw living cells; Brown found the nucleus (1831).",
+      "Schleiden and Schwann founded the cell theory (1838–1839); Virchow added \"every cell comes from a cell\" (1855).",
+      "The cell is the smallest unit of life: of structure, function and development.",
+      "All cells are similar in structure, chemistry and metabolism, which shows a common origin.",
+      "Multicellular organisms develop from one cell (zygote) by division and differentiation.",
+      "Most cells are 10–100 µm; the surface-area-to-volume ratio keeps them small."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t04.f01",
+      "front": "Who named the cell",
+      "back": "Robert Hooke, 1665, looking at cork."
+    },
+    {
+      "id": "bio.general.t04.f02",
+      "front": "First to see living cells",
+      "back": "Antonie van Leeuwenhoek (1670s)."
+    },
+    {
+      "id": "bio.general.t04.f03",
+      "front": "Who described the nucleus",
+      "back": "Robert Brown, 1831."
+    },
+    {
+      "id": "bio.general.t04.f04",
+      "front": "Founders of the cell theory",
+      "back": "Schleiden (plants) and Schwann (animals), 1838–1839."
+    },
+    {
+      "id": "bio.general.t04.f05",
+      "front": "Omnis cellula e cellula",
+      "back": "\"Every cell comes from a cell\": Virchow, 1855."
+    },
+    {
+      "id": "bio.general.t04.f06",
+      "front": "Main idea of the cell theory",
+      "back": "The cell is the basic unit of structure, function and development of life."
+    },
+    {
+      "id": "bio.general.t04.f07",
+      "front": "Evidence of common origin from cells",
+      "back": "All cells are similar in structure, chemistry and metabolism."
+    },
+    {
+      "id": "bio.general.t04.f08",
+      "front": "How new cells arise",
+      "back": "Only by division of existing cells."
+    },
+    {
+      "id": "bio.general.t04.f09",
+      "front": "Cell a multicellular organism starts from",
+      "back": "The zygote (fertilised egg)."
+    },
+    {
+      "id": "bio.general.t04.f10",
+      "front": "Differentiation",
+      "back": "Cells becoming specialised for different jobs."
+    },
+    {
+      "id": "bio.general.t04.f11",
+      "front": "Typical cell size",
+      "back": "10–100 µm; bacteria 1–10 µm."
+    },
+    {
+      "id": "bio.general.t04.f12",
+      "front": "Why cells stay small",
+      "back": "Surface-area-to-volume ratio: the membrane can't supply a large volume."
+    },
+    {
+      "id": "bio.general.t04.f13",
+      "front": "Limit of the light microscope",
+      "back": "About 0.2 µm."
+    },
+    {
+      "id": "bio.general.t04.f14",
+      "front": "Exception to the cell theory",
+      "back": "Viruses: non-cellular, reproduce only inside cells."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t04.q01",
+      "type": "matching",
+      "prompt": "Match each scientist to the discovery.",
+      "pairs": [
+        {
+          "left": "Robert Hooke",
+          "right": "Named cells, seen in cork"
+        },
+        {
+          "left": "Antonie van Leeuwenhoek",
+          "right": "First saw living cells and microbes"
+        },
+        {
+          "left": "Robert Brown",
+          "right": "Described the nucleus"
+        },
+        {
+          "left": "Rudolf Virchow",
+          "right": "Every cell comes from a cell"
+        }
+      ],
+      "explanation": "Each step came with better microscopes.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t04.q02",
+      "type": "single",
+      "prompt": "Who formulated the cell theory in 1838–1839?",
+      "options": [
+        {
+          "text": "Schleiden and Schwann",
+          "explanation": "Right."
+        },
+        {
+          "text": "Watson and Crick",
+          "explanation": "They described DNA in 1953."
+        },
+        {
+          "text": "Hooke and Leeuwenhoek",
+          "explanation": "They first saw cells, in the 1600s."
+        },
+        {
+          "text": "Darwin and Wallace",
+          "explanation": "They proposed natural selection."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Schleiden studied plants, Schwann animals.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t04.q03",
+      "type": "ordering",
+      "prompt": "Put these events in order, from earliest to latest.",
+      "items": [
+        "Hooke names cells",
+        "Brown describes the nucleus",
+        "Schwann states the cell theory",
+        "Virchow: every cell from a cell"
+      ],
+      "explanation": "1665, 1831, 1839, 1855.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t04.q04",
+      "type": "true_false",
+      "prompt": "According to the cell theory, new cells can form from non-living matter.",
+      "answer": false,
+      "explanation": "False. New cells arise only by division of existing cells.",
+      "difficulty": 1,
+      "tags": ["cell theory"]
+    },
+    {
+      "id": "bio.general.t04.q05",
+      "type": "multiple",
+      "prompt": "Which statements belong to the modern cell theory? Select all that apply.",
+      "options": [
+        {
+          "text": "The cell is the smallest unit of life",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cells of all organisms are similar in structure and chemistry",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cells arise by division of existing cells",
+          "explanation": "Yes."
+        },
+        {
+          "text": "All cells have a nucleus",
+          "explanation": "No: bacteria and red blood cells don't."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Bacteria have no nucleus, and mature human red blood cells lose theirs.",
+      "difficulty": 2,
+      "tags": ["cell theory"]
+    },
+    {
+      "id": "bio.general.t04.q06",
+      "type": "single",
+      "prompt": "What does the similarity of all cells in structure and chemistry suggest?",
+      "options": [
+        {
+          "text": "All living things share a common origin",
+          "explanation": "Right."
+        },
+        {
+          "text": "All cells have the same function",
+          "explanation": "Cells are specialised."
+        },
+        {
+          "text": "Cells form from non-living matter",
+          "explanation": "The theory says the opposite."
+        },
+        {
+          "text": "Viruses are cells",
+          "explanation": "Viruses are non-cellular."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Shared features are inherited from common ancestors.",
+      "difficulty": 2,
+      "tags": ["cell theory"]
+    },
+    {
+      "id": "bio.general.t04.q07",
+      "type": "fill_blank",
+      "prompt": "A multicellular organism develops from a single cell, the fertilised egg or ___.",
+      "answer": ["zygote"],
+      "explanation": "Division and differentiation turn one cell into a body.",
+      "difficulty": 1,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.general.t04.q08",
+      "type": "single",
+      "prompt": "Nerve and muscle cells of one person carry the same genes. Why do they look and work so differently?",
+      "options": [
+        {
+          "text": "Differentiation: each cell type uses different genes",
+          "explanation": "Right."
+        },
+        {
+          "text": "They come from different zygotes",
+          "explanation": "All come from one zygote."
+        },
+        {
+          "text": "Nerve cells have no DNA",
+          "explanation": "They have DNA."
+        },
+        {
+          "text": "Muscle cells are not real cells",
+          "explanation": "They are cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Specialisation comes from which genes are active, not from different genes.",
+      "difficulty": 2,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.general.t04.q09",
+      "type": "single",
+      "prompt": "Why can't a cell keep growing larger and larger?",
+      "options": [
+        {
+          "text": "Its volume grows faster than its surface, so exchange can't keep up",
+          "explanation": "Right."
+        },
+        {
+          "text": "The nucleus would become too heavy",
+          "explanation": "Not the reason."
+        },
+        {
+          "text": "Cells have no way to grow",
+          "explanation": "They do grow, then divide."
+        },
+        {
+          "text": "Larger cells can't contain water",
+          "explanation": "Not the reason."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The surface-area-to-volume ratio limits cell size.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.t04.q10",
+      "type": "single",
+      "prompt": "What is the usual size of an animal or plant cell?",
+      "options": [
+        {
+          "text": "10–100 µm",
+          "explanation": "Right."
+        },
+        {
+          "text": "1–10 mm",
+          "explanation": "Far too large for most cells."
+        },
+        {
+          "text": "1–10 nm",
+          "explanation": "That is the size of large molecules."
+        },
+        {
+          "text": "1 m",
+          "explanation": "Only some nerve processes are that long."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Bacteria are smaller, 1–10 µm.",
+      "difficulty": 1,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.t04.q11",
+      "type": "true_false",
+      "prompt": "The yolk of a bird's egg is a single cell.",
+      "answer": true,
+      "explanation": "True. It is one of the largest cells, thanks to its stored food.",
+      "difficulty": 2,
+      "tags": ["size"]
+    },
+    {
+      "id": "bio.general.t04.q12",
+      "type": "ordering",
+      "prompt": "Put these levels of organisation of life in order, from smallest to largest.",
+      "items": [
+        "Molecular",
+        "Cellular",
+        "Tissue",
+        "Organism",
+        "Population-species",
+        "Biosphere"
+      ],
+      "explanation": "The cell is the first level that is alive.",
+      "difficulty": 2,
+      "tags": ["levels"]
+    },
+    {
+      "id": "bio.general.t04.q13",
+      "type": "single",
+      "prompt": "Which is NOT made of cells?",
+      "options": [
+        {
+          "text": "A virus",
+          "explanation": "Right: viruses are non-cellular."
+        },
+        {
+          "text": "A bacterium",
+          "explanation": "A single prokaryotic cell."
+        },
+        {
+          "text": "An amoeba",
+          "explanation": "A single eukaryotic cell."
+        },
+        {
+          "text": "A mushroom",
+          "explanation": "Made of fungal cells."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Viruses reproduce only inside the cells of a host.",
+      "difficulty": 2,
+      "tags": ["cell theory"]
+    }
+  ],
+  "sources": [
+    "Cell as a structural, functional and developmental unit of living substance."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 1 and 4)",
+    "reviewedAt": "2026-12-07"
+  }
+}
