@@ -28,3 +28,13 @@ export function activeTab(pathname: string): Tab | null {
     ) ?? null
   );
 }
+
+/**
+ * Whether a page is one of the five tab screens itself (not a page inside
+ * one). On laptops those use a wider, multi-column layout; inner pages keep
+ * a comfortable reading width.
+ */
+export function isTabScreen(pathname: string): boolean {
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  return TABS.some((tab) => tab.href === path);
+}
