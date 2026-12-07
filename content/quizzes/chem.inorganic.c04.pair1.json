@@ -1,0 +1,123 @@
+{
+  "id": "chem.inorganic.c04.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.inorganic.t22", "chem.inorganic.t23"],
+  "questions": [
+    {
+      "id": "chem.inorganic.c04.pair1.q01",
+      "type": "single",
+      "prompt": "Why are the alkali metals soft and low melting compared with most other metals?",
+      "options": [
+        {
+          "text": "Each atom gives only one electron to the metallic bond, and the atoms are large",
+          "explanation": "Right: the metallic bond is weak."
+        },
+        {
+          "text": "They have covalent bonds",
+          "explanation": "They are metals with metallic bonding."
+        },
+        {
+          "text": "They contain no free electrons",
+          "explanation": "Then they wouldn't conduct electricity, but they do."
+        },
+        {
+          "text": "They are always liquids",
+          "explanation": "Only caesium melts near room temperature."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Fewer shared electrons and larger ions mean weaker metallic bonding.",
+      "difficulty": 2,
+      "tags": ["bonding", "alkali metals"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair1.q02",
+      "type": "multiple",
+      "prompt": "Which reactions release hydrogen? Select all that apply.",
+      "options": [
+        {
+          "text": "Na + H₂O",
+          "explanation": "Yes: 2Na + 2H₂O → 2NaOH + H₂."
+        },
+        {
+          "text": "Zn + HCl",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cu + HCl",
+          "explanation": "No: copper is after hydrogen."
+        },
+        {
+          "text": "Cu + concentrated H₂SO₄",
+          "explanation": "No: it gives SO₂."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Hydrogen comes from water or non-oxidising acids reacting with metals before hydrogen.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair1.q03",
+      "type": "ordering",
+      "prompt": "Order these metals by activity, from most to least active.",
+      "items": ["Potassium", "Sodium", "Zinc", "Iron", "Copper"],
+      "explanation": "K and Na head the activity series; Zn and Fe come before hydrogen; Cu after it.",
+      "difficulty": 2,
+      "tags": ["activity series"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair1.q04",
+      "type": "true_false",
+      "prompt": "Electrolysis of sodium chloride solution gives sodium metal at the cathode.",
+      "answer": false,
+      "explanation": "False. In solution water is reduced instead, giving H₂ and NaOH. Sodium metal needs molten NaCl.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair1.q05",
+      "type": "single",
+      "prompt": "Why are sodium and potassium stored under kerosene, while iron only needs to be kept dry and painted?",
+      "options": [
+        {
+          "text": "Alkali metals react quickly with oxygen and water; iron corrodes only slowly",
+          "explanation": "Right."
+        },
+        {
+          "text": "Kerosene stops iron from rusting too",
+          "explanation": "It would, but iron's slow corrosion is handled by paint or coatings."
+        },
+        {
+          "text": "Alkali metals are heavier than water",
+          "explanation": "Li, Na and K float on water."
+        },
+        {
+          "text": "Iron reacts violently with kerosene",
+          "explanation": "It doesn't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The more active the metal, the more carefully it must be kept from air and water.",
+      "difficulty": 2,
+      "tags": ["corrosion", "alkali metals"]
+    },
+    {
+      "id": "chem.inorganic.c04.pair1.q06",
+      "type": "numeric",
+      "prompt": "What mass of sodium hydroxide forms when 4.6 g of sodium reacts with water? (Ar: Na 23, M(NaOH) = 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.6 / 23 * 40",
+      "explanation": "2Na + 2H₂O → 2NaOH + H₂: n(NaOH) = n(Na) = 0.2 mol, m = 8 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19)",
+    "reviewedAt": "2026-12-07"
+  }
+}
