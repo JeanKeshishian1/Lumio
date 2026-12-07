@@ -1,0 +1,160 @@
+{
+  "id": "bio.body.c05.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.body.t13", "bio.body.t14"],
+  "questions": [
+    {
+      "id": "bio.body.c05.chapter.q01",
+      "type": "multiple",
+      "prompt": "Which are produced by glands in the skin or in the reproductive system? Select all that apply.",
+      "options": [
+        {
+          "text": "Sweat",
+          "explanation": "Yes: sweat glands of the dermis."
+        },
+        {
+          "text": "Sebum",
+          "explanation": "Yes: sebaceous glands."
+        },
+        {
+          "text": "Testosterone",
+          "explanation": "Yes: made in the testes."
+        },
+        {
+          "text": "Bile",
+          "explanation": "No: that is the liver."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Skin glands are exocrine; the testes and ovaries are also endocrine glands.",
+      "difficulty": 2,
+      "tags": ["skin", "reproduction"]
+    },
+    {
+      "id": "bio.body.c05.chapter.q02",
+      "type": "single",
+      "prompt": "What do the scrotum and the sweat glands have in common?",
+      "options": [
+        {
+          "text": "Both help keep a tissue at the right temperature",
+          "explanation": "Right: sperm need a slightly cooler place; sweat cools the body."
+        },
+        {
+          "text": "Both make hormones",
+          "explanation": "Sweat glands don't."
+        },
+        {
+          "text": "Both are made of bone",
+          "explanation": "Neither is."
+        },
+        {
+          "text": "Both carry urine",
+          "explanation": "Neither does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Temperature control matters for many body functions.",
+      "difficulty": 2,
+      "tags": ["temperature", "reproduction"]
+    },
+    {
+      "id": "bio.body.c05.chapter.q03",
+      "type": "true_false",
+      "prompt": "Vitamin D made in the skin helps build the baby's skeleton during pregnancy, because it helps absorb calcium.",
+      "answer": true,
+      "explanation": "True. Vitamin D is needed to absorb calcium from food for bones.",
+      "difficulty": 2,
+      "tags": ["skin"]
+    },
+    {
+      "id": "bio.body.c05.chapter.q04",
+      "type": "matching",
+      "prompt": "Match each lining to where it is found.",
+      "pairs": [
+        {
+          "left": "Stratified epithelium with a horny layer",
+          "right": "Epidermis of the skin"
+        },
+        {
+          "left": "Lining that thickens each cycle to receive an embryo",
+          "right": "Endometrium of the uterus"
+        },
+        {
+          "left": "Ciliated epithelium that moves the egg",
+          "right": "Oviduct"
+        }
+      ],
+      "explanation": "Epithelia are adapted to the job of each organ.",
+      "difficulty": 2,
+      "tags": ["epithelium"]
+    },
+    {
+      "id": "bio.body.c05.chapter.q05",
+      "type": "single",
+      "prompt": "Which hormone is made by the corpus luteum after ovulation?",
+      "options": [
+        {
+          "text": "Progesterone",
+          "explanation": "Right: it keeps the uterine lining ready."
+        },
+        {
+          "text": "Testosterone",
+          "explanation": "That is the male hormone."
+        },
+        {
+          "text": "Insulin",
+          "explanation": "That is from the pancreas."
+        },
+        {
+          "text": "Adrenaline",
+          "explanation": "That is from the adrenal glands."
+        }
+      ],
+      "answer": 0,
+      "explanation": "When progesterone falls, menstruation begins.",
+      "difficulty": 2,
+      "tags": ["hormones"]
+    },
+    {
+      "id": "bio.body.c05.chapter.q06",
+      "type": "multiple",
+      "prompt": "Which habits protect the skin and reproductive health? Select all that apply.",
+      "options": [
+        {
+          "text": "Protecting skin from strong sun",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Avoiding alcohol and smoking in pregnancy",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Using condoms to reduce the risk of sexually transmitted infections",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rubbing frostbite with snow",
+          "explanation": "No: it damages the skin."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Simple habits prevent many problems.",
+      "difficulty": 2,
+      "tags": ["health"]
+    },
+    {
+      "id": "bio.body.c05.chapter.q07",
+      "type": "fill_blank",
+      "prompt": "The skin pigment that absorbs ultraviolet light is ___.",
+      "answer": ["melanin"],
+      "explanation": "Melanin is made in the basal layer of the epidermis.",
+      "difficulty": 1,
+      "tags": ["skin"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
