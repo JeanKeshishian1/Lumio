@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { addDays, localDate } from "./dates";
+import { addDays, localDate, localHour } from "./dates";
 
 describe("localDate", () => {
   it("is the day in the learner's zone, not UTC", () => {
@@ -32,5 +32,12 @@ describe("addDays", () => {
   it("ignores the DST change, which only moves clocks", () => {
     expect(addDays("2027-03-27", 1)).toBe("2027-03-28");
     expect(addDays("2027-03-28", 1)).toBe("2027-03-29");
+  });
+});
+
+describe("localHour", () => {
+  it("reads the learner's clock", () => {
+    expect(localHour(new Date("2027-01-10T22:30:00Z"), "Europe/Oslo")).toBe(23);
+    expect(localHour(new Date("2027-07-10T22:30:00Z"), "Europe/Oslo")).toBe(0);
   });
 });
