@@ -28,7 +28,12 @@
       },
       {
         "heading": "Chromosomal mutations",
-        "body": "**Chromosomal** (structural) **mutations** change the **structure** of chromosomes, usually after breaks:\n\n| Type | What happens |\n| --- | --- |\n| Deletion | A segment is lost |\n| Duplication | A segment is doubled |\n| Inversion | A segment is turned around by 180° |\n| Translocation | A segment moves to a non-homologous chromosome |\n\nA deletion in the short arm of chromosome 5 causes **cri-du-chat** syndrome. Duplications give genes extra copies that can later evolve new functions."
+        "body": "**Chromosomal** (structural) **mutations** change the **structure** of chromosomes, usually after breaks:\n\n| Type | What happens |\n| --- | --- |\n| Deletion | A segment is lost |\n| Duplication | A segment is doubled |\n| Inversion | A segment is turned around by 180° |\n| Translocation | A segment moves to a non-homologous chromosome |\n\nA deletion in the short arm of chromosome 5 causes **cri-du-chat** syndrome. Duplications give genes extra copies that can later evolve new functions.",
+        "figure": {
+          "file": "bio.general.t48.chromosomal.svg",
+          "alt": "Chromosomes drawn as rows of lettered segments. Normal: A B C D E F, and a second, non-homologous chromosome K L M N O P. Deletion: A B, a missing segment, then D E F. Duplication: A B C C D E F. Inversion: A D C B E F. Translocation: the two chromosomes have swapped ends, giving A B C D O P and K L M N E F.",
+          "caption": "The four kinds of chromosomal mutation."
+        }
       },
       {
         "heading": "Gene mutations",
