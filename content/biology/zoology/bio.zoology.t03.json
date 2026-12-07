@@ -20,7 +20,12 @@
     "sections": [
       {
         "heading": "Coelenterates",
-        "body": "**Coelenterates** (cnidarians) are simple multicellular animals that live in water: hydras, jellyfish, sea anemones and corals. They share these features:\n\n- **radial symmetry**;\n- a body wall of **two cell layers**, the outer **ectoderm** and the inner **endoderm**, with a jelly-like, non-cellular layer, the **mesoglea**, between them;\n- a **gastric (gut) cavity** with one opening, the **mouth**, surrounded by tentacles;\n- **stinging cells** used to catch prey and for defence.\n\nThe freshwater **hydra** is the classic example. It is about 1 cm long (up to about 3 cm when stretched) and lives in clean ponds and lakes, attached to water plants by its **sole** (basal disc). Its body is a tube with a mouth at the top, ringed by tentacles, often 6 to 12 of them."
+        "body": "**Coelenterates** (cnidarians) are simple multicellular animals that live in water: hydras, jellyfish, sea anemones and corals. They share these features:\n\n- **radial symmetry**;\n- a body wall of **two cell layers**, the outer **ectoderm** and the inner **endoderm**, with a jelly-like, non-cellular layer, the **mesoglea**, between them;\n- a **gastric (gut) cavity** with one opening, the **mouth**, surrounded by tentacles;\n- **stinging cells** used to catch prey and for defence.\n\nThe freshwater **hydra** is the classic example. It is about 1 cm long (up to about 3 cm when stretched) and lives in clean ponds and lakes, attached to water plants by its **sole** (basal disc). Its body is a tube with a mouth at the top, ringed by tentacles, often 6 to 12 of them.",
+        "figure": {
+          "file": "bio.zoology.t03.hydra.svg",
+          "alt": "A hydra cut lengthwise, attached to a water plant by its sole. Its body is a tube whose wall has two cell layers, the outer ectoderm and the inner endoderm, with the thin jelly-like mesoglea between them. Inside is the gastric cavity, which opens only through the mouth at the top, ringed by tentacles carrying stinging cells.",
+          "caption": "A hydra: a tube with a two-layered wall and one opening, the mouth."
+        }
       },
       {
         "heading": "The ectoderm",

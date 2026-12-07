@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300">
+  <!-- A hydra cut lengthwise, mouth at the top, attached to a water plant. -->
+  <!-- Water plant -->
+  <path class="mint" d="M60 300Q90 270 120 268H230Q262 270 290 300Z"/>
+  <!-- Tentacles (hollow, with stinging cells) -->
+  <path class="peach" d="M146 76Q120 40 84 22Q78 20 80 26Q114 46 138 82Z"/>
+  <path class="peach" d="M194 76Q220 40 256 22Q262 20 260 26Q226 46 202 82Z"/>
+  <path class="peach" d="M156 70Q150 36 138 8Q136 4 142 6Q158 34 164 70Z"/>
+  <path class="peach" d="M184 70Q190 36 202 8Q204 4 198 6Q182 34 176 70Z"/>
+    <circle class="ink no-line" cx="104" cy="36" r="2.5"/><circle class="ink no-line" cx="120" cy="48" r="2.5"/>
+    <circle class="ink no-line" cx="236" cy="36" r="2.5"/><circle class="ink no-line" cx="220" cy="48" r="2.5"/>
+    <circle class="ink no-line" cx="146" cy="24" r="2.5"/><circle class="ink no-line" cx="194" cy="24" r="2.5"/>
+  <!-- Body wall: ectoderm outside, endoderm inside, mesoglea between -->
+  <path class="peach" d="M136 80Q170 64 204 80Q214 170 210 268H130Q126 170 136 80Z"/>
+  <path class="thin dash" d="M146 92Q170 80 194 92Q202 170 198 258H142Q138 170 146 92Z"/>
+  <path class="mint" d="M150 96Q170 86 190 96Q196 170 192 252H148Q144 170 150 96Z"/>
+  <!-- Gastric cavity -->
+  <path class="surface" d="M160 104Q170 98 180 104Q184 170 182 242H158Q156 170 160 104Z"/>
+  <!-- Mouth opening -->
+  <path class="surface no-line" d="M163 66H177V106H163Z"/>
+  <path d="M163 74V104M177 74V104"/>
+  <!-- Sole -->
+  <path class="bold" d="M128 268H212"/>
+  <!-- Labels -->
+  <path class="lead" d="M106 44L60 86"/>
+  <text class="small" x="8" y="100">Tentacle</text>
+  <text class="small muted" x="8" y="114">with stinging cells</text>
+  <text class="small" x="230" y="64">Mouth</text>
+  <path class="lead" d="M226 60L172 56"/>
+  <path class="lead" d="M206 140L244 116"/>
+  <text class="small" x="248" y="112">Ectoderm</text>
+  <path class="lead" d="M198 170L244 160"/>
+  <text class="small" x="248" y="156">Mesoglea</text>
+  <path class="lead" d="M190 200L244 204"/>
+  <text class="small" x="248" y="200">Endoderm</text>
+  <path class="lead" d="M164 170L100 170"/>
+  <text class="small" x="96" y="166" text-anchor="end">Gastric</text>
+  <text class="small" x="96" y="180" text-anchor="end">cavity</text>
+  <path class="lead" d="M212 268L248 248"/>
+  <text class="small" x="252" y="244">Sole</text>
+</svg>
