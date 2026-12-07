@@ -1,0 +1,458 @@
+{
+  "id": "chem.inorganic.t14",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c01",
+  "number": 14,
+  "title": "Halogens and chlorine",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "The halogens",
+        "body": "The **halogens** are the elements of group VIIA (17): fluorine, chlorine, bromine, iodine and astatine. Their atoms have **seven outer electrons** (ns²np⁵), so they readily gain one electron and are strong **oxidising agents**. They form diatomic molecules: F₂, Cl₂, Br₂, I₂.\n\n| Halogen | At room temperature |\n|---|---|\n| F₂ | pale yellow gas |\n| Cl₂ | yellow-green gas |\n| Br₂ | red-brown liquid |\n| I₂ | dark grey-violet solid that sublimes |\n\nGoing **down the group**, atoms get larger, and electronegativity and oxidising power **fall**. Fluorine is the most electronegative element and has only the oxidation state −1 in compounds. Chlorine, bromine and iodine also show positive states, up to +7 (as in HClO₄).\n\nSo a more active halogen **displaces** a less active one from its salts: Cl₂ + 2KBr → 2KCl + Br₂ and Cl₂ + 2KI → 2KCl + I₂. The freed iodine turns starch blue."
+      },
+      {
+        "heading": "Chlorine: preparation",
+        "body": "In the lab, chlorine is made by oxidising concentrated hydrochloric acid with a strong oxidiser:\n\n- MnO₂ + 4HCl → MnCl₂ + Cl₂↑ + 2H₂O (on heating);\n- 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂↑ + 8H₂O.\n\nIn industry it comes from the **electrolysis** of sodium chloride solution (which also gives H₂ and NaOH) or of molten NaCl.\n\nChlorine is a **poisonous**, yellow-green gas with a choking smell, about 2.5 times heavier than air, so it is collected by upward displacement of air (in an upright vessel)."
+      },
+      {
+        "heading": "Chlorine: chemical properties",
+        "body": "Chlorine is a strong oxidising agent:\n\n- **with metals**, giving chlorides in their highest usual state: 2Na + Cl₂ → 2NaCl; 2Fe + 3Cl₂ → 2FeCl₃ (iron(III), not iron(II)); Cu + Cl₂ → CuCl₂;\n- **with hydrogen**: H₂ + Cl₂ → 2HCl, explosively in bright light;\n- **with water**, partly: Cl₂ + H₂O ⇌ HCl + HClO. **Hypochlorous acid**, HClO, breaks down and releases active oxygen, which bleaches dyes and kills bacteria. That is why chlorine is used to disinfect drinking water;\n- **with alkalis**: in the cold, Cl₂ + 2NaOH → NaCl + NaClO + H₂O (bleach); when hot, 3Cl₂ + 6KOH → 5KCl + KClO₃ + 3H₂O (potassium chlorate, Berthollet's salt). With slaked lime it gives bleaching powder.\n\nIn the reactions with water and alkalis, chlorine is both oxidised and reduced at the same time."
+      },
+      {
+        "heading": "Hydrogen chloride and chlorides",
+        "body": "**Hydrogen chloride**, HCl, is a colourless gas that dissolves extremely well in water, giving **hydrochloric acid**, a strong acid. The stomach makes dilute hydrochloric acid, which helps digest proteins and kills microbes.\n\nChloride ions are detected with **silver nitrate**: Ag⁺ + Cl⁻ → AgCl↓, a white curdy precipitate. Bromide gives pale yellow AgBr and iodide yellow AgI.\n\nChlorine is used to disinfect water, to make hydrochloric acid, plastics such as PVC, bleaches and many medicines."
+      }
+    ],
+    "keyPoints": [
+      "Halogens have 7 outer electrons and are strong oxidising agents; activity falls from F to I.",
+      "A more active halogen displaces a less active one: Cl₂ + 2KI → 2KCl + I₂.",
+      "Lab chlorine: MnO₂ or KMnO₄ with concentrated HCl; industry: electrolysis of NaCl.",
+      "Chlorine gives FeCl₃ with iron, HCl with hydrogen, HCl + HClO with water, and bleach with cold alkali.",
+      "Cl⁻ is detected with AgNO₃: a white AgCl precipitate."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t14.f01",
+      "front": "Halogens",
+      "back": "Group VIIA: F, Cl, Br, I, At."
+    },
+    {
+      "id": "chem.inorganic.t14.f02",
+      "front": "Outer electrons of a halogen",
+      "back": "Seven (ns²np⁵)."
+    },
+    {
+      "id": "chem.inorganic.t14.f03",
+      "front": "Most electronegative element",
+      "back": "Fluorine."
+    },
+    {
+      "id": "chem.inorganic.t14.f04",
+      "front": "Trend in oxidising power down group VIIA",
+      "back": "Decreases from F₂ to I₂."
+    },
+    {
+      "id": "chem.inorganic.t14.f05",
+      "front": "Bromine at room temperature",
+      "back": "A red-brown liquid."
+    },
+    {
+      "id": "chem.inorganic.t14.f06",
+      "front": "Iodine and starch",
+      "back": "Free iodine turns starch blue."
+    },
+    {
+      "id": "chem.inorganic.t14.f07",
+      "front": "Lab chlorine from MnO₂",
+      "back": "MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O"
+    },
+    {
+      "id": "chem.inorganic.t14.f08",
+      "front": "Industrial chlorine",
+      "back": "Electrolysis of NaCl solution or melt."
+    },
+    {
+      "id": "chem.inorganic.t14.f09",
+      "front": "Chlorine with iron",
+      "back": "2Fe + 3Cl₂ → 2FeCl₃"
+    },
+    {
+      "id": "chem.inorganic.t14.f10",
+      "front": "Chlorine with water",
+      "back": "Cl₂ + H₂O ⇌ HCl + HClO"
+    },
+    {
+      "id": "chem.inorganic.t14.f11",
+      "front": "Why chlorine water bleaches",
+      "back": "Hypochlorous acid, HClO, releases active oxygen."
+    },
+    {
+      "id": "chem.inorganic.t14.f12",
+      "front": "Chlorine with cold NaOH",
+      "back": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O"
+    },
+    {
+      "id": "chem.inorganic.t14.f13",
+      "front": "Berthollet's salt",
+      "back": "KClO₃, from chlorine and hot KOH."
+    },
+    {
+      "id": "chem.inorganic.t14.f14",
+      "front": "Test for chloride ions",
+      "back": "AgNO₃ gives a white AgCl precipitate."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t14.e01",
+      "prompt": "Excess concentrated hydrochloric acid reacts with 8.7 g of manganese(IV) oxide. What volume of chlorine forms at STP? (M(MnO₂) = 87 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "8.7 / 87 * 22.4",
+      "hints": [
+        "MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O: 1 mol MnO₂ gives 1 mol Cl₂."
+      ],
+      "solution": "n(MnO₂) = 8.7 / 87 = 0.1 mol = n(Cl₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t14.e02",
+      "prompt": "What volume of chlorine (STP) forms when 15.8 g of potassium permanganate reacts with excess concentrated hydrochloric acid? (M(KMnO₄) = 158 g/mol)",
+      "answer": 5.6,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "15.8 / 158 * 5 / 2 * 22.4",
+      "hints": [
+        "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O.",
+        "2 mol KMnO₄ give 5 mol Cl₂."
+      ],
+      "solution": "1. n(KMnO₄) = 0.1 mol.\n2. n(Cl₂) = 0.1 × 5 / 2 = 0.25 mol.\n3. V = 0.25 × 22.4 = **5.6 L**."
+    },
+    {
+      "id": "chem.inorganic.t14.e03",
+      "prompt": "5.6 g of iron burns in excess chlorine. What mass of iron(III) chloride forms? (Ar: Fe 56; M(FeCl₃) = 162.5 g/mol)",
+      "answer": 16.25,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.6 / 56 * 162.5",
+      "hints": ["2Fe + 3Cl₂ → 2FeCl₃: n(FeCl₃) = n(Fe)."],
+      "solution": "n(Fe) = 0.1 mol = n(FeCl₃); m = 0.1 × 162.5 = **16.25 g**."
+    },
+    {
+      "id": "chem.inorganic.t14.e04",
+      "prompt": "How many times heavier than air is chlorine? Give its relative density compared with air. (M(air) = 29 g/mol)",
+      "answer": 2.45,
+      "unit": "",
+      "tolerance": 0.01,
+      "check": "71 / 29",
+      "hints": ["D(air) = M / 29."],
+      "solution": "D = 71 / 29 ≈ **2.45**."
+    },
+    {
+      "id": "chem.inorganic.t14.e05",
+      "prompt": "What volume of chlorine (STP) is needed to free 25.4 g of iodine from potassium iodide solution? (M(I₂) = 254 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "25.4 / 254 * 22.4",
+      "hints": ["Cl₂ + 2KI → 2KCl + I₂: 1 mol Cl₂ frees 1 mol I₂."],
+      "solution": "n(I₂) = 25.4 / 254 = 0.1 mol = n(Cl₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t14.e06",
+      "prompt": "Excess silver nitrate is added to a solution of 5.85 g of sodium chloride. What mass of silver chloride precipitates? (M: NaCl 58.5, AgCl 143.5 g/mol)",
+      "answer": 14.35,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "5.85 / 58.5 * 143.5",
+      "hints": ["Ag⁺ + Cl⁻ → AgCl↓: n(AgCl) = n(NaCl)."],
+      "solution": "n(NaCl) = 0.1 mol = n(AgCl); m = 0.1 × 143.5 = **14.35 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t14.q01",
+      "type": "ordering",
+      "prompt": "Put the halogens in order of decreasing oxidising power.",
+      "items": ["F₂", "Cl₂", "Br₂", "I₂"],
+      "explanation": "Atoms get larger down the group, so they attract electrons less strongly.",
+      "difficulty": 1,
+      "tags": ["halogens"]
+    },
+    {
+      "id": "chem.inorganic.t14.q02",
+      "type": "matching",
+      "prompt": "Match each halogen to its state and colour at room temperature.",
+      "pairs": [
+        {
+          "left": "Fluorine",
+          "right": "Pale yellow gas"
+        },
+        {
+          "left": "Chlorine",
+          "right": "Yellow-green gas"
+        },
+        {
+          "left": "Bromine",
+          "right": "Red-brown liquid"
+        },
+        {
+          "left": "Iodine",
+          "right": "Grey-violet solid"
+        }
+      ],
+      "explanation": "Melting and boiling points rise down the group, from gases to a liquid to a solid.",
+      "difficulty": 1,
+      "tags": ["halogens"]
+    },
+    {
+      "id": "chem.inorganic.t14.q03",
+      "type": "multiple",
+      "prompt": "Which reactions take place? Select all that apply.",
+      "options": [
+        {
+          "text": "Cl₂ + 2KBr → 2KCl + Br₂",
+          "explanation": "Yes: chlorine is more active than bromine."
+        },
+        {
+          "text": "Cl₂ + 2KI → 2KCl + I₂",
+          "explanation": "Yes: chlorine is more active than iodine."
+        },
+        {
+          "text": "Br₂ + 2KI → 2KBr + I₂",
+          "explanation": "Yes: bromine is more active than iodine."
+        },
+        {
+          "text": "I₂ + 2KCl → 2KI + Cl₂",
+          "explanation": "No: iodine is less active than chlorine."
+        },
+        {
+          "text": "Br₂ + 2NaCl → 2NaBr + Cl₂",
+          "explanation": "No: bromine is less active than chlorine."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "A halogen displaces only the halogens below it in the group.",
+      "difficulty": 2,
+      "tags": ["halogens"]
+    },
+    {
+      "id": "chem.inorganic.t14.q04",
+      "type": "single",
+      "prompt": "Which reaction is used to make chlorine in the lab?",
+      "options": [
+        {
+          "text": "MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O",
+          "explanation": "Right: MnO₂ oxidises concentrated HCl."
+        },
+        {
+          "text": "2NaCl → 2Na + Cl₂ (melt)",
+          "explanation": "That is an industrial electrolysis."
+        },
+        {
+          "text": "Zn + 2HCl → ZnCl₂ + H₂",
+          "explanation": "That makes hydrogen."
+        },
+        {
+          "text": "NaCl + H₂SO₄ → NaHSO₄ + HCl",
+          "explanation": "That makes hydrogen chloride."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chloride ions are oxidised to Cl₂ by MnO₂ or KMnO₄.",
+      "difficulty": 1,
+      "tags": ["chlorine"]
+    },
+    {
+      "id": "chem.inorganic.t14.q05",
+      "type": "single",
+      "prompt": "What forms when iron burns in chlorine?",
+      "options": [
+        {
+          "text": "FeCl₃",
+          "explanation": "Right: chlorine is a strong oxidiser and takes iron to +3."
+        },
+        {
+          "text": "FeCl₂",
+          "explanation": "FeCl₂ forms with hydrochloric acid, not chlorine gas."
+        },
+        {
+          "text": "Fe₂O₃",
+          "explanation": "That would need oxygen."
+        },
+        {
+          "text": "No reaction",
+          "explanation": "Hot iron burns brightly in chlorine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "2Fe + 3Cl₂ → 2FeCl₃. Compare Fe + 2HCl → FeCl₂ + H₂.",
+      "difficulty": 2,
+      "tags": ["chlorine"]
+    },
+    {
+      "id": "chem.inorganic.t14.q06",
+      "type": "single",
+      "prompt": "What makes chlorine water a bleach and disinfectant?",
+      "options": [
+        {
+          "text": "Hypochlorous acid, HClO, which releases active oxygen",
+          "explanation": "Right."
+        },
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "HCl is formed too, but it doesn't bleach."
+        },
+        {
+          "text": "Dissolved hydrogen",
+          "explanation": "No hydrogen forms."
+        },
+        {
+          "text": "Chloride ions",
+          "explanation": "Chloride ions are not oxidisers."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Cl₂ + H₂O ⇌ HCl + HClO; HClO breaks down and oxidises dyes and microbes.",
+      "difficulty": 2,
+      "tags": ["chlorine"]
+    },
+    {
+      "id": "chem.inorganic.t14.q07",
+      "type": "fill_blank",
+      "prompt": "Chlorine reacts with cold sodium hydroxide: Cl₂ + 2NaOH → NaCl + ___ + H₂O.",
+      "answer": ["NaClO", "NaOCl"],
+      "explanation": "Sodium hypochlorite, NaClO, is household bleach.",
+      "difficulty": 2,
+      "tags": ["chlorine"]
+    },
+    {
+      "id": "chem.inorganic.t14.q08",
+      "type": "true_false",
+      "prompt": "In Cl₂ + H₂O ⇌ HCl + HClO, chlorine is both the oxidising agent and the reducing agent.",
+      "answer": true,
+      "explanation": "True. One Cl atom goes to −1 (in HCl), the other to +1 (in HClO).",
+      "difficulty": 2,
+      "tags": ["chlorine", "redox"]
+    },
+    {
+      "id": "chem.inorganic.t14.q09",
+      "type": "true_false",
+      "prompt": "Chlorine is lighter than air.",
+      "answer": false,
+      "explanation": "False. M(Cl₂) = 71, much more than 29 for air, so it is about 2.5 times heavier and collects near the ground.",
+      "difficulty": 1,
+      "tags": ["chlorine"]
+    },
+    {
+      "id": "chem.inorganic.t14.q10",
+      "type": "single",
+      "prompt": "Which reagent detects chloride ions in solution?",
+      "options": [
+        {
+          "text": "Silver nitrate",
+          "explanation": "Right: a white AgCl precipitate forms."
+        },
+        {
+          "text": "Barium chloride",
+          "explanation": "That detects sulfate ions."
+        },
+        {
+          "text": "Phenolphthalein",
+          "explanation": "That detects alkalis."
+        },
+        {
+          "text": "Starch",
+          "explanation": "That detects iodine."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ag⁺ + Cl⁻ → AgCl↓ (white, curdy).",
+      "difficulty": 1,
+      "tags": ["chlorides"]
+    },
+    {
+      "id": "chem.inorganic.t14.q11",
+      "type": "matching",
+      "prompt": "Match each silver halide precipitate to its colour.",
+      "pairs": [
+        {
+          "left": "AgCl",
+          "right": "White"
+        },
+        {
+          "left": "AgBr",
+          "right": "Pale yellow"
+        },
+        {
+          "left": "AgI",
+          "right": "Yellow"
+        }
+      ],
+      "explanation": "The precipitates get more yellow from chloride to iodide.",
+      "difficulty": 2,
+      "tags": ["halides"]
+    },
+    {
+      "id": "chem.inorganic.t14.q12",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen chloride (STP) forms when 2.24 L of hydrogen reacts with excess chlorine?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "2.24 * 2",
+      "explanation": "H₂ + Cl₂ → 2HCl: one volume of H₂ gives two volumes of HCl, so 4.48 L.",
+      "difficulty": 2,
+      "tags": ["chlorine", "calculation"]
+    },
+    {
+      "id": "chem.inorganic.t14.q13",
+      "type": "single",
+      "prompt": "Why does fluorine show only the oxidation state −1 in its compounds?",
+      "options": [
+        {
+          "text": "It is the most electronegative element, so it never gives up electrons",
+          "explanation": "Right."
+        },
+        {
+          "text": "It has only one outer electron",
+          "explanation": "It has seven."
+        },
+        {
+          "text": "It is a metal",
+          "explanation": "Fluorine is a non-metal."
+        },
+        {
+          "text": "It has no d-orbitals, so it can't gain electrons",
+          "explanation": "It gains electrons easily; it just can't give them to anything more electronegative."
+        }
+      ],
+      "answer": 0,
+      "explanation": "No element can take electrons from fluorine, so it is always −1 in compounds.",
+      "difficulty": 2,
+      "tags": ["halogens"]
+    }
+  ],
+  "sources": [
+    "Subgroup of halogens, general description. Chlorine, preparing methods, physical and chemical properties."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, section 18.11; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
