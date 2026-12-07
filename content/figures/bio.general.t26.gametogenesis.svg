@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 382">
+  <!-- Spermatogenesis and oogenesis compared period by period. -->
+  <text x="66" y="22" text-anchor="middle">Spermatogenesis</text>
+  <text x="284" y="22" text-anchor="middle">Oogenesis</text>
+  <text class="small" x="175" y="62" text-anchor="middle">Multiplication</text>
+  <text class="small muted" x="175" y="78" text-anchor="middle">mitosis, 2n2c</text>
+  <text class="small" x="175" y="126" text-anchor="middle">Growth</text>
+  <text class="small muted" x="175" y="142" text-anchor="middle">2n4c</text>
+  <text class="small" x="175" y="194" text-anchor="middle">Maturation</text>
+  <text class="small muted" x="175" y="210" text-anchor="middle">meiosis I, n2c</text>
+  <text class="small muted" x="175" y="268" text-anchor="middle">meiosis II, nc</text>
+  <text class="small" x="175" y="328" text-anchor="middle">Formation</text>
+  <text class="small muted" x="175" y="344" text-anchor="middle">males only</text>
+  <path class="thin" d="M66 74L66 114"/>
+  <circle class="sky" cx="36" cy="64" r="10"/>
+  <circle class="sky" cx="66" cy="64" r="10"/>
+  <circle class="sky" cx="96" cy="64" r="10"/>
+  <circle class="sky" cx="66" cy="128" r="14"/>
+  <path class="thin" d="M60 142L42 184M72 142L90 184"/>
+  <circle class="sky" cx="40" cy="196" r="12"/>
+  <circle class="sky" cx="92" cy="196" r="12"/>
+  <path class="thin" d="M36 208L24 254M44 208L52 254M88 208L80 254M96 208L108 254"/>
+  <circle class="sky" cx="22" cy="262" r="8"/>
+  <circle class="sky" cx="52" cy="262" r="8"/>
+  <circle class="sky" cx="80" cy="262" r="8"/>
+  <circle class="sky" cx="110" cy="262" r="8"/>
+  <path class="thin" d="M22 272V302"/>
+  <ellipse class="sky" cx="22" cy="314" rx="5" ry="8"/>
+  <path d="M22 322q-4 6 0 12t0 12"/>
+  <path class="thin" d="M52 272V302"/>
+  <ellipse class="sky" cx="52" cy="314" rx="5" ry="8"/>
+  <path d="M52 322q-4 6 0 12t0 12"/>
+  <path class="thin" d="M80 272V302"/>
+  <ellipse class="sky" cx="80" cy="314" rx="5" ry="8"/>
+  <path d="M80 322q-4 6 0 12t0 12"/>
+  <path class="thin" d="M110 272V302"/>
+  <ellipse class="sky" cx="110" cy="314" rx="5" ry="8"/>
+  <path d="M110 322q-4 6 0 12t0 12"/>
+  <text class="small" x="66" y="370" text-anchor="middle">4 sperm</text>
+  <circle class="rose" cx="254" cy="64" r="10"/>
+  <circle class="rose" cx="284" cy="64" r="10"/>
+  <circle class="rose" cx="314" cy="64" r="10"/>
+  <path class="thin" d="M284 74L284 104"/>
+  <circle class="rose" cx="284" cy="128" r="24"/>
+  <path class="thin" d="M276 152L270 174M300 148L318 186"/>
+  <circle class="rose" cx="270" cy="196" r="22"/>
+  <circle class="rose" cx="322" cy="192" r="6"/>
+  <path class="thin" d="M270 218L270 240M282 216L306 254M318 198L316 252M326 198L336 252"/>
+  <circle class="rose" cx="270" cy="262" r="22"/>
+  <circle class="rose" cx="306" cy="262" r="5"/>
+  <circle class="rose" cx="318" cy="262" r="5"/>
+  <circle class="rose" cx="336" cy="262" r="5"/>
+  <path class="lead" d="M320 268L316 290"/>
+  <text class="small" x="322" y="304" text-anchor="middle">Polar</text>
+  <text class="small" x="322" y="318" text-anchor="middle">bodies</text>
+  <text class="small" x="270" y="370" text-anchor="middle">1 egg</text>
+</svg>
