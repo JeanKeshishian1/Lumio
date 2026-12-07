@@ -20,7 +20,12 @@
     "sections": [
       {
         "heading": "What electrolysis is",
-        "body": "**Electrolysis** is a redox reaction driven by a direct electric current passed through a melt or a solution of an electrolyte. Two electrodes dip into it:\n\n- the **cathode** (−) gives electrons, so **reduction** happens there; cations move to it;\n- the **anode** (+) takes electrons, so **oxidation** happens there; anions move to it.\n\n*Molten sodium chloride* gives the simplest case:\n\n- cathode: Na⁺ + e⁻ → Na\n- anode: 2Cl⁻ − 2e⁻ → Cl₂\n- overall: 2NaCl → 2Na + Cl₂"
+        "body": "**Electrolysis** is a redox reaction driven by a direct electric current passed through a melt or a solution of an electrolyte. Two electrodes dip into it:\n\n- the **cathode** (−) gives electrons, so **reduction** happens there; cations move to it;\n- the **anode** (+) takes electrons, so **oxidation** happens there; anions move to it.\n\n*Molten sodium chloride* gives the simplest case:\n\n- cathode: Na⁺ + e⁻ → Na\n- anode: 2Cl⁻ − 2e⁻ → Cl₂\n- overall: 2NaCl → 2Na + Cl₂",
+        "figure": {
+          "file": "chem.general.t10.electrolysis.svg",
+          "alt": "Electrolysis of molten sodium chloride. Two electrodes dip into the melt and are wired to a power supply. Sodium ions move to the negative cathode, gain electrons and form sodium metal. Chloride ions move to the positive anode, lose electrons and form bubbles of chlorine gas.",
+          "caption": "Molten NaCl: cations go to the cathode (reduction), anions to the anode (oxidation)."
+        }
       },
       {
         "heading": "Electrolysis of solutions: the cathode",
