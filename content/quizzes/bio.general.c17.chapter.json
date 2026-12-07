@@ -1,0 +1,212 @@
+{
+  "id": "bio.general.c17.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t49", "bio.general.t50", "bio.general.t51"],
+  "questions": [
+    {
+      "id": "bio.general.c17.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each finding to the method that gives it.",
+      "pairs": [
+        {
+          "left": "Trisomy 21",
+          "right": "Cytogenetic"
+        },
+        {
+          "left": "High phenylalanine in a newborn's blood",
+          "right": "Biochemical"
+        },
+        {
+          "left": "A trait that skips generations in a family",
+          "right": "Genealogical"
+        },
+        {
+          "left": "Frequency of carriers in a population",
+          "right": "Population-statistical"
+        }
+      ],
+      "explanation": "Each method sees a different level.",
+      "difficulty": 2,
+      "tags": ["methods"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q02",
+      "type": "single",
+      "prompt": "Which is the elementary unit of evolution?",
+      "options": [
+        {
+          "text": "The population",
+          "explanation": "Right."
+        },
+        {
+          "text": "The individual",
+          "explanation": "No."
+        },
+        {
+          "text": "The species",
+          "explanation": "It is the main qualitative stage."
+        },
+        {
+          "text": "The biosphere",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Its gene pool changes over generations.",
+      "difficulty": 2,
+      "tags": ["unit"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q03",
+      "type": "multiple",
+      "prompt": "Which did Darwin name as driving forces of evolution? Select all that apply.",
+      "options": [
+        {
+          "text": "Hereditary variation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Struggle for existence",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Natural selection",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Inheritance of acquired characteristics",
+          "explanation": "No: that is Lamarck's idea."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Their result is adaptation and new species.",
+      "difficulty": 2,
+      "tags": ["Darwin"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q04",
+      "type": "numeric",
+      "prompt": "A recessive disease affects 4 in 10,000 people. What is q, the frequency of the recessive allele?",
+      "answer": 0.02,
+      "unit": "",
+      "tolerance": 0.0005,
+      "check": "sqrt(4 / 10000)",
+      "explanation": "q = √0.0004 = 0.02.",
+      "difficulty": 3,
+      "tags": ["Hardy-Weinberg"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q05",
+      "type": "single",
+      "prompt": "Humans have 46 chromosomes and chimpanzees 48. Which species criterion is this?",
+      "options": [
+        {
+          "text": "Genetic",
+          "explanation": "Right: the karyotype."
+        },
+        {
+          "text": "Morphological",
+          "explanation": "That is about structure."
+        },
+        {
+          "text": "Geographical",
+          "explanation": "That is about range."
+        },
+        {
+          "text": "Ecological",
+          "explanation": "That is about conditions of life."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The karyotype is a reliable species feature.",
+      "difficulty": 2,
+      "tags": ["criteria"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q06",
+      "type": "single",
+      "prompt": "Which form of struggle for existence is the most intense?",
+      "options": [
+        {
+          "text": "Intraspecific",
+          "explanation": "Right."
+        },
+        {
+          "text": "Interspecific",
+          "explanation": "Less intense."
+        },
+        {
+          "text": "With abiotic conditions",
+          "explanation": "Less intense."
+        },
+        {
+          "text": "All are equal",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Members of one species need the same resources.",
+      "difficulty": 2,
+      "tags": ["struggle"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q07",
+      "type": "true_false",
+      "prompt": "Different populations of one species can still interbreed when they meet.",
+      "answer": true,
+      "explanation": "True. Populations are only partly isolated; species are fully isolated.",
+      "difficulty": 2,
+      "tags": ["isolation"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q08",
+      "type": "ordering",
+      "prompt": "Order these from the smallest unit to the largest.",
+      "items": ["Individual", "Population", "Species", "Genus"],
+      "explanation": "Populations make up a species; species make up a genus.",
+      "difficulty": 2,
+      "tags": ["levels"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q09",
+      "type": "single",
+      "prompt": "Pesticide use makes resistant insects more common each year. Which form of selection is this?",
+      "options": [
+        {
+          "text": "Directional",
+          "explanation": "Right: the average shifts toward resistance."
+        },
+        {
+          "text": "Stabilising",
+          "explanation": "That keeps the average."
+        },
+        {
+          "text": "Disruptive",
+          "explanation": "That favours two extremes."
+        },
+        {
+          "text": "Artificial",
+          "explanation": "People didn't choose the resistant insects as parents."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A change in conditions shifts the population.",
+      "difficulty": 3,
+      "tags": ["forms"]
+    },
+    {
+      "id": "bio.general.c17.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "In a pedigree, a filled square stands for an affected ___.",
+      "answer": ["male", "man", "boy"],
+      "explanation": "Circles stand for females.",
+      "difficulty": 2,
+      "tags": ["pedigree"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12, 18 and 19, and Thompson & Thompson Genetics in Medicine, chapter 7)",
+    "reviewedAt": "2026-12-07"
+  }
+}

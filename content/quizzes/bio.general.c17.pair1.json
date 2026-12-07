@@ -1,0 +1,136 @@
+{
+  "id": "bio.general.c17.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t49", "bio.general.t50"],
+  "questions": [
+    {
+      "id": "bio.general.c17.pair1.q01",
+      "type": "single",
+      "prompt": "Monozygotic twins have a much higher concordance for a trait than dizygotic twins. What does this suggest?",
+      "options": [
+        {
+          "text": "Heredity plays a large role in the trait",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only the environment matters",
+          "explanation": "Then the values would be close."
+        },
+        {
+          "text": "The trait is caused by natural selection",
+          "explanation": "Selection acts over generations, not in twins."
+        },
+        {
+          "text": "The trait is Y-linked",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "MZ twins share their genotype.",
+      "difficulty": 2,
+      "tags": ["twins"]
+    },
+    {
+      "id": "bio.general.c17.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each scientist to the contribution.",
+      "pairs": [
+        {
+          "left": "Darwin",
+          "right": "Theory of natural selection"
+        },
+        {
+          "left": "Lamarck",
+          "right": "Inheritance of acquired characteristics"
+        },
+        {
+          "left": "Galton",
+          "right": "Pedigree and twin studies"
+        }
+      ],
+      "explanation": "Galton was Darwin's half-cousin.",
+      "difficulty": 2,
+      "tags": ["people"]
+    },
+    {
+      "id": "bio.general.c17.pair1.q03",
+      "type": "true_false",
+      "prompt": "A modification, such as a builder's strong muscles, is passed on to their children.",
+      "answer": false,
+      "explanation": "False. This was Lamarck's mistake; modifications aren't inherited.",
+      "difficulty": 2,
+      "tags": ["Lamarck"]
+    },
+    {
+      "id": "bio.general.c17.pair1.q04",
+      "type": "single",
+      "prompt": "Which kind of variation does natural selection act on?",
+      "options": [
+        {
+          "text": "Hereditary variation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Modifications only",
+          "explanation": "They aren't passed on."
+        },
+        {
+          "text": "Seasonal changes only",
+          "explanation": "No."
+        },
+        {
+          "text": "None: it acts on species, not individuals",
+          "explanation": "It acts on individuals."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only inherited traits spread over generations.",
+      "difficulty": 2,
+      "tags": ["selection"]
+    },
+    {
+      "id": "bio.general.c17.pair1.q05",
+      "type": "numeric",
+      "prompt": "C_MZ = 70% and C_DZ = 40%. What is H by Holzinger's formula?",
+      "answer": 0.5,
+      "unit": "",
+      "tolerance": 0.005,
+      "check": "(70 - 40) / (100 - 40)",
+      "explanation": "30 / 60 = 0.5.",
+      "difficulty": 2,
+      "tags": ["Holzinger"]
+    },
+    {
+      "id": "bio.general.c17.pair1.q06",
+      "type": "single",
+      "prompt": "Most people with a severe recessive genetic disease used to die young. What does this reduce over generations?",
+      "options": [
+        {
+          "text": "The frequency of the harmful allele, slowly, since carriers survive",
+          "explanation": "Right."
+        },
+        {
+          "text": "Nothing, since selection doesn't act on humans",
+          "explanation": "It does."
+        },
+        {
+          "text": "The number of chromosomes",
+          "explanation": "No."
+        },
+        {
+          "text": "The allele disappears in one generation",
+          "explanation": "Carriers keep it."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Selection against aa is slow while healthy carriers pass the allele on.",
+      "difficulty": 3,
+      "tags": ["selection"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12, 18 and 19, and Thompson & Thompson Genetics in Medicine, chapter 7)",
+    "reviewedAt": "2026-12-07"
+  }
+}
