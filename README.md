@@ -36,6 +36,7 @@ With the local stack, sign-in emails land in Mailpit at http://127.0.0.1:54324.
 | `npm run typecheck` | Generate route types and run `tsc` |
 | `npm test` | Vitest unit tests |
 | `npm run content:check` | Validate everything under `content/` (add `-- --require-all` to also require every topic file) |
+| `npm run vapid:keys` | Print a new VAPID key pair for push notifications (once per project) |
 | `npm run preview` | Build as a Cloudflare Worker and run it locally |
 | `npm run deploy` | Build and deploy to Cloudflare |
 | `npm run cf-typegen` | Generate types for Cloudflare bindings |
@@ -107,13 +108,13 @@ app/            routes and layouts; globals.css holds the theme tokens
 components/     UI components (ui/ has primitives such as ProgressBar; learn/
                 the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, Lumi, streak, level and badges; today/ the Today cards; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
-                service worker registration and the install card)
+                service worker registration, the install card and the reminders card)
 public/         sw.js (service worker) and icons/ (icon.svg is the source;
                 the PNGs are exported from it)
 lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, quizzes/ (pair, chapter and exam banks)
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
-scripts/        dev scripts (content:check)
+scripts/        dev scripts (content:check, vapid:keys)
 lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
@@ -123,6 +124,8 @@ lib/learn/      builds the Learn tree from the syllabus and the learner's progre
 lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
                 describing answers for the mistakes notebook
 lib/pwa/        install option logic and the browser's install offer
+lib/push/       Web Push (encryption and VAPID with WebCrypto) and what the
+                notifications card can offer on this device
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
 worker.ts       Cloudflare Worker entry: the app plus the Cron Trigger jobs
