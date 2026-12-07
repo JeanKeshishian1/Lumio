@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 214">
+  <!-- Benzene, C6H6: Kekule structure and the modern ring with a circle. -->
+  <path class="surface" d="M90.0 48.0L58.8 66.0L58.8 102.0L90.0 120.0L121.2 102.0L121.2 66.0Z"/>
+  <path d="M90.0 48.0L90.0 26.0"/>
+  <text class="small" x="90.0" y="21.0" text-anchor="middle">H</text>
+  <path d="M58.8 66.0L39.8 55.0"/>
+  <text class="small" x="31.1" y="55.0" text-anchor="middle">H</text>
+  <path d="M58.8 102.0L39.8 113.0"/>
+  <text class="small" x="31.1" y="123.0" text-anchor="middle">H</text>
+  <path d="M90.0 120.0L90.0 142.0"/>
+  <text class="small" x="90.0" y="157.0" text-anchor="middle">H</text>
+  <path d="M121.2 102.0L140.2 113.0"/>
+  <text class="small" x="148.9" y="123.0" text-anchor="middle">H</text>
+  <path d="M121.2 66.0L140.2 55.0"/>
+  <text class="small" x="148.9" y="55.0" text-anchor="middle">H</text>
+  <path d="M87.0 56.9L68.1 67.9"/>
+  <path d="M68.1 100.1L87.0 111.1"/>
+  <path d="M114.9 94.9L114.9 73.1"/>
+  <path class="surface" d="M254.0 48.0L222.8 66.0L222.8 102.0L254.0 120.0L285.2 102.0L285.2 66.0Z"/>
+  <path d="M254.0 48.0L254.0 26.0"/>
+  <text class="small" x="254.0" y="21.0" text-anchor="middle">H</text>
+  <path d="M222.8 66.0L203.8 55.0"/>
+  <text class="small" x="195.1" y="55.0" text-anchor="middle">H</text>
+  <path d="M222.8 102.0L203.8 113.0"/>
+  <text class="small" x="195.1" y="123.0" text-anchor="middle">H</text>
+  <path d="M254.0 120.0L254.0 142.0"/>
+  <text class="small" x="254.0" y="157.0" text-anchor="middle">H</text>
+  <path d="M285.2 102.0L304.2 113.0"/>
+  <text class="small" x="312.9" y="123.0" text-anchor="middle">H</text>
+  <path d="M285.2 66.0L304.2 55.0"/>
+  <text class="small" x="312.9" y="55.0" text-anchor="middle">H</text>
+  <circle cx="254" cy="84" r="19.8"/>
+  <text x="90" y="176" text-anchor="middle">Kekulé (1865)</text>
+  <text class="small plain" x="90" y="193" text-anchor="middle">single and double</text>
+  <text class="small plain" x="90" y="207" text-anchor="middle">bonds alternate</text>
+  <text x="254" y="176" text-anchor="middle">Modern picture</text>
+  <text class="small plain" x="254" y="193" text-anchor="middle">all six bonds</text>
+  <text class="small plain" x="254" y="207" text-anchor="middle">are equal</text>
+</svg>
