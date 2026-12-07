@@ -1,26 +1,39 @@
+import { Suspense } from "react";
+
 import { PomodoroTimer } from "@/components/pomodoro/PomodoroTimer";
 import { getPomodoroSettings } from "@/lib/learn/pomodoro";
 
-/** Topic pages (and their flashcards, exercises and quiz) get the focus timer. */
-export default async function TopicLayout({
+const TOPIC_ID = /^(bio|chem)\.[a-z]+\.t[0-9]{2}$/;
+
+/** The focus timer, once the learner's settings have loaded. */
+async function TopicTimer({ topic }: { topic: Promise<string> }) {
+  const [id, settings] = await Promise.all([topic, getPomodoroSettings()]);
+  if (!settings) return null;
+  return (
+    <PomodoroTimer
+      focusMinutes={settings.focusMinutes}
+      breakMinutes={settings.breakMinutes}
+      sound={settings.sound}
+      topicId={TOPIC_ID.test(id) ? id : null}
+    />
+  );
+}
+
+/**
+ * Topic pages (and their flashcards, exercises and quiz) get the focus
+ * timer. It loads in its own Suspense boundary, so this layout never holds
+ * up navigation and the page's loading skeleton shows at once.
+ */
+export default function TopicLayout({
   children,
   params,
 }: LayoutProps<"/learn/[subject]/[topic]">) {
-  const [{ topic }, settings] = await Promise.all([
-    params,
-    getPomodoroSettings(),
-  ]);
   return (
     <>
       {children}
-      {settings ? (
-        <PomodoroTimer
-          focusMinutes={settings.focusMinutes}
-          breakMinutes={settings.breakMinutes}
-          sound={settings.sound}
-          topicId={/^(bio|chem)\.[a-z]+\.t[0-9]{2}$/.test(topic) ? topic : null}
-        />
-      ) : null}
+      <Suspense fallback={null}>
+        <TopicTimer topic={params.then((p) => p.topic)} />
+      </Suspense>
     </>
   );
 }
