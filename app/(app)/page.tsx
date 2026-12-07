@@ -2,11 +2,13 @@ import { AchievementCelebration } from "@/components/fun/AchievementCelebration"
 import { LevelCard } from "@/components/fun/LevelCard";
 import { Lumi } from "@/components/fun/Lumi";
 import { StreakCard } from "@/components/fun/StreakCard";
+import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
 import { UpNextCard } from "@/components/today/UpNextCard";
 import { lumiMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
 import { getReviewOverview } from "@/lib/learn/review";
+import { getStudyPlan } from "@/lib/learn/schedule";
 import { getSubjectTrees } from "@/lib/learn/state";
 import { getStreak } from "@/lib/learn/streak";
 import { getTodayHeader } from "@/lib/learn/today";
@@ -15,11 +17,12 @@ import { getTodayHeader } from "@/lib/learn/today";
 export default async function TodayPage() {
   // The streak first: it closes finished days, which badges read.
   const streak = await getStreak();
-  const [achievements, header, trees, review] = await Promise.all([
+  const [achievements, header, trees, review, plan] = await Promise.all([
     getAchievements(),
     getTodayHeader(),
     getSubjectTrees(),
     getReviewOverview(),
+    getStudyPlan(),
   ]);
   const mood = lumiMood(streak?.todayCounted ?? false, streak?.yesterday);
 
@@ -55,6 +58,8 @@ export default async function TodayPage() {
         />
       ) : null}
       {streak ? <StreakCard streak={streak} /> : null}
+
+      {plan ? <DailyGoalCard plan={plan} /> : null}
 
       {trees.map((subject) => (
         <UpNextCard key={subject.id} subject={subject} />
