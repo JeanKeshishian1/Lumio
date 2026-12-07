@@ -1,0 +1,382 @@
+{
+  "id": "bio.general.t52",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c18",
+  "number": 52,
+  "title": "Adaptations and their relative nature",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What an adaptation is",
+        "body": "An **adaptation** is a feature of structure, function or behaviour that helps an organism **survive** and **reproduce** in its environment. The streamlined body of a dolphin, the thick fur of a polar bear and the spines of a cactus are all adaptations.\n\nAdaptations are the **result of natural selection**. In every generation individuals vary, and those whose hereditary variations suit the conditions a little better leave more offspring. Over many generations useful features build up. Nothing \"plans\" an adaptation, and an organism can't develop one because it needs it, as Lamarck thought."
+      },
+      {
+        "heading": "Protective colours and shapes",
+        "body": "- **Camouflage** (cryptic colouring) makes an animal blend into its background: a green grasshopper in grass, a white hare or ptarmigan in winter snow. A flounder can even change colour to match the sea floor.\n- **Disruptive colouring** breaks up the body outline, like the stripes of a zebra or tiger.\n- **Masquerade** (mimesis) makes an animal look like an object: stick insects look like twigs, and the leaf butterfly looks like a dry leaf.\n- **Warning colouring** advertises danger with bright colours: ladybirds, wasps and poison dart frogs are distasteful, stinging or poisonous, and predators learn to avoid them.\n- **Mimicry** is when a harmless species imitates a protected one: hoverflies look like wasps, so birds leave them alone too."
+      },
+      {
+        "heading": "Other kinds of adaptation",
+        "body": "**Physiological** adaptations: a camel stores fat in its hump and loses very little water; desert rodents make very concentrated urine; many animals **hibernate** through winter.\n\n**Behavioural** adaptations: freezing or fleeing from danger, threat postures, storing food, **migration**, and **care for offspring**.\n\nThe amount of care is linked to the number of offspring. A cod lays **millions** of eggs and leaves them, so almost all die. Birds and mammals have **few** young but feed and protect them, so a larger share survives."
+      },
+      {
+        "heading": "The relative nature of adaptations",
+        "body": "No adaptation is perfect. Each one is useful only in the **conditions** in which it evolved. When conditions change, it may become **useless** or even **harmful**. This is the **relative nature** of adaptations:\n\n- a white hare stands out on dark ground if snow is late or melts early;\n- swifts have such long wings and short legs that they struggle to take off from flat ground;\n- night moths fly towards light, which once meant open sky but now leads them into lamps and fires;\n- small birds instinctively feed any gaping beak in their nest, so they raise a cuckoo chick that has pushed their own eggs out;\n- camouflage doesn't help against predators that hunt by **smell**;\n- mimicry works only while mimics are **rarer** than the protected model.\n\nRelative fitness is strong evidence that adaptations come from natural selection, not design: selection only makes organisms good enough for the conditions they have met so far."
+      }
+    ],
+    "keyPoints": [
+      "An adaptation is a feature of structure, function or behaviour that helps survival and reproduction.",
+      "Adaptations arise by natural selection of hereditary variations, not by need or design.",
+      "Protective colours: camouflage, disruptive colouring, masquerade, warning colouring and mimicry.",
+      "Physiological and behavioural adaptations include water saving, hibernation, migration and care for offspring.",
+      "More care for offspring goes with fewer offspring.",
+      "Adaptations are relative: useful only in the conditions in which they evolved."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t52.f01",
+      "front": "Adaptation",
+      "back": "A feature that helps an organism survive and reproduce."
+    },
+    {
+      "id": "bio.general.t52.f02",
+      "front": "Source of adaptations",
+      "back": "Natural selection of hereditary variations."
+    },
+    {
+      "id": "bio.general.t52.f03",
+      "front": "Camouflage",
+      "back": "Colouring that blends into the background."
+    },
+    {
+      "id": "bio.general.t52.f04",
+      "front": "Masquerade (mimesis)",
+      "back": "Looking like an object, such as a twig or leaf."
+    },
+    {
+      "id": "bio.general.t52.f05",
+      "front": "Warning colouring",
+      "back": "Bright colours that advertise danger."
+    },
+    {
+      "id": "bio.general.t52.f06",
+      "front": "Mimicry",
+      "back": "A harmless species imitates a protected one."
+    },
+    {
+      "id": "bio.general.t52.f07",
+      "front": "Example of mimicry",
+      "back": "Hoverflies look like wasps."
+    },
+    {
+      "id": "bio.general.t52.f08",
+      "front": "Disruptive colouring",
+      "back": "Stripes or patches that break up the outline."
+    },
+    {
+      "id": "bio.general.t52.f09",
+      "front": "Care for offspring and egg number",
+      "back": "More care, fewer offspring."
+    },
+    {
+      "id": "bio.general.t52.f10",
+      "front": "Relative nature of adaptations",
+      "back": "Useful only in the conditions they evolved in."
+    },
+    {
+      "id": "bio.general.t52.f11",
+      "front": "White hare example",
+      "back": "Visible on dark ground when snow is late."
+    },
+    {
+      "id": "bio.general.t52.f12",
+      "front": "Cuckoo example",
+      "back": "Host birds' feeding instinct makes them raise the cuckoo chick."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t52.q01",
+      "type": "single",
+      "prompt": "What is an adaptation?",
+      "options": [
+        {
+          "text": "A feature that helps an organism survive and reproduce",
+          "explanation": "Right."
+        },
+        {
+          "text": "Any change during an organism's life",
+          "explanation": "Many changes aren't useful."
+        },
+        {
+          "text": "A harmful mutation",
+          "explanation": "No."
+        },
+        {
+          "text": "A new species",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It fits the organism to its conditions.",
+      "difficulty": 1,
+      "tags": ["definition"]
+    },
+    {
+      "id": "bio.general.t52.q02",
+      "type": "single",
+      "prompt": "How do adaptations arise, according to Darwin's theory?",
+      "options": [
+        {
+          "text": "By natural selection of useful hereditary variations",
+          "explanation": "Right."
+        },
+        {
+          "text": "Because the organism tries to adapt",
+          "explanation": "That is Lamarck's idea."
+        },
+        {
+          "text": "All at once, by a single mutation",
+          "explanation": "They build up over generations."
+        },
+        {
+          "text": "By modifications passed to offspring",
+          "explanation": "Modifications aren't inherited."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Selection accumulates small advantages.",
+      "difficulty": 2,
+      "tags": ["origin"]
+    },
+    {
+      "id": "bio.general.t52.q03",
+      "type": "matching",
+      "prompt": "Match each example to the type of protection.",
+      "pairs": [
+        {
+          "left": "Green grasshopper in grass",
+          "right": "Camouflage"
+        },
+        {
+          "left": "Stick insect",
+          "right": "Masquerade"
+        },
+        {
+          "left": "Ladybird's bright red colour",
+          "right": "Warning colouring"
+        },
+        {
+          "left": "Hoverfly that looks like a wasp",
+          "right": "Mimicry"
+        }
+      ],
+      "explanation": "Blending in, looking like an object, advertising, imitating.",
+      "difficulty": 2,
+      "tags": ["colouring"]
+    },
+    {
+      "id": "bio.general.t52.q04",
+      "type": "true_false",
+      "prompt": "In mimicry, a harmless species resembles a dangerous or distasteful one.",
+      "answer": true,
+      "explanation": "True. Predators that learned to avoid the model avoid the mimic too.",
+      "difficulty": 2,
+      "tags": ["mimicry"]
+    },
+    {
+      "id": "bio.general.t52.q05",
+      "type": "single",
+      "prompt": "Why do poisonous animals often have bright colours?",
+      "options": [
+        {
+          "text": "Predators learn to link the colour with danger",
+          "explanation": "Right."
+        },
+        {
+          "text": "To blend into flowers",
+          "explanation": "That would be camouflage."
+        },
+        {
+          "text": "To attract predators",
+          "explanation": "They want to repel them."
+        },
+        {
+          "text": "Bright colour makes the poison stronger",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That is warning colouring.",
+      "difficulty": 2,
+      "tags": ["warning"]
+    },
+    {
+      "id": "bio.general.t52.q06",
+      "type": "multiple",
+      "prompt": "Which are behavioural adaptations? Select all that apply.",
+      "options": [
+        {
+          "text": "Bird migration",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Storing food for winter",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Freezing when a predator is near",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The cactus's spines",
+          "explanation": "No: that is structural."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Behaviour can be selected like structure.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t52.q07",
+      "type": "single",
+      "prompt": "Why does a cod lay millions of eggs while a cat has only a few kittens?",
+      "options": [
+        {
+          "text": "Cod give no care, so almost all offspring die",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cod live longer",
+          "explanation": "Not the reason."
+        },
+        {
+          "text": "Cats are larger",
+          "explanation": "Not the reason."
+        },
+        {
+          "text": "Fish eggs are all fertile and survive",
+          "explanation": "Most die."
+        }
+      ],
+      "answer": 0,
+      "explanation": "More care goes with fewer offspring.",
+      "difficulty": 2,
+      "tags": ["offspring"]
+    },
+    {
+      "id": "bio.general.t52.q08",
+      "type": "fill_blank",
+      "prompt": "Because an adaptation is useful only in certain conditions, its fitness is called ___.",
+      "answer": ["relative"],
+      "explanation": "Change the conditions and it may be useless.",
+      "difficulty": 2,
+      "tags": ["relative"]
+    },
+    {
+      "id": "bio.general.t52.q09",
+      "type": "multiple",
+      "prompt": "Which examples show the relative nature of adaptations? Select all that apply.",
+      "options": [
+        {
+          "text": "A white hare is easy to spot on dark ground",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Moths fly into lamps",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Swifts struggle to take off from flat ground",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A dolphin swims fast thanks to its shape",
+          "explanation": "No: that is the adaptation working."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Each feature fails outside its usual conditions.",
+      "difficulty": 3,
+      "tags": ["relative"]
+    },
+    {
+      "id": "bio.general.t52.q10",
+      "type": "single",
+      "prompt": "Why do small birds feed a cuckoo chick in their nest?",
+      "options": [
+        {
+          "text": "Their instinct is to feed any gaping beak in the nest",
+          "explanation": "Right: a useful instinct turned against them."
+        },
+        {
+          "text": "They know it is a cuckoo",
+          "explanation": "They don't recognise it."
+        },
+        {
+          "text": "The cuckoo parent forces them",
+          "explanation": "No."
+        },
+        {
+          "text": "It is their own chick",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An example of relative fitness.",
+      "difficulty": 3,
+      "tags": ["cuckoo"]
+    },
+    {
+      "id": "bio.general.t52.q11",
+      "type": "true_false",
+      "prompt": "Camouflage protects an animal equally well from predators that hunt by smell.",
+      "answer": false,
+      "explanation": "False. It only works against predators that hunt by sight.",
+      "difficulty": 2,
+      "tags": ["relative"]
+    },
+    {
+      "id": "bio.general.t52.q12",
+      "type": "single",
+      "prompt": "When does mimicry stop working well?",
+      "options": [
+        {
+          "text": "When mimics become more common than the model",
+          "explanation": "Right: predators stop learning to avoid them."
+        },
+        {
+          "text": "When the model is very common",
+          "explanation": "That helps the mimic."
+        },
+        {
+          "text": "When predators hunt by sight",
+          "explanation": "That is when it works."
+        },
+        {
+          "text": "Never",
+          "explanation": "It is relative too."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Predators mostly meet harmless mimics and keep attacking.",
+      "difficulty": 3,
+      "tags": ["mimicry"]
+    }
+  ],
+  "sources": [
+    "Adaptability of organisms as a result of natural selection and its relative nature."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 19 and 45, and Campbell Biology, chapters 22 and 53)",
+    "reviewedAt": "2026-12-07"
+  }
+}
