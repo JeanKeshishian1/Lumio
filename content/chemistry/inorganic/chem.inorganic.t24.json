@@ -1,0 +1,463 @@
+{
+  "id": "chem.inorganic.t24",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c04",
+  "number": 24,
+  "title": "Alkaline earth metals",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Group IIA metals",
+        "body": "Group IIA holds **beryllium Be, magnesium Mg, calcium Ca, strontium Sr, barium Ba** and radioactive radium Ra. In a narrow sense, \"alkaline-earth metals\" means only Ca, Sr, Ba and Ra, but the whole group is often called by that name. Their atoms have **two outer electrons** (ns²), and in compounds they are always **+2**. They are strong reducers, a little weaker than the alkali metals in the same period, and their activity grows from Be to Ba.\n\nThey are silvery metals, **harder, denser and higher melting** than the alkali metals (Mg melts at 650 °C, Ca at 842 °C). Calcium, strontium and barium are kept away from air, like alkali metals. Flame colours: **calcium brick red, strontium crimson, barium yellow-green**.\n\nIn nature: limestone, chalk and marble **CaCO₃**, gypsum **CaSO₄·2H₂O**, fluorite CaF₂, dolomite CaCO₃·MgCO₃, magnesite MgCO₃, barite BaSO₄. Calcium is about 4% of the Earth's crust. In living things, calcium builds bones and teeth, and magnesium sits at the centre of chlorophyll."
+      },
+      {
+        "heading": "Chemical properties and preparation",
+        "body": "- **Oxygen**: 2Mg + O₂ → 2MgO; magnesium burns with a dazzling white flame. Barium also forms the peroxide BaO₂.\n- **Water**: Ca, Sr and Ba react with cold water: Ca + 2H₂O → Ca(OH)₂ + H₂↑. Magnesium reacts with **hot** water: Mg + 2H₂O → Mg(OH)₂ + H₂↑. Beryllium doesn't react, protected by its oxide film.\n- **Nitrogen**, on heating: 3Mg + N₂ → Mg₃N₂. Nitrides react with water: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃↑.\n- **Other non-metals**: Ca + Cl₂ → CaCl₂; Ca + H₂ → CaH₂ (on heating).\n- **Acids**: Mg + 2HCl → MgCl₂ + H₂↑.\n- Magnesium even burns in **carbon dioxide**: 2Mg + CO₂ → 2MgO + C, so burning magnesium can't be put out with CO₂ extinguishers.\n- Beryllium is **amphoteric** and dissolves in alkali: Be + 2NaOH + 2H₂O → Na₂[Be(OH)₄] + H₂↑.\n\n**Preparation**: mainly by **electrolysis of molten chlorides**, CaCl₂ → Ca + Cl₂, MgCl₂ → Mg + Cl₂. Some are made by metallothermy, for example barium with aluminium: 3BaO + 2Al → 3Ba + Al₂O₃."
+      },
+      {
+        "heading": "Oxides",
+        "body": "The oxides MO are white solids with very high melting points. BeO is **amphoteric**; the rest are **basic**. They are made by burning the metal or, more usually, by heating carbonates:\n\nCaCO₃ → CaO + CO₂↑ (about 900 °C)\n\n**CaO** is **quicklime**. With water it reacts strongly, giving off heat (\"slaking\"): CaO + H₂O → Ca(OH)₂, **slaked lime**. MgO reacts with water only slowly, and is used as a heat-resistant material. Basic oxides react with acids and acidic oxides: CaO + 2HCl → CaCl₂ + H₂O; CaO + CO₂ → CaCO₃; CaO + SiO₂ → CaSiO₃ (on heating)."
+      },
+      {
+        "heading": "Hydroxides and water hardness",
+        "body": "Basic strength and solubility of the hydroxides grow down the group:\n\n| Hydroxide | Character |\n|---|---|\n| Be(OH)₂ | amphoteric, insoluble |\n| Mg(OH)₂ | weak base, insoluble |\n| Ca(OH)₂ | strong base, slightly soluble |\n| Sr(OH)₂, Ba(OH)₂ | alkalis, soluble |\n\nA clear solution of Ca(OH)₂ is **lime water**; a suspension is **milk of lime**. Lime water turns milky with **CO₂**, which is the test for this gas: Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O. With excess CO₂ the precipitate dissolves again: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂. Mortar made of slaked lime and sand hardens the same way, by taking CO₂ from the air.\n\nDissolved **Ca²⁺ and Mg²⁺** make water **hard**: soap lathers poorly and scale forms in kettles.\n\n- **Temporary hardness** (from hydrogencarbonates) is removed by **boiling**: Ca(HCO₃)₂ → CaCO₃↓ + CO₂ + H₂O.\n- **Permanent hardness** (from sulfates and chlorides) is removed by **washing soda**: CaSO₄ + Na₂CO₃ → CaCO₃↓ + Na₂SO₄, or by ion exchange."
+      }
+    ],
+    "keyPoints": [
+      "Group IIA metals (Be to Ba) have two outer electrons, are always +2, and get more active down the group.",
+      "They are harder, denser and higher melting than alkali metals; flames: Ca brick red, Sr crimson, Ba yellow-green.",
+      "Ca, Sr, Ba react with cold water, Mg with hot water, Be not at all; Mg burns in N₂ and even in CO₂. Be is amphoteric.",
+      "They are made by electrolysis of molten chlorides or by metallothermy.",
+      "CaCO₃ → CaO (quicklime) + CO₂; CaO + H₂O → Ca(OH)₂ (slaked lime). Basicity of hydroxides grows from amphoteric Be(OH)₂ to alkaline Ba(OH)₂.",
+      "Lime water detects CO₂. Ca²⁺ and Mg²⁺ cause hardness: temporary is removed by boiling, permanent by Na₂CO₃."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t24.f01",
+      "front": "Group IIA metals",
+      "back": "Be, Mg, Ca, Sr, Ba, Ra; ns², oxidation state +2."
+    },
+    {
+      "id": "chem.inorganic.t24.f02",
+      "front": "Flame colours of Ca, Sr, Ba",
+      "back": "Brick red, crimson, yellow-green."
+    },
+    {
+      "id": "chem.inorganic.t24.f03",
+      "front": "Calcium with water",
+      "back": "Ca + 2H₂O → Ca(OH)₂ + H₂."
+    },
+    {
+      "id": "chem.inorganic.t24.f04",
+      "front": "Magnesium with water",
+      "back": "Only hot water: Mg + 2H₂O → Mg(OH)₂ + H₂."
+    },
+    {
+      "id": "chem.inorganic.t24.f05",
+      "front": "Magnesium with nitrogen",
+      "back": "3Mg + N₂ → Mg₃N₂; with water it gives Mg(OH)₂ and NH₃."
+    },
+    {
+      "id": "chem.inorganic.t24.f06",
+      "front": "Magnesium in CO₂",
+      "back": "2Mg + CO₂ → 2MgO + C."
+    },
+    {
+      "id": "chem.inorganic.t24.f07",
+      "front": "Amphoteric group IIA metal",
+      "back": "Beryllium (and BeO, Be(OH)₂)."
+    },
+    {
+      "id": "chem.inorganic.t24.f08",
+      "front": "How calcium and magnesium are obtained",
+      "back": "Electrolysis of molten CaCl₂ or MgCl₂."
+    },
+    {
+      "id": "chem.inorganic.t24.f09",
+      "front": "Quicklime",
+      "back": "CaO, from heating limestone: CaCO₃ → CaO + CO₂."
+    },
+    {
+      "id": "chem.inorganic.t24.f10",
+      "front": "Slaked lime",
+      "back": "Ca(OH)₂, from CaO + H₂O (gives off heat)."
+    },
+    {
+      "id": "chem.inorganic.t24.f11",
+      "front": "Lime water test",
+      "back": "CO₂ turns it milky: Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O."
+    },
+    {
+      "id": "chem.inorganic.t24.f12",
+      "front": "Excess CO₂ with CaCO₃",
+      "back": "CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂ (dissolves)."
+    },
+    {
+      "id": "chem.inorganic.t24.f13",
+      "front": "Cause of water hardness",
+      "back": "Dissolved Ca²⁺ and Mg²⁺ ions."
+    },
+    {
+      "id": "chem.inorganic.t24.f14",
+      "front": "Removing temporary hardness",
+      "back": "Boiling: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O."
+    },
+    {
+      "id": "chem.inorganic.t24.f15",
+      "front": "Removing permanent hardness",
+      "back": "Washing soda: CaSO₄ + Na₂CO₃ → CaCO₃↓ + Na₂SO₄."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t24.e01",
+      "prompt": "What mass of quicklime is obtained by heating 250 g of limestone that contains 80% CaCO₃? (M: CaCO₃ 100, CaO 56 g/mol)",
+      "answer": 112,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "250 * 0.8 / 100 * 56",
+      "hints": [
+        "First find the mass of CaCO₃ in the limestone.",
+        "CaCO₃ → CaO + CO₂: n(CaO) = n(CaCO₃)."
+      ],
+      "solution": "1. m(CaCO₃) = 0.8 × 250 = 200 g = 2 mol.\n2. n(CaO) = 2 mol.\n3. m = 2 × 56 = **112 g**."
+    },
+    {
+      "id": "chem.inorganic.t24.e02",
+      "prompt": "What volume of hydrogen (STP) is released when 4 g of calcium reacts with water? (Ar(Ca) = 40)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4 / 40 * 22.4",
+      "hints": ["Ca + 2H₂O → Ca(OH)₂ + H₂: n(H₂) = n(Ca)."],
+      "solution": "n(Ca) = 0.1 mol = n(H₂); V = **2.24 L**."
+    },
+    {
+      "id": "chem.inorganic.t24.e03",
+      "prompt": "What mass of magnesium oxide forms when 2.4 g of magnesium burns? (Ar: Mg 24, O 16)",
+      "answer": 4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "2.4 / 24 * 40",
+      "hints": ["2Mg + O₂ → 2MgO: n(MgO) = n(Mg)."],
+      "solution": "n(Mg) = 0.1 mol; m(MgO) = 0.1 × 40 = **4 g**."
+    },
+    {
+      "id": "chem.inorganic.t24.e04",
+      "prompt": "CO₂ was passed through lime water containing 7.4 g of Ca(OH)₂ until all of it had reacted to form CaCO₃. What mass of precipitate formed? (M: Ca(OH)₂ 74, CaCO₃ 100 g/mol)",
+      "answer": 10,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "7.4 / 74 * 100",
+      "hints": ["Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O."],
+      "solution": "n(Ca(OH)₂) = 0.1 mol = n(CaCO₃); m = **10 g**."
+    },
+    {
+      "id": "chem.inorganic.t24.e05",
+      "prompt": "What volume of ammonia (STP) is released when 10 g of magnesium nitride reacts with water? (M(Mg₃N₂) = 100 g/mol)",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "10 / 100 * 2 * 22.4",
+      "hints": ["Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃."],
+      "solution": "n(Mg₃N₂) = 0.1 mol; n(NH₃) = 0.2 mol; V = **4.48 L**."
+    },
+    {
+      "id": "chem.inorganic.t24.e06",
+      "prompt": "What mass of aluminium is needed to obtain 27.4 g of barium from barium oxide? (Ar: Ba 137, Al 27)",
+      "answer": 3.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "27.4 / 137 * 2 / 3 * 27",
+      "hints": ["3BaO + 2Al → 3Ba + Al₂O₃: n(Al) = 2/3 n(Ba)."],
+      "solution": "1. n(Ba) = 0.2 mol.\n2. n(Al) = 0.2 × 2/3 ≈ 0.133 mol.\n3. m = 0.133 × 27 = **3.6 g**."
+    },
+    {
+      "id": "chem.inorganic.t24.e07",
+      "prompt": "10 g of a mixture of CaCO₃ and CaO was treated with excess hydrochloric acid, releasing 1.12 L of CO₂ (STP). What is the mass fraction of CaO in the mixture? (M(CaCO₃) = 100 g/mol)",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "(10 - 1.12 / 22.4 * 100) / 10 * 100",
+      "hints": ["Only CaCO₃ gives off CO₂: CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O."],
+      "solution": "1. n(CaCO₃) = n(CO₂) = 0.05 mol = 5 g.\n2. m(CaO) = 10 − 5 = 5 g.\n3. ω(CaO) = **50%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t24.q01",
+      "type": "single",
+      "prompt": "What oxidation state do group IIA metals have in their compounds?",
+      "options": [
+        {
+          "text": "+2",
+          "explanation": "Right: they lose their two outer electrons."
+        },
+        {
+          "text": "+1",
+          "explanation": "That is group IA."
+        },
+        {
+          "text": "+3",
+          "explanation": "That is aluminium."
+        },
+        {
+          "text": "−2",
+          "explanation": "Metals don't have negative states."
+        }
+      ],
+      "answer": 0,
+      "explanation": "ns² atoms give up both outer electrons.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.inorganic.t24.q02",
+      "type": "matching",
+      "prompt": "Match each metal to how it behaves with water.",
+      "pairs": [
+        {
+          "left": "Beryllium",
+          "right": "Doesn't react"
+        },
+        {
+          "left": "Magnesium",
+          "right": "Reacts with hot water"
+        },
+        {
+          "left": "Calcium",
+          "right": "Reacts with cold water"
+        }
+      ],
+      "explanation": "Activity grows down the group.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "chem.inorganic.t24.q03",
+      "type": "matching",
+      "prompt": "Match each metal to its flame colour.",
+      "pairs": [
+        {
+          "left": "Calcium",
+          "right": "Brick red"
+        },
+        {
+          "left": "Strontium",
+          "right": "Crimson"
+        },
+        {
+          "left": "Barium",
+          "right": "Yellow-green"
+        }
+      ],
+      "explanation": "Strontium and barium salts colour fireworks red and green.",
+      "difficulty": 1,
+      "tags": ["flame tests"]
+    },
+    {
+      "id": "chem.inorganic.t24.q04",
+      "type": "true_false",
+      "prompt": "Burning magnesium can be put out with a carbon dioxide extinguisher.",
+      "answer": false,
+      "explanation": "False. Magnesium keeps burning in CO₂: 2Mg + CO₂ → 2MgO + C. Dry sand is used instead.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.inorganic.t24.q05",
+      "type": "single",
+      "prompt": "Which group IIA metal dissolves in sodium hydroxide solution?",
+      "options": [
+        {
+          "text": "Beryllium",
+          "explanation": "Right: it is amphoteric."
+        },
+        {
+          "text": "Magnesium",
+          "explanation": "Mg(OH)₂ is basic; Mg doesn't dissolve in alkali."
+        },
+        {
+          "text": "Calcium",
+          "explanation": "It reacts with the water, not as an amphoteric metal."
+        },
+        {
+          "text": "Barium",
+          "explanation": "Its hydroxide is an alkali itself."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Be + 2NaOH + 2H₂O → Na₂[Be(OH)₄] + H₂.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.inorganic.t24.q06",
+      "type": "single",
+      "prompt": "How are calcium and magnesium usually obtained?",
+      "options": [
+        {
+          "text": "By electrolysis of their molten chlorides",
+          "explanation": "Right."
+        },
+        {
+          "text": "By electrolysis of their chloride solutions",
+          "explanation": "Water would be reduced instead."
+        },
+        {
+          "text": "By heating their carbonates",
+          "explanation": "That gives the oxides."
+        },
+        {
+          "text": "They are mined as native metals",
+          "explanation": "They never occur native."
+        }
+      ],
+      "answer": 0,
+      "explanation": "CaCl₂ → Ca + Cl₂ and MgCl₂ → Mg + Cl₂ in the melt.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.inorganic.t24.q07",
+      "type": "matching",
+      "prompt": "Match each common name to its formula.",
+      "pairs": [
+        {
+          "left": "Quicklime",
+          "right": "CaO"
+        },
+        {
+          "left": "Slaked lime",
+          "right": "Ca(OH)₂"
+        },
+        {
+          "left": "Limestone",
+          "right": "CaCO₃"
+        },
+        {
+          "left": "Gypsum",
+          "right": "CaSO₄·2H₂O"
+        }
+      ],
+      "explanation": "These calcium compounds are linked by the lime cycle.",
+      "difficulty": 1,
+      "tags": ["compounds"]
+    },
+    {
+      "id": "chem.inorganic.t24.q08",
+      "type": "ordering",
+      "prompt": "Order these hydroxides from the weakest to the strongest base.",
+      "items": ["Be(OH)₂", "Mg(OH)₂", "Ca(OH)₂", "Ba(OH)₂"],
+      "explanation": "Basicity grows down the group, from amphoteric Be(OH)₂ to the alkali Ba(OH)₂.",
+      "difficulty": 2,
+      "tags": ["hydroxides"]
+    },
+    {
+      "id": "chem.inorganic.t24.q09",
+      "type": "single",
+      "prompt": "What happens when CO₂ is bubbled through lime water?",
+      "options": [
+        {
+          "text": "It turns milky as CaCO₃ precipitates",
+          "explanation": "Right: this is the test for CO₂."
+        },
+        {
+          "text": "It turns blue",
+          "explanation": "No colour change of that kind."
+        },
+        {
+          "text": "It fizzes and releases oxygen",
+          "explanation": "No gas is released."
+        },
+        {
+          "text": "Nothing",
+          "explanation": "A white precipitate forms."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O; with excess CO₂ it clears again.",
+      "difficulty": 1,
+      "tags": ["hydroxides"]
+    },
+    {
+      "id": "chem.inorganic.t24.q10",
+      "type": "true_false",
+      "prompt": "Slaking quicklime with water gives off a lot of heat.",
+      "answer": true,
+      "explanation": "True. CaO + H₂O → Ca(OH)₂ is strongly exothermic.",
+      "difficulty": 2,
+      "tags": ["oxides"]
+    },
+    {
+      "id": "chem.inorganic.t24.q11",
+      "type": "multiple",
+      "prompt": "Which statements about water hardness are correct? Select all that apply.",
+      "options": [
+        {
+          "text": "It is caused by Ca²⁺ and Mg²⁺ ions",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Temporary hardness is removed by boiling",
+          "explanation": "Yes: hydrogencarbonates decompose to CaCO₃."
+        },
+        {
+          "text": "Permanent hardness can be removed with washing soda",
+          "explanation": "Yes: Na₂CO₃ precipitates CaCO₃."
+        },
+        {
+          "text": "Hard water lathers better with soap",
+          "explanation": "No: it lathers poorly."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Hardness ions are removed as insoluble carbonates.",
+      "difficulty": 2,
+      "tags": ["hardness"]
+    },
+    {
+      "id": "chem.inorganic.t24.q12",
+      "type": "fill_blank",
+      "prompt": "The metal ion at the centre of the chlorophyll molecule is ___.",
+      "answer": ["magnesium", "Mg", "Mg2+", "Mg²⁺"],
+      "explanation": "Magnesium is essential for photosynthesis; calcium builds bones and teeth.",
+      "difficulty": 1,
+      "tags": ["biology"]
+    },
+    {
+      "id": "chem.inorganic.t24.q13",
+      "type": "numeric",
+      "prompt": "What volume of CO₂ (STP) is released when 50 g of calcium carbonate is heated until it fully decomposes? (M(CaCO₃) = 100 g/mol)",
+      "answer": 11.2,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "50 / 100 * 22.4",
+      "explanation": "CaCO₃ → CaO + CO₂: n = 0.5 mol, V = 0.5 × 22.4 = 11.2 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Alkaline - earth metals. Physical and chemical properties, preparing methods Oxides and hydroxides."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18, and Greenwood and Earnshaw, Chemistry of the Elements, chapter 5; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
