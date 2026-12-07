@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260">
+  <!-- A metaphase chromosome: two sister chromatids joined at the centromere. -->
+  <!-- Spindle fibres pulling on the kinetochores -->
+  <path class="thin dash" d="M118 100L20 70M118 100L20 100M118 100L20 130M222 100L320 70M222 100L320 100M222 100L320 130"/>
+  <!-- Sister chromatids: short arms above the centromere, long arms below -->
+  <rect class="lilac" x="140" y="22" width="28" height="74" rx="14"/>
+  <rect class="lilac" x="140" y="104" width="28" height="122" rx="14"/>
+  <rect class="lilac" x="172" y="22" width="28" height="74" rx="14"/>
+  <rect class="lilac" x="172" y="104" width="28" height="122" rx="14"/>
+  <!-- Centromere (primary constriction) -->
+  <rect class="lilac no-line" x="146" y="84" width="48" height="32" rx="8"/>
+  <path d="M146 92Q140 100 146 108M194 92Q200 100 194 108"/>
+  <circle class="ink no-line" cx="170" cy="100" r="5"/>
+  <!-- Kinetochores -->
+  <rect class="butter" x="120" y="92" width="22" height="16" rx="4"/>
+  <rect class="butter" x="198" y="92" width="22" height="16" rx="4"/>
+  <!-- Telomeres at the ends -->
+  <path class="mint" d="M140 36V36Q140 22 154 22Q168 22 168 36Z"/>
+  <path class="mint" d="M172 36Q172 22 186 22Q200 22 200 36Z"/>
+  <path class="mint" d="M140 212Q140 226 154 226Q168 226 168 212Z"/>
+  <path class="mint" d="M172 212Q172 226 186 226Q200 226 200 212Z"/>
+  <!-- Labels -->
+  <path class="lead" d="M140 30L104 22"/>
+  <text class="small" x="100" y="26" text-anchor="end">Telomere</text>
+  <path class="lead" d="M200 60L242 46"/>
+  <text class="small" x="246" y="44">Short arm</text>
+  <path class="lead" d="M200 170L242 180"/>
+  <text class="small" x="246" y="184">Long arm</text>
+  <path class="lead" d="M170 100L242 162"/>
+  <text class="small" x="246" y="160">Centromere</text>
+  <path class="lead" d="M128 108L100 160"/>
+  <text class="small" x="96" y="164" text-anchor="end">Kinetochore</text>
+  <text class="small" x="20" y="60">Spindle fibres</text>
+  <path class="lead" d="M150 226L136 244"/>
+  <path class="lead" d="M190 226L204 244"/>
+  <text class="small" x="170" y="258" text-anchor="middle">Sister chromatids</text>
+</svg>

@@ -24,7 +24,12 @@
       },
       {
         "heading": "The metaphase chromosome",
-        "body": "Chromosomes are easiest to see and study in **metaphase** of cell division, when they are most condensed. DNA has already been copied, so each chromosome consists of **two identical sister chromatids**, each containing one DNA molecule.\n\n- The chromatids are held together at the **centromere**, a narrow region called the **primary constriction**. On it sits the **kinetochore**, a protein structure to which **spindle fibres** attach to pull the chromatids apart.\n- The centromere divides each chromatid into two **arms**.\n- The ends of the chromosome are capped by **telomeres**, repeated DNA sequences that protect the ends from damage and from sticking to other chromosomes. Telomeres shorten a little at each division in most body cells.\n- Some chromosomes have a **secondary constriction**, the **nucleolar organiser**, where the nucleolus forms; beyond it a small piece called a **satellite** may sit."
+        "body": "Chromosomes are easiest to see and study in **metaphase** of cell division, when they are most condensed. DNA has already been copied, so each chromosome consists of **two identical sister chromatids**, each containing one DNA molecule.\n\n- The chromatids are held together at the **centromere**, a narrow region called the **primary constriction**. On it sits the **kinetochore**, a protein structure to which **spindle fibres** attach to pull the chromatids apart.\n- The centromere divides each chromatid into two **arms**.\n- The ends of the chromosome are capped by **telomeres**, repeated DNA sequences that protect the ends from damage and from sticking to other chromosomes. Telomeres shorten a little at each division in most body cells.\n- Some chromosomes have a **secondary constriction**, the **nucleolar organiser**, where the nucleolus forms; beyond it a small piece called a **satellite** may sit.",
+        "figure": {
+          "file": "bio.general.t15.chromosome.svg",
+          "alt": "A metaphase chromosome made of two identical sister chromatids side by side, joined at a narrow centromere. The centromere divides each chromatid into a short arm above and a long arm below. Kinetochores sit on the centromere, with spindle fibres attached, and telomeres cap the ends.",
+          "caption": "A metaphase chromosome: two sister chromatids held together at the centromere."
+        }
       },
       {
         "heading": "Types by centromere position",
