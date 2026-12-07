@@ -1,0 +1,411 @@
+{
+  "id": "bio.general.t15",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c05",
+  "number": 15,
+  "title": "Chromosome structure",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What chromosomes are made of",
+        "body": "**Chromosomes** are the carriers of the genes. Chemically, each is made of **DNA** and **proteins**, mainly **histones** (together roughly equal shares by mass), with a little RNA. Each chromosome contains **one very long DNA molecule** (before it is copied).\n\nThe DNA of a single human cell, laid end to end, would be about **2 metres** long, yet it fits in a nucleus a few micrometres across. This is possible because it is **packed in several levels**:\n\n1. the **double helix**, about 2 nm wide;\n2. DNA wound almost twice around a bead of **eight histone proteins**, forming a **nucleosome**; a chain of nucleosomes looks like **beads on a string** (about 11 nm);\n3. the string coils into a thicker **fibre** (about 30 nm);\n4. the fibre forms **loops** attached to a protein scaffold;\n5. during division the loops coil further into the compact **metaphase chromosome**, thousands of times shorter than the stretched DNA."
+      },
+      {
+        "heading": "The metaphase chromosome",
+        "body": "Chromosomes are easiest to see and study in **metaphase** of cell division, when they are most condensed. DNA has already been copied, so each chromosome consists of **two identical sister chromatids**, each containing one DNA molecule.\n\n- The chromatids are held together at the **centromere**, a narrow region called the **primary constriction**. On it sits the **kinetochore**, a protein structure to which **spindle fibres** attach to pull the chromatids apart.\n- The centromere divides each chromatid into two **arms**.\n- The ends of the chromosome are capped by **telomeres**, repeated DNA sequences that protect the ends from damage and from sticking to other chromosomes. Telomeres shorten a little at each division in most body cells.\n- Some chromosomes have a **secondary constriction**, the **nucleolar organiser**, where the nucleolus forms; beyond it a small piece called a **satellite** may sit."
+      },
+      {
+        "heading": "Types by centromere position",
+        "body": "Chromosomes are sorted by where the centromere lies:\n\n| Type | Centromere | Arms |\n|---|---|---|\n| **Metacentric** | In the middle | Equal |\n| **Submetacentric** | Off-centre | Unequal |\n| **Acrocentric** | Very near one end | One very short, one long |\n| **Telocentric** | At the very end | One arm only (not found in humans) |\n\nTogether with **size** and the **banding pattern** seen after staining, the centromere position lets each chromosome be identified and numbered. Chromosomes range from a fraction of a micrometre to tens of micrometres long."
+      },
+      {
+        "heading": "Chromatids and DNA",
+        "body": "A chromosome changes over the cell cycle:\n\n- **after division** (and before DNA is copied) each chromosome is **one chromatid** = one DNA molecule;\n- **after replication** it has **two sister chromatids** = two identical DNA molecules joined at the centromere;\n- at **anaphase** the centromere splits and the sister chromatids separate, each becoming an independent chromosome in a daughter cell.\n\nSo the number of chromosomes stays the same, while the amount of DNA doubles and then halves."
+      }
+    ],
+    "keyPoints": [
+      "Chromosomes are DNA + histone proteins; each chromatid is one DNA molecule.",
+      "DNA is packed in levels: double helix → nucleosomes (beads on a string) → fibre → loops → metaphase chromosome.",
+      "A metaphase chromosome has two sister chromatids joined at the centromere (primary constriction) with a kinetochore.",
+      "Telomeres protect chromosome ends; secondary constrictions are nucleolar organisers.",
+      "By centromere position: metacentric, submetacentric, acrocentric, telocentric.",
+      "After replication each chromosome has two chromatids; at anaphase they separate."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t15.f01",
+      "front": "Chemical make-up of chromosomes",
+      "back": "DNA and proteins (mainly histones)."
+    },
+    {
+      "id": "bio.general.t15.f02",
+      "front": "Nucleosome",
+      "back": "DNA wound around a bead of eight histones."
+    },
+    {
+      "id": "bio.general.t15.f03",
+      "front": "Beads on a string",
+      "back": "A chain of nucleosomes, about 11 nm thick."
+    },
+    {
+      "id": "bio.general.t15.f04",
+      "front": "Length of DNA in one human cell",
+      "back": "About 2 m."
+    },
+    {
+      "id": "bio.general.t15.f05",
+      "front": "Best stage to study chromosomes",
+      "back": "Metaphase."
+    },
+    {
+      "id": "bio.general.t15.f06",
+      "front": "Sister chromatids",
+      "back": "Two identical copies of a chromosome joined at the centromere."
+    },
+    {
+      "id": "bio.general.t15.f07",
+      "front": "Centromere",
+      "back": "Primary constriction joining the sister chromatids."
+    },
+    {
+      "id": "bio.general.t15.f08",
+      "front": "Kinetochore",
+      "back": "Protein structure on the centromere where spindle fibres attach."
+    },
+    {
+      "id": "bio.general.t15.f09",
+      "front": "Telomeres",
+      "back": "Protective DNA caps at chromosome ends."
+    },
+    {
+      "id": "bio.general.t15.f10",
+      "front": "Secondary constriction",
+      "back": "Nucleolar organiser region; may carry a satellite."
+    },
+    {
+      "id": "bio.general.t15.f11",
+      "front": "Metacentric chromosome",
+      "back": "Centromere in the middle, equal arms."
+    },
+    {
+      "id": "bio.general.t15.f12",
+      "front": "Acrocentric chromosome",
+      "back": "Centromere near one end."
+    },
+    {
+      "id": "bio.general.t15.f13",
+      "front": "Chromatids per chromosome before / after replication",
+      "back": "One / two."
+    },
+    {
+      "id": "bio.general.t15.f14",
+      "front": "When sister chromatids separate",
+      "back": "At anaphase, when the centromere splits."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t15.q01",
+      "type": "single",
+      "prompt": "What are chromosomes mainly made of?",
+      "options": [
+        {
+          "text": "DNA and histone proteins",
+          "explanation": "Right."
+        },
+        {
+          "text": "RNA and lipids",
+          "explanation": "No."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "No."
+        },
+        {
+          "text": "Only DNA",
+          "explanation": "Proteins make up about half."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Histones pack the DNA.",
+      "difficulty": 1,
+      "tags": ["composition"]
+    },
+    {
+      "id": "bio.general.t15.q02",
+      "type": "fill_blank",
+      "prompt": "DNA wound around a bead of eight histone proteins forms a ___.",
+      "answer": ["nucleosome"],
+      "explanation": "A chain of them looks like beads on a string.",
+      "difficulty": 2,
+      "tags": ["packing"]
+    },
+    {
+      "id": "bio.general.t15.q03",
+      "type": "ordering",
+      "prompt": "Put the levels of DNA packing in order, from least to most condensed.",
+      "items": [
+        "DNA double helix",
+        "Nucleosome chain (beads on a string)",
+        "30 nm fibre",
+        "Loops on a protein scaffold",
+        "Metaphase chromosome"
+      ],
+      "explanation": "Each level coils the previous one.",
+      "difficulty": 3,
+      "tags": ["packing"]
+    },
+    {
+      "id": "bio.general.t15.q04",
+      "type": "matching",
+      "prompt": "Match each part of a chromosome to its description.",
+      "pairs": [
+        {
+          "left": "Centromere",
+          "right": "Primary constriction joining chromatids"
+        },
+        {
+          "left": "Kinetochore",
+          "right": "Where spindle fibres attach"
+        },
+        {
+          "left": "Telomere",
+          "right": "Protective cap at the end"
+        },
+        {
+          "left": "Secondary constriction",
+          "right": "Nucleolar organiser"
+        }
+      ],
+      "explanation": "Each part has a job in division or protection.",
+      "difficulty": 2,
+      "tags": ["parts"]
+    },
+    {
+      "id": "bio.general.t15.q05",
+      "type": "single",
+      "prompt": "A metaphase chromosome has two chromatids. How many DNA molecules does it contain?",
+      "options": [
+        {
+          "text": "Two",
+          "explanation": "Right: one per chromatid."
+        },
+        {
+          "text": "One",
+          "explanation": "DNA has been copied."
+        },
+        {
+          "text": "Four",
+          "explanation": "No."
+        },
+        {
+          "text": "46",
+          "explanation": "That is the number of chromosomes in a human cell."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Sister chromatids are identical copies.",
+      "difficulty": 2,
+      "tags": ["chromatids"]
+    },
+    {
+      "id": "bio.general.t15.q06",
+      "type": "matching",
+      "prompt": "Match each chromosome type to its centromere position.",
+      "pairs": [
+        {
+          "left": "Metacentric",
+          "right": "In the middle"
+        },
+        {
+          "left": "Submetacentric",
+          "right": "Off-centre"
+        },
+        {
+          "left": "Acrocentric",
+          "right": "Very near one end"
+        },
+        {
+          "left": "Telocentric",
+          "right": "At the very end"
+        }
+      ],
+      "explanation": "Arm lengths follow from the centromere position.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t15.q07",
+      "type": "true_false",
+      "prompt": "Humans have telocentric chromosomes.",
+      "answer": false,
+      "explanation": "False. Human chromosomes are metacentric, submetacentric or acrocentric.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t15.q08",
+      "type": "single",
+      "prompt": "Why are chromosomes studied at metaphase?",
+      "options": [
+        {
+          "text": "They are most condensed and clearly visible then",
+          "explanation": "Right."
+        },
+        {
+          "text": "They are unwound then",
+          "explanation": "That is interphase."
+        },
+        {
+          "text": "They have no chromatids then",
+          "explanation": "They have two."
+        },
+        {
+          "text": "The nucleus is largest then",
+          "explanation": "The envelope has broken down."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Colchicine is used to stop cells at metaphase.",
+      "difficulty": 2,
+      "tags": ["study"]
+    },
+    {
+      "id": "bio.general.t15.q09",
+      "type": "single",
+      "prompt": "What do telomeres do?",
+      "options": [
+        {
+          "text": "Protect chromosome ends",
+          "explanation": "Right."
+        },
+        {
+          "text": "Attach spindle fibres",
+          "explanation": "That is the kinetochore."
+        },
+        {
+          "text": "Make rRNA",
+          "explanation": "That is the nucleolar organiser."
+        },
+        {
+          "text": "Join sister chromatids",
+          "explanation": "That is the centromere."
+        }
+      ],
+      "answer": 0,
+      "explanation": "They shorten slightly with each division in most body cells.",
+      "difficulty": 2,
+      "tags": ["telomeres"]
+    },
+    {
+      "id": "bio.general.t15.q10",
+      "type": "true_false",
+      "prompt": "The DNA of one human cell would be about 2 metres long if stretched out.",
+      "answer": true,
+      "explanation": "True. Packing shortens it enormously.",
+      "difficulty": 2,
+      "tags": ["packing"]
+    },
+    {
+      "id": "bio.general.t15.q11",
+      "type": "single",
+      "prompt": "What happens at anaphase?",
+      "options": [
+        {
+          "text": "Centromeres split and sister chromatids move to opposite poles",
+          "explanation": "Right."
+        },
+        {
+          "text": "DNA is copied",
+          "explanation": "That happens before division."
+        },
+        {
+          "text": "Chromatin condenses for the first time",
+          "explanation": "That is prophase."
+        },
+        {
+          "text": "Two cells fuse",
+          "explanation": "That is fertilisation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each chromatid becomes a chromosome of a daughter cell.",
+      "difficulty": 3,
+      "tags": ["cycle"]
+    },
+    {
+      "id": "bio.general.t15.q12",
+      "type": "multiple",
+      "prompt": "Which features are used to identify individual chromosomes? Select all that apply.",
+      "options": [
+        {
+          "text": "Size",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Centromere position",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Banding pattern after staining",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Colour of the living cell",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "These let each chromosome be numbered.",
+      "difficulty": 2,
+      "tags": ["identification"]
+    },
+    {
+      "id": "bio.general.t15.q13",
+      "type": "single",
+      "prompt": "Where do spindle fibres attach to a chromosome?",
+      "options": [
+        {
+          "text": "At the kinetochore on the centromere",
+          "explanation": "Right."
+        },
+        {
+          "text": "At the telomeres",
+          "explanation": "No."
+        },
+        {
+          "text": "At the satellite",
+          "explanation": "No."
+        },
+        {
+          "text": "Anywhere along the arms",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The kinetochore links the chromosome to the spindle.",
+      "difficulty": 2,
+      "tags": ["kinetochore"]
+    }
+  ],
+  "sources": ["Chromosome structure."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 10, 13 and 14)",
+    "reviewedAt": "2026-12-07"
+  }
+}
