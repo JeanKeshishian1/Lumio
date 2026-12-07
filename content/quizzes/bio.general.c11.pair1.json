@@ -1,0 +1,140 @@
+{
+  "id": "bio.general.c11.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t31", "bio.general.t32"],
+  "questions": [
+    {
+      "id": "bio.general.c11.pair1.q01",
+      "type": "single",
+      "prompt": "Identical twins come from one zygote. Why can they still differ in height?",
+      "options": [
+        {
+          "text": "The phenotype depends on the environment as well as the genotype",
+          "explanation": "Right."
+        },
+        {
+          "text": "They have different genotypes",
+          "explanation": "They have the same genotype."
+        },
+        {
+          "text": "One twin lost a germ layer",
+          "explanation": "No."
+        },
+        {
+          "text": "Height is cytoplasmic",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Nutrition and health affect growth.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c11.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each term to its meaning.",
+      "pairs": [
+        {
+          "left": "Ectoderm",
+          "right": "Germ layer giving the nervous system"
+        },
+        {
+          "left": "Genotype",
+          "right": "All of an individual's genes"
+        },
+        {
+          "left": "Heterozygous",
+          "right": "Two different alleles"
+        },
+        {
+          "left": "Blastula",
+          "right": "Hollow ball of cells"
+        }
+      ],
+      "explanation": "Two terms from development, two from genetics.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c11.pair1.q03",
+      "type": "true_false",
+      "prompt": "The genotype of the cells stays the same during cleavage, gastrulation and organogenesis.",
+      "answer": true,
+      "explanation": "True. All these divisions are mitotic; cells differ because different genes are switched on.",
+      "difficulty": 2,
+      "tags": ["development"]
+    },
+    {
+      "id": "bio.general.c11.pair1.q04",
+      "type": "single",
+      "prompt": "A pea plant with yellow seeds is crossed. Which genotypes could it have?",
+      "options": [
+        {
+          "text": "AA or Aa",
+          "explanation": "Right."
+        },
+        {
+          "text": "Only AA",
+          "explanation": "Aa is also yellow."
+        },
+        {
+          "text": "Only aa",
+          "explanation": "That is green."
+        },
+        {
+          "text": "Aa or aa",
+          "explanation": "aa is green."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A dominant phenotype doesn't reveal the genotype.",
+      "difficulty": 2,
+      "tags": ["genetics"]
+    },
+    {
+      "id": "bio.general.c11.pair1.q05",
+      "type": "numeric",
+      "prompt": "How many types of gametes does an AA organism form for this gene?",
+      "answer": 1,
+      "unit": "type",
+      "tolerance": 0,
+      "check": "1",
+      "explanation": "All its gametes carry A.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c11.pair1.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "Recessive alleles are written with small letters",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mesoderm forms the heart and blood",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Gastrulation comes before cleavage",
+          "explanation": "No: cleavage comes first."
+        },
+        {
+          "text": "Alleles lie at the same locus of homologues",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Cleavage, then gastrulation, then organogenesis.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12, 13 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
