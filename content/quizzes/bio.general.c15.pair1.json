@@ -1,0 +1,122 @@
+{
+  "id": "bio.general.c15.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t43", "bio.general.t44"],
+  "questions": [
+    {
+      "id": "bio.general.c15.pair1.q01",
+      "type": "single",
+      "prompt": "Which property of genes is shown by codominance in group AB?",
+      "options": [
+        {
+          "text": "Both alleles of a gene can be expressed at once",
+          "explanation": "Right."
+        },
+        {
+          "text": "Pleiotropy",
+          "explanation": "That is one gene, several traits."
+        },
+        {
+          "text": "Incomplete penetrance",
+          "explanation": "No."
+        },
+        {
+          "text": "Mutability",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Iᴬ and Iᴮ are both fully expressed.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c15.pair1.q02",
+      "type": "matching",
+      "prompt": "Match each term to its example.",
+      "pairs": [
+        {
+          "left": "Pleiotropy",
+          "right": "Marfan syndrome"
+        },
+        {
+          "left": "Incomplete dominance",
+          "right": "Pink night beauty flowers"
+        },
+        {
+          "left": "Overdominance",
+          "right": "Sickle cell carriers in malaria regions"
+        },
+        {
+          "left": "Codominance",
+          "right": "Blood group MN"
+        }
+      ],
+      "explanation": "Two gene properties, two allelic interactions.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c15.pair1.q03",
+      "type": "numeric",
+      "prompt": "Pink × pink snapdragons give 120 seedlings. How many are white?",
+      "answer": 30,
+      "unit": "",
+      "tolerance": 0,
+      "check": "120 / 4",
+      "explanation": "1 red : 2 pink : 1 white; white = 1/4.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c15.pair1.q04",
+      "type": "true_false",
+      "prompt": "With incomplete penetrance, some carriers of an allele don't show the trait at all.",
+      "answer": true,
+      "explanation": "True. That is what below-100% penetrance means.",
+      "difficulty": 2,
+      "tags": ["penetrance"]
+    },
+    {
+      "id": "bio.general.c15.pair1.q05",
+      "type": "single",
+      "prompt": "Which cross can tell incomplete dominance from complete dominance?",
+      "options": [
+        {
+          "text": "Aa × Aa: 1 : 2 : 1 phenotypes means incomplete dominance",
+          "explanation": "Right."
+        },
+        {
+          "text": "AA × AA",
+          "explanation": "All offspring are the same either way."
+        },
+        {
+          "text": "aa × aa",
+          "explanation": "All recessive either way."
+        },
+        {
+          "text": "None",
+          "explanation": "F2 ratios differ."
+        }
+      ],
+      "answer": 0,
+      "explanation": "With complete dominance it would be 3 : 1.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c15.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "Coding parts of a eukaryotic gene are called exons; non-coding parts are called ___.",
+      "answer": ["introns"],
+      "explanation": "Introns are removed by splicing.",
+      "difficulty": 2,
+      "tags": ["gene"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Griffiths, Introduction to Genetic Analysis, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
