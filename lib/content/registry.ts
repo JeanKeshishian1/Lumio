@@ -96,6 +96,8 @@ export const topicFiles: Record<string, Loader> = {
     import("@/content/biology/general/bio.general.t20.json"),
   "bio.general.t21": () =>
     import("@/content/biology/general/bio.general.t21.json"),
+  "bio.general.t22": () =>
+    import("@/content/biology/general/bio.general.t22.json"),
   "chem.general.t01": () =>
     import("@/content/chemistry/general/chem.general.t01.json"),
   "chem.general.t02": () =>

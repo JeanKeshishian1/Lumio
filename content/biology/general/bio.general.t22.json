@@ -1,0 +1,385 @@
+{
+  "id": "bio.general.t22",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c08",
+  "number": 22,
+  "title": "Sexual and asexual reproduction",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Reproduction",
+        "body": "**Reproduction** is the ability of living things to produce **offspring like themselves**. It is one of the basic properties of life. No individual lives forever, so reproduction keeps a **species going** from generation to generation. Through it, genetic information is passed on from parents to offspring.\n\nAll forms of reproduction rest on **cell division**. There are two main types:\n\n- **asexual reproduction**, with **one parent** and no gametes;\n- **sexual reproduction**, usually with **two parents**, whose **gametes** fuse at fertilisation."
+      },
+      {
+        "heading": "Asexual reproduction",
+        "body": "In asexual reproduction a new individual develops from **one cell or a group of cells** of a single parent. There are **no gametes** and no fertilisation. The cells divide by **mitosis**, so the offspring are **genetically identical** to the parent and to each other: they form a **clone**. The only source of difference is a rare **mutation**.\n\n**Advantages:**\n\n- one individual is enough, with no need to find a mate;\n- it is **fast** and can give many offspring in a short time;\n- a well-suited genotype is kept unchanged, which pays off in a **stable environment**.\n\n**Disadvantages:**\n\n- offspring have **no genetic variety**;\n- if conditions change or a disease appears, the whole clone can be wiped out.\n\nForms of asexual reproduction (fission, budding, spores, fragmentation, vegetative propagation) are covered in the next topic."
+      },
+      {
+        "heading": "Sexual reproduction",
+        "body": "In sexual reproduction the new organism develops from a **zygote**, formed when a male and a female **gamete** fuse (**fertilisation**). Gametes are **haploid** (n), made by **meiosis** in animals; the zygote is **diploid** (2n). So the offspring gets **half its genes from each parent**.\n\n**Advantages:**\n\n- it creates **genetic variation** (combinative variation): crossing over and independent assortment in meiosis, plus the random meeting of gametes, make every offspring unique (except identical twins);\n- variation gives material for **natural selection** and helps the species **adapt** to changing conditions;\n- harmful mutations can be hidden or removed more easily.\n\n**Disadvantages:**\n\n- it is **slower** and needs more energy;\n- usually a **mate** must be found;\n- a good combination of genes is broken up in the next generation."
+      },
+      {
+        "heading": "Comparing the two",
+        "body": "| | Asexual | Sexual |\n| --- | --- | --- |\n| Parents | One | Usually two |\n| Gametes | None | Yes, haploid |\n| Cell division | Mitosis | Meiosis (gametes), then mitosis |\n| Offspring | Identical (clone) | Genetically different |\n| Speed | Fast | Slower |\n| Best in | Stable conditions | Changing conditions |\n\nMany organisms use **both**. Strawberries spread by runners and also make seeds; aphids reproduce without males in summer and sexually in autumn; many jellyfish alternate an asexual polyp stage with a sexual medusa stage. Sexual reproduction is found in almost all eukaryotes and is the main type in higher animals and plants. Bacteria reproduce asexually, but they can exchange genes (for example by conjugation), which also brings variety."
+      }
+    ],
+    "keyPoints": [
+      "Reproduction makes offspring like the parents and keeps the species going.",
+      "Asexual: one parent, no gametes, mitosis; offspring are a clone, identical to the parent.",
+      "Asexual reproduction is fast and suits stable conditions but gives no variety.",
+      "Sexual: gametes (n) fuse to form a zygote (2n); offspring get half their genes from each parent.",
+      "Sexual reproduction gives genetic variation, which helps adaptation and natural selection.",
+      "Many organisms combine both types in their life cycle."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t22.f01",
+      "front": "Reproduction",
+      "back": "Making offspring like oneself; keeps the species going."
+    },
+    {
+      "id": "bio.general.t22.f02",
+      "front": "Asexual reproduction",
+      "back": "One parent, no gametes; offspring from body cells by mitosis."
+    },
+    {
+      "id": "bio.general.t22.f03",
+      "front": "Clone",
+      "back": "Genetically identical offspring of one parent."
+    },
+    {
+      "id": "bio.general.t22.f04",
+      "front": "Main advantage of asexual reproduction",
+      "back": "Fast, needs no mate."
+    },
+    {
+      "id": "bio.general.t22.f05",
+      "front": "Main drawback of asexual reproduction",
+      "back": "No genetic variety."
+    },
+    {
+      "id": "bio.general.t22.f06",
+      "front": "Sexual reproduction",
+      "back": "Fusion of male and female gametes into a zygote."
+    },
+    {
+      "id": "bio.general.t22.f07",
+      "front": "Gamete",
+      "back": "Haploid sex cell (egg or sperm)."
+    },
+    {
+      "id": "bio.general.t22.f08",
+      "front": "Zygote",
+      "back": "Diploid cell formed at fertilisation."
+    },
+    {
+      "id": "bio.general.t22.f09",
+      "front": "Fertilisation",
+      "back": "Fusion of two gametes."
+    },
+    {
+      "id": "bio.general.t22.f10",
+      "front": "Main advantage of sexual reproduction",
+      "back": "Genetic variation, aiding adaptation."
+    },
+    {
+      "id": "bio.general.t22.f11",
+      "front": "Sources of variation in sexual reproduction",
+      "back": "Crossing over, independent assortment, random fertilisation."
+    },
+    {
+      "id": "bio.general.t22.f12",
+      "front": "Division making animal gametes",
+      "back": "Meiosis."
+    },
+    {
+      "id": "bio.general.t22.f13",
+      "front": "Organism using both types",
+      "back": "E.g. strawberry (runners and seeds), aphids, jellyfish."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t22.q01",
+      "type": "single",
+      "prompt": "Which feature defines asexual reproduction?",
+      "options": [
+        {
+          "text": "A single parent and no gametes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Fusion of gametes",
+          "explanation": "That is sexual reproduction."
+        },
+        {
+          "text": "Formation of a zygote",
+          "explanation": "A zygote comes from fertilisation."
+        },
+        {
+          "text": "Two parents of the same sex",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Offspring arise from body cells of one parent.",
+      "difficulty": 1,
+      "tags": ["asexual"]
+    },
+    {
+      "id": "bio.general.t22.q02",
+      "type": "single",
+      "prompt": "Why are offspring of asexual reproduction identical to the parent?",
+      "options": [
+        {
+          "text": "Their cells come from the parent's cells by mitosis",
+          "explanation": "Right."
+        },
+        {
+          "text": "They come from gametes",
+          "explanation": "No gametes are involved."
+        },
+        {
+          "text": "Meiosis halves their chromosomes",
+          "explanation": "Meiosis isn't used."
+        },
+        {
+          "text": "They have no DNA",
+          "explanation": "They do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mitosis copies the genetic information exactly.",
+      "difficulty": 2,
+      "tags": ["asexual"]
+    },
+    {
+      "id": "bio.general.t22.q03",
+      "type": "fill_blank",
+      "prompt": "A group of genetically identical offspring of one parent is called a ___.",
+      "answer": ["clone"],
+      "explanation": "Only rare mutations make clone members differ.",
+      "difficulty": 1,
+      "tags": ["asexual"]
+    },
+    {
+      "id": "bio.general.t22.q04",
+      "type": "matching",
+      "prompt": "Match each feature to the type of reproduction.",
+      "pairs": [
+        {
+          "left": "Gives genetic variation",
+          "right": "Sexual"
+        },
+        {
+          "left": "Offspring form a clone",
+          "right": "Asexual"
+        },
+        {
+          "left": "Needs fertilisation",
+          "right": "Sexual"
+        },
+        {
+          "left": "Fast with one parent",
+          "right": "Asexual"
+        }
+      ],
+      "explanation": "Variation is the key benefit of sexual reproduction.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t22.q05",
+      "type": "multiple",
+      "prompt": "Which are advantages of sexual reproduction? Select all that apply.",
+      "options": [
+        {
+          "text": "Genetic variation among offspring",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Better ability to adapt to changing conditions",
+          "explanation": "Yes."
+        },
+        {
+          "text": "It is faster than asexual reproduction",
+          "explanation": "No: it is slower."
+        },
+        {
+          "text": "No mate is needed",
+          "explanation": "That is true of asexual reproduction."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Variation feeds natural selection.",
+      "difficulty": 2,
+      "tags": ["advantages"]
+    },
+    {
+      "id": "bio.general.t22.q06",
+      "type": "true_false",
+      "prompt": "Asexual reproduction is especially useful when the environment is stable.",
+      "answer": true,
+      "explanation": "True. A well-suited genotype is copied unchanged.",
+      "difficulty": 2,
+      "tags": ["asexual"]
+    },
+    {
+      "id": "bio.general.t22.q07",
+      "type": "single",
+      "prompt": "What is the chromosome set of a zygote?",
+      "options": [
+        {
+          "text": "Diploid (2n)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Haploid (n)",
+          "explanation": "Gametes are haploid."
+        },
+        {
+          "text": "Triploid (3n)",
+          "explanation": "No."
+        },
+        {
+          "text": "It has no chromosomes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "n + n = 2n.",
+      "difficulty": 2,
+      "tags": ["sexual"]
+    },
+    {
+      "id": "bio.general.t22.q08",
+      "type": "multiple",
+      "prompt": "Which processes produce variation in sexual reproduction? Select all that apply.",
+      "options": [
+        {
+          "text": "Crossing over in meiosis",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Independent assortment of chromosomes",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Random meeting of gametes at fertilisation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Mitosis of body cells",
+          "explanation": "No: mitosis copies exactly."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Together they create combinative variation.",
+      "difficulty": 3,
+      "tags": ["variation"]
+    },
+    {
+      "id": "bio.general.t22.q09",
+      "type": "true_false",
+      "prompt": "An organism can reproduce both sexually and asexually.",
+      "answer": true,
+      "explanation": "True. Strawberries, aphids and many jellyfish do.",
+      "difficulty": 2,
+      "tags": ["both"]
+    },
+    {
+      "id": "bio.general.t22.q10",
+      "type": "single",
+      "prompt": "A disease appears that can kill one genotype of plant. Which population is at greatest risk?",
+      "options": [
+        {
+          "text": "A field of plants all grown from cuttings of one plant",
+          "explanation": "Right: they are a clone."
+        },
+        {
+          "text": "A wild population grown from seeds",
+          "explanation": "Seeds give variety."
+        },
+        {
+          "text": "A mix of several varieties",
+          "explanation": "Some may resist."
+        },
+        {
+          "text": "All are at equal risk",
+          "explanation": "No: variety protects."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A clone has no genetic variety to resist the disease.",
+      "difficulty": 3,
+      "tags": ["disadvantages"]
+    },
+    {
+      "id": "bio.general.t22.q11",
+      "type": "single",
+      "prompt": "Which cell division makes gametes in animals?",
+      "options": [
+        {
+          "text": "Meiosis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Mitosis",
+          "explanation": "It makes body cells."
+        },
+        {
+          "text": "Amitosis",
+          "explanation": "No."
+        },
+        {
+          "text": "Binary fission",
+          "explanation": "That is bacterial division."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Meiosis halves the chromosome number.",
+      "difficulty": 2,
+      "tags": ["sexual"]
+    },
+    {
+      "id": "bio.general.t22.q12",
+      "type": "single",
+      "prompt": "Why is reproduction essential for a species?",
+      "options": [
+        {
+          "text": "Individuals die, so new ones must replace them",
+          "explanation": "Right."
+        },
+        {
+          "text": "It makes individuals live longer",
+          "explanation": "No."
+        },
+        {
+          "text": "It stops all mutations",
+          "explanation": "No."
+        },
+        {
+          "text": "It only provides energy",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It continues the species and passes on genetic information.",
+      "difficulty": 2,
+      "tags": ["definition"]
+    }
+  ],
+  "sources": ["Reproduction. Sexual and asexual reproduction."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
