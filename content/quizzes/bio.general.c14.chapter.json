@@ -1,0 +1,213 @@
+{
+  "id": "bio.general.c14.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t40", "bio.general.t41", "bio.general.t42"],
+  "questions": [
+    {
+      "id": "bio.general.c14.chapter.q01",
+      "type": "single",
+      "prompt": "Why are X-linked recessive disorders more common in men?",
+      "options": [
+        {
+          "text": "Men have one X, so one recessive allele shows",
+          "explanation": "Right."
+        },
+        {
+          "text": "Men have two X chromosomes",
+          "explanation": "They have one."
+        },
+        {
+          "text": "The Y carries the disease allele",
+          "explanation": "The allele is on X."
+        },
+        {
+          "text": "Women can't inherit X genes",
+          "explanation": "They have two X."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Women need two copies.",
+      "difficulty": 2,
+      "tags": ["sex-linked"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each finding to the scientist.",
+      "pairs": [
+        {
+          "left": "White-eyed fruit fly, X-linked gene (1910)",
+          "right": "Morgan"
+        },
+        {
+          "left": "First genetic map (1913)",
+          "right": "Sturtevant"
+        },
+        {
+          "left": "9 : 3 : 3 : 1 in peas",
+          "right": "Mendel"
+        }
+      ],
+      "explanation": "Morgan's school built the chromosome theory.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q03",
+      "type": "numeric",
+      "prompt": "A carrier woman (XᴴXʰ) and a healthy man have 2 sons. What is the probability, in %, that both have haemophilia?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "0.5 * 0.5 * 100",
+      "explanation": "Each son: 1/2. Both: 1/4 = 25%.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q04",
+      "type": "true_false",
+      "prompt": "The mother's egg decides whether a human child is a boy or a girl.",
+      "answer": false,
+      "explanation": "False. The father's X or Y sperm decides.",
+      "difficulty": 2,
+      "tags": ["sex"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q05",
+      "type": "single",
+      "prompt": "Which statement is Morgan's law?",
+      "options": [
+        {
+          "text": "Genes on one chromosome are inherited together",
+          "explanation": "Right."
+        },
+        {
+          "text": "F1 hybrids are uniform",
+          "explanation": "That is Mendel's first law."
+        },
+        {
+          "text": "Genes assort independently",
+          "explanation": "That is Mendel's third law."
+        },
+        {
+          "text": "F2 splits 3 : 1",
+          "explanation": "That is Mendel's second law."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Crossing over breaks the linkage partly.",
+      "difficulty": 2,
+      "tags": ["linkage"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q06",
+      "type": "multiple",
+      "prompt": "An affected man (XʰY) and a non-carrier woman have children. Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "All daughters are carriers",
+          "explanation": "Yes."
+        },
+        {
+          "text": "All sons are healthy",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Half of the sons are affected",
+          "explanation": "No: sons get his Y."
+        },
+        {
+          "text": "No child is affected",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "The allele passes silently to the daughters.",
+      "difficulty": 3,
+      "tags": ["X-linked"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q07",
+      "type": "fill_blank",
+      "prompt": "For X-linked genes, a man is called ___ because he has only one allele.",
+      "answer": ["hemizygous"],
+      "explanation": "He can't be homo- or heterozygous for them.",
+      "difficulty": 2,
+      "tags": ["hemizygous"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q08",
+      "type": "single",
+      "prompt": "Which animals have XX females and X0 males?",
+      "options": [
+        {
+          "text": "Grasshoppers",
+          "explanation": "Right."
+        },
+        {
+          "text": "Birds",
+          "explanation": "They are ZW–ZZ."
+        },
+        {
+          "text": "Humans",
+          "explanation": "XX–XY."
+        },
+        {
+          "text": "Bees",
+          "explanation": "Haplo-diploid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Males have one sex chromosome fewer.",
+      "difficulty": 2,
+      "tags": ["systems"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q09",
+      "type": "single",
+      "prompt": "Why do reciprocal crosses give different results for X-linked genes but not for autosomal ones?",
+      "options": [
+        {
+          "text": "Sons always get their X from the mother",
+          "explanation": "Right."
+        },
+        {
+          "text": "Autosomes are only in females",
+          "explanation": "No."
+        },
+        {
+          "text": "X-linked genes are always dominant",
+          "explanation": "No."
+        },
+        {
+          "text": "Crossing over only happens on autosomes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "So which parent carries the allele matters.",
+      "difficulty": 3,
+      "tags": ["reciprocal"]
+    },
+    {
+      "id": "bio.general.c14.chapter.q10",
+      "type": "ordering",
+      "prompt": "Put the steps of male development in a human embryo in order.",
+      "items": [
+        "A Y-bearing sperm fertilises the egg",
+        "The zygote is XY",
+        "SRY switches on",
+        "Testes form and make testosterone"
+      ],
+      "explanation": "Without SRY, female development follows.",
+      "difficulty": 2,
+      "tags": ["sex"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 13, and MedlinePlus Genetics)",
+    "reviewedAt": "2026-12-07"
+  }
+}
