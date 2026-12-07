@@ -283,7 +283,10 @@ Inspired by the warm "summary card" reference:
   floats on topic pages (and their flashcards, exercises and quiz). A focus
   session that runs to the end is saved once in `pomodoro_sessions` (the server
   checks it really ran that long) and is worth 15 XP; the chime is made with Web
-  Audio. Lengths and sound are under Me, Focus timer (`/me/focus`).
+  Audio. Lengths and sound are under Me, Focus timer (`/me/focus`). On topic
+  pages the idle timer is a round watch button; tapping it opens a minute
+  picker (5 to 120, steps of 5 or typed, starting at the saved focus length)
+  and starts a session of that length. The break keeps its saved length.
 - **Exam countdown and study plan**: see section 3.10. Shown on Today and Progress.
 - **Progress screen**: bars for each subject, section, chapter and topic; a checklist
   view of the whole syllabus; weekly activity chart; mistakes by section.

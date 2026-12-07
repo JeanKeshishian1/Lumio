@@ -14,6 +14,8 @@ import {
 } from "@/lib/domain/pomodoro";
 import { parsePomodoro, pomodoroStore } from "@/lib/pomodoro/store";
 
+import { FocusPicker } from "./FocusPicker";
+
 /** A soft two-note chime, made on the fly (no audio files). */
 function chime() {
   try {
@@ -109,19 +111,16 @@ export function PomodoroTimer({
   if (!state || !status) {
     return (
       <div className="fixed right-4 bottom-[calc(5.5rem+env(safe-area-inset-bottom))] z-20 md:right-6 md:bottom-6">
-        <button
-          type="button"
-          onClick={() => {
+        <FocusPicker
+          defaultMinutes={focusMinutes}
+          onStart={(minutes) => {
             setMessage("");
             act({
-              ...startPomodoro(Date.now(), focusMinutes, breakMinutes, topicId),
+              ...startPomodoro(Date.now(), minutes, breakMinutes, topicId),
               saved: false,
             });
           }}
-          className={`${pill} px-4 font-semibold`}
-        >
-          <span aria-hidden="true">⏱</span> Focus {focusMinutes} min
-        </button>
+        />
       </div>
     );
   }
@@ -152,7 +151,7 @@ export function PomodoroTimer({
                   : act({
                       ...startPomodoro(
                         Date.now(),
-                        focusMinutes,
+                        state.focusMinutes,
                         breakMinutes,
                         topicId,
                       ),
