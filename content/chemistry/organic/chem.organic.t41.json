@@ -1,0 +1,464 @@
+{
+  "id": "chem.organic.t41",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c05",
+  "number": 41,
+  "title": "Amino acids and proteins",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Amino acids",
+        "body": "**Amino acids** contain two functional groups: an **amino group –NH₂** (basic) and a **carboxyl group –COOH** (acidic). In the amino acids of proteins, the –NH₂ is on the carbon next to –COOH (carbon 2, the **α-carbon**), so they are **α-amino acids**.\n\n- **Glycine** (aminoacetic acid): H₂N–CH₂–COOH, the simplest.\n- **Alanine** (2-aminopropanoic acid): CH₃–CH(NH₂)–COOH.\n\nProteins are built from **20** kinds of α-amino acids, which differ in their side chain (radical). Those the human body can't make and must get from food are **essential** amino acids.\n\nAmino acids are colourless **crystalline solids** that melt (with decomposition) at high temperatures, dissolve well in water, and many taste sweet. They are made by **hydrolysis of proteins**, or from chloro-acids and ammonia: ClCH₂COOH + 2NH₃ → H₂N–CH₂–COOH + NH₄Cl."
+      },
+      {
+        "heading": "Amino acids are amphoteric",
+        "body": "Having both an acidic and a basic group, amino acids react with **both acids and bases**:\n\n- with acids: H₂N–CH₂–COOH + HCl → [H₃N–CH₂–COOH]⁺Cl⁻\n- with bases: H₂N–CH₂–COOH + NaOH → H₂N–CH₂–COONa + H₂O\n\nIn the solid and in water the molecule's own –COOH gives its proton to its own –NH₂, forming an **inner salt** (zwitterion), ⁺H₃N–CH₂–COO⁻. This explains why amino acids are high-melting, water-soluble solids, like salts.\n\nLike other acids they form **esters** with alcohols."
+      },
+      {
+        "heading": "Peptides",
+        "body": "The –COOH of one amino acid and the –NH₂ of another react by **condensation**, releasing water and forming the **peptide bond**, **–CO–NH–**:\n\nH₂N–CH₂–COOH + H₂N–CH(CH₃)–COOH → H₂N–CH₂–CO–NH–CH(CH₃)–COOH + H₂O\n\nThe product, **glycylalanine**, is a **dipeptide**. Chains of many amino acids are **polypeptides**; a chain of n amino acids has n − 1 peptide bonds and releases n − 1 molecules of water as it forms. Emil Fischer proposed this peptide theory of protein structure in the early 1900s."
+      },
+      {
+        "heading": "Proteins",
+        "body": "**Proteins** are natural polymers of α-amino acids with very large molar masses (from thousands to millions). Each protein has a fixed **primary structure** (its amino acid sequence; Frederick Sanger first worked out a whole one, insulin's, in the 1950s), which folds into **secondary** (α-helix, β-sheet), **tertiary** and sometimes **quaternary** structures.\n\n**Chemical properties**:\n\n- **Hydrolysis** by acids, alkalis or enzymes (in digestion) breaks the peptide bonds, finally giving **amino acids**.\n- **Denaturation**: heat, strong acids and alkalis, alcohol and **heavy metal salts** destroy the natural shape; the protein coagulates and loses its function (as when an egg is boiled).\n\n**Colour reactions** (tests):\n\n- **biuret reaction**: with CuSO₄ in alkaline solution, a **violet** colour, given by **peptide bonds**;\n- **xanthoproteic reaction**: with **concentrated HNO₃**, a **yellow** colour, from nitration of **benzene rings** in some amino acids (skin turns yellow if splashed);\n- burning proteins smell of **burnt feathers**.\n\nProteins are essential in food as the source of amino acids, and they act as enzymes, hormones, antibodies, carriers and building materials in every organism."
+      }
+    ],
+    "keyPoints": [
+      "Amino acids contain –NH₂ and –COOH; proteins use 20 α-amino acids such as glycine and alanine.",
+      "Amino acids are amphoteric: they react with both acids and bases, and exist as inner salts.",
+      "Condensation of amino acids forms the peptide bond –CO–NH– and releases water; n amino acids give n − 1 bonds.",
+      "Proteins are polymers of α-amino acids with primary to quaternary structure.",
+      "Hydrolysis gives amino acids; heat, acids, alcohol and heavy metal salts denature proteins.",
+      "Tests: biuret (violet, peptide bonds), xanthoproteic (yellow with conc. HNO₃), smell of burnt feathers."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t41.f01",
+      "front": "Functional groups of amino acids",
+      "back": "Amino –NH₂ and carboxyl –COOH."
+    },
+    {
+      "id": "chem.organic.t41.f02",
+      "front": "α-amino acid",
+      "back": "–NH₂ on the carbon next to –COOH."
+    },
+    {
+      "id": "chem.organic.t41.f03",
+      "front": "Glycine",
+      "back": "Aminoacetic acid, H₂N–CH₂–COOH."
+    },
+    {
+      "id": "chem.organic.t41.f04",
+      "front": "Alanine",
+      "back": "2-aminopropanoic acid, CH₃–CH(NH₂)–COOH."
+    },
+    {
+      "id": "chem.organic.t41.f05",
+      "front": "Number of amino acids in proteins",
+      "back": "20."
+    },
+    {
+      "id": "chem.organic.t41.f06",
+      "front": "Essential amino acids",
+      "back": "Those the body can't make; they must come from food."
+    },
+    {
+      "id": "chem.organic.t41.f07",
+      "front": "Why amino acids are amphoteric",
+      "back": "They have an acidic –COOH and a basic –NH₂."
+    },
+    {
+      "id": "chem.organic.t41.f08",
+      "front": "Inner salt (zwitterion)",
+      "back": "⁺H₃N–CH₂–COO⁻."
+    },
+    {
+      "id": "chem.organic.t41.f09",
+      "front": "Peptide bond",
+      "back": "–CO–NH–, formed by condensation."
+    },
+    {
+      "id": "chem.organic.t41.f10",
+      "front": "Water released forming a chain of n amino acids",
+      "back": "n − 1 molecules."
+    },
+    {
+      "id": "chem.organic.t41.f11",
+      "front": "Biuret reaction",
+      "back": "CuSO₄ + alkali: violet colour from peptide bonds."
+    },
+    {
+      "id": "chem.organic.t41.f12",
+      "front": "Xanthoproteic reaction",
+      "back": "Conc. HNO₃: yellow colour from benzene rings."
+    },
+    {
+      "id": "chem.organic.t41.f13",
+      "front": "Denaturation",
+      "back": "Loss of a protein's natural shape (heat, acids, alcohol, heavy metals)."
+    },
+    {
+      "id": "chem.organic.t41.f14",
+      "front": "Products of complete protein hydrolysis",
+      "back": "Amino acids."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t41.e01",
+      "prompt": "What mass of sodium hydroxide reacts with 15 g of glycine? (M: H₂NCH₂COOH 75, NaOH 40 g/mol)",
+      "answer": 8,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "15 / 75 * 40",
+      "hints": ["One –COOH reacts with one NaOH."],
+      "solution": "n = 0.2 mol; m(NaOH) = 0.2 × 40 = **8 g**."
+    },
+    {
+      "id": "chem.organic.t41.e02",
+      "prompt": "What mass of glycine can be made from 18.9 g of chloroacetic acid and excess ammonia? (M: ClCH₂COOH 94.5, glycine 75 g/mol)",
+      "answer": 15,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "18.9 / 94.5 * 75",
+      "hints": ["ClCH₂COOH + 2NH₃ → H₂NCH₂COOH + NH₄Cl: 1 : 1."],
+      "solution": "n = 0.2 mol; m = 0.2 × 75 = **15 g**."
+    },
+    {
+      "id": "chem.organic.t41.e03",
+      "prompt": "What mass of the dipeptide glycylglycine forms from 30 g of glycine? (M: glycine 75, glycylglycine 132 g/mol)",
+      "answer": 26.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "30 / 75 / 2 * 132",
+      "hints": ["Two glycines make one dipeptide."],
+      "solution": "n(glycine) = 0.4 mol; n(dipeptide) = 0.2 mol; m = 0.2 × 132 = **26.4 g**."
+    },
+    {
+      "id": "chem.organic.t41.e04",
+      "prompt": "What mass of water is released when 0.1 mol of a tripeptide forms from amino acids? (M(H₂O) = 18 g/mol)",
+      "answer": 3.6,
+      "unit": "g",
+      "tolerance": 0.02,
+      "check": "0.1 * 2 * 18",
+      "hints": ["A tripeptide has 2 peptide bonds."],
+      "solution": "n(H₂O) = 0.1 × 2 = 0.2 mol; m = **3.6 g**."
+    },
+    {
+      "id": "chem.organic.t41.e05",
+      "prompt": "What volume of hydrogen chloride (STP) reacts with 8.9 g of alanine? (M(alanine) = 89 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "8.9 / 89 * 22.4",
+      "hints": ["One –NH₂ takes one HCl."],
+      "solution": "n = 0.1 mol; V = 0.1 × 22.4 = **2.24 L**."
+    },
+    {
+      "id": "chem.organic.t41.e06",
+      "prompt": "What is the mass percentage of nitrogen in glycine, H₂N–CH₂–COOH? (M = 75 g/mol; Ar(N) = 14)",
+      "answer": 18.67,
+      "unit": "%",
+      "tolerance": 0.05,
+      "check": "14 / 75 * 100",
+      "hints": ["One N atom per molecule."],
+      "solution": "14 / 75 × 100% = **18.67%**."
+    },
+    {
+      "id": "chem.organic.t41.e07",
+      "prompt": "A protein has a molar mass of 12,000 g/mol. If one amino acid residue averages 120 g/mol, how many residues does it have?",
+      "answer": 100,
+      "unit": "",
+      "tolerance": 0,
+      "check": "12000 / 120",
+      "hints": ["Divide the total mass by the mass of one residue."],
+      "solution": "12,000 / 120 = **100** residues."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t41.q01",
+      "type": "single",
+      "prompt": "Which functional groups do all amino acids contain?",
+      "options": [
+        {
+          "text": "–NH₂ and –COOH",
+          "explanation": "Right."
+        },
+        {
+          "text": "–OH and –CHO",
+          "explanation": "That is glucose."
+        },
+        {
+          "text": "–NH₂ only",
+          "explanation": "That is amines."
+        },
+        {
+          "text": "–COOH only",
+          "explanation": "That is carboxylic acids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "One basic and one acidic group.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t41.q02",
+      "type": "fill_blank",
+      "prompt": "The simplest amino acid, H₂N–CH₂–COOH, is called ___.",
+      "answer": ["glycine"],
+      "explanation": "Also called aminoacetic acid.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t41.q03",
+      "type": "multiple",
+      "prompt": "Which react with glycine? Select all that apply.",
+      "options": [
+        {
+          "text": "Hydrochloric acid",
+          "explanation": "Yes: with –NH₂."
+        },
+        {
+          "text": "Sodium hydroxide",
+          "explanation": "Yes: with –COOH."
+        },
+        {
+          "text": "Ethanol (with H₂SO₄)",
+          "explanation": "Yes: an ester forms."
+        },
+        {
+          "text": "Bromine water",
+          "explanation": "No: there is no C=C or activated ring."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Amino acids are amphoteric and form esters.",
+      "difficulty": 2,
+      "tags": ["amphoteric"]
+    },
+    {
+      "id": "chem.organic.t41.q04",
+      "type": "true_false",
+      "prompt": "An amino acid can react with both acids and bases.",
+      "answer": true,
+      "explanation": "True. It is amphoteric.",
+      "difficulty": 2,
+      "tags": ["amphoteric"]
+    },
+    {
+      "id": "chem.organic.t41.q05",
+      "type": "single",
+      "prompt": "Which group of atoms is the peptide bond?",
+      "options": [
+        {
+          "text": "–CO–NH–",
+          "explanation": "Right."
+        },
+        {
+          "text": "–COO–",
+          "explanation": "That is an ester bond."
+        },
+        {
+          "text": "–O–",
+          "explanation": "That is an ether link."
+        },
+        {
+          "text": "–NH₂",
+          "explanation": "That is an amino group."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It forms between –COOH and –NH₂, releasing water.",
+      "difficulty": 2,
+      "tags": ["peptides"]
+    },
+    {
+      "id": "chem.organic.t41.q06",
+      "type": "single",
+      "prompt": "How many peptide bonds does a chain of 50 amino acids have?",
+      "options": [
+        {
+          "text": "49",
+          "explanation": "Right: n − 1."
+        },
+        {
+          "text": "50",
+          "explanation": "One fewer than the number of amino acids."
+        },
+        {
+          "text": "51",
+          "explanation": "Too many."
+        },
+        {
+          "text": "25",
+          "explanation": "Each bond links two neighbours, not pairs."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each link between neighbours is one bond.",
+      "difficulty": 3,
+      "tags": ["peptides"]
+    },
+    {
+      "id": "chem.organic.t41.q07",
+      "type": "matching",
+      "prompt": "Match each protein test to its result.",
+      "pairs": [
+        {
+          "left": "Biuret reaction (CuSO₄ + NaOH)",
+          "right": "Violet colour"
+        },
+        {
+          "left": "Xanthoproteic reaction (conc. HNO₃)",
+          "right": "Yellow colour"
+        },
+        {
+          "left": "Burning",
+          "right": "Smell of burnt feathers"
+        }
+      ],
+      "explanation": "Biuret shows peptide bonds; xanthoproteic shows benzene rings.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t41.q08",
+      "type": "multiple",
+      "prompt": "Which can denature a protein? Select all that apply.",
+      "options": [
+        {
+          "text": "Heating",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Heavy metal salts",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Alcohol",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Cold water",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "These disrupt the bonds that hold the folded shape.",
+      "difficulty": 2,
+      "tags": ["denaturation"]
+    },
+    {
+      "id": "chem.organic.t41.q09",
+      "type": "single",
+      "prompt": "What are the final products of complete hydrolysis of a protein?",
+      "options": [
+        {
+          "text": "Amino acids",
+          "explanation": "Right."
+        },
+        {
+          "text": "Glucose",
+          "explanation": "That comes from polysaccharides."
+        },
+        {
+          "text": "Glycerol and fatty acids",
+          "explanation": "That comes from fats."
+        },
+        {
+          "text": "Nucleotides",
+          "explanation": "That comes from nucleic acids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "All the peptide bonds are broken.",
+      "difficulty": 2,
+      "tags": ["hydrolysis"]
+    },
+    {
+      "id": "chem.organic.t41.q10",
+      "type": "single",
+      "prompt": "Why are amino acids high-melting solids that dissolve in water?",
+      "options": [
+        {
+          "text": "They exist as inner salts (zwitterions)",
+          "explanation": "Right: ionic attractions."
+        },
+        {
+          "text": "They are polymers",
+          "explanation": "They are small molecules."
+        },
+        {
+          "text": "They contain metals",
+          "explanation": "They don't."
+        },
+        {
+          "text": "They are non-polar",
+          "explanation": "They are strongly polar."
+        }
+      ],
+      "answer": 0,
+      "explanation": "⁺H₃N–CH₂–COO⁻ behaves like a salt.",
+      "difficulty": 2,
+      "tags": ["inner salt"]
+    },
+    {
+      "id": "chem.organic.t41.q11",
+      "type": "ordering",
+      "prompt": "Put these in order from smallest to largest.",
+      "items": [
+        "Amino acid",
+        "Dipeptide",
+        "Polypeptide",
+        "Protein with quaternary structure"
+      ],
+      "explanation": "Monomers link into chains, and chains combine into large proteins.",
+      "difficulty": 2,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t41.q12",
+      "type": "true_false",
+      "prompt": "When an egg is boiled, the peptide bonds of its proteins are hydrolysed.",
+      "answer": false,
+      "explanation": "False. Heat denatures the protein; hydrolysis needs acids, alkalis or enzymes.",
+      "difficulty": 2,
+      "tags": ["denaturation"]
+    },
+    {
+      "id": "chem.organic.t41.q13",
+      "type": "numeric",
+      "prompt": "How many grams of NaOH react with 0.3 mol of glycine? (M(NaOH) = 40 g/mol)",
+      "answer": 12,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "0.3 * 40",
+      "explanation": "1 : 1, so 0.3 × 40 = 12 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Amino acids and proteins."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 26, and OpenStax Biology 2e, chapter 3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
