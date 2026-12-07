@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 272">
+  <!-- A pyramid of energy: each level passes about 10% of its energy to the next. -->
+  <rect class="mint" x="15.0" y="212" width="320" height="50" rx="6"/>
+  <text class="small" x="175" y="234" text-anchor="middle">Producers</text>
+  <text class="small plain" x="175" y="251" text-anchor="middle">10,000 kJ</text>
+  <rect class="butter" x="55.0" y="162" width="240" height="50" rx="6"/>
+  <text class="small" x="175" y="184" text-anchor="middle">Herbivores</text>
+  <text class="small plain" x="175" y="201" text-anchor="middle">1,000 kJ</text>
+  <rect class="peach" x="90.0" y="112" width="170" height="50" rx="6"/>
+  <text class="small" x="175" y="134" text-anchor="middle">Carnivores</text>
+  <text class="small plain" x="175" y="151" text-anchor="middle">100 kJ</text>
+  <rect class="rose" x="113.0" y="62" width="124" height="50" rx="6"/>
+  <text class="small" x="175" y="84" text-anchor="middle">Top carnivores</text>
+  <text class="small plain" x="175" y="101" text-anchor="middle">10 kJ</text>
+  <path class="thin" d="M300 196V70M294 78L300 70L306 78"/>
+  <text class="small" x="300" y="44" text-anchor="middle">~10% passes</text>
+  <text class="small" x="300" y="58" text-anchor="middle">up a level</text>
+  <text class="small" x="50" y="44" text-anchor="middle">~90% lost</text>
+  <text class="small" x="50" y="58" text-anchor="middle">as heat at</text>
+  <text class="small" x="50" y="72" text-anchor="middle">each step</text>
+</svg>

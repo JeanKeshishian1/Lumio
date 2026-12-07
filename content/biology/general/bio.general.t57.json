@@ -33,7 +33,12 @@
       },
       {
         "heading": "Energy flow and ecological pyramids",
-        "body": "Matter **cycles**, but energy flows **one way**: from the Sun, through producers and consumers, and out as **heat**. At each step most energy is used for life processes and lost as heat. Only about **10%** passes to the next trophic level (**Lindeman's 10% rule**). That is why food chains rarely have more than **4–5 links**.\n\nThe loss is shown by **ecological pyramids**:\n\n- the **pyramid of energy** always narrows upward;\n- the **pyramid of biomass** usually narrows too, but in the sea it can be upside down, because fast-dividing phytoplankton is eaten as quickly as it grows;\n- the **pyramid of numbers** can also be upside down: one tree feeds thousands of insects.\n\nExample: if the plants in a meadow store 10,000 kJ, herbivores get about 1,000 kJ and carnivores about 100 kJ."
+        "body": "Matter **cycles**, but energy flows **one way**: from the Sun, through producers and consumers, and out as **heat**. At each step most energy is used for life processes and lost as heat. Only about **10%** passes to the next trophic level (**Lindeman's 10% rule**). That is why food chains rarely have more than **4–5 links**.\n\nThe loss is shown by **ecological pyramids**:\n\n- the **pyramid of energy** always narrows upward;\n- the **pyramid of biomass** usually narrows too, but in the sea it can be upside down, because fast-dividing phytoplankton is eaten as quickly as it grows;\n- the **pyramid of numbers** can also be upside down: one tree feeds thousands of insects.\n\nExample: if the plants in a meadow store 10,000 kJ, herbivores get about 1,000 kJ and carnivores about 100 kJ.",
+        "figure": {
+          "file": "bio.general.t57.pyramid.svg",
+          "alt": "A pyramid of energy with four stacked levels, each narrower than the one below: producers 10,000 kJ, herbivores 1,000 kJ, carnivores 100 kJ and top carnivores 10 kJ. About 10% of the energy passes up to each next level, and about 90% is lost as heat at each step.",
+          "caption": "Pyramid of energy: only about a tenth passes to each next level."
+        }
       },
       {
         "heading": "Stability and change",
