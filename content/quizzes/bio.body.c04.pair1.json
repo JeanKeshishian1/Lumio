@@ -1,0 +1,133 @@
+{
+  "id": "bio.body.c04.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.body.t10", "bio.body.t11"],
+  "questions": [
+    {
+      "id": "bio.body.c04.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each structure to the feature that suits it to its job.",
+      "pairs": [
+        {
+          "left": "Alveolus",
+          "right": "Wall one cell thick, wrapped in capillaries"
+        },
+        {
+          "left": "Villus",
+          "right": "Finger-like fold with capillaries and a lymph vessel"
+        },
+        {
+          "left": "Trachea",
+          "right": "C-shaped cartilage rings"
+        }
+      ],
+      "explanation": "Exchange surfaces are thin, large and well supplied with blood.",
+      "difficulty": 2,
+      "tags": ["epithelium"]
+    },
+    {
+      "id": "bio.body.c04.pair1.q02",
+      "type": "single",
+      "prompt": "Which structure is shared by the respiratory and digestive tracts?",
+      "options": [
+        {
+          "text": "The pharynx",
+          "explanation": "Right."
+        },
+        {
+          "text": "The trachea",
+          "explanation": "It is only an airway."
+        },
+        {
+          "text": "The oesophagus",
+          "explanation": "It carries only food."
+        },
+        {
+          "text": "The larynx",
+          "explanation": "It is only an airway."
+        }
+      ],
+      "answer": 0,
+      "explanation": "That is why the epiglottis must close the larynx during swallowing.",
+      "difficulty": 2,
+      "tags": ["pharynx"]
+    },
+    {
+      "id": "bio.body.c04.pair1.q03",
+      "type": "true_false",
+      "prompt": "Oxygen in the alveoli and glucose in the small intestine both pass into nearby blood capillaries.",
+      "answer": true,
+      "explanation": "True. Lungs and gut both deliver their products into the blood.",
+      "difficulty": 2,
+      "tags": ["diffusion"]
+    },
+    {
+      "id": "bio.body.c04.pair1.q04",
+      "type": "multiple",
+      "prompt": "Which protect the body from microbes entering with air or food? Select all that apply.",
+      "options": [
+        {
+          "text": "Mucus and cilia of the airways",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Hydrochloric acid in the stomach",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Lysozyme in saliva",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Bile emulsifying fats",
+          "explanation": "No: that is for digestion."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Both tracts have defences against germs.",
+      "difficulty": 2,
+      "tags": ["protection"]
+    },
+    {
+      "id": "bio.body.c04.pair1.q05",
+      "type": "single",
+      "prompt": "Which muscle is used both in breathing and, by raising pressure in the abdomen, in coughing and emptying the bowel?",
+      "options": [
+        {
+          "text": "The diaphragm",
+          "explanation": "Right."
+        },
+        {
+          "text": "The biceps",
+          "explanation": "It moves the arm."
+        },
+        {
+          "text": "The heart",
+          "explanation": "It pumps blood."
+        },
+        {
+          "text": "The stomach wall",
+          "explanation": "It churns food."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The diaphragm separates the chest from the abdomen.",
+      "difficulty": 2,
+      "tags": ["breathing", "digestion"]
+    },
+    {
+      "id": "bio.body.c04.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "The enzyme in saliva that starts breaking down starch is ___.",
+      "answer": ["amylase", "salivary amylase", "ptyalin"],
+      "explanation": "Starch digestion continues with pancreatic amylase in the small intestine.",
+      "difficulty": 1,
+      "tags": ["digestion"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}

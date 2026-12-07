@@ -1,0 +1,229 @@
+{
+  "id": "bio.body.c04.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.body.t10", "bio.body.t11", "bio.body.t12"],
+  "questions": [
+    {
+      "id": "bio.body.c04.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each organ to its working unit or exchange surface.",
+      "pairs": [
+        {
+          "left": "Lung",
+          "right": "Alveolus"
+        },
+        {
+          "left": "Small intestine",
+          "right": "Villus"
+        },
+        {
+          "left": "Kidney",
+          "right": "Nephron"
+        }
+      ],
+      "explanation": "Each organ works through millions of small units.",
+      "difficulty": 2,
+      "tags": ["organs"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q02",
+      "type": "multiple",
+      "prompt": "Which organs remove wastes from the body? Select all that apply.",
+      "options": [
+        {
+          "text": "Kidneys",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Lungs",
+          "explanation": "Yes: CO₂."
+        },
+        {
+          "text": "Skin",
+          "explanation": "Yes: sweat."
+        },
+        {
+          "text": "Salivary glands",
+          "explanation": "No: they make a digestive juice."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Excretion is shared by kidneys, lungs, skin and intestine.",
+      "difficulty": 2,
+      "tags": ["excretion"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q03",
+      "type": "single",
+      "prompt": "Urea is made in the liver. Which organ removes most of it from the body?",
+      "options": [
+        {
+          "text": "The kidneys",
+          "explanation": "Right: it is the main nitrogen waste in urine."
+        },
+        {
+          "text": "The lungs",
+          "explanation": "They remove CO₂."
+        },
+        {
+          "text": "The stomach",
+          "explanation": "It doesn't excrete urea."
+        },
+        {
+          "text": "The pancreas",
+          "explanation": "It makes digestive juice and hormones."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The liver turns ammonia from amino acids into urea, which the kidneys filter out.",
+      "difficulty": 2,
+      "tags": ["liver", "kidney"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q04",
+      "type": "true_false",
+      "prompt": "Glucose is absorbed in the small intestine and normally fully reabsorbed in the kidney tubules.",
+      "answer": true,
+      "explanation": "True. That is why normal urine contains no glucose.",
+      "difficulty": 2,
+      "tags": ["glucose"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q05",
+      "type": "ordering",
+      "prompt": "Follow a carbon dioxide molecule made in a muscle cell until it leaves the body.",
+      "items": [
+        "Muscle cell",
+        "Blood in a capillary",
+        "Vena cava and right heart",
+        "Pulmonary artery",
+        "Alveolus",
+        "Exhaled air"
+      ],
+      "explanation": "CO₂ travels in the blood to the lungs and diffuses into the alveoli.",
+      "difficulty": 3,
+      "tags": ["oxygen", "carbon dioxide"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q06",
+      "type": "matching",
+      "prompt": "Match each liquid to its approximate daily volume.",
+      "pairs": [
+        {
+          "left": "Primary urine",
+          "right": "150–180 L"
+        },
+        {
+          "left": "Final urine",
+          "right": "About 1.5 L"
+        },
+        {
+          "left": "Gastric juice",
+          "right": "About 2 L"
+        },
+        {
+          "left": "Saliva",
+          "right": "About 1–1.5 L"
+        }
+      ],
+      "explanation": "The body makes and reabsorbs large volumes of fluid every day.",
+      "difficulty": 2,
+      "tags": ["filtration"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q07",
+      "type": "single",
+      "prompt": "Which part of the brain contains the centres for breathing and for swallowing?",
+      "options": [
+        {
+          "text": "The medulla oblongata",
+          "explanation": "Right."
+        },
+        {
+          "text": "The cerebellum",
+          "explanation": "It coordinates movement."
+        },
+        {
+          "text": "The occipital lobe",
+          "explanation": "It is for vision."
+        },
+        {
+          "text": "The hypothalamus",
+          "explanation": "It controls hormones, hunger and thirst, not breathing rhythm."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The medulla oblongata controls vital reflexes such as breathing, swallowing and coughing.",
+      "difficulty": 2,
+      "tags": ["control"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q08",
+      "type": "multiple",
+      "prompt": "Which habits protect these organs? Select all that apply.",
+      "options": [
+        {
+          "text": "Not smoking",
+          "explanation": "Yes: protects lungs and stomach."
+        },
+        {
+          "text": "Drinking enough water",
+          "explanation": "Yes: helps the kidneys."
+        },
+        {
+          "text": "Chewing food well",
+          "explanation": "Yes: helps digestion."
+        },
+        {
+          "text": "Eating a lot of salt",
+          "explanation": "No: it strains the kidneys and blood pressure."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Simple habits keep breathing, digestion and excretion healthy.",
+      "difficulty": 2,
+      "tags": ["health"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q09",
+      "type": "single",
+      "prompt": "What do the alveoli, villi and glomeruli have in common?",
+      "options": [
+        {
+          "text": "Thin walls with a dense net of capillaries, for exchange with the blood",
+          "explanation": "Right."
+        },
+        {
+          "text": "They all make enzymes",
+          "explanation": "Only some intestinal cells do."
+        },
+        {
+          "text": "They are all made of cartilage",
+          "explanation": "None are."
+        },
+        {
+          "text": "They all contain air",
+          "explanation": "Only alveoli do."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Exchange between blood and its surroundings needs a large, thin surface.",
+      "difficulty": 3,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.body.c04.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "Bile is stored in the ___.",
+      "answer": ["gallbladder", "gall bladder"],
+      "explanation": "It is made by the liver and released into the duodenum.",
+      "difficulty": 1,
+      "tags": ["liver"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e and OpenStax Biology 2e)",
+    "reviewedAt": "2026-12-07"
+  }
+}
