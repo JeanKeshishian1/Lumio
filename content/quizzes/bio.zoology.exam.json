@@ -274,7 +274,7 @@
           "explanation": "Yes: it is a mammal."
         },
         {
-          "text": "Shark",
+          "text": "Perch",
           "explanation": "No: fishes are cold-blooded."
         },
         {
@@ -339,7 +339,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 27 to 29)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for the Zoology topics; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

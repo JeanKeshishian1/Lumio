@@ -270,7 +270,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e; every numeric answer recomputed)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for the General chemistry topics; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }

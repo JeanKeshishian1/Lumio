@@ -330,7 +330,7 @@
   ],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 15 to 19)",
+    "reviewedBy": "Claude (re-checked 2026-12-07 against the sources opened for the Inorganic chemistry topics, plus Wikipedia's Chromium article; numeric answers recomputed)",
     "reviewedAt": "2026-12-07"
   }
 }
