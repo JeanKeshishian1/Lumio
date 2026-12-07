@@ -28,7 +28,12 @@
       },
       {
         "heading": "Insects: body plan",
-        "body": "**Insects** are the largest class of animals, with over a million described species. An example is the **cockchafer** (May beetle). The insect body has three parts:\n\n- **head**: one pair of **antennae**, compound eyes and mouthparts;\n- **thorax**: **three pairs of legs** and usually **two pairs of wings**. In beetles the front wings are hard **wing cases** (elytra) that protect the thin hind wings used for flight;\n- **abdomen**: no legs, with small breathing holes (**spiracles**).\n\nMouthparts suit the food: **chewing** (beetles, grasshoppers), **piercing-sucking** (mosquitoes, aphids), **sucking** with a coiled tube (butterflies) or **lapping** (house fly).\n\nInsects breathe through **tracheae**, branching air tubes that carry air straight to the tissues, so their blood plays little part in carrying oxygen. They excrete through **Malpighian tubules** in the gut."
+        "body": "**Insects** are the largest class of animals, with over a million described species. An example is the **cockchafer** (May beetle). The insect body has three parts:\n\n- **head**: one pair of **antennae**, compound eyes and mouthparts;\n- **thorax**: **three pairs of legs** and usually **two pairs of wings**. In beetles the front wings are hard **wing cases** (elytra) that protect the thin hind wings used for flight;\n- **abdomen**: no legs, with small breathing holes (**spiracles**).\n\nMouthparts suit the food: **chewing** (beetles, grasshoppers), **piercing-sucking** (mosquitoes, aphids), **sucking** with a coiled tube (butterflies) or **lapping** (house fly).\n\nInsects breathe through **tracheae**, branching air tubes that carry air straight to the tissues, so their blood plays little part in carrying oxygen. They excrete through **Malpighian tubules** in the gut.",
+        "figure": {
+          "file": "bio.zoology.t07.insect.svg",
+          "alt": "An insect seen from above, in three parts. The head carries a pair of antennae and two compound eyes. The thorax carries three pairs of legs and two pairs of wings (drawn on one side only). The segmented abdomen has no legs and has small breathing holes, the spiracles, along its sides.",
+          "caption": "The insect body plan: head, thorax with 3 pairs of legs and 2 pairs of wings, and abdomen."
+        }
       },
       {
         "heading": "Development of insects",
