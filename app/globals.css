@@ -273,23 +273,19 @@
 .figure-art .lilac-ink {
   stroke: var(--fig-lilac-ink);
 }
-.figure-art .rose-ink.ink,
-.figure-art text.rose-ink {
+.figure-art .rose-ink.ink {
   fill: var(--fig-rose-ink);
   stroke: none;
 }
-.figure-art .sky-ink.ink,
-.figure-art text.sky-ink {
+.figure-art .sky-ink.ink {
   fill: var(--fig-sky-ink);
   stroke: none;
 }
-.figure-art .mint-ink.ink,
-.figure-art text.mint-ink {
+.figure-art .mint-ink.ink {
   fill: var(--fig-mint-ink);
   stroke: none;
 }
-.figure-art .lilac-ink.ink,
-.figure-art text.lilac-ink {
+.figure-art .lilac-ink.ink {
   fill: var(--fig-lilac-ink);
   stroke: none;
 }
