@@ -28,13 +28,15 @@ export function FocusPicker({
   const inputId = useId();
   const cardId = useId();
   const toggle = useRef<HTMLButtonElement>(null);
-  const input = useRef<HTMLInputElement>(null);
+  const card = useRef<HTMLFormElement>(null);
 
   const minutes = clampFocusMinutes(Number.parseInt(text, 10), defaultMinutes);
 
   useEffect(() => {
     if (!open) return;
-    input.current?.focus();
+    // Focus the card, not the field: on phones focusing the field would
+    // pop up the number keyboard before the learner asks for it.
+    card.current?.focus();
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== "Escape") return;
       setOpen(false);
@@ -48,14 +50,16 @@ export function FocusPicker({
     <div className="flex flex-col items-end gap-2">
       {open && (
         <form
+          ref={card}
           id={cardId}
+          tabIndex={-1}
           aria-label="Focus session length"
           onSubmit={(event) => {
             event.preventDefault();
             setOpen(false);
             onStart(minutes);
           }}
-          className="rounded-card bg-surface shadow-card border-accent-strong/40 flex w-64 flex-col gap-3 border p-4"
+          className="rounded-card bg-surface shadow-card border-accent-strong/40 flex w-64 flex-col gap-3 border p-4 focus:outline-none"
         >
           <label htmlFor={inputId} className="font-semibold">
             How many minutes?
@@ -71,7 +75,6 @@ export function FocusPicker({
               <span aria-hidden="true">−</span>
             </button>
             <input
-              ref={input}
               id={inputId}
               type="number"
               inputMode="numeric"
