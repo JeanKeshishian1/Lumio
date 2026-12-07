@@ -1,0 +1,408 @@
+{
+  "id": "bio.general.t06",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c02",
+  "number": 6,
+  "title": "Prokaryotes and eukaryotes",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Two kinds of cells",
+        "body": "All cellular organisms fall into two groups by the structure of their cells:\n\n- **Prokaryotes** (\"before the nucleus\"): **bacteria**, including **cyanobacteria** (once called blue-green algae), and **archaea**. Their cells have **no nucleus**.\n- **Eukaryotes** (\"true nucleus\"): **protists, fungi, plants and animals**. Their DNA is enclosed in a **nucleus**.\n\nProkaryotes are the oldest organisms: fossils of them are about **3.5 billion years** old. Eukaryotes appeared much later, roughly 2 billion years ago."
+      },
+      {
+        "heading": "The prokaryotic cell",
+        "body": "A bacterial cell is small, usually **1–10 µm**, and simple:\n\n- **No nucleus.** Its DNA is a single **circular chromosome** lying in the cytoplasm in a region called the **nucleoid**. Many bacteria also carry small extra rings of DNA, **plasmids** (which may carry genes for antibiotic resistance).\n- **No membrane-bound organelles**: no mitochondria, chloroplasts, endoplasmic reticulum or Golgi apparatus. Respiration and photosynthesis happen on the **cell membrane** and its infoldings.\n- **Small ribosomes** (70S).\n- A rigid **cell wall** made of **murein** (peptidoglycan), often with a slimy **capsule** outside it.\n- Some have **flagella** for swimming and **pili** for attaching.\n\nBy shape, bacteria are **cocci** (round), **bacilli** (rods), **spirilla** (spirals) and **vibrios** (commas).\n\nBacteria reproduce by **binary fission**: the DNA is copied and the cell splits in two, in good conditions as often as every 20 minutes. In bad conditions some form tough **spores** that can survive boiling and drying; one cell forms one spore, so this is survival, not reproduction.\n\nBy nutrition, bacteria are **autotrophs** (photosynthetic, like cyanobacteria, or **chemosynthetic**, discovered by Sergei Winogradsky) or **heterotrophs**: **saprotrophs** that decompose dead matter, **parasites** that cause disease, and **symbionts** such as the nitrogen-fixing bacteria in legume root nodules."
+      },
+      {
+        "heading": "The eukaryotic cell",
+        "body": "Eukaryotic cells are larger, usually **10–100 µm**, and divided into compartments:\n\n- a **nucleus** with a double membrane, holding several **linear chromosomes** made of DNA and proteins;\n- **membrane-bound organelles**: endoplasmic reticulum, Golgi apparatus, lysosomes, **mitochondria**, and in plants **plastids**;\n- larger **ribosomes** (80S) and a **cytoskeleton**;\n- division by **mitosis** and, for sex cells, **meiosis**.\n\nCell walls differ: **cellulose** in plants, **chitin** in fungi, **none** in animals."
+      },
+      {
+        "heading": "Comparison and the endosymbiotic theory",
+        "body": "| Feature | Prokaryotes | Eukaryotes |\n|---|---|---|\n| Nucleus | None (nucleoid) | Present, double membrane |\n| DNA | One circular chromosome, plasmids | Several linear chromosomes with proteins |\n| Membrane organelles | None | ER, Golgi, mitochondria, plastids... |\n| Ribosomes | Smaller (70S) | Larger (80S) |\n| Cell wall | Murein (bacteria) | Cellulose (plants), chitin (fungi), none (animals) |\n| Size | 1–10 µm | 10–100 µm |\n| Division | Binary fission | Mitosis, meiosis |\n| Examples | Bacteria, cyanobacteria | Protists, fungi, plants, animals |\n\nThe **endosymbiotic theory** explains where mitochondria and chloroplasts came from: they descend from **prokaryotes that were engulfed** by an ancestral cell and lived on inside it. Evidence: they have their **own circular DNA**, **70S ribosomes** like bacteria, a **double membrane**, and they **divide by fission** on their own."
+      }
+    ],
+    "keyPoints": [
+      "Prokaryotes (bacteria, cyanobacteria, archaea) have no nucleus; eukaryotes (protists, fungi, plants, animals) do.",
+      "Prokaryotic DNA is one circular chromosome in the nucleoid, often with plasmids.",
+      "Prokaryotes lack membrane organelles, have 70S ribosomes and (bacteria) a murein cell wall.",
+      "Bacteria divide by binary fission; spores are for survival, not reproduction.",
+      "Eukaryotes have a nucleus, linear chromosomes, membrane organelles, 80S ribosomes and divide by mitosis.",
+      "Mitochondria and chloroplasts came from engulfed prokaryotes (endosymbiotic theory)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t06.f01",
+      "front": "Prokaryote",
+      "back": "Organism whose cells have no nucleus: bacteria, cyanobacteria, archaea."
+    },
+    {
+      "id": "bio.general.t06.f02",
+      "front": "Eukaryote",
+      "back": "Organism whose cells have a nucleus: protists, fungi, plants, animals."
+    },
+    {
+      "id": "bio.general.t06.f03",
+      "front": "Nucleoid",
+      "back": "Region of a bacterial cell holding its circular DNA."
+    },
+    {
+      "id": "bio.general.t06.f04",
+      "front": "Plasmid",
+      "back": "Small extra ring of DNA in bacteria."
+    },
+    {
+      "id": "bio.general.t06.f05",
+      "front": "Bacterial cell wall",
+      "back": "Murein (peptidoglycan)."
+    },
+    {
+      "id": "bio.general.t06.f06",
+      "front": "Ribosomes of prokaryotes / eukaryotes",
+      "back": "70S / 80S."
+    },
+    {
+      "id": "bio.general.t06.f07",
+      "front": "Binary fission",
+      "back": "Bacterial reproduction: copy the DNA, split in two."
+    },
+    {
+      "id": "bio.general.t06.f08",
+      "front": "Bacterial spores",
+      "back": "A survival form, one per cell; resistant to heat and drying."
+    },
+    {
+      "id": "bio.general.t06.f09",
+      "front": "Shapes of bacteria",
+      "back": "Cocci, bacilli, spirilla, vibrios."
+    },
+    {
+      "id": "bio.general.t06.f10",
+      "front": "Discoverer of chemosynthesis",
+      "back": "Sergei Winogradsky."
+    },
+    {
+      "id": "bio.general.t06.f11",
+      "front": "Cell walls of eukaryotes",
+      "back": "Cellulose (plants), chitin (fungi), none (animals)."
+    },
+    {
+      "id": "bio.general.t06.f12",
+      "front": "Endosymbiotic theory",
+      "back": "Mitochondria and chloroplasts came from engulfed prokaryotes."
+    },
+    {
+      "id": "bio.general.t06.f13",
+      "front": "Evidence for endosymbiosis",
+      "back": "Own circular DNA, 70S ribosomes, double membrane, fission."
+    },
+    {
+      "id": "bio.general.t06.f14",
+      "front": "Age of the oldest prokaryote fossils",
+      "back": "About 3.5 billion years."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t06.q01",
+      "type": "single",
+      "prompt": "Which organisms are prokaryotes?",
+      "options": [
+        {
+          "text": "Bacteria and cyanobacteria",
+          "explanation": "Right."
+        },
+        {
+          "text": "Fungi",
+          "explanation": "Eukaryotes."
+        },
+        {
+          "text": "Protists such as amoeba",
+          "explanation": "Eukaryotes."
+        },
+        {
+          "text": "Viruses",
+          "explanation": "Viruses have no cells at all."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Prokaryotes have cells without a nucleus.",
+      "difficulty": 1,
+      "tags": ["groups"]
+    },
+    {
+      "id": "bio.general.t06.q02",
+      "type": "matching",
+      "prompt": "Match each feature to the cell type.",
+      "pairs": [
+        {
+          "left": "Circular DNA in a nucleoid",
+          "right": "Prokaryotic"
+        },
+        {
+          "left": "Linear chromosomes in a nucleus",
+          "right": "Eukaryotic"
+        },
+        {
+          "left": "Murein cell wall",
+          "right": "Prokaryotic"
+        },
+        {
+          "left": "Mitochondria",
+          "right": "Eukaryotic"
+        }
+      ],
+      "explanation": "Prokaryotes lack a nucleus and membrane organelles.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t06.q03",
+      "type": "multiple",
+      "prompt": "Which structures can a bacterial cell have? Select all that apply.",
+      "options": [
+        {
+          "text": "Ribosomes",
+          "explanation": "Yes: 70S."
+        },
+        {
+          "text": "Plasmids",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Flagella",
+          "explanation": "Yes, in many bacteria."
+        },
+        {
+          "text": "Mitochondria",
+          "explanation": "No: respiration happens on the membrane."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Bacteria have no membrane-bound organelles.",
+      "difficulty": 2,
+      "tags": ["prokaryotes"]
+    },
+    {
+      "id": "bio.general.t06.q04",
+      "type": "true_false",
+      "prompt": "Bacteria have no nucleus.",
+      "answer": true,
+      "explanation": "True. Their DNA lies free in the nucleoid.",
+      "difficulty": 1,
+      "tags": ["prokaryotes"]
+    },
+    {
+      "id": "bio.general.t06.q05",
+      "type": "fill_blank",
+      "prompt": "Small extra rings of DNA in bacteria, which may carry antibiotic resistance genes, are called ___.",
+      "answer": ["plasmids", "plasmid"],
+      "explanation": "They are copied independently of the main chromosome.",
+      "difficulty": 2,
+      "tags": ["prokaryotes"]
+    },
+    {
+      "id": "bio.general.t06.q06",
+      "type": "single",
+      "prompt": "What is the main role of bacterial spores?",
+      "options": [
+        {
+          "text": "Surviving bad conditions",
+          "explanation": "Right: one cell forms one spore."
+        },
+        {
+          "text": "Reproduction in large numbers",
+          "explanation": "Bacteria reproduce by fission."
+        },
+        {
+          "text": "Sexual reproduction",
+          "explanation": "Spores are not gametes."
+        },
+        {
+          "text": "Photosynthesis",
+          "explanation": "Spores are dormant."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Spores survive boiling and drying, then germinate when conditions improve.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.general.t06.q07",
+      "type": "matching",
+      "prompt": "Match each bacterial shape to its name.",
+      "pairs": [
+        {
+          "left": "Round",
+          "right": "Coccus"
+        },
+        {
+          "left": "Rod",
+          "right": "Bacillus"
+        },
+        {
+          "left": "Spiral",
+          "right": "Spirillum"
+        },
+        {
+          "left": "Comma",
+          "right": "Vibrio"
+        }
+      ],
+      "explanation": "Shape is one way to identify bacteria.",
+      "difficulty": 1,
+      "tags": ["shapes"]
+    },
+    {
+      "id": "bio.general.t06.q08",
+      "type": "single",
+      "prompt": "Nodule bacteria on the roots of peas and beans are an example of…",
+      "options": [
+        {
+          "text": "Symbionts",
+          "explanation": "Right: they fix nitrogen for the plant and get food from it."
+        },
+        {
+          "text": "Parasites",
+          "explanation": "They help the plant."
+        },
+        {
+          "text": "Saprotrophs",
+          "explanation": "They live in living roots."
+        },
+        {
+          "text": "Chemosynthetic autotrophs",
+          "explanation": "They are heterotrophs that take sugars from the plant."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both partners benefit.",
+      "difficulty": 2,
+      "tags": ["nutrition"]
+    },
+    {
+      "id": "bio.general.t06.q09",
+      "type": "single",
+      "prompt": "Which cell wall material is typical of fungi?",
+      "options": [
+        {
+          "text": "Chitin",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cellulose",
+          "explanation": "That is plants."
+        },
+        {
+          "text": "Murein",
+          "explanation": "That is bacteria."
+        },
+        {
+          "text": "None",
+          "explanation": "Animal cells have no wall."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Chitin also builds the exoskeleton of arthropods.",
+      "difficulty": 2,
+      "tags": ["eukaryotes"]
+    },
+    {
+      "id": "bio.general.t06.q10",
+      "type": "multiple",
+      "prompt": "Which facts support the endosymbiotic origin of mitochondria? Select all that apply.",
+      "options": [
+        {
+          "text": "They have their own circular DNA",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They have ribosomes like bacterial ones",
+          "explanation": "Yes: 70S."
+        },
+        {
+          "text": "They divide by fission",
+          "explanation": "Yes."
+        },
+        {
+          "text": "They are found in all prokaryotes",
+          "explanation": "No: prokaryotes have no mitochondria."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Mitochondria look like bacteria living inside a cell.",
+      "difficulty": 3,
+      "tags": ["endosymbiosis"]
+    },
+    {
+      "id": "bio.general.t06.q11",
+      "type": "true_false",
+      "prompt": "Both prokaryotes and eukaryotes have ribosomes.",
+      "answer": true,
+      "explanation": "True. All cells make proteins, though prokaryotic ribosomes are smaller.",
+      "difficulty": 2,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.t06.q12",
+      "type": "single",
+      "prompt": "Which appeared first in the history of life?",
+      "options": [
+        {
+          "text": "Prokaryotes",
+          "explanation": "Right: about 3.5 billion years ago."
+        },
+        {
+          "text": "Eukaryotes",
+          "explanation": "About 2 billion years ago."
+        },
+        {
+          "text": "Plants",
+          "explanation": "Much later."
+        },
+        {
+          "text": "Animals",
+          "explanation": "Much later."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Eukaryotes arose from prokaryote ancestors.",
+      "difficulty": 2,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t06.q13",
+      "type": "numeric",
+      "prompt": "A bacterium divides every 20 minutes. How many bacteria come from one cell after 3 hours, if all survive?",
+      "answer": 512,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2",
+      "explanation": "3 hours = 9 divisions; 2⁹ = 512.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["Cellular forms of life (prokaryotes and eukaryotes)."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 4 and 22)",
+    "reviewedAt": "2026-12-07"
+  }
+}
