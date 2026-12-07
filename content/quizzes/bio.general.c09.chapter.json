@@ -1,0 +1,214 @@
+{
+  "id": "bio.general.c09.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.general.t25", "bio.general.t26", "bio.general.t27"],
+  "questions": [
+    {
+      "id": "bio.general.c09.chapter.q01",
+      "type": "single",
+      "prompt": "In which period of gametogenesis does meiosis happen?",
+      "options": [
+        {
+          "text": "Maturation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Multiplication",
+          "explanation": "That uses mitosis."
+        },
+        {
+          "text": "Growth",
+          "explanation": "DNA is copied, but there is no division."
+        },
+        {
+          "text": "Formation",
+          "explanation": "Spermatids only change shape."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Maturation halves the chromosome number.",
+      "difficulty": 2,
+      "tags": ["meiosis"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each cell to its genetic formula.",
+      "pairs": [
+        {
+          "left": "Primary spermatocyte",
+          "right": "2n4c"
+        },
+        {
+          "left": "Secondary spermatocyte",
+          "right": "n2c"
+        },
+        {
+          "left": "Spermatid",
+          "right": "nc"
+        }
+      ],
+      "explanation": "Meiosis I gives n2c, meiosis II gives nc.",
+      "difficulty": 3,
+      "tags": ["formula"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q03",
+      "type": "single",
+      "prompt": "An ovulated human oocyte is paused at metaphase II. What makes it finish meiosis?",
+      "options": [
+        {
+          "text": "Entry of a sperm",
+          "explanation": "Right."
+        },
+        {
+          "text": "Puberty",
+          "explanation": "That restarts meiosis I."
+        },
+        {
+          "text": "Menstruation",
+          "explanation": "No."
+        },
+        {
+          "text": "Reaching the uterus",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Without fertilisation, meiosis II is never finished.",
+      "difficulty": 3,
+      "tags": ["oogenesis"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q04",
+      "type": "numeric",
+      "prompt": "How many chromatids are in one human bivalent?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 * 2",
+      "explanation": "Two homologous chromosomes, each with two sister chromatids.",
+      "difficulty": 3,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q05",
+      "type": "true_false",
+      "prompt": "Crossing over during spermatogenesis means that no two sperm from one man are likely to be genetically the same.",
+      "answer": true,
+      "explanation": "True. Crossing over and independent assortment make each gamete unique.",
+      "difficulty": 2,
+      "tags": ["variation"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q06",
+      "type": "ordering",
+      "prompt": "Put these events of human oogenesis in order.",
+      "items": [
+        "Oogonia multiply in the fetal ovary",
+        "Primary oocytes pause in prophase I",
+        "One oocyte finishes meiosis I before ovulation",
+        "The secondary oocyte is ovulated",
+        "Meiosis II ends at fertilisation"
+      ],
+      "explanation": "Oogenesis can span decades.",
+      "difficulty": 2,
+      "tags": ["oogenesis"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q07",
+      "type": "single",
+      "prompt": "Why must gametes be formed by meiosis rather than mitosis?",
+      "options": [
+        {
+          "text": "So the zygote gets 2n, not 4n, chromosomes",
+          "explanation": "Right."
+        },
+        {
+          "text": "So gametes can swim",
+          "explanation": "Not related."
+        },
+        {
+          "text": "So gametes have more DNA",
+          "explanation": "They have less."
+        },
+        {
+          "text": "Because mitosis can't happen in gonads",
+          "explanation": "Spermatogonia divide by mitosis there."
+        }
+      ],
+      "answer": 0,
+      "explanation": "n + n = 2n keeps the number constant.",
+      "difficulty": 2,
+      "tags": ["meiosis"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q08",
+      "type": "multiple",
+      "prompt": "Which differ between spermatogenesis and oogenesis? Select all that apply.",
+      "options": [
+        {
+          "text": "Number of functional gametes from one primary cell",
+          "explanation": "Yes: four vs one."
+        },
+        {
+          "text": "Presence of a formation period",
+          "explanation": "Yes: only in males."
+        },
+        {
+          "text": "Use of meiosis",
+          "explanation": "No: both use meiosis."
+        },
+        {
+          "text": "Formation of polar bodies",
+          "explanation": "Yes: only in oogenesis."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Both halve the chromosome number by meiosis.",
+      "difficulty": 3,
+      "tags": ["comparison"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q09",
+      "type": "single",
+      "prompt": "Which event of meiosis I is the main cause of the reduction in chromosome number?",
+      "options": [
+        {
+          "text": "Separation of homologous chromosomes",
+          "explanation": "Right."
+        },
+        {
+          "text": "Crossing over",
+          "explanation": "It mixes alleles but doesn't reduce number."
+        },
+        {
+          "text": "Separation of sister chromatids",
+          "explanation": "That is meiosis II."
+        },
+        {
+          "text": "DNA replication",
+          "explanation": "That doubles DNA."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Each daughter cell gets one of each pair.",
+      "difficulty": 2,
+      "tags": ["meiosis"]
+    },
+    {
+      "id": "bio.general.c09.chapter.q10",
+      "type": "fill_blank",
+      "prompt": "The point where crossing over took place, seen in late prophase I, is called a ___.",
+      "answer": ["chiasma", "chiasmata"],
+      "explanation": "Chiasmata hold the homologues together until anaphase I.",
+      "difficulty": 2,
+      "tags": ["bivalent"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
