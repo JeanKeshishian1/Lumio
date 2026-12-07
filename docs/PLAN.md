@@ -200,6 +200,20 @@ from `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` and `VAPID_SUBJECT` (generate with
 Reminders card on Me turns them on, sends a test and turns them off; on iPhone
 in Safari it explains installing first.
 
+How reminders run (row 23, rules in `lib/domain/reminders.ts`): one Cron Trigger
+every 5 minutes runs `jobs/reminders.ts` for every profile with a push device.
+The day's times are picked with a random source seeded by the account and the
+local date, so every run of the day agrees on the same times; spare minutes in
+the window are spread at random, then the 90 minute gaps are added. A reminder is
+skipped (not sent) when the job reaches it more than 30 minutes late, or when the
+learner did something counted in the last 60 minutes. The task is picked at send
+time (`lib/reminders/task.ts`): a due review question first, else a question from
+an "up next" topic. The notification opens `/quick/[id]`, one question with its
+explanation; the answer counts for the streak and moves the review item like any
+review answer. The streak saver is one extra row at 21:00 (or the next run after
+it) when nothing counted today. The learner sets the window and count (0 to 6)
+under Me, Reminders (`/me/reminders`).
+
 ### 3.6 Streak and freezes
 - **Day** = calendar day in the learner's time zone (stored IANA zone, e.g. `Europe/Oslo`).
 - A day **counts** when at least one of these happens: read a topic explanation
@@ -211,7 +225,7 @@ in Safari it explains installing first.
   - not counted, freeze available → freeze used automatically, day = `frozen`,
     streak kept (not increased); the learner sees a gentle "Lumi used a freeze" card;
   - not counted, no freezes → day = `missed`, streak resets to 0.
-- The close runs from an hourly cron and is idempotent (keyed by date). The app
+- The close runs from a cron every 5 minutes and is idempotent (keyed by date). The app
   also runs the same check on open, so a missed cron run can't lose a streak.
 - Longest streak is kept for badges.
 - How it runs (rules in `lib/domain/streak.ts`): counted days are read from what
@@ -254,7 +268,7 @@ Inspired by the warm "summary card" reference:
   Lumi in the mood of the day (`lib/domain/today.ts`), exam countdown chips from
   the profile's exam dates, streak card, an "up next" card per subject (both run in
   parallel), review due card and the level card. The daily goal ring arrives with
-  the study schedule (row 24), the next reminder time with reminders (row 23).
+  the study schedule (row 24), the next reminder time with reminders (row 23, still to add to Today).
 
 ### 3.9 Practical tools
 - **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
@@ -442,7 +456,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `xp_events` | source, amount, created_at |
 | `badges` | badge_id, earned_at |
 | `push_subscriptions` | endpoint (PK), p256dh, auth, device_label, created_at, last_sent_at |
-| `scheduled_reminders` | id, send_at (UTC), local_date, task ref, sent_at, opened_at, skipped |
+| `reminders` | id, local_date, kind (daily/saver), send_at (UTC), sent_at, skipped_at, item_id, url, done_at |
 | `pomodoro_sessions` | started_at, minutes, completed |
 
 Progress percentages are computed, not stored (`lib/domain/progress.ts`):
@@ -506,10 +520,8 @@ which includes calculations) to settle tone and format, then section by section.
 
 | Job | Schedule | Does |
 |---|---|---|
-| `close-day` | hourly | If the learner's local date has rolled over, close every unclosed past day (streak/freeze rules in 3.6). Idempotent. |
-| `plan-reminders` | hourly | If today's local reminders aren't planned yet, pick random times in the window and insert rows. |
-| `send-reminders` | every 5 min | Send due, unsent, unskipped reminders via Web Push (VAPID); pick the task at send time. |
-| `streak-saver` | every 15 min | At ~21:00 local, if nothing counted today and none sent yet, send one nudge. |
+| `close-day` | every 5 min | If the learner's local date has rolled over, close every unclosed past day (streak/freeze rules in 3.6). Idempotent. |
+| `reminders` | every 5 min | Plan today's random times (seeded per day, so every run agrees), add the 21:00 streak saver if nothing counted, then claim and send due reminders via Web Push, picking the task at send time. |
 
 All rule logic (streak close, freeze use, reminder time picking, review scheduling, study schedule,
 ladder unlocks, XP/levels) lives in pure TypeScript functions in `lib/domain/`,
