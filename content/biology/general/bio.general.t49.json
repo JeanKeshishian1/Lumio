@@ -1,0 +1,445 @@
+{
+  "id": "bio.general.t49",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c17",
+  "number": 49,
+  "title": "Methods of human genetics",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Why humans are hard to study",
+        "body": "The laws of heredity apply to humans just as to peas, but human genetics needs its own **methods**, because:\n\n- experimental crosses are impossible;\n- families have **few children**;\n- one generation takes about **25–30 years**;\n- humans have many chromosomes (**46**) and genes;\n- living conditions vary a great deal between people.\n\nSo geneticists study families, twins, body chemistry and chromosomes. The four classic methods are the **genealogical**, **twin**, **biochemical** and **cytogenetic** methods."
+      },
+      {
+        "heading": "Genealogical method",
+        "body": "The **genealogical** method is the study of **pedigrees** (family trees). It was introduced by **Francis Galton** in the 19th century. A pedigree is drawn with standard symbols: a **square** for a male, a **circle** for a female, a **filled** symbol for an affected person, and an **arrow** pointing to the **proband**, the person whose family is being studied.\n\nThe pattern in the tree shows the **type of inheritance**:\n\n| Type | Typical pattern | Examples |\n| --- | --- | --- |\n| Autosomal dominant | In every generation; both sexes; an affected child has an affected parent | Polydactyly, Marfan syndrome |\n| Autosomal recessive | Skips generations; healthy carrier parents; more common in cousin marriages | Albinism, phenylketonuria |\n| X-linked recessive | Mostly males, via carrier mothers; never father to son | Haemophilia, colour blindness |\n| Y-linked | From father to all sons only | Rare |\n\nThe method also lets doctors estimate the **risk** for future children in medical genetic counselling."
+      },
+      {
+        "heading": "Twin method",
+        "body": "The **twin** method compares the two kinds of twins:\n\n- **monozygotic** (identical) twins come from **one zygote**, have the **same genotype** and are always the same sex;\n- **dizygotic** (fraternal) twins come from **two eggs** fertilised by two sperm and share about **half** their genes, like ordinary siblings.\n\n**Concordance** is the percentage of twin pairs in which **both** twins have the trait; **discordance** is when only one has it. If concordance is much higher in monozygotic than in dizygotic twins, the trait depends strongly on **heredity**. If it is similar, the **environment** matters more.\n\nThe share of heredity can be estimated with **Holzinger's formula**:\n\n*H* = (C_MZ − C_DZ) / (100% − C_DZ)\n\nAn *H* close to 1 means mostly heredity; close to 0, mostly environment."
+      },
+      {
+        "heading": "Biochemical method",
+        "body": "The **biochemical** method detects **metabolic** (enzyme) **disorders** by measuring substances in **blood** or **urine**. Many gene mutations damage one enzyme, so its substrate builds up or its product is missing.\n\nIn **phenylketonuria** (PKU) the enzyme that converts phenylalanine to tyrosine is faulty, so phenylalanine accumulates and harms the developing brain. **Newborn screening** finds it in the first days of life, and a special low-phenylalanine diet prevents the damage. This shows that a hereditary disease can sometimes be treated by changing the environment.\n\nThe method can also find **heterozygous carriers** of some recessive alleles."
+      },
+      {
+        "heading": "Cytogenetic method",
+        "body": "The **cytogenetic** method studies **chromosomes** under the microscope. Cultured blood cells (lymphocytes) are stopped in **metaphase** of mitosis with **colchicine**, then stained, and the chromosomes are arranged as a **karyotype**. The normal human karyotype is **46** chromosomes: 44 autosomes plus XX or XY.\n\nIt reveals **genome** and **chromosomal** mutations, such as Down syndrome (47, +21), Klinefelter syndrome (47, XXY), Turner syndrome (45, X0) and cri-du-chat (deletion in chromosome 5).\n\nA quick related test counts **sex chromatin** (Barr bodies): the number of Barr bodies in a cell is the number of X chromosomes **minus one**.\n\nOther methods add to these four: the **population-statistical** method (allele frequencies), **molecular** DNA analysis and **prenatal** diagnosis, such as amniocentesis."
+      }
+    ],
+    "keyPoints": [
+      "Humans can't be crossed experimentally, have few children and long generations, so special methods are used.",
+      "Genealogical method: pedigree analysis (Galton) shows the type of inheritance.",
+      "Twin method compares concordance in monozygotic and dizygotic twins; Holzinger's H = (C_MZ − C_DZ)/(100 − C_DZ).",
+      "Biochemical method finds metabolic disorders such as PKU in blood or urine.",
+      "Cytogenetic method studies the karyotype in metaphase and finds genome and chromosomal mutations.",
+      "Barr bodies = number of X chromosomes − 1."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t49.f01",
+      "front": "Four classic methods of human genetics",
+      "back": "Genealogical, twin, biochemical, cytogenetic."
+    },
+    {
+      "id": "bio.general.t49.f02",
+      "front": "Genealogical method",
+      "back": "Analysis of pedigrees (family trees)."
+    },
+    {
+      "id": "bio.general.t49.f03",
+      "front": "Proband",
+      "back": "The person whose pedigree is being studied (marked by an arrow)."
+    },
+    {
+      "id": "bio.general.t49.f04",
+      "front": "Autosomal recessive pattern",
+      "back": "Skips generations; healthy carrier parents."
+    },
+    {
+      "id": "bio.general.t49.f05",
+      "front": "X-linked recessive pattern",
+      "back": "Mostly males, via carrier mothers; never father to son."
+    },
+    {
+      "id": "bio.general.t49.f06",
+      "front": "Monozygotic twins",
+      "back": "From one zygote; same genotype and sex."
+    },
+    {
+      "id": "bio.general.t49.f07",
+      "front": "Dizygotic twins",
+      "back": "From two eggs; share about half their genes."
+    },
+    {
+      "id": "bio.general.t49.f08",
+      "front": "Concordance",
+      "back": "% of twin pairs where both have the trait."
+    },
+    {
+      "id": "bio.general.t49.f09",
+      "front": "Holzinger's formula",
+      "back": "H = (C_MZ − C_DZ) / (100% − C_DZ)."
+    },
+    {
+      "id": "bio.general.t49.f10",
+      "front": "Biochemical method",
+      "back": "Finds metabolic disorders by testing blood or urine."
+    },
+    {
+      "id": "bio.general.t49.f11",
+      "front": "Phenylketonuria treatment",
+      "back": "A low-phenylalanine diet from birth."
+    },
+    {
+      "id": "bio.general.t49.f12",
+      "front": "Cytogenetic method",
+      "back": "Microscope study of the karyotype in metaphase."
+    },
+    {
+      "id": "bio.general.t49.f13",
+      "front": "Number of Barr bodies",
+      "back": "Number of X chromosomes minus one."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t49.e01",
+      "prompt": "For a trait, concordance is 80% in monozygotic twins and 20% in dizygotic twins. Use Holzinger's formula to find H.",
+      "answer": 0.75,
+      "unit": "",
+      "tolerance": 0.005,
+      "check": "(80 - 20) / (100 - 20)",
+      "hints": ["H = (C_MZ − C_DZ) / (100 − C_DZ).", "60 / 80."],
+      "solution": "1. C_MZ − C_DZ = 80 − 20 = 60.\n2. 100 − C_DZ = 80.\n3. H = 60 / 80 = **0.75**: heredity plays the main role."
+    },
+    {
+      "id": "bio.general.t49.e02",
+      "prompt": "Concordance for a trait is 60% in monozygotic twins and 30% in dizygotic twins. Find the share of heredity as a percentage, to the nearest whole number.",
+      "answer": 43,
+      "unit": "%",
+      "tolerance": 0.5,
+      "check": "(60 - 30) / (100 - 30) * 100",
+      "hints": ["H = 30 / 70.", "Multiply by 100."],
+      "solution": "1. H = (60 − 30) / (100 − 30) = 30 / 70 ≈ 0.43.\n2. That is about **43%**, so the environment matters more."
+    },
+    {
+      "id": "bio.general.t49.e03",
+      "prompt": "In a study of 50 pairs of monozygotic twins, both twins had the trait in 40 pairs. What is the concordance, in percent?",
+      "answer": 80,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "40 / 50 * 100",
+      "hints": ["Concordant pairs / all pairs × 100."],
+      "solution": "40 / 50 × 100 = **80%**."
+    },
+    {
+      "id": "bio.general.t49.e04",
+      "prompt": "Two healthy parents have a child with albinism (autosomal recessive). What is the probability, in percent, that their next child has albinism?",
+      "answer": 25,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 4",
+      "hints": [
+        "Both parents must be carriers, Aa.",
+        "Aa × Aa gives aa in 1 of 4."
+      ],
+      "solution": "1. Both parents are Aa.\n2. Aa × Aa → 1 AA : 2 Aa : 1 aa.\n3. P(aa) = **25%**."
+    },
+    {
+      "id": "bio.general.t49.e05",
+      "prompt": "A mother carries haemophilia (XᴴXʰ) and the father is healthy. What is the probability, in percent, that one of their sons has haemophilia?",
+      "answer": 50,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100 / 2",
+      "hints": [
+        "Sons get their X from the mother.",
+        "Half her X chromosomes carry h."
+      ],
+      "solution": "1. Sons are XᴴY or XʰY in equal shares.\n2. P(affected son) = **50%**."
+    },
+    {
+      "id": "bio.general.t49.e06",
+      "prompt": "How many Barr bodies are in the cells of a woman with karyotype 47, XXX?",
+      "answer": 2,
+      "unit": "Barr bodies",
+      "tolerance": 0,
+      "check": "3 - 1",
+      "hints": ["Barr bodies = X chromosomes − 1."],
+      "solution": "3 − 1 = **2** Barr bodies."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t49.q01",
+      "type": "multiple",
+      "prompt": "Why is human heredity hard to study? Select all that apply.",
+      "options": [
+        {
+          "text": "Experimental crosses are impossible",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Families have few children",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Generations are long",
+          "explanation": "Yes: about 25–30 years."
+        },
+        {
+          "text": "Humans have no genes on autosomes",
+          "explanation": "False."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Hence the special methods.",
+      "difficulty": 1,
+      "tags": ["difficulties"]
+    },
+    {
+      "id": "bio.general.t49.q02",
+      "type": "matching",
+      "prompt": "Match each method to what it studies.",
+      "pairs": [
+        {
+          "left": "Genealogical",
+          "right": "Pedigrees"
+        },
+        {
+          "left": "Twin",
+          "right": "Concordance in MZ and DZ twins"
+        },
+        {
+          "left": "Biochemical",
+          "right": "Enzymes and metabolites in blood or urine"
+        },
+        {
+          "left": "Cytogenetic",
+          "right": "The karyotype"
+        }
+      ],
+      "explanation": "The four classic methods.",
+      "difficulty": 2,
+      "tags": ["methods"]
+    },
+    {
+      "id": "bio.general.t49.q03",
+      "type": "single",
+      "prompt": "A trait skips a generation and appears in children of two healthy parents. Which inheritance does this suggest?",
+      "options": [
+        {
+          "text": "Autosomal recessive",
+          "explanation": "Right: the parents are carriers."
+        },
+        {
+          "text": "Autosomal dominant",
+          "explanation": "It appears in every generation."
+        },
+        {
+          "text": "Y-linked",
+          "explanation": "It passes from father to all sons."
+        },
+        {
+          "text": "No inheritance at all",
+          "explanation": "The pattern is typical of recessive inheritance."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Healthy carrier parents are the hallmark.",
+      "difficulty": 2,
+      "tags": ["pedigree"]
+    },
+    {
+      "id": "bio.general.t49.q04",
+      "type": "single",
+      "prompt": "Which pattern points to X-linked recessive inheritance?",
+      "options": [
+        {
+          "text": "Mostly males are affected, through carrier mothers",
+          "explanation": "Right."
+        },
+        {
+          "text": "Fathers pass it to all their sons",
+          "explanation": "That is Y-linked."
+        },
+        {
+          "text": "Both sexes equally in every generation",
+          "explanation": "That is autosomal dominant."
+        },
+        {
+          "text": "Only females are affected",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Haemophilia and colour blindness are examples.",
+      "difficulty": 2,
+      "tags": ["pedigree"]
+    },
+    {
+      "id": "bio.general.t49.q05",
+      "type": "fill_blank",
+      "prompt": "In a pedigree, the person whose family is studied is called the ___.",
+      "answer": ["proband"],
+      "explanation": "Marked with an arrow.",
+      "difficulty": 1,
+      "tags": ["pedigree"]
+    },
+    {
+      "id": "bio.general.t49.q06",
+      "type": "true_false",
+      "prompt": "Dizygotic twins share the same genotype.",
+      "answer": false,
+      "explanation": "False. They are like ordinary siblings and share about half their genes.",
+      "difficulty": 2,
+      "tags": ["twins"]
+    },
+    {
+      "id": "bio.general.t49.q07",
+      "type": "single",
+      "prompt": "Concordance for a trait is 30% in MZ twins and 28% in DZ twins. What does this mean?",
+      "options": [
+        {
+          "text": "The environment matters most",
+          "explanation": "Right: the values are almost equal."
+        },
+        {
+          "text": "The trait is purely hereditary",
+          "explanation": "Then MZ concordance would be far higher."
+        },
+        {
+          "text": "The trait is X-linked",
+          "explanation": "Twins don't show that."
+        },
+        {
+          "text": "The trait is a chromosomal mutation",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "H ≈ (30 − 28)/(100 − 28) ≈ 0.03.",
+      "difficulty": 3,
+      "tags": ["twins"]
+    },
+    {
+      "id": "bio.general.t49.q08",
+      "type": "numeric",
+      "prompt": "C_MZ = 90% and C_DZ = 40%. What is H by Holzinger's formula?",
+      "answer": 0.83,
+      "unit": "",
+      "tolerance": 0.005,
+      "check": "(90 - 40) / (100 - 40)",
+      "explanation": "50 / 60 ≈ 0.83.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t49.q09",
+      "type": "single",
+      "prompt": "Which disease is found by newborn screening with the biochemical method?",
+      "options": [
+        {
+          "text": "Phenylketonuria",
+          "explanation": "Right."
+        },
+        {
+          "text": "Down syndrome",
+          "explanation": "That needs the cytogenetic method."
+        },
+        {
+          "text": "Turner syndrome",
+          "explanation": "Cytogenetic."
+        },
+        {
+          "text": "Cri-du-chat",
+          "explanation": "Cytogenetic."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Phenylalanine builds up in the blood.",
+      "difficulty": 2,
+      "tags": ["biochemical"]
+    },
+    {
+      "id": "bio.general.t49.q10",
+      "type": "single",
+      "prompt": "Why is colchicine used to prepare a karyotype?",
+      "options": [
+        {
+          "text": "It stops cells in metaphase, when chromosomes are clearest",
+          "explanation": "Right."
+        },
+        {
+          "text": "It stains the chromosomes",
+          "explanation": "Stains are added later."
+        },
+        {
+          "text": "It makes extra chromosomes",
+          "explanation": "Not in this short treatment."
+        },
+        {
+          "text": "It kills bacteria in the culture",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It blocks the spindle.",
+      "difficulty": 2,
+      "tags": ["cytogenetic"]
+    },
+    {
+      "id": "bio.general.t49.q11",
+      "type": "matching",
+      "prompt": "Match each karyotype to the syndrome.",
+      "pairs": [
+        {
+          "left": "47, +21",
+          "right": "Down syndrome"
+        },
+        {
+          "left": "47, XXY",
+          "right": "Klinefelter syndrome"
+        },
+        {
+          "left": "45, X0",
+          "right": "Turner syndrome"
+        }
+      ],
+      "explanation": "All are found by the cytogenetic method.",
+      "difficulty": 3,
+      "tags": ["karyotypes"]
+    },
+    {
+      "id": "bio.general.t49.q12",
+      "type": "true_false",
+      "prompt": "A normal man's cells have no Barr bodies.",
+      "answer": true,
+      "explanation": "True. One X − 1 = 0.",
+      "difficulty": 2,
+      "tags": ["Barr body"]
+    }
+  ],
+  "sources": [
+    "Human genetics investigation methods (genealogical, twins, biochemical, cytogenetic)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 12 and 13, and Thompson & Thompson Genetics in Medicine, chapters 5 and 7)",
+    "reviewedAt": "2026-12-07"
+  }
+}
