@@ -272,7 +272,13 @@ Inspired by the warm "summary card" reference:
 
 ### 3.9 Practical tools
 - **Pomodoro**: 25/5 by default (configurable), floating mini-timer on topic pages,
-  counts toward XP; optional gentle sound.
+  counts toward XP; optional gentle sound. How it runs (row 25): the timer is a
+  saved state in localStorage (`lib/pomodoro/store.ts`, rules in
+  `lib/domain/pomodoro.ts`), so it keeps going across pages and reloads; it
+  floats on topic pages (and their flashcards, exercises and quiz). A focus
+  session that runs to the end is saved once in `pomodoro_sessions` (the server
+  checks it really ran that long) and is worth 15 XP; the chime is made with Web
+  Audio. Lengths and sound are under Me, Focus timer (`/me/focus`).
 - **Exam countdown and study plan**: see section 3.10. Shown on Today and Progress.
 - **Progress screen**: bars for each subject, section, chapter and topic; a checklist
   view of the whole syllabus; weekly activity chart; mistakes by section.
@@ -472,7 +478,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `badges` | badge_id, earned_at |
 | `push_subscriptions` | endpoint (PK), p256dh, auth, device_label, created_at, last_sent_at |
 | `reminders` | id, local_date, kind (daily/saver), send_at (UTC), sent_at, skipped_at, item_id, url, done_at |
-| `pomodoro_sessions` | started_at, minutes, completed |
+| `pomodoro_sessions` | started_at (PK with user), minutes, topic_id, finished_at (finished focus sessions only) |
 
 Progress percentages are computed, not stored (`lib/domain/progress.ts`):
 - topic = steps done / steps (explanation, exercises if it has calculations, quiz);
