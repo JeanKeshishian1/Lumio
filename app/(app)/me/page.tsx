@@ -52,6 +52,22 @@ export default async function MePage() {
         <ul className="rounded-card bg-surface shadow-card flex flex-col p-2">
           <li>
             <Link
+              href="/me/reminders"
+              className="hover:bg-surface-sunken flex min-h-14 items-center justify-between rounded-2xl px-4"
+            >
+              <span className="flex flex-col">
+                <span className="font-semibold">Reminders</span>
+                <span className="text-muted text-sm">
+                  When Lumi may nudge you, and how often
+                </span>
+              </span>
+              <span aria-hidden="true" className="text-muted">
+                ›
+              </span>
+            </Link>
+          </li>
+          <li>
+            <Link
               href="/me/appearance"
               className="hover:bg-surface-sunken flex min-h-14 items-center justify-between rounded-2xl px-4"
             >
