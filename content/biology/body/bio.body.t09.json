@@ -1,0 +1,391 @@
+{
+  "id": "bio.body.t09",
+  "subjectId": "bio",
+  "sectionId": "bio.body",
+  "chapterId": "bio.body.c03",
+  "number": 9,
+  "title": "Cardiovascular system",
+  "subtopics": ["The heart structures.", "Large and small circulations."],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure of the heart",
+        "body": "The **heart** is a hollow muscular organ about the size of a fist (roughly 250–350 g). It lies in the chest between the lungs, a little to the left, inside a protective sac, the **pericardium**. Its wall has three layers: the outer **epicardium**, the thick muscular **myocardium** (made of cardiac muscle), and the inner lining, the **endocardium**.\n\nThe heart has **four chambers**: two **atria** above, which receive blood, and two **ventricles** below, which pump it out. A solid wall, the **septum**, separates the right half (oxygen-poor blood) from the left half (oxygen-rich blood). The **left ventricle** has the thickest wall, because it pumps blood round the whole body.\n\n**Valves** keep blood flowing one way:\n\n| Valve | Where | Stops blood flowing back into |\n|---|---|---|\n| Tricuspid (3 flaps) | right atrium → right ventricle | right atrium |\n| Bicuspid, or mitral (2 flaps) | left atrium → left ventricle | left atrium |\n| Pulmonary (semilunar) | right ventricle → pulmonary trunk | right ventricle |\n| Aortic (semilunar) | left ventricle → aorta | left ventricle |\n\nTendon-like cords tie the flaps of the atrioventricular valves to small muscles in the ventricles, so the flaps can't turn inside out. The heart muscle gets its own blood from the **coronary arteries**."
+      },
+      {
+        "heading": "How the heart works",
+        "body": "At about 75 beats a minute, one **cardiac cycle** lasts about **0.8 s**:\n\n1. **Atrial contraction** (systole), 0.1 s: atria push blood into the ventricles.\n2. **Ventricular contraction**, 0.3 s: the atrioventricular valves shut, the semilunar valves open, and blood goes into the aorta and pulmonary trunk.\n3. **General relaxation** (diastole), 0.4 s: the chambers fill again.\n\nSo each chamber rests longer than it works, which is one reason the heart doesn't tire.\n\nThe heart beats on its own (**automaticity**): impulses start in the **sinoatrial node** (the pacemaker) in the wall of the right atrium. Nerves and hormones adjust the rate: sympathetic nerves and **adrenaline** speed it up; the parasympathetic **vagus nerve** slows it down. At rest each ventricle pumps about 70 mL per beat, about **5 litres a minute**."
+      },
+      {
+        "heading": "Blood vessels",
+        "body": "- **Arteries** carry blood **away from** the heart. Their walls are thick, elastic and muscular, to stand high pressure. The wave of stretch along them is the **pulse**.\n- **Capillaries** are the narrowest vessels, with walls **one cell thick**. Here gases, nutrients and wastes are exchanged with the tissues. Blood flows slowest here, which leaves time for exchange.\n- **Veins** carry blood **towards** the heart. Their walls are thinner, pressure is low, and many veins (especially in the legs) have **valves**; contracting skeletal muscles squeeze them and help push blood up.\n\nBlood pressure is highest in the aorta and falls along the vessels; in a healthy adult it is about **120/80 mm Hg** in the arm (systolic/diastolic)."
+      },
+      {
+        "heading": "Systemic and pulmonary circulation",
+        "body": "Blood moves in two circuits, first described by **William Harvey** (1628).\n\n**Systemic (large) circulation**: **left ventricle** → **aorta** → arteries → capillaries of all organs (blood gives up O₂ and takes up CO₂) → veins → **superior and inferior venae cavae** → **right atrium**. It delivers oxygen and nutrients to the whole body.\n\n**Pulmonary (small) circulation**: **right ventricle** → **pulmonary arteries** → lung capillaries (blood takes up O₂ and gives off CO₂) → **pulmonary veins** → **left atrium**.\n\nNote the exception: **pulmonary arteries carry oxygen-poor blood**, and **pulmonary veins carry oxygen-rich blood**. Vessels are named by direction, not by the blood in them.\n\n**Keeping the heart healthy**: regular exercise, no smoking, little salt, a healthy weight. **First aid for bleeding**: for spurting bright red (arterial) bleeding from a limb, press hard and, if needed, apply a tourniquet above the wound and note the time; for steady dark (venous) bleeding, use a firm pressure bandage on the wound; then get medical help."
+      }
+    ],
+    "keyPoints": [
+      "The heart has four chambers: two atria receive blood, two ventricles pump it; the left ventricle wall is the thickest.",
+      "Tricuspid and bicuspid (mitral) valves lie between atria and ventricles; semilunar valves guard the aorta and pulmonary trunk.",
+      "A cardiac cycle (0.8 s) is atrial systole 0.1 s, ventricular systole 0.3 s, general diastole 0.4 s. The sinoatrial node sets the rhythm.",
+      "Arteries carry blood away from the heart, veins towards it; capillaries, one cell thick, exchange substances.",
+      "Systemic circuit: left ventricle → aorta → body → venae cavae → right atrium. Pulmonary circuit: right ventricle → lungs → left atrium.",
+      "Pulmonary arteries carry oxygen-poor blood; pulmonary veins carry oxygen-rich blood."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.body.t09.f01",
+      "front": "Chambers of the heart",
+      "back": "Right and left atria; right and left ventricles."
+    },
+    {
+      "id": "bio.body.t09.f02",
+      "front": "Chamber with the thickest wall",
+      "back": "The left ventricle."
+    },
+    {
+      "id": "bio.body.t09.f03",
+      "front": "Pericardium",
+      "back": "The protective sac around the heart."
+    },
+    {
+      "id": "bio.body.t09.f04",
+      "front": "Valve between right atrium and ventricle",
+      "back": "Tricuspid valve."
+    },
+    {
+      "id": "bio.body.t09.f05",
+      "front": "Valve between left atrium and ventricle",
+      "back": "Bicuspid (mitral) valve."
+    },
+    {
+      "id": "bio.body.t09.f06",
+      "front": "Semilunar valves",
+      "back": "Pulmonary and aortic valves, at the exits of the ventricles."
+    },
+    {
+      "id": "bio.body.t09.f07",
+      "front": "Coronary arteries",
+      "back": "Supply the heart muscle itself with blood."
+    },
+    {
+      "id": "bio.body.t09.f08",
+      "front": "Length of a cardiac cycle at 75 beats/min",
+      "back": "About 0.8 s."
+    },
+    {
+      "id": "bio.body.t09.f09",
+      "front": "Phases of the cardiac cycle",
+      "back": "Atrial systole 0.1 s, ventricular systole 0.3 s, diastole 0.4 s."
+    },
+    {
+      "id": "bio.body.t09.f10",
+      "front": "Pacemaker of the heart",
+      "back": "The sinoatrial node in the right atrium wall."
+    },
+    {
+      "id": "bio.body.t09.f11",
+      "front": "Arteries vs veins",
+      "back": "Arteries: away from the heart, thick walls. Veins: towards it, thin walls, valves."
+    },
+    {
+      "id": "bio.body.t09.f12",
+      "front": "Capillary wall",
+      "back": "One cell thick; site of exchange."
+    },
+    {
+      "id": "bio.body.t09.f13",
+      "front": "Systemic circulation",
+      "back": "Left ventricle → aorta → organs → venae cavae → right atrium."
+    },
+    {
+      "id": "bio.body.t09.f14",
+      "front": "Pulmonary circulation",
+      "back": "Right ventricle → pulmonary arteries → lungs → pulmonary veins → left atrium."
+    },
+    {
+      "id": "bio.body.t09.f15",
+      "front": "Normal blood pressure",
+      "back": "About 120/80 mm Hg."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.body.t09.q01",
+      "type": "single",
+      "prompt": "Which chamber of the heart has the thickest wall?",
+      "options": [
+        {
+          "text": "Left ventricle",
+          "explanation": "Right: it pumps blood round the whole body."
+        },
+        {
+          "text": "Right ventricle",
+          "explanation": "It pumps only to the nearby lungs."
+        },
+        {
+          "text": "Left atrium",
+          "explanation": "Atria have thin walls."
+        },
+        {
+          "text": "Right atrium",
+          "explanation": "Atria have thin walls."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Wall thickness matches the work each chamber does.",
+      "difficulty": 1,
+      "tags": ["heart"]
+    },
+    {
+      "id": "bio.body.t09.q02",
+      "type": "matching",
+      "prompt": "Match each valve to its position.",
+      "pairs": [
+        {
+          "left": "Tricuspid",
+          "right": "Between right atrium and right ventricle"
+        },
+        {
+          "left": "Bicuspid (mitral)",
+          "right": "Between left atrium and left ventricle"
+        },
+        {
+          "left": "Aortic",
+          "right": "Between left ventricle and aorta"
+        },
+        {
+          "left": "Pulmonary",
+          "right": "Between right ventricle and pulmonary trunk"
+        }
+      ],
+      "explanation": "Valves make blood flow in one direction only.",
+      "difficulty": 2,
+      "tags": ["valves"]
+    },
+    {
+      "id": "bio.body.t09.q03",
+      "type": "true_false",
+      "prompt": "The septum lets oxygen-rich and oxygen-poor blood mix in the adult heart.",
+      "answer": false,
+      "explanation": "False. The septum keeps the two halves fully separate.",
+      "difficulty": 2,
+      "tags": ["heart"]
+    },
+    {
+      "id": "bio.body.t09.q04",
+      "type": "ordering",
+      "prompt": "Put the phases of one cardiac cycle in order, starting with atrial contraction.",
+      "items": [
+        "Atria contract (0.1 s)",
+        "Ventricles contract (0.3 s)",
+        "All chambers relax (0.4 s)"
+      ],
+      "explanation": "The whole cycle takes about 0.8 s at 75 beats a minute.",
+      "difficulty": 2,
+      "tags": ["cardiac cycle"]
+    },
+    {
+      "id": "bio.body.t09.q05",
+      "type": "single",
+      "prompt": "Where do the impulses that start each heartbeat begin?",
+      "options": [
+        {
+          "text": "In the sinoatrial node of the right atrium",
+          "explanation": "Right: it is the pacemaker."
+        },
+        {
+          "text": "In the brain",
+          "explanation": "The brain only adjusts the rate."
+        },
+        {
+          "text": "In the left ventricle",
+          "explanation": "Impulses spread there but don't start there."
+        },
+        {
+          "text": "In the aorta",
+          "explanation": "The aorta is a vessel."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Heart muscle is automatic: it beats even without nerve signals.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.t09.q06",
+      "type": "multiple",
+      "prompt": "What speeds up the heart? Select all that apply.",
+      "options": [
+        {
+          "text": "Sympathetic nerves",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Adrenaline",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The vagus nerve",
+          "explanation": "No: it slows the heart."
+        },
+        {
+          "text": "Deep sleep",
+          "explanation": "No: the rate falls."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "Sympathetic nerves and adrenaline prepare the body for action.",
+      "difficulty": 2,
+      "tags": ["regulation"]
+    },
+    {
+      "id": "bio.body.t09.q07",
+      "type": "matching",
+      "prompt": "Match each vessel to its feature.",
+      "pairs": [
+        {
+          "left": "Artery",
+          "right": "Thick elastic wall, carries blood away from the heart"
+        },
+        {
+          "left": "Vein",
+          "right": "Thin wall with valves, carries blood towards the heart"
+        },
+        {
+          "left": "Capillary",
+          "right": "Wall one cell thick, site of exchange"
+        }
+      ],
+      "explanation": "Each vessel's structure suits its job.",
+      "difficulty": 1,
+      "tags": ["vessels"]
+    },
+    {
+      "id": "bio.body.t09.q08",
+      "type": "ordering",
+      "prompt": "Put the systemic circulation in order.",
+      "items": [
+        "Left ventricle",
+        "Aorta",
+        "Arteries of the organs",
+        "Capillaries of the organs",
+        "Venae cavae",
+        "Right atrium"
+      ],
+      "explanation": "The systemic circuit starts in the left ventricle and ends in the right atrium.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.body.t09.q09",
+      "type": "ordering",
+      "prompt": "Put the pulmonary circulation in order.",
+      "items": [
+        "Right ventricle",
+        "Pulmonary arteries",
+        "Lung capillaries",
+        "Pulmonary veins",
+        "Left atrium"
+      ],
+      "explanation": "The pulmonary circuit takes blood to the lungs to pick up oxygen.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.body.t09.q10",
+      "type": "single",
+      "prompt": "Which vessels carry oxygen-poor blood?",
+      "options": [
+        {
+          "text": "Pulmonary arteries",
+          "explanation": "Right: they take blood from the right ventricle to the lungs."
+        },
+        {
+          "text": "Pulmonary veins",
+          "explanation": "They bring oxygen-rich blood from the lungs."
+        },
+        {
+          "text": "The aorta",
+          "explanation": "It carries oxygen-rich blood."
+        },
+        {
+          "text": "Coronary arteries",
+          "explanation": "They carry oxygen-rich blood to the heart muscle."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Vessels are named by direction: arteries leave the heart whatever blood they carry.",
+      "difficulty": 3,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.body.t09.q11",
+      "type": "fill_blank",
+      "prompt": "The circulation of blood was described in 1628 by William ___.",
+      "answer": ["Harvey"],
+      "explanation": "Harvey showed that the heart pumps blood round a closed circuit.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.body.t09.q12",
+      "type": "true_false",
+      "prompt": "Valves in the veins of the legs help blood return to the heart.",
+      "answer": true,
+      "explanation": "True. They stop backflow while contracting muscles squeeze the veins.",
+      "difficulty": 2,
+      "tags": ["vessels"]
+    },
+    {
+      "id": "bio.body.t09.q13",
+      "type": "single",
+      "prompt": "Bright red blood spurts from a wound on the arm. What is the right first aid?",
+      "options": [
+        {
+          "text": "Press hard and, if needed, apply a tourniquet above the wound, noting the time",
+          "explanation": "Right: this is arterial bleeding."
+        },
+        {
+          "text": "Apply a tourniquet below the wound",
+          "explanation": "Arterial blood comes from the heart side, above the wound."
+        },
+        {
+          "text": "Just wash it and leave it open",
+          "explanation": "Arterial bleeding is dangerous and must be stopped."
+        },
+        {
+          "text": "Raise the legs and wait",
+          "explanation": "That doesn't stop the bleeding."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Spurting bright red blood comes from an artery; stop it between the wound and the heart.",
+      "difficulty": 2,
+      "tags": ["first aid"]
+    }
+  ],
+  "sources": [
+    "Cardiovascular system:",
+    "The heart structures.",
+    "Large and small circulations."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Anatomy and Physiology 2e, chapters 19 and 20)",
+    "reviewedAt": "2026-12-07"
+  }
+}
