@@ -1,0 +1,466 @@
+{
+  "id": "chem.organic.t36",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c04",
+  "number": 36,
+  "title": "Carboxylic acids",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Structure and naming",
+        "body": "**Carboxylic acids** contain the **carboxyl group –COOH** (a carbonyl C=O and a hydroxyl –OH on the same carbon). Saturated **monobasic** acids (one –COOH) have the general formula **CₙH₂ₙ₊₁COOH** (or CₙH₂ₙO₂).\n\n| Formula | Systematic name | Common name |\n|---|---|---|\n| HCOOH | methanoic acid | **formic acid** |\n| CH₃COOH | ethanoic acid | **acetic acid** |\n| C₂H₅COOH | propanoic acid | propionic acid |\n| C₃H₇COOH | butanoic acid | butyric acid |\n| C₁₅H₃₁COOH | hexadecanoic acid | **palmitic acid** |\n| C₁₇H₃₅COOH | octadecanoic acid | **stearic acid** |\n\n**Oleic acid**, C₁₇H₃₃COOH, has one C=C double bond (unsaturated). **Benzoic acid** C₆H₅COOH is aromatic, and **oxalic acid** HOOC–COOH is **dibasic** (two –COOH groups). Palmitic, stearic and oleic acids are **higher fatty acids**, found in fats.\n\n**Isomerism**: of the carbon chain, and **interclass** isomerism with **esters**: acetic acid CH₃COOH and methyl formate HCOOCH₃ are both C₂H₄O₂.\n\nCarboxylic acid molecules form strong **hydrogen bonds** (even pairs, called dimers), so they boil high: acetic acid at **118 °C**. The lower acids are liquids with a sharp smell that mix with water; the higher ones are odourless solids, insoluble in water. Pure acetic acid freezes at about 17 °C into ice-like crystals (**glacial acetic acid**); **table vinegar** is a 3–9% solution."
+      },
+      {
+        "heading": "Acid properties",
+        "body": "Carboxylic acids are **weak acids**: in water they dissociate only partly, CH₃COOH ⇌ CH₃COO⁻ + H⁺, but enough to turn litmus red and taste sour. Their salts are named **formates, acetates**, etc. Formic acid is the strongest acid of the saturated series; acidity falls as the chain grows.\n\nThey react like inorganic acids:\n\n- with **active metals**: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂↑;\n- with **basic oxides**: 2CH₃COOH + CuO → (CH₃COO)₂Cu + H₂O;\n- with **bases**: CH₃COOH + NaOH → CH₃COONa + H₂O;\n- with **salts of weaker acids**, such as carbonates: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂↑ + H₂O (fizzing: a test for acids).\n\nStronger mineral acids release them from their salts: 2CH₃COONa + H₂SO₄ → 2CH₃COOH + Na₂SO₄."
+      },
+      {
+        "heading": "Other reactions",
+        "body": "- **Esterification** with alcohols (conc. H₂SO₄ catalyst, reversible): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Isotope labelling shows the –OH comes from the **acid** and the H from the alcohol.\n- **Substitution in the radical** next to –COOH: CH₃COOH + Cl₂ → ClCH₂COOH + HCl (chloroacetic acid, a stronger acid).\n- **Formic acid** is special: its H–C=O part is an aldehyde group, so it gives a **silver mirror** (HCOOH + Ag₂O → CO₂ + H₂O + 2Ag) and is a reducing agent. With concentrated H₂SO₄ it decomposes: HCOOH → CO + H₂O."
+      },
+      {
+        "heading": "Preparation and uses",
+        "body": "**Preparation**:\n\n- **oxidation of aldehydes**: 2CH₃CHO + O₂ → 2CH₃COOH (catalyst), or of primary alcohols with strong oxidants;\n- in industry, **oxidation of butane**: 2C₄H₁₀ + 5O₂ → 4CH₃COOH + 2H₂O, or from methanol and CO;\n- **acetic fermentation**: bacteria oxidise the ethanol of wine to vinegar;\n- from **salts** with a strong acid (see above).\n\n**Formic acid** occurs in ants and stinging nettles. **Uses**: **acetic acid** for vinegar and food preserving, making esters (solvents, flavours), dyes, medicines (aspirin), acetate fibre and plant-protection chemicals; formic acid in medicine, textile dyeing and as a preservative; sodium and potassium salts of **stearic and palmitic acids are soaps**."
+      }
+    ],
+    "keyPoints": [
+      "Carboxylic acids contain –COOH; saturated monobasic acids are CₙH₂ₙ₊₁COOH. Esters are their interclass isomers.",
+      "Hydrogen bonds give them high boiling points; acetic acid boils at 118 °C; vinegar is a 3–9% solution.",
+      "Weak acids: react with active metals, basic oxides, bases and carbonates (CO₂ fizzing); mineral acids release them from salts.",
+      "With alcohols they form esters (–OH from the acid); Cl₂ substitutes in the radical.",
+      "Formic acid also has an aldehyde group: it gives a silver mirror.",
+      "Made by oxidising aldehydes, alcohols or butane; Na/K salts of stearic and palmitic acids are soaps."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t36.f01",
+      "front": "Carboxyl group",
+      "back": "–COOH."
+    },
+    {
+      "id": "chem.organic.t36.f02",
+      "front": "General formula of saturated monobasic acids",
+      "back": "CₙH₂ₙ₊₁COOH (CₙH₂ₙO₂)."
+    },
+    {
+      "id": "chem.organic.t36.f03",
+      "front": "Formic acid",
+      "back": "Methanoic acid, HCOOH."
+    },
+    {
+      "id": "chem.organic.t36.f04",
+      "front": "Acetic acid",
+      "back": "Ethanoic acid, CH₃COOH."
+    },
+    {
+      "id": "chem.organic.t36.f05",
+      "front": "Stearic and palmitic acids",
+      "back": "C₁₇H₃₅COOH and C₁₅H₃₁COOH."
+    },
+    {
+      "id": "chem.organic.t36.f06",
+      "front": "Oleic acid",
+      "back": "C₁₇H₃₃COOH, one C=C double bond."
+    },
+    {
+      "id": "chem.organic.t36.f07",
+      "front": "Interclass isomer of acetic acid",
+      "back": "Methyl formate, HCOOCH₃."
+    },
+    {
+      "id": "chem.organic.t36.f08",
+      "front": "Table vinegar",
+      "back": "A 3–9% solution of acetic acid."
+    },
+    {
+      "id": "chem.organic.t36.f09",
+      "front": "Acetic acid + Na₂CO₃",
+      "back": "2CH₃COONa + CO₂ + H₂O."
+    },
+    {
+      "id": "chem.organic.t36.f10",
+      "front": "Acetic acid + Mg",
+      "back": "(CH₃COO)₂Mg + H₂."
+    },
+    {
+      "id": "chem.organic.t36.f11",
+      "front": "Esterification",
+      "back": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O."
+    },
+    {
+      "id": "chem.organic.t36.f12",
+      "front": "Which acid gives a silver mirror",
+      "back": "Formic acid (it has an aldehyde group)."
+    },
+    {
+      "id": "chem.organic.t36.f13",
+      "front": "Industrial acetic acid from butane",
+      "back": "2C₄H₁₀ + 5O₂ → 4CH₃COOH + 2H₂O."
+    },
+    {
+      "id": "chem.organic.t36.f14",
+      "front": "Soap",
+      "back": "Sodium or potassium salts of higher fatty acids."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t36.e01",
+      "prompt": "What mass of acetic acid is in 200 g of 9% vinegar?",
+      "answer": 18,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "200 * 0.09",
+      "hints": ["m(acid) = m(solution) × mass fraction."],
+      "solution": "200 × 0.09 = **18 g**."
+    },
+    {
+      "id": "chem.organic.t36.e02",
+      "prompt": "What volume of CO₂ (STP) is released when 12 g of acetic acid reacts with excess sodium carbonate? (M(CH₃COOH) = 60 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "12 / 60 / 2 * 22.4",
+      "hints": [
+        "2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O: 2 mol acid give 1 mol CO₂."
+      ],
+      "solution": "n(acid) = 0.2 mol; n(CO₂) = 0.1 mol; V = **2.24 L**."
+    },
+    {
+      "id": "chem.organic.t36.e03",
+      "prompt": "What mass of sodium hydroxide neutralises 30 g of acetic acid? (M: CH₃COOH 60, NaOH 40 g/mol)",
+      "answer": 20,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "30 / 60 * 40",
+      "hints": ["CH₃COOH + NaOH → CH₃COONa + H₂O: 1 : 1."],
+      "solution": "n = 0.5 mol; m(NaOH) = 0.5 × 40 = **20 g**."
+    },
+    {
+      "id": "chem.organic.t36.e04",
+      "prompt": "What volume of hydrogen (STP) forms when 6 g of acetic acid reacts with excess magnesium? (M(CH₃COOH) = 60 g/mol)",
+      "answer": 1.12,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "6 / 60 / 2 * 22.4",
+      "hints": ["2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂."],
+      "solution": "n(acid) = 0.1 mol; n(H₂) = 0.05 mol; V = **1.12 L**."
+    },
+    {
+      "id": "chem.organic.t36.e05",
+      "prompt": "12 g of acetic acid is heated with excess ethanol and a little H₂SO₄. What mass of ethyl acetate forms if the yield is 75%? (M: CH₃COOH 60, CH₃COOC₂H₅ 88 g/mol)",
+      "answer": 13.2,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "12 / 60 * 88 * 0.75",
+      "hints": ["1 mol acid gives 1 mol ester in theory.", "Multiply by 0.75."],
+      "solution": "1. n = 0.2 mol, so 0.2 × 88 = 17.6 g in theory.\n2. 17.6 × 0.75 = **13.2 g**."
+    },
+    {
+      "id": "chem.organic.t36.e06",
+      "prompt": "3.7 g of a saturated monobasic carboxylic acid is exactly neutralised by 2 g of NaOH. How many carbon atoms does the acid have? (M(NaOH) = 40 g/mol; Ar: C 12, H 1, O 16)",
+      "answer": 3,
+      "unit": "",
+      "tolerance": 0,
+      "check": "(3.7 / (2 / 40) - 32) / 14",
+      "hints": ["n(acid) = n(NaOH).", "M(CₙH₂ₙO₂) = 14n + 32."],
+      "solution": "1. n(NaOH) = 0.05 mol = n(acid).\n2. M = 3.7 / 0.05 = 74 g/mol.\n3. 14n + 32 = 74, n = **3**: propanoic acid, C₂H₅COOH."
+    },
+    {
+      "id": "chem.organic.t36.e07",
+      "prompt": "What mass of silver forms when 4.6 g of formic acid reacts with excess ammonia solution of silver oxide? (M: HCOOH 46, Ag 108 g/mol)",
+      "answer": 21.6,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "4.6 / 46 * 2 * 108",
+      "hints": ["HCOOH + Ag₂O → CO₂ + H₂O + 2Ag."],
+      "solution": "n = 0.1 mol; n(Ag) = 0.2 mol; m = **21.6 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t36.q01",
+      "type": "single",
+      "prompt": "Which functional group do carboxylic acids contain?",
+      "options": [
+        {
+          "text": "–COOH",
+          "explanation": "Right."
+        },
+        {
+          "text": "–CHO",
+          "explanation": "That is aldehydes."
+        },
+        {
+          "text": "–OH only",
+          "explanation": "That is alcohols."
+        },
+        {
+          "text": "–COO– between two radicals",
+          "explanation": "That is esters."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The carboxyl group combines C=O and –OH.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t36.q02",
+      "type": "matching",
+      "prompt": "Match each acid to its formula.",
+      "pairs": [
+        {
+          "left": "Formic acid",
+          "right": "HCOOH"
+        },
+        {
+          "left": "Acetic acid",
+          "right": "CH₃COOH"
+        },
+        {
+          "left": "Stearic acid",
+          "right": "C₁₇H₃₅COOH"
+        },
+        {
+          "left": "Oleic acid",
+          "right": "C₁₇H₃₃COOH"
+        }
+      ],
+      "explanation": "Oleic acid has two fewer H than stearic because of its double bond.",
+      "difficulty": 2,
+      "tags": ["naming"]
+    },
+    {
+      "id": "chem.organic.t36.q03",
+      "type": "single",
+      "prompt": "Which compound is an isomer of acetic acid?",
+      "options": [
+        {
+          "text": "Methyl formate, HCOOCH₃",
+          "explanation": "Right: both C₂H₄O₂."
+        },
+        {
+          "text": "Acetaldehyde",
+          "explanation": "C₂H₄O."
+        },
+        {
+          "text": "Ethanol",
+          "explanation": "C₂H₆O."
+        },
+        {
+          "text": "Formic acid",
+          "explanation": "A homologue."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Acids and esters are interclass isomers.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t36.q04",
+      "type": "multiple",
+      "prompt": "Which substances react with acetic acid? Select all that apply.",
+      "options": [
+        {
+          "text": "Magnesium",
+          "explanation": "Yes: H₂ is released."
+        },
+        {
+          "text": "Sodium carbonate",
+          "explanation": "Yes: CO₂ is released."
+        },
+        {
+          "text": "Copper(II) oxide",
+          "explanation": "Yes: a basic oxide."
+        },
+        {
+          "text": "Copper metal",
+          "explanation": "No: copper is too unreactive to displace hydrogen."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Acetic acid behaves like a weak inorganic acid.",
+      "difficulty": 2,
+      "tags": ["acid properties"]
+    },
+    {
+      "id": "chem.organic.t36.q05",
+      "type": "true_false",
+      "prompt": "Sulfuric acid releases acetic acid from sodium acetate.",
+      "answer": true,
+      "explanation": "True. A stronger acid displaces a weaker one from its salt.",
+      "difficulty": 2,
+      "tags": ["acid properties"]
+    },
+    {
+      "id": "chem.organic.t36.q06",
+      "type": "single",
+      "prompt": "Why does acetic acid boil at 118 °C, higher than ethanol?",
+      "options": [
+        {
+          "text": "Its molecules form strong hydrogen bonds, even pairs (dimers)",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is ionic",
+          "explanation": "It is a covalent molecule."
+        },
+        {
+          "text": "It has a triple bond",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "It is a polymer",
+          "explanation": "It is a small molecule."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both C=O and O–H take part in hydrogen bonding.",
+      "difficulty": 2,
+      "tags": ["properties"]
+    },
+    {
+      "id": "chem.organic.t36.q07",
+      "type": "fill_blank",
+      "prompt": "Acetic acid and ethanol react to give ethyl ___ and water.",
+      "answer": ["acetate", "ethanoate"],
+      "explanation": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+      "difficulty": 1,
+      "tags": ["esterification"]
+    },
+    {
+      "id": "chem.organic.t36.q08",
+      "type": "single",
+      "prompt": "Why does formic acid give a silver mirror while acetic acid doesn't?",
+      "options": [
+        {
+          "text": "Its molecule contains an aldehyde group (H–C=O)",
+          "explanation": "Right."
+        },
+        {
+          "text": "It is a stronger acid",
+          "explanation": "Acidity isn't what reduces silver."
+        },
+        {
+          "text": "It is a gas",
+          "explanation": "It is a liquid."
+        },
+        {
+          "text": "It contains a benzene ring",
+          "explanation": "It doesn't."
+        }
+      ],
+      "answer": 0,
+      "explanation": "HCOOH + Ag₂O → CO₂ + H₂O + 2Ag.",
+      "difficulty": 3,
+      "tags": ["formic acid"]
+    },
+    {
+      "id": "chem.organic.t36.q09",
+      "type": "ordering",
+      "prompt": "Put these acids in order from the strongest to the weakest.",
+      "items": ["Formic acid", "Acetic acid", "Propanoic acid"],
+      "explanation": "Acidity falls as the hydrocarbon radical grows.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.t36.q10",
+      "type": "matching",
+      "prompt": "Match each starting material to how it becomes acetic acid.",
+      "pairs": [
+        {
+          "left": "Acetaldehyde",
+          "right": "Oxidation by O₂ with a catalyst"
+        },
+        {
+          "left": "Butane",
+          "right": "Industrial oxidation by air"
+        },
+        {
+          "left": "Sodium acetate",
+          "right": "Treatment with H₂SO₄"
+        },
+        {
+          "left": "Wine",
+          "right": "Acetic fermentation by bacteria"
+        }
+      ],
+      "explanation": "Four routes to acetic acid.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t36.q11",
+      "type": "true_false",
+      "prompt": "Soap is a sodium or potassium salt of higher fatty acids such as stearic acid.",
+      "answer": true,
+      "explanation": "True. Sodium stearate is a typical solid soap.",
+      "difficulty": 1,
+      "tags": ["uses"]
+    },
+    {
+      "id": "chem.organic.t36.q12",
+      "type": "single",
+      "prompt": "What forms when acetic acid reacts with chlorine (with a phosphorus catalyst)?",
+      "options": [
+        {
+          "text": "Chloroacetic acid, ClCH₂COOH",
+          "explanation": "Right: substitution in the radical."
+        },
+        {
+          "text": "Acetyl chloride and water only",
+          "explanation": "Not this reaction."
+        },
+        {
+          "text": "Ethyl chloride",
+          "explanation": "That comes from ethanol + HCl."
+        },
+        {
+          "text": "No reaction",
+          "explanation": "The CH₃ group is substituted."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The H next to –COOH is replaced; the new acid is stronger.",
+      "difficulty": 2,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t36.q13",
+      "type": "numeric",
+      "prompt": "What mass of acetic acid (in g) is in 500 g of a 6% vinegar?",
+      "answer": 30,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "500 * 0.06",
+      "explanation": "500 × 0.06 = 30 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Carboxylic acids, structure, preparing methods and properties. Representatives."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapters 20 and 21, and OpenStax Chemistry 2e, section 20.3; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
