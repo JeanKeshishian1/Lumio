@@ -1,0 +1,437 @@
+{
+  "id": "chem.inorganic.t21",
+  "subjectId": "chem",
+  "sectionId": "chem.inorganic",
+  "chapterId": "chem.inorganic.c03",
+  "number": 21,
+  "title": "General description of metals",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "medium",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Metals in the periodic table",
+        "body": "About **four fifths** of the elements are metals. In the periodic table they lie to the left of and below a diagonal line from boron to astatine: all s-elements except hydrogen and helium, all d- and f-elements, and the heavier p-elements such as aluminium, tin, lead and bismuth.\n\nMetal atoms usually have **1 to 3 outer electrons**, a **large radius** and **low electronegativity**. They easily **give up** outer electrons, so metals are **reducing agents** and have only **positive** oxidation states in their compounds. Metallic character **grows down a group** (as atoms get larger) and **falls across a period** from left to right.\n\nMetals are often grouped as:\n\n- **ferrous** (iron and its alloys) and **non-ferrous** (all others);\n- **light** (density below 5 g/cm³: Li, Na, Mg, Al) and **heavy** (Fe, Cu, Pb, Hg);\n- **noble** (Au, Ag, Pt), which resist corrosion and occur free in nature."
+      },
+      {
+        "heading": "Metals in nature",
+        "body": "Only the least active metals occur **native** (as the element): gold, platinum, and sometimes silver and copper. The rest occur as compounds in **ores**:\n\n| Type of ore | Examples |\n|---|---|\n| Oxides | haematite Fe₂O₃, magnetite Fe₃O₄, bauxite Al₂O₃·nH₂O |\n| Sulfides | galena PbS, zinc blende ZnS, cinnabar HgS |\n| Carbonates | siderite FeCO₃, limestone CaCO₃, malachite (CuOH)₂CO₃ |\n| Chlorides | rock salt NaCl, sylvite KCl |\n\nThe most abundant metal in the Earth's crust is **aluminium** (about 8%), followed by **iron** (about 5%)."
+      },
+      {
+        "heading": "Metallurgy: getting metals from ores",
+        "body": "Getting a metal from its compound means **reducing** its ions: Mⁿ⁺ + ne⁻ → M. The method depends on how active the metal is.\n\n- **Pyrometallurgy** uses high temperature. Sulfide ores are first **roasted** to oxides: 2ZnS + 3O₂ → 2ZnO + 2SO₂. Oxides are then reduced by **coke or carbon monoxide** (ZnO + C → Zn + CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂), by **hydrogen** for very pure metals (WO₃ + 3H₂ → W + 3H₂O), or by **aluminium** (**aluminothermy**): Cr₂O₃ + 2Al → 2Cr + Al₂O₃.\n- **Hydrometallurgy**: the ore is dissolved, and the metal is displaced from the solution by a more active metal: CuSO₄ + Fe → FeSO₄ + Cu.\n- **Electrometallurgy**: the most active metals (Na, K, Ca, Mg, Al) are obtained by **electrolysis of melts**, because no chemical reducer is strong enough."
+      },
+      {
+        "heading": "Alloys",
+        "body": "Most metals are used as **alloys**: mixtures of a metal with other metals or with non-metals. Alloys are usually harder and stronger than the pure metals and often melt at a lower temperature.\n\n| Alloy | Main components |\n|---|---|\n| Steel | iron with up to about 2% carbon |\n| Cast iron | iron with more than about 2% carbon |\n| Bronze | copper and tin |\n| Brass | copper and zinc |\n| Duralumin | aluminium with copper, magnesium and manganese |\n| Amalgam | mercury with another metal |\n\nStainless steel contains chromium and nickel, which protect it from rusting. Light, strong duralumin is used in aircraft."
+      }
+    ],
+    "keyPoints": [
+      "About four fifths of the elements are metals; their atoms have few outer electrons and large radii.",
+      "Metals are reducing agents with only positive oxidation states; metallic character grows down a group.",
+      "Only noble metals occur native; others come from oxide, sulfide, carbonate or chloride ores. Al is the most abundant metal in the crust.",
+      "Metallurgy reduces metal ions: by C, CO, H₂ or Al (pyrometallurgy), by displacement from solution, or by electrolysis of melts for active metals.",
+      "Alloys (steel, cast iron, bronze, brass, duralumin) are usually harder than pure metals."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.inorganic.t21.f01",
+      "front": "Share of elements that are metals",
+      "back": "About four fifths."
+    },
+    {
+      "id": "chem.inorganic.t21.f02",
+      "front": "Typical metal atom",
+      "back": "1 to 3 outer electrons, large radius, low electronegativity."
+    },
+    {
+      "id": "chem.inorganic.t21.f03",
+      "front": "Redox role of metals",
+      "back": "Reducing agents; only positive oxidation states in compounds."
+    },
+    {
+      "id": "chem.inorganic.t21.f04",
+      "front": "Trend of metallic character",
+      "back": "Grows down a group, falls across a period."
+    },
+    {
+      "id": "chem.inorganic.t21.f05",
+      "front": "Noble metals",
+      "back": "Au, Ag, Pt: resist corrosion, occur native."
+    },
+    {
+      "id": "chem.inorganic.t21.f06",
+      "front": "Most abundant metal in the crust",
+      "back": "Aluminium (about 8%), then iron."
+    },
+    {
+      "id": "chem.inorganic.t21.f07",
+      "front": "Haematite and magnetite",
+      "back": "Iron ores Fe₂O₃ and Fe₃O₄."
+    },
+    {
+      "id": "chem.inorganic.t21.f08",
+      "front": "Bauxite",
+      "back": "Aluminium ore, Al₂O₃·nH₂O."
+    },
+    {
+      "id": "chem.inorganic.t21.f09",
+      "front": "Roasting",
+      "back": "Heating sulfide ores in air to turn them into oxides."
+    },
+    {
+      "id": "chem.inorganic.t21.f10",
+      "front": "Aluminothermy",
+      "back": "Reducing metal oxides with aluminium: Cr₂O₃ + 2Al → 2Cr + Al₂O₃."
+    },
+    {
+      "id": "chem.inorganic.t21.f11",
+      "front": "Hydrometallurgy",
+      "back": "Dissolving the ore, then displacing the metal, e.g. CuSO₄ + Fe → FeSO₄ + Cu."
+    },
+    {
+      "id": "chem.inorganic.t21.f12",
+      "front": "How active metals are obtained",
+      "back": "By electrolysis of their melts."
+    },
+    {
+      "id": "chem.inorganic.t21.f13",
+      "front": "Steel vs cast iron",
+      "back": "Steel: up to about 2% carbon; cast iron: more."
+    },
+    {
+      "id": "chem.inorganic.t21.f14",
+      "front": "Bronze and brass",
+      "back": "Bronze: Cu + Sn; brass: Cu + Zn."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.inorganic.t21.e01",
+      "prompt": "What is the mass fraction of iron in haematite, Fe₂O₃? (M = 160 g/mol, Ar(Fe) = 56)",
+      "answer": 70,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "112 / 160 * 100",
+      "hints": ["There are 2 Fe atoms in the formula."],
+      "solution": "ω(Fe) = 2 × 56 / 160 × 100% = **70%**."
+    },
+    {
+      "id": "chem.inorganic.t21.e02",
+      "prompt": "What is the mass fraction of iron in magnetite, Fe₃O₄? (M = 232 g/mol, Ar(Fe) = 56)",
+      "answer": 72.4,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "168 / 232 * 100",
+      "hints": ["There are 3 Fe atoms in the formula."],
+      "solution": "ω(Fe) = 3 × 56 / 232 × 100% ≈ **72.4%**."
+    },
+    {
+      "id": "chem.inorganic.t21.e03",
+      "prompt": "What mass of iron can be obtained from 200 g of ore containing 80% Fe₂O₃? (M(Fe₂O₃) = 160 g/mol, Ar(Fe) = 56)",
+      "answer": 112,
+      "unit": "g",
+      "tolerance": 0.5,
+      "check": "200 * 0.8 / 160 * 112",
+      "hints": ["First find the mass of Fe₂O₃ in the ore."],
+      "solution": "1. m(Fe₂O₃) = 0.8 × 200 = 160 g = 1 mol.\n2. n(Fe) = 2 mol.\n3. m = 2 × 56 = **112 g**."
+    },
+    {
+      "id": "chem.inorganic.t21.e04",
+      "prompt": "What mass of aluminium is needed to obtain 10.4 g of chromium from Cr₂O₃ by aluminothermy? (Ar: Cr 52, Al 27)",
+      "answer": 5.4,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "10.4 / 52 * 27",
+      "hints": ["Cr₂O₃ + 2Al → 2Cr + Al₂O₃: n(Al) = n(Cr)."],
+      "solution": "n(Cr) = 0.2 mol = n(Al); m(Al) = 0.2 × 27 = **5.4 g**."
+    },
+    {
+      "id": "chem.inorganic.t21.e05",
+      "prompt": "What volume of hydrogen (STP) is needed to reduce 23.2 g of tungsten(VI) oxide, WO₃? (M(WO₃) = 232 g/mol)",
+      "answer": 6.72,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "23.2 / 232 * 3 * 22.4",
+      "hints": ["WO₃ + 3H₂ → W + 3H₂O."],
+      "solution": "n(WO₃) = 0.1 mol; n(H₂) = 0.3 mol; V = **6.72 L**."
+    },
+    {
+      "id": "chem.inorganic.t21.e06",
+      "prompt": "What mass of iron is needed to displace 32 g of copper from copper(II) sulfate solution? (Ar: Cu 64, Fe 56)",
+      "answer": 28,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "32 / 64 * 56",
+      "hints": ["CuSO₄ + Fe → FeSO₄ + Cu: n(Fe) = n(Cu)."],
+      "solution": "n(Cu) = 0.5 mol = n(Fe); m = 0.5 × 56 = **28 g**."
+    },
+    {
+      "id": "chem.inorganic.t21.e07",
+      "prompt": "What volume of sulfur dioxide (STP) forms when 9.7 g of zinc blende, ZnS, is roasted? (M(ZnS) = 97 g/mol)",
+      "answer": 2.24,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "9.7 / 97 * 22.4",
+      "hints": ["2ZnS + 3O₂ → 2ZnO + 2SO₂: n(SO₂) = n(ZnS)."],
+      "solution": "n(ZnS) = 0.1 mol = n(SO₂); V = **2.24 L**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.inorganic.t21.q01",
+      "type": "single",
+      "prompt": "Why are metals reducing agents?",
+      "options": [
+        {
+          "text": "Their atoms easily give up outer electrons",
+          "explanation": "Right."
+        },
+        {
+          "text": "Their atoms easily gain electrons",
+          "explanation": "That is typical of non-metals."
+        },
+        {
+          "text": "They have many outer electrons",
+          "explanation": "Most metals have 1 to 3."
+        },
+        {
+          "text": "They have high electronegativity",
+          "explanation": "Metals have low electronegativity."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Few outer electrons, held loosely by large atoms, are easily lost.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.inorganic.t21.q02",
+      "type": "true_false",
+      "prompt": "Metals can have negative oxidation states in their compounds.",
+      "answer": false,
+      "explanation": "False. Metals only lose electrons in compounds, so their states are positive.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.inorganic.t21.q03",
+      "type": "ordering",
+      "prompt": "Order these group IA metals by increasing metallic character.",
+      "items": ["Li", "Na", "K", "Cs"],
+      "explanation": "Metallic character grows down a group as the atomic radius increases.",
+      "difficulty": 2,
+      "tags": ["trends"]
+    },
+    {
+      "id": "chem.inorganic.t21.q04",
+      "type": "matching",
+      "prompt": "Match each ore to the metal obtained from it.",
+      "pairs": [
+        {
+          "left": "Haematite",
+          "right": "Iron"
+        },
+        {
+          "left": "Bauxite",
+          "right": "Aluminium"
+        },
+        {
+          "left": "Galena",
+          "right": "Lead"
+        },
+        {
+          "left": "Cinnabar",
+          "right": "Mercury"
+        },
+        {
+          "left": "Zinc blende",
+          "right": "Zinc"
+        }
+      ],
+      "explanation": "Ores are named minerals rich in one metal.",
+      "difficulty": 2,
+      "tags": ["ores"]
+    },
+    {
+      "id": "chem.inorganic.t21.q05",
+      "type": "multiple",
+      "prompt": "Which metals can be found native (as the element) in nature? Select all that apply.",
+      "options": [
+        {
+          "text": "Gold",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Platinum",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Silver",
+          "explanation": "Yes, sometimes."
+        },
+        {
+          "text": "Sodium",
+          "explanation": "No: far too reactive."
+        },
+        {
+          "text": "Aluminium",
+          "explanation": "No: always as compounds."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Only metals of low activity survive as the free element.",
+      "difficulty": 1,
+      "tags": ["occurrence"]
+    },
+    {
+      "id": "chem.inorganic.t21.q06",
+      "type": "fill_blank",
+      "prompt": "The most abundant metal in the Earth's crust is ___.",
+      "answer": ["aluminium", "aluminum", "Al"],
+      "explanation": "Aluminium makes up about 8% of the crust, iron about 5%.",
+      "difficulty": 1,
+      "tags": ["occurrence"]
+    },
+    {
+      "id": "chem.inorganic.t21.q07",
+      "type": "matching",
+      "prompt": "Match each process to its type of metallurgy.",
+      "pairs": [
+        {
+          "left": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+          "right": "Pyrometallurgy"
+        },
+        {
+          "left": "CuSO₄ + Fe → FeSO₄ + Cu (from an ore solution)",
+          "right": "Hydrometallurgy"
+        },
+        {
+          "left": "Electrolysis of molten NaCl",
+          "right": "Electrometallurgy"
+        }
+      ],
+      "explanation": "Heat with a reducer, displacement from solution, or electric current.",
+      "difficulty": 2,
+      "tags": ["metallurgy"]
+    },
+    {
+      "id": "chem.inorganic.t21.q08",
+      "type": "single",
+      "prompt": "Why are sodium, calcium and aluminium obtained by electrolysis of melts?",
+      "options": [
+        {
+          "text": "No chemical reducing agent is strong enough to reduce their ions",
+          "explanation": "Right."
+        },
+        {
+          "text": "They occur native and only need melting",
+          "explanation": "They never occur native."
+        },
+        {
+          "text": "Their ores are gases",
+          "explanation": "Their ores are solids."
+        },
+        {
+          "text": "Electrolysis is the cheapest method for all metals",
+          "explanation": "It uses a lot of energy; it is used where nothing else works."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Only the cathode's electrons can reduce the ions of the most active metals.",
+      "difficulty": 2,
+      "tags": ["metallurgy"]
+    },
+    {
+      "id": "chem.inorganic.t21.q09",
+      "type": "single",
+      "prompt": "What is aluminothermy?",
+      "options": [
+        {
+          "text": "Reducing metal oxides with aluminium",
+          "explanation": "Right: e.g. Cr₂O₃ + 2Al → 2Cr + Al₂O₃."
+        },
+        {
+          "text": "Making aluminium by electrolysis",
+          "explanation": "That is electrometallurgy of aluminium."
+        },
+        {
+          "text": "Heating aluminium ore in air",
+          "explanation": "That isn't aluminothermy."
+        },
+        {
+          "text": "Coating iron with aluminium",
+          "explanation": "That is a protective coating."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Aluminium is a strong reducer, and the reaction gives off a great deal of heat.",
+      "difficulty": 2,
+      "tags": ["metallurgy"]
+    },
+    {
+      "id": "chem.inorganic.t21.q10",
+      "type": "true_false",
+      "prompt": "Sulfide ores are usually roasted to oxides before the metal is reduced.",
+      "answer": true,
+      "explanation": "True. For example, 2ZnS + 3O₂ → 2ZnO + 2SO₂, then ZnO + C → Zn + CO.",
+      "difficulty": 1,
+      "tags": ["metallurgy"]
+    },
+    {
+      "id": "chem.inorganic.t21.q11",
+      "type": "matching",
+      "prompt": "Match each alloy to its main components.",
+      "pairs": [
+        {
+          "left": "Bronze",
+          "right": "Copper and tin"
+        },
+        {
+          "left": "Brass",
+          "right": "Copper and zinc"
+        },
+        {
+          "left": "Steel",
+          "right": "Iron with up to about 2% carbon"
+        },
+        {
+          "left": "Amalgam",
+          "right": "Mercury with another metal"
+        }
+      ],
+      "explanation": "Alloys combine the useful properties of their components.",
+      "difficulty": 1,
+      "tags": ["alloys"]
+    },
+    {
+      "id": "chem.inorganic.t21.q12",
+      "type": "numeric",
+      "prompt": "What mass of zinc is obtained when 8.1 g of zinc oxide is reduced by carbon? (M(ZnO) = 81 g/mol, Ar(Zn) = 65)",
+      "answer": 6.5,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "8.1 / 81 * 65",
+      "explanation": "ZnO + C → Zn + CO: n = 0.1 mol, m = 0.1 × 65 = 6.5 g.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": ["General description of metals."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapters 18 and 19, and USGS crustal abundances; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
