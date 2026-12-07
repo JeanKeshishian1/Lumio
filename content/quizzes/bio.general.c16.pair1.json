@@ -1,0 +1,122 @@
+{
+  "id": "bio.general.c16.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t46", "bio.general.t47"],
+  "questions": [
+    {
+      "id": "bio.general.c16.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each change to its type of variation.",
+      "pairs": [
+        {
+          "left": "A tan from summer sun",
+          "right": "Modification variation"
+        },
+        {
+          "left": "A new mix of alleles after crossing over",
+          "right": "Recombinative variation"
+        },
+        {
+          "left": "Different arrowhead leaves in water and on land",
+          "right": "Modification variation"
+        },
+        {
+          "left": "Yellow wrinkled peas in a dihybrid F2",
+          "right": "Recombinative variation"
+        }
+      ],
+      "explanation": "Modifications change only the phenotype; recombination reshuffles genes.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.c16.pair1.q02",
+      "type": "single",
+      "prompt": "Which statement is true of modification and recombinative variation?",
+      "options": [
+        {
+          "text": "Only recombinative variation is inherited",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both are inherited",
+          "explanation": "Modifications are not."
+        },
+        {
+          "text": "Neither is inherited",
+          "explanation": "Recombination changes the genotype mix."
+        },
+        {
+          "text": "Only modifications are inherited",
+          "explanation": "Opposite."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The reaction norm is inherited, not the modification itself.",
+      "difficulty": 2,
+      "tags": ["heredity"]
+    },
+    {
+      "id": "bio.general.c16.pair1.q03",
+      "type": "numeric",
+      "prompt": "An organism has 2n = 10. How many kinds of gametes can it form by independent assortment alone?",
+      "answer": 32,
+      "unit": "",
+      "tolerance": 0,
+      "check": "2 * 2 * 2 * 2 * 2",
+      "explanation": "n = 5, so 2⁵ = 32.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c16.pair1.q04",
+      "type": "true_false",
+      "prompt": "The reaction norm of a trait is set by the genotype.",
+      "answer": true,
+      "explanation": "True. The environment chooses a phenotype within it.",
+      "difficulty": 2,
+      "tags": ["reaction norm"]
+    },
+    {
+      "id": "bio.general.c16.pair1.q05",
+      "type": "single",
+      "prompt": "Identical twins raised apart differ in body weight. What kind of variation is this?",
+      "options": [
+        {
+          "text": "Modification variation",
+          "explanation": "Right: same genotype, different environments."
+        },
+        {
+          "text": "Recombinative variation",
+          "explanation": "Their genotypes are the same."
+        },
+        {
+          "text": "Mutation variation",
+          "explanation": "Unlikely for a whole-body trait like weight."
+        },
+        {
+          "text": "Combinative mutation",
+          "explanation": "Not a real term."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Twin studies separate heredity from environment.",
+      "difficulty": 3,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c16.pair1.q06",
+      "type": "fill_blank",
+      "prompt": "Homologous chromosomes exchange segments by crossing ___ in prophase I.",
+      "answer": ["over"],
+      "explanation": "It recombines linked genes.",
+      "difficulty": 2,
+      "tags": ["meiosis"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11, 13, 14 and 15)",
+    "reviewedAt": "2026-12-07"
+  }
+}
