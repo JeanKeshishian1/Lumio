@@ -1,0 +1,471 @@
+{
+  "id": "chem.organic.t33",
+  "subjectId": "chem",
+  "sectionId": "chem.organic",
+  "chapterId": "chem.organic.c03",
+  "number": 33,
+  "title": "Monohydric alcohols",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What alcohols are",
+        "body": "**Alcohols** are organic compounds with one or more **hydroxyl groups (–OH)** bonded to an sp³ carbon. **Monohydric** alcohols have one –OH. The saturated ones form a homologous series with the general formula **CₙH₂ₙ₊₁OH** (or CₙH₂ₙ₊₂O).\n\n| Formula | Name |\n|---|---|\n| CH₃OH | methanol |\n| C₂H₅OH | ethanol |\n| CH₃CH₂CH₂OH | propan-1-ol |\n| CH₃CH(OH)CH₃ | propan-2-ol |\n\nBy the carbon that carries the –OH, alcohols are **primary** (the carbon has one other carbon attached, as in ethanol), **secondary** (two, as in propan-2-ol) or **tertiary** (three, as in 2-methylpropan-2-ol).\n\n**Isomerism**: of the carbon chain, of the **position of the –OH group**, and **interclass** isomerism with **ethers**: ethanol C₂H₅OH and dimethyl ether CH₃–O–CH₃ are both C₂H₆O."
+      },
+      {
+        "heading": "Physical properties",
+        "body": "The –OH group forms **hydrogen bonds** between alcohol molecules, so alcohols boil far higher than hydrocarbons or ethers of similar mass: ethanol boils at **78 °C**, but its isomer dimethyl ether at −24 °C. Boiling points rise along the series (methanol 65 °C, propan-1-ol 97 °C).\n\nThe lower alcohols **mix with water in any ratio**, because they form hydrogen bonds with water too. As the carbon chain grows, solubility falls.\n\n**Methanol** is a strong **poison**: a small amount causes blindness, a larger one death. **Ethanol** acts on the nervous system and is addictive."
+      },
+      {
+        "heading": "Preparation",
+        "body": "- **Hydration of alkenes** (industry): CH₂=CH₂ + H₂O → C₂H₅OH (H₃PO₄ catalyst, heat, pressure).\n- **Fermentation of glucose** by yeast: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.\n- **Hydrolysis of haloalkanes** with aqueous alkali: C₂H₅Cl + NaOH → C₂H₅OH + NaCl.\n- **Hydrogenation of aldehydes**: CH₃CHO + H₂ → C₂H₅OH (Ni).\n- **Methanol from synthesis gas**: CO + 2H₂ → CH₃OH (catalyst, heat, pressure)."
+      },
+      {
+        "heading": "Chemical properties",
+        "body": "**With active metals** the H of –OH is replaced: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑ (sodium ethoxide). Alcohols are even weaker acids than water: they don't change indicators or react with alkalis.\n\n**With hydrogen halides** the –OH is replaced: C₂H₅OH + HBr → C₂H₅Br + H₂O.\n\n**Dehydration** with concentrated H₂SO₄ depends on temperature:\n\n- above 140 °C, **intramolecular**: C₂H₅OH → CH₂=CH₂ + H₂O (ethene);\n- below 140 °C, **intermolecular**: 2C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O (diethyl ether).\n\n**Esterification** with carboxylic acids (H₂SO₄ catalyst): CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (ethyl acetate).\n\n**Oxidation**:\n\n- **primary** alcohols give **aldehydes**: C₂H₅OH + CuO → CH₃CHO + Cu + H₂O (a hot black copper wire turns red: a test for ethanol); stronger oxidants go on to carboxylic acids;\n- **secondary** alcohols give **ketones**: propan-2-ol → acetone;\n- **tertiary** alcohols resist mild oxidation.\n\n**Combustion**: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O, with a pale blue, almost smokeless flame."
+      },
+      {
+        "heading": "Uses",
+        "body": "**Ethanol** is a solvent, an antiseptic (about 70% solution) and a fuel, and it is used to make diethyl ether, acetic acid, esters, dyes, medicines and (by Lebedev's method) butadiene for synthetic rubber. **Methanol** is a solvent and fuel and the raw material for **formaldehyde**."
+      }
+    ],
+    "keyPoints": [
+      "Saturated monohydric alcohols: CₙH₂ₙ₊₁OH; primary, secondary or tertiary by the carbon carrying –OH.",
+      "Hydrogen bonds give alcohols high boiling points; lower alcohols mix with water. Methanol is a poison.",
+      "Made by hydrating alkenes, fermenting glucose, hydrolysing haloalkanes, or (methanol) from CO + 2H₂.",
+      "React with Na (H₂ + alkoxide) and HX; dehydrate to alkenes (>140 °C) or ethers (<140 °C).",
+      "Esterification with acids gives esters; oxidation gives aldehydes (primary) or ketones (secondary)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "chem.organic.t33.f01",
+      "front": "General formula of saturated monohydric alcohols",
+      "back": "CₙH₂ₙ₊₁OH."
+    },
+    {
+      "id": "chem.organic.t33.f02",
+      "front": "Functional group of alcohols",
+      "back": "The hydroxyl group, –OH."
+    },
+    {
+      "id": "chem.organic.t33.f03",
+      "front": "Primary, secondary, tertiary alcohol",
+      "back": "The C bearing –OH has 1, 2 or 3 other carbons attached."
+    },
+    {
+      "id": "chem.organic.t33.f04",
+      "front": "Interclass isomer of ethanol",
+      "back": "Dimethyl ether, CH₃–O–CH₃."
+    },
+    {
+      "id": "chem.organic.t33.f05",
+      "front": "Why alcohols boil high",
+      "back": "Hydrogen bonds between –OH groups."
+    },
+    {
+      "id": "chem.organic.t33.f06",
+      "front": "Methanol's danger",
+      "back": "A strong poison: blindness, then death."
+    },
+    {
+      "id": "chem.organic.t33.f07",
+      "front": "Hydration of ethene",
+      "back": "CH₂=CH₂ + H₂O → C₂H₅OH (H₃PO₄, heat, pressure)."
+    },
+    {
+      "id": "chem.organic.t33.f08",
+      "front": "Alcoholic fermentation",
+      "back": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂."
+    },
+    {
+      "id": "chem.organic.t33.f09",
+      "front": "Ethanol + sodium",
+      "back": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂."
+    },
+    {
+      "id": "chem.organic.t33.f10",
+      "front": "Intramolecular dehydration of ethanol",
+      "back": "Above 140 °C with conc. H₂SO₄ → ethene."
+    },
+    {
+      "id": "chem.organic.t33.f11",
+      "front": "Intermolecular dehydration of ethanol",
+      "back": "Below 140 °C with conc. H₂SO₄ → diethyl ether."
+    },
+    {
+      "id": "chem.organic.t33.f12",
+      "front": "Ethanol + hot CuO",
+      "back": "CH₃CHO + Cu + H₂O (black wire turns red)."
+    },
+    {
+      "id": "chem.organic.t33.f13",
+      "front": "Oxidation of a secondary alcohol",
+      "back": "Gives a ketone (propan-2-ol → acetone)."
+    },
+    {
+      "id": "chem.organic.t33.f14",
+      "front": "Esterification",
+      "back": "Acid + alcohol ⇌ ester + water (H₂SO₄)."
+    },
+    {
+      "id": "chem.organic.t33.f15",
+      "front": "Synthesis of methanol",
+      "back": "CO + 2H₂ → CH₃OH."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "chem.organic.t33.e01",
+      "prompt": "What volume of hydrogen (STP) is released when 4.6 g of ethanol reacts with excess sodium? (M(C₂H₅OH) = 46 g/mol)",
+      "answer": 1.12,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "4.6 / 46 / 2 * 22.4",
+      "hints": ["2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂: 2 mol alcohol give 1 mol H₂."],
+      "solution": "n(C₂H₅OH) = 0.1 mol; n(H₂) = 0.05 mol; V = 0.05 × 22.4 = **1.12 L**."
+    },
+    {
+      "id": "chem.organic.t33.e02",
+      "prompt": "What mass of ethanol forms when 90 g of glucose is fermented? (M: C₆H₁₂O₆ 180, C₂H₅OH 46 g/mol)",
+      "answer": 46,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "90 / 180 * 2 * 46",
+      "hints": ["C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂."],
+      "solution": "n(glucose) = 0.5 mol; n(ethanol) = 1 mol; m = **46 g**."
+    },
+    {
+      "id": "chem.organic.t33.e03",
+      "prompt": "What volume of CO₂ (STP) is released when 36 g of glucose is fermented? (M(C₆H₁₂O₆) = 180 g/mol)",
+      "answer": 8.96,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "36 / 180 * 2 * 22.4",
+      "hints": ["Each glucose gives 2 CO₂."],
+      "solution": "n(glucose) = 0.2 mol; n(CO₂) = 0.4 mol; V = **8.96 L**."
+    },
+    {
+      "id": "chem.organic.t33.e04",
+      "prompt": "What mass of ethanol can be made by hydrating 11.2 L of ethene (STP)? (M(C₂H₅OH) = 46 g/mol)",
+      "answer": 23,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "11.2 / 22.4 * 46",
+      "hints": ["C₂H₄ + H₂O → C₂H₅OH: 1 : 1."],
+      "solution": "n(C₂H₄) = 0.5 mol; m(C₂H₅OH) = 0.5 × 46 = **23 g**."
+    },
+    {
+      "id": "chem.organic.t33.e05",
+      "prompt": "7.4 g of a saturated monohydric alcohol reacts with excess sodium, releasing 1.12 L of hydrogen (STP). How many carbon atoms does the alcohol have?",
+      "answer": 4,
+      "unit": "",
+      "tolerance": 0,
+      "check": "(7.4 / (1.12 / 22.4 * 2) - 18) / 14",
+      "hints": ["n(alcohol) = 2 × n(H₂).", "M(CₙH₂ₙ₊₁OH) = 14n + 18."],
+      "solution": "1. n(H₂) = 0.05 mol, so n(alcohol) = 0.1 mol.\n2. M = 7.4 / 0.1 = 74 g/mol.\n3. 14n + 18 = 74, so n = **4** (butanol, C₄H₉OH)."
+    },
+    {
+      "id": "chem.organic.t33.e06",
+      "prompt": "9.2 g of ethanol is heated with excess acetic acid. What mass of ethyl acetate forms if the yield is 60%? (M: C₂H₅OH 46, CH₃COOC₂H₅ 88 g/mol)",
+      "answer": 10.56,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "9.2 / 46 * 88 * 0.6",
+      "hints": [
+        "1 mol ethanol gives 1 mol ester in theory.",
+        "Multiply the theoretical mass by 0.6."
+      ],
+      "solution": "1. n(C₂H₅OH) = 0.2 mol, so 0.2 × 88 = 17.6 g in theory.\n2. 17.6 × 0.6 = **10.56 g**."
+    },
+    {
+      "id": "chem.organic.t33.e07",
+      "prompt": "What mass of acetaldehyde forms when 23 g of ethanol is oxidised by copper(II) oxide? (M: C₂H₅OH 46, CH₃CHO 44 g/mol)",
+      "answer": 22,
+      "unit": "g",
+      "tolerance": 0.05,
+      "check": "23 / 46 * 44",
+      "hints": ["C₂H₅OH + CuO → CH₃CHO + Cu + H₂O: 1 : 1."],
+      "solution": "n = 0.5 mol; m = 0.5 × 44 = **22 g**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem.organic.t33.q01",
+      "type": "single",
+      "prompt": "Which is the general formula of saturated monohydric alcohols?",
+      "options": [
+        {
+          "text": "CₙH₂ₙ₊₁OH",
+          "explanation": "Right."
+        },
+        {
+          "text": "CₙH₂ₙ₊₂",
+          "explanation": "That is the alkanes."
+        },
+        {
+          "text": "CₙH₂ₙOH",
+          "explanation": "One hydrogen short: that would be unsaturated."
+        },
+        {
+          "text": "CₙH₂ₙ₊₁COOH",
+          "explanation": "That is the saturated carboxylic acids."
+        }
+      ],
+      "answer": 0,
+      "explanation": "An alkyl group CₙH₂ₙ₊₁ plus one –OH.",
+      "difficulty": 1,
+      "tags": ["structure"]
+    },
+    {
+      "id": "chem.organic.t33.q02",
+      "type": "single",
+      "prompt": "Why does ethanol boil at 78 °C while its isomer dimethyl ether boils at −24 °C?",
+      "options": [
+        {
+          "text": "Ethanol molecules form hydrogen bonds with each other",
+          "explanation": "Right: the O–H group makes them."
+        },
+        {
+          "text": "Ethanol has a larger molar mass",
+          "explanation": "Both are C₂H₆O, with the same mass."
+        },
+        {
+          "text": "Dimethyl ether is ionic",
+          "explanation": "It is a covalent molecule."
+        },
+        {
+          "text": "Ethanol has a double bond",
+          "explanation": "It has only single bonds."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Ethers have no O–H, so they can't hydrogen-bond to each other.",
+      "difficulty": 2,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.organic.t33.q03",
+      "type": "matching",
+      "prompt": "Match each alcohol to its type.",
+      "pairs": [
+        {
+          "left": "Ethanol",
+          "right": "Primary"
+        },
+        {
+          "left": "Propan-2-ol",
+          "right": "Secondary"
+        },
+        {
+          "left": "2-methylpropan-2-ol",
+          "right": "Tertiary"
+        }
+      ],
+      "explanation": "Count the carbons attached to the carbon bearing –OH: 1, 2 or 3.",
+      "difficulty": 2,
+      "tags": ["classification"]
+    },
+    {
+      "id": "chem.organic.t33.q04",
+      "type": "true_false",
+      "prompt": "Methanol is a strong poison that can cause blindness.",
+      "answer": true,
+      "explanation": "True. Even small amounts are dangerous.",
+      "difficulty": 1,
+      "tags": ["safety"]
+    },
+    {
+      "id": "chem.organic.t33.q05",
+      "type": "matching",
+      "prompt": "Match each reagent or condition to the main organic product from ethanol.",
+      "pairs": [
+        {
+          "left": "Conc. H₂SO₄, above 140 °C",
+          "right": "Ethene"
+        },
+        {
+          "left": "Conc. H₂SO₄, below 140 °C",
+          "right": "Diethyl ether"
+        },
+        {
+          "left": "Hot CuO",
+          "right": "Acetaldehyde"
+        },
+        {
+          "left": "Sodium",
+          "right": "Sodium ethoxide"
+        }
+      ],
+      "explanation": "Temperature decides between intramolecular and intermolecular dehydration.",
+      "difficulty": 3,
+      "tags": ["reactions"]
+    },
+    {
+      "id": "chem.organic.t33.q06",
+      "type": "multiple",
+      "prompt": "Which reactions give ethanol? Select all that apply.",
+      "options": [
+        {
+          "text": "Hydration of ethene",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Fermentation of glucose",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Chloroethane + aqueous NaOH",
+          "explanation": "Yes: hydrolysis."
+        },
+        {
+          "text": "CO + 2H₂",
+          "explanation": "No: that gives methanol."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Synthesis gas gives methanol, not ethanol.",
+      "difficulty": 2,
+      "tags": ["preparation"]
+    },
+    {
+      "id": "chem.organic.t33.q07",
+      "type": "single",
+      "prompt": "What does propan-2-ol give on oxidation?",
+      "options": [
+        {
+          "text": "Acetone (propanone)",
+          "explanation": "Right: secondary alcohols give ketones."
+        },
+        {
+          "text": "Propanal",
+          "explanation": "That comes from propan-1-ol."
+        },
+        {
+          "text": "Propanoic acid",
+          "explanation": "That needs a primary alcohol."
+        },
+        {
+          "text": "Propene",
+          "explanation": "That is dehydration, not oxidation."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Secondary alcohol → ketone.",
+      "difficulty": 2,
+      "tags": ["oxidation"]
+    },
+    {
+      "id": "chem.organic.t33.q08",
+      "type": "fill_blank",
+      "prompt": "The reaction of an alcohol with a carboxylic acid to give an ester and water is called ___.",
+      "answer": ["esterification"],
+      "explanation": "It is reversible and catalysed by concentrated H₂SO₄.",
+      "difficulty": 1,
+      "tags": ["esterification"]
+    },
+    {
+      "id": "chem.organic.t33.q09",
+      "type": "true_false",
+      "prompt": "Ethanol turns blue litmus red.",
+      "answer": false,
+      "explanation": "False. Alcohols are even weaker acids than water and don't change indicators.",
+      "difficulty": 2,
+      "tags": ["acidity"]
+    },
+    {
+      "id": "chem.organic.t33.q10",
+      "type": "single",
+      "prompt": "Which compound is an interclass isomer of ethanol?",
+      "options": [
+        {
+          "text": "Dimethyl ether",
+          "explanation": "Right: also C₂H₆O."
+        },
+        {
+          "text": "Methanol",
+          "explanation": "That is a homologue."
+        },
+        {
+          "text": "Ethane",
+          "explanation": "Not an isomer: C₂H₆."
+        },
+        {
+          "text": "Acetaldehyde",
+          "explanation": "C₂H₄O, a different formula."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Alcohols and ethers with the same carbon count are isomers.",
+      "difficulty": 2,
+      "tags": ["isomerism"]
+    },
+    {
+      "id": "chem.organic.t33.q11",
+      "type": "ordering",
+      "prompt": "Put these alcohols in order from the lowest to the highest boiling point.",
+      "items": ["Methanol", "Ethanol", "Propan-1-ol", "Butan-1-ol"],
+      "explanation": "Boiling points rise with chain length: 65, 78, 97 and 118 °C.",
+      "difficulty": 2,
+      "tags": ["physical properties"]
+    },
+    {
+      "id": "chem.organic.t33.q12",
+      "type": "single",
+      "prompt": "A black, oxidised copper wire is heated and dipped into ethanol. What is seen?",
+      "options": [
+        {
+          "text": "The wire turns red and a smell of acetaldehyde appears",
+          "explanation": "Right: CuO is reduced to Cu."
+        },
+        {
+          "text": "A white precipitate forms",
+          "explanation": "No precipitate forms."
+        },
+        {
+          "text": "The wire dissolves",
+          "explanation": "It is only reduced."
+        },
+        {
+          "text": "Nothing happens",
+          "explanation": "Ethanol is oxidised."
+        }
+      ],
+      "answer": 0,
+      "explanation": "C₂H₅OH + CuO → CH₃CHO + Cu + H₂O.",
+      "difficulty": 2,
+      "tags": ["tests"]
+    },
+    {
+      "id": "chem.organic.t33.q13",
+      "type": "numeric",
+      "prompt": "What volume of hydrogen (STP) forms when 0.4 mol of ethanol reacts with excess sodium?",
+      "answer": 4.48,
+      "unit": "L",
+      "tolerance": 0.02,
+      "check": "0.4 / 2 * 22.4",
+      "explanation": "2 mol ethanol give 1 mol H₂: 0.2 mol × 22.4 = 4.48 L.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    }
+  ],
+  "sources": [
+    "Monatomic alcohols, preparing methods and chemical properties, uses."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Organic Chemistry, chapter 17, and OpenStax Chemistry 2e, section 20.2; every equation re-balanced)",
+    "reviewedAt": "2026-12-07"
+  }
+}
