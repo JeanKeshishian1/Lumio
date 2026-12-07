@@ -97,7 +97,8 @@ app/            routes and layouts; globals.css holds the theme tokens
   (app)/        the signed-in screens inside the app shell: Today (/), learn
                 (learn/[subject] is the syllabus tree, learn/[subject]/[topic]
                 a topic page, with flashcards/, exercises/ and quiz/ under it;
-                learn/[subject]/ladder/[bank] a pair or chapter quiz), review, progress, me (settings such as
+                learn/[subject]/ladder/[bank] a pair or chapter quiz,
+                exam/[section] a section exam, mock/ a timed mock exam), review, progress, me (settings such as
                 me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
@@ -114,8 +115,8 @@ lib/content/    content schema (Zod), ID formats, loaders and the content:check 
 scripts/        dev scripts (content:check)
 lib/supabase/   Supabase clients, config and generated database types
 lib/auth/       small pure helpers for the sign-in flow
-lib/domain/     pure rule logic with tests (progress math, quiz ladder)
-lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes
+lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams)
+lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes and exams
 lib/quiz/       grading, drawing and scoring quizzes, and checking submitted answers
 lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template

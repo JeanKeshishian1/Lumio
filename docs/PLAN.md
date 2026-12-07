@@ -106,6 +106,16 @@ dedicated bank, the rest round-robin from the covered topics' banks. On the
 Learn tree each ladder quiz sits right after the topic that completes it, marked
 Locked, Open, Passed or Soon (bank not written yet).
 
+Exams are drawn the same way for sections and mocks: up to 40% from questions
+the learner last answered wrong (anywhere), up to a quarter from cross-topic
+questions (the section's exam, chapter and pair banks), the rest round-robin
+over the topics, then shuffled. The section exam sits at the end of its section
+on the Learn tree. The mock exam is a card at the end of each subject page: it
+opens once 3 topic quizzes of the subject are passed, asks only about topics
+whose quiz is passed (so it grows into a whole-subject exam), runs on a
+60-minute clock that starts when it opens, and counts questions left when time
+runs out as wrong. Mock attempts are saved but don't move progress.
+
 **Question types** (diagram labeling is drawn into quizzes once its figures exist): single choice, multiple select, true/false, matching, ordering
 (e.g. stages of mitosis), fill in the blank, numeric (with tolerance and unit),
 diagram labeling (tap the part of a line diagram), and short multi-step problems.
