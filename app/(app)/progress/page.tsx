@@ -1,18 +1,40 @@
 import type { Metadata } from "next";
 
-import { ComingSoon } from "@/components/shell/ComingSoon";
 import { PageHeader } from "@/components/shell/PageHeader";
+import { ActivityChart } from "@/components/progress/ActivityChart";
+import { MistakesBySection } from "@/components/progress/MistakesBySection";
+import { SubjectSummary } from "@/components/progress/SubjectSummary";
+import { SyllabusChecklist } from "@/components/progress/SyllabusChecklist";
+import { getProgressOverview } from "@/lib/learn/progress";
+import { getStudyPlan } from "@/lib/learn/schedule";
+import { getSubjectTrees } from "@/lib/learn/state";
 
 export const metadata: Metadata = { title: "Progress · Lumio" };
 
-export default function ProgressPage() {
+/** Progress (docs/PLAN.md 3.9): subjects, activity, mistakes, the syllabus. */
+export default async function ProgressPage() {
+  const [trees, plan, overview] = await Promise.all([
+    getSubjectTrees(),
+    getStudyPlan(),
+    getProgressOverview(),
+  ]);
   return (
     <>
       <PageHeader title="Progress">See how far you&apos;ve come.</PageHeader>
-      <ComingSoon>
-        Progress bars for each subject and section, your weekly activity and the
-        countdown to each exam will live here.
-      </ComingSoon>
+      {trees.map((subject) => (
+        <SubjectSummary
+          key={subject.id}
+          subject={subject}
+          plan={plan?.subjects.find((s) => s.id === subject.id)}
+        />
+      ))}
+      {overview ? (
+        <>
+          <ActivityChart days={overview.activity} />
+          <MistakesBySection sections={overview.mistakes} />
+        </>
+      ) : null}
+      <SyllabusChecklist subjects={trees} />
     </>
   );
 }
