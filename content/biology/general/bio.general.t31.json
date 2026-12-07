@@ -1,0 +1,418 @@
+{
+  "id": "bio.general.t31",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c11",
+  "number": 31,
+  "title": "Individual development",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Ontogenesis",
+        "body": "**Ontogenesis** (individual development) is the whole life of an organism, from the **zygote** to **death**. In animals it is divided into two periods:\n\n- the **embryonic** period, from the zygote to **birth** or **hatching** from the egg;\n- the **postembryonic** period, from birth or hatching to death.\n\nIn humans the time before birth is also called **prenatal**, and the time after birth **postnatal**."
+      },
+      {
+        "heading": "Embryonic development",
+        "body": "**Cleavage.** The zygote divides quickly by **mitosis** into smaller and smaller cells called **blastomeres**. There is no growth between divisions, so the embryo stays about the size of the egg. A solid ball of cells is the **morula**; a hollow ball with a cavity (**blastocoel**) is the **blastula**. In mammals the blastula is called the **blastocyst**.\n\n**Gastrulation.** Cells move inward (in the lancelet, one side of the blastula folds in, called invagination). The two-layered and then three-layered embryo is the **gastrula**. Its opening is the **blastopore**. The cells form three **germ layers**: outer **ectoderm**, inner **endoderm** and middle **mesoderm**.\n\n**Organogenesis.** Tissues and organs form from the germ layers. It starts with **neurulation**: the ectoderm on the back thickens into the **neural plate**, which rolls up into the **neural tube**, the future brain and spinal cord. Beneath it the **notochord** forms from mesoderm.\n\n| Germ layer | Main derivatives |\n| --- | --- |\n| Ectoderm | Epidermis of skin, hair, nails, nervous system, sense organs, tooth enamel |\n| Endoderm | Lining of the gut and airways, liver, pancreas, lungs, thyroid |\n| Mesoderm | Muscles, bones and cartilage, heart and blood vessels, blood, kidneys, gonads, dermis |\n\nParts of the embryo influence each other's development: one group of cells signals another to form a structure (**embryonic induction**, shown by **H. Spemann**, Nobel Prize 1935)."
+      },
+      {
+        "heading": "Human embryonic development",
+        "body": "The human zygote undergoes cleavage while moving down the oviduct. On about **day 6–7** the blastocyst **implants** in the wall of the uterus. The **placenta** and the amnion with its fluid then develop.\n\nThe developing human is called an **embryo** up to the end of the **8th week**, when all main organs have been laid down, and a **fetus** after that. Birth occurs about **38 weeks** after fertilisation (about 40 weeks counted from the last menstrual period).\n\nThe embryo is most sensitive to harm during organ formation (**critical periods**). Alcohol, smoking, some drugs (such as thalidomide), radiation and infections such as rubella can cause birth defects."
+      },
+      {
+        "heading": "Postembryonic development",
+        "body": "**Direct development**: the young animal looks like a small adult and simply grows. Examples: reptiles, birds and mammals, including humans.\n\n**Indirect development** (with **metamorphosis**): a **larva** hatches that looks and lives quite differently from the adult and changes form later.\n\n- **Complete metamorphosis**: egg → larva → **pupa** → adult. Butterflies, beetles, flies, bees.\n- **Incomplete metamorphosis**: egg → **nymph** (resembling the adult, without wings) → adult; there is no pupa. Grasshoppers, cockroaches, bugs.\n- **Amphibians**: the frog's **tadpole** breathes with gills and has a tail; at metamorphosis it grows legs and lungs and loses the tail, under the control of **thyroid hormone**.\n\nA larva often lives in a different habitat and eats different food from the adult, so the young don't compete with their parents.\n\nHuman postnatal life passes through the **newborn** period, infancy, childhood, adolescence (puberty), adulthood and old age, ending in death."
+      }
+    ],
+    "keyPoints": [
+      "Ontogenesis is the life of an individual from zygote to death: embryonic and postembryonic periods.",
+      "Embryonic stages: cleavage (blastomeres, morula, blastula), gastrulation (three germ layers), organogenesis.",
+      "Ectoderm → skin epidermis and nervous system; endoderm → gut lining and glands; mesoderm → muscles, skeleton, blood, heart, kidneys.",
+      "Neurulation: neural plate → neural tube; the notochord forms beneath it.",
+      "Human: implantation at about day 6–7; embryo up to week 8, then fetus; birth about 38 weeks after fertilisation.",
+      "Postembryonic development is direct or indirect (complete or incomplete metamorphosis; tadpole → frog)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t31.f01",
+      "front": "Ontogenesis",
+      "back": "Individual development from zygote to death."
+    },
+    {
+      "id": "bio.general.t31.f02",
+      "front": "Cleavage",
+      "back": "Rapid mitotic divisions of the zygote without growth."
+    },
+    {
+      "id": "bio.general.t31.f03",
+      "front": "Blastomeres",
+      "back": "Cells formed by cleavage."
+    },
+    {
+      "id": "bio.general.t31.f04",
+      "front": "Morula / blastula",
+      "back": "Solid ball of cells / hollow ball with a blastocoel."
+    },
+    {
+      "id": "bio.general.t31.f05",
+      "front": "Gastrulation",
+      "back": "Formation of the germ layers."
+    },
+    {
+      "id": "bio.general.t31.f06",
+      "front": "Three germ layers",
+      "back": "Ectoderm, endoderm, mesoderm."
+    },
+    {
+      "id": "bio.general.t31.f07",
+      "front": "Ectoderm gives rise to",
+      "back": "Epidermis, nervous system, sense organs."
+    },
+    {
+      "id": "bio.general.t31.f08",
+      "front": "Endoderm gives rise to",
+      "back": "Lining of gut and airways, liver, pancreas, lungs."
+    },
+    {
+      "id": "bio.general.t31.f09",
+      "front": "Mesoderm gives rise to",
+      "back": "Muscles, skeleton, heart, blood, kidneys, gonads."
+    },
+    {
+      "id": "bio.general.t31.f10",
+      "front": "Neural tube",
+      "back": "Forms from ectoderm; becomes brain and spinal cord."
+    },
+    {
+      "id": "bio.general.t31.f11",
+      "front": "Embryonic induction",
+      "back": "One group of cells directs the development of another (Spemann)."
+    },
+    {
+      "id": "bio.general.t31.f12",
+      "front": "Human implantation",
+      "back": "About day 6–7 after fertilisation."
+    },
+    {
+      "id": "bio.general.t31.f13",
+      "front": "Embryo vs fetus in humans",
+      "back": "Embryo up to week 8, fetus afterwards."
+    },
+    {
+      "id": "bio.general.t31.f14",
+      "front": "Complete metamorphosis",
+      "back": "Egg → larva → pupa → adult (butterflies, flies)."
+    },
+    {
+      "id": "bio.general.t31.f15",
+      "front": "Incomplete metamorphosis",
+      "back": "Egg → nymph → adult (grasshoppers)."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t31.q01",
+      "type": "ordering",
+      "prompt": "Put the stages of embryonic development in order.",
+      "items": [
+        "Zygote",
+        "Cleavage (morula)",
+        "Blastula",
+        "Gastrula",
+        "Organogenesis"
+      ],
+      "explanation": "Cleavage, gastrulation, organogenesis.",
+      "difficulty": 2,
+      "tags": ["stages"]
+    },
+    {
+      "id": "bio.general.t31.q02",
+      "type": "single",
+      "prompt": "Why does the embryo hardly grow in size during cleavage?",
+      "options": [
+        {
+          "text": "Cells divide without growing between divisions",
+          "explanation": "Right."
+        },
+        {
+          "text": "Cells die as fast as they form",
+          "explanation": "No."
+        },
+        {
+          "text": "Cleavage uses meiosis",
+          "explanation": "It uses mitosis."
+        },
+        {
+          "text": "The embryo has no DNA yet",
+          "explanation": "It does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Blastomeres get smaller with each division.",
+      "difficulty": 2,
+      "tags": ["cleavage"]
+    },
+    {
+      "id": "bio.general.t31.q03",
+      "type": "matching",
+      "prompt": "Match each organ to the germ layer it develops from.",
+      "pairs": [
+        {
+          "left": "Brain",
+          "right": "Ectoderm"
+        },
+        {
+          "left": "Liver",
+          "right": "Endoderm"
+        },
+        {
+          "left": "Heart",
+          "right": "Mesoderm"
+        },
+        {
+          "left": "Epidermis of skin",
+          "right": "Ectoderm"
+        }
+      ],
+      "explanation": "Nervous system and skin come from ectoderm.",
+      "difficulty": 2,
+      "tags": ["germ layers"]
+    },
+    {
+      "id": "bio.general.t31.q04",
+      "type": "single",
+      "prompt": "Which germ layer forms skeletal muscles and bones?",
+      "options": [
+        {
+          "text": "Mesoderm",
+          "explanation": "Right."
+        },
+        {
+          "text": "Ectoderm",
+          "explanation": "It forms skin and nerves."
+        },
+        {
+          "text": "Endoderm",
+          "explanation": "It forms gut lining and glands."
+        },
+        {
+          "text": "Blastocoel",
+          "explanation": "That is a cavity, not a layer."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Mesoderm also gives blood, heart and kidneys.",
+      "difficulty": 2,
+      "tags": ["germ layers"]
+    },
+    {
+      "id": "bio.general.t31.q05",
+      "type": "fill_blank",
+      "prompt": "During neurulation the neural plate rolls up into the neural ___, the future brain and spinal cord.",
+      "answer": ["tube"],
+      "explanation": "It forms from ectoderm.",
+      "difficulty": 2,
+      "tags": ["neurulation"]
+    },
+    {
+      "id": "bio.general.t31.q06",
+      "type": "single",
+      "prompt": "When does the human blastocyst implant in the uterus?",
+      "options": [
+        {
+          "text": "About day 6–7 after fertilisation",
+          "explanation": "Right."
+        },
+        {
+          "text": "Within the first hour",
+          "explanation": "Far too early."
+        },
+        {
+          "text": "At week 8",
+          "explanation": "That is when the embryo becomes a fetus."
+        },
+        {
+          "text": "At birth",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It travels down the oviduct during cleavage.",
+      "difficulty": 2,
+      "tags": ["human"]
+    },
+    {
+      "id": "bio.general.t31.q07",
+      "type": "true_false",
+      "prompt": "A human embryo is called a fetus from the 9th week of development.",
+      "answer": true,
+      "explanation": "True. By then the main organs have been laid down.",
+      "difficulty": 2,
+      "tags": ["human"]
+    },
+    {
+      "id": "bio.general.t31.q08",
+      "type": "matching",
+      "prompt": "Match each animal to its type of development.",
+      "pairs": [
+        {
+          "left": "Butterfly",
+          "right": "Complete metamorphosis"
+        },
+        {
+          "left": "Grasshopper",
+          "right": "Incomplete metamorphosis"
+        },
+        {
+          "left": "Bird",
+          "right": "Direct development"
+        },
+        {
+          "left": "Frog",
+          "right": "Metamorphosis from a tadpole"
+        }
+      ],
+      "explanation": "Only complete metamorphosis has a pupa.",
+      "difficulty": 2,
+      "tags": ["metamorphosis"]
+    },
+    {
+      "id": "bio.general.t31.q09",
+      "type": "single",
+      "prompt": "Which stage is found in complete but not in incomplete metamorphosis?",
+      "options": [
+        {
+          "text": "Pupa",
+          "explanation": "Right."
+        },
+        {
+          "text": "Egg",
+          "explanation": "Both have eggs."
+        },
+        {
+          "text": "Adult",
+          "explanation": "Both have adults."
+        },
+        {
+          "text": "Nymph",
+          "explanation": "Nymphs are in incomplete metamorphosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Egg → larva → pupa → adult.",
+      "difficulty": 2,
+      "tags": ["metamorphosis"]
+    },
+    {
+      "id": "bio.general.t31.q10",
+      "type": "single",
+      "prompt": "What is an advantage of having a larval stage?",
+      "options": [
+        {
+          "text": "Larvae and adults don't compete for the same food and habitat",
+          "explanation": "Right."
+        },
+        {
+          "text": "Larvae can reproduce",
+          "explanation": "Usually they can't."
+        },
+        {
+          "text": "It makes development shorter",
+          "explanation": "Usually longer."
+        },
+        {
+          "text": "Larvae don't need food",
+          "explanation": "They feed a lot."
+        }
+      ],
+      "answer": 0,
+      "explanation": "A caterpillar eats leaves; a butterfly drinks nectar.",
+      "difficulty": 3,
+      "tags": ["larva"]
+    },
+    {
+      "id": "bio.general.t31.q11",
+      "type": "true_false",
+      "prompt": "Frog metamorphosis is controlled by thyroid hormone.",
+      "answer": true,
+      "explanation": "True. Without it, tadpoles don't turn into frogs.",
+      "difficulty": 2,
+      "tags": ["metamorphosis"]
+    },
+    {
+      "id": "bio.general.t31.q12",
+      "type": "multiple",
+      "prompt": "Which can harm the embryo during its critical periods? Select all that apply.",
+      "options": [
+        {
+          "text": "Alcohol",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Smoking",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Rubella infection",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Folic acid",
+          "explanation": "No: it helps prevent neural tube defects."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Organ formation is the most sensitive time.",
+      "difficulty": 2,
+      "tags": ["critical periods"]
+    },
+    {
+      "id": "bio.general.t31.q13",
+      "type": "single",
+      "prompt": "What is embryonic induction?",
+      "options": [
+        {
+          "text": "One group of embryo cells directs the development of another",
+          "explanation": "Right."
+        },
+        {
+          "text": "Artificial fertilisation",
+          "explanation": "That is IVF."
+        },
+        {
+          "text": "Splitting of the embryo into twins",
+          "explanation": "That is polyembryony."
+        },
+        {
+          "text": "Formation of the blastocoel",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Shown by Spemann with the amphibian organiser.",
+      "difficulty": 3,
+      "tags": ["induction"]
+    }
+  ],
+  "sources": [
+    "Individual development of the organism. Embryonic development. Postembryonic development."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 29 and 43, and OpenStax Anatomy and Physiology 2e, chapter 28)",
+    "reviewedAt": "2026-12-07"
+  }
+}
