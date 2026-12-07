@@ -1,0 +1,173 @@
+{
+  "id": "bio.zoology.c03.chapter",
+  "kind": "chapter",
+  "topicIds": ["bio.zoology.t07", "bio.zoology.t08", "bio.zoology.t09"],
+  "questions": [
+    {
+      "id": "bio.zoology.c03.chapter.q01",
+      "type": "matching",
+      "prompt": "Match each animal to its breathing organs.",
+      "pairs": [
+        {
+          "left": "Crayfish",
+          "right": "Gills at the bases of the legs"
+        },
+        {
+          "left": "Cockchafer",
+          "right": "Tracheae"
+        },
+        {
+          "left": "Lancelet",
+          "right": "Walls of the gill slits and the skin"
+        },
+        {
+          "left": "Perch",
+          "right": "Gill filaments under a gill cover"
+        }
+      ],
+      "explanation": "Each animal in this chapter breathes in its own way.",
+      "difficulty": 2,
+      "tags": ["breathing"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q02",
+      "type": "matching",
+      "prompt": "Match each animal to its circulation.",
+      "pairs": [
+        {
+          "left": "Crayfish",
+          "right": "Open, with a dorsal heart"
+        },
+        {
+          "left": "Lancelet",
+          "right": "Closed, no heart"
+        },
+        {
+          "left": "Perch",
+          "right": "Closed, two-chambered heart"
+        }
+      ],
+      "explanation": "Arthropods have an open system; chordates have a closed one, and the fish adds a heart.",
+      "difficulty": 2,
+      "tags": ["circulation"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q03",
+      "type": "ordering",
+      "prompt": "Put the path of water through a perch's breathing system in order. (Compare it with the lancelet's mouth, pharynx, gill slits, atrium and atriopore.)",
+      "items": [
+        "Mouth",
+        "Pharynx",
+        "Gill filaments on the gill arches",
+        "Out under the gill cover"
+      ],
+      "explanation": "Like the lancelet, the fish passes water from the mouth through the pharynx and out through gill openings; in the perch these are covered by a gill cover.",
+      "difficulty": 2,
+      "tags": ["breathing", "fish"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q04",
+      "type": "single",
+      "prompt": "Which feature does the perch have that the lancelet lacks?",
+      "options": [
+        {
+          "text": "A spine and a skull",
+          "explanation": "Right: the perch is a vertebrate."
+        },
+        {
+          "text": "Gill slits",
+          "explanation": "Both have them."
+        },
+        {
+          "text": "A dorsal nerve tube",
+          "explanation": "Both have one."
+        },
+        {
+          "text": "A closed circulatory system",
+          "explanation": "Both have one."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Both are chordates, but only the perch has vertebrae, a skull, a heart and paired fins.",
+      "difficulty": 2,
+      "tags": ["chordates"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q05",
+      "type": "multiple",
+      "prompt": "Which of these animals have external fertilisation in water? Select all that apply.",
+      "options": [
+        {
+          "text": "Lancelet",
+          "explanation": "Yes."
+        },
+        {
+          "text": "River perch",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Shark",
+          "explanation": "No: sharks have internal fertilisation."
+        },
+        {
+          "text": "Cockchafer",
+          "explanation": "No: insects mate, and fertilisation is internal."
+        }
+      ],
+      "answer": [0, 1],
+      "explanation": "The lancelet and most bony fishes release eggs and sperm into the water.",
+      "difficulty": 2,
+      "tags": ["reproduction"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q06",
+      "type": "true_false",
+      "prompt": "The crayfish and the perch both breathe with gills, but only the perch's skeleton is inside its body.",
+      "answer": true,
+      "explanation": "True. The crayfish has an exoskeleton; the perch has an internal bony skeleton.",
+      "difficulty": 1,
+      "tags": ["arthropods", "fish"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q07",
+      "type": "single",
+      "prompt": "Which sense organ helps a perch feel movements in the water, much as antennae help a crayfish feel its surroundings?",
+      "options": [
+        {
+          "text": "The lateral line",
+          "explanation": "Right."
+        },
+        {
+          "text": "The swim bladder",
+          "explanation": "It controls depth."
+        },
+        {
+          "text": "The gill rakers",
+          "explanation": "They keep food out of the gills."
+        },
+        {
+          "text": "The scales",
+          "explanation": "They protect the body."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The lateral line senses water movement and pressure changes.",
+      "difficulty": 2,
+      "tags": ["sense organs"]
+    },
+    {
+      "id": "bio.zoology.c03.chapter.q08",
+      "type": "fill_blank",
+      "prompt": "The lancelet and the perch both belong to the phylum of ___.",
+      "answer": ["chordates", "Chordata", "chordate"],
+      "explanation": "Both have a notochord (in the perch, during development), a dorsal nerve tube and gill slits.",
+      "difficulty": 1,
+      "tags": ["chordates"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 28 and 29)",
+    "reviewedAt": "2026-12-07"
+  }
+}
