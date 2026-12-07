@@ -20,7 +20,7 @@ export async function getAchievements(): Promise<Achievements | undefined> {
   const { data: claims } = await supabase.auth.getClaims();
   if (!claims?.claims?.sub) return undefined;
 
-  const [sections, attempts, topics, mastered, state, days, zone] =
+  const [sections, attempts, topics, mastered, state, days, focus, zone] =
     await Promise.all([
       supabase
         .from("step_progress")
@@ -45,6 +45,9 @@ export async function getAchievements(): Promise<Achievements | undefined> {
         .from("streak_days")
         .select("status")
         .order("local_date", { ascending: true }),
+      supabase
+        .from("pomodoro_sessions")
+        .select("started_at", { count: "exact", head: true }),
       timeZoneOf(supabase),
     ]);
   const error =
@@ -53,7 +56,8 @@ export async function getAchievements(): Promise<Achievements | undefined> {
     topics.error ??
     mastered.error ??
     state.error ??
-    days.error;
+    days.error ??
+    focus.error;
   if (error) {
     console.error("Loading achievements failed:", error.message);
     return undefined;
@@ -77,7 +81,7 @@ export async function getAchievements(): Promise<Achievements | undefined> {
     chapterQuizzesPassed: passed("chapter"),
     sectionExamsPassed: passed("section"),
     reviewsCleared: correct(true),
-    pomodoros: 0,
+    pomodoros: focus.count ?? 0,
   });
 
   return {
