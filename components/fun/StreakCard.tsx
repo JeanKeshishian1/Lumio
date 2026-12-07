@@ -44,10 +44,10 @@ export function StreakCard({ streak }: { streak: StreakView }) {
       </div>
       <div className="flex items-center justify-between text-sm">
         <span className="text-muted">Longest: {streak.longest}</span>
-        <span
-          className="flex items-center gap-1.5"
-          aria-label={`${streak.freezesLeft} freezes left this month`}
-        >
+        <span className="flex items-center gap-1.5">
+          <span className="sr-only">
+            {streak.freezesLeft} of {FREEZES_PER_MONTH} freezes left this month
+          </span>
           {Array.from({ length: FREEZES_PER_MONTH }, (_, i) => (
             <span
               key={i}

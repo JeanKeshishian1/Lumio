@@ -182,8 +182,9 @@ export function PomodoroTimer({
             {label}
           </span>
           <span
+            role="timer"
+            aria-label={`${label} time left`}
             className="min-w-14 text-center font-mono text-lg font-semibold tabular-nums"
-            aria-label={`${label}, ${formatClock(status.remainingMs)} left`}
           >
             {formatClock(status.remainingMs)}
           </span>
