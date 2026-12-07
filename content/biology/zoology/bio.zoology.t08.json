@@ -24,7 +24,7 @@
       },
       {
         "heading": "The lancelet: appearance and life",
-        "body": "The lancelet (*Branchiostoma*) is a small, semi-transparent animal about 5 to 8 cm long, pointed at both ends like a little lance. It lives on sandy bottoms of warm, shallow seas, including the Black Sea and the Mediterranean. It spends most of its time buried in sand with only the front end sticking out.\n\nThe lancelet belongs to the **skull-less** chordates (cephalochordates): it has **no skull**, no distinct head, no jaws, no paired fins and no real brain. Its body muscles are arranged in V-shaped segments (**myomeres**), and a low fin fold runs along the back and around the tail."
+        "body": "The lancelet (*Branchiostoma*) is a small, semi-transparent animal up to about 6 cm long, pointed at both ends like a little lance. It lives on sandy or gravelly bottoms of shallow coastal seas; the European species ranges from Norway to the Mediterranean and the Black Sea. It spends most of its time buried in sand with only the front end sticking out.\n\nThe lancelet belongs to the **skull-less** chordates (cephalochordates): it has **no skull**, no distinct head, no jaws, no paired fins and no real brain. Its body muscles are arranged in V-shaped segments (**myomeres**), and a low fin fold runs along the back and around the tail."
       },
       {
         "heading": "Feeding, breathing and circulation",
@@ -38,7 +38,7 @@
     "keyPoints": [
       "Chordates have a notochord, a dorsal hollow nerve tube, gill slits in the pharynx and a tail behind the anus.",
       "The lancelet keeps all chordate features for life and has no skull, jaws, paired fins or brain.",
-      "It lives buried in sand in warm shallow seas and filters food from water drawn through its pharynx.",
+      "It lives buried in sand in shallow coastal seas and filters food from water drawn through its pharynx.",
       "Its circulation is closed, with no heart: the abdominal aorta pulses; blood is colourless.",
       "Nephridia excrete; sexes are separate and fertilisation is external."
     ]
@@ -62,12 +62,12 @@
     {
       "id": "bio.zoology.t08.f04",
       "front": "Lancelet habitat",
-      "back": "Sandy bottoms of warm shallow seas, buried with the front end out."
+      "back": "Sandy bottoms of shallow coastal seas, buried with the front end out."
     },
     {
       "id": "bio.zoology.t08.f05",
       "front": "Lancelet size",
-      "back": "About 5 to 8 cm."
+      "back": "Up to about 6 cm (European species)."
     },
     {
       "id": "bio.zoology.t08.f06",
@@ -190,7 +190,7 @@
       "prompt": "Where does the lancelet live?",
       "options": [
         {
-          "text": "Buried in sand on the bottom of warm shallow seas",
+          "text": "Buried in sand on the bottom of shallow coastal seas",
           "explanation": "Right."
         },
         {
@@ -380,7 +380,7 @@
   "sources": ["Type of Chordates: Lancelet."],
   "review": {
     "status": "reviewed",
-    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.1, and Britannica on lancelets)",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.1, and Branchiostoma lanceolatum references)",
     "reviewedAt": "2026-12-07"
   }
 }
