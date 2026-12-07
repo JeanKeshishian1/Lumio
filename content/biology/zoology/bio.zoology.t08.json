@@ -1,0 +1,386 @@
+{
+  "id": "bio.zoology.t08",
+  "subjectId": "bio",
+  "sectionId": "bio.zoology",
+  "chapterId": "bio.zoology.c03",
+  "number": 8,
+  "title": "Chordates: the lancelet",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "light",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "ordering",
+    "fill_blank"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What makes a chordate",
+        "body": "**Chordates** include the lancelet and all vertebrates: fishes, amphibians, reptiles, birds and mammals. At least at some stage of life, every chordate has:\n\n- a **notochord**, a flexible rod along the back that supports the body;\n- a hollow **nerve tube** lying above the notochord (on the back), unlike the ventral nerve cord of worms and arthropods;\n- **gill slits** in the wall of the pharynx;\n- a **tail** extending behind the anus.\n\nIn most vertebrates the notochord is replaced by the **spine**, and land vertebrates keep gill slits only as embryos. The **lancelet** keeps all these features for life, so it shows the chordate body plan in its simplest form."
+      },
+      {
+        "heading": "The lancelet: appearance and life",
+        "body": "The lancelet (*Branchiostoma*) is a small, semi-transparent animal about 5 to 8 cm long, pointed at both ends like a little lance. It lives on sandy bottoms of warm, shallow seas, including the Black Sea and the Mediterranean. It spends most of its time buried in sand with only the front end sticking out.\n\nThe lancelet belongs to the **skull-less** chordates (cephalochordates): it has **no skull**, no distinct head, no jaws, no paired fins and no real brain. Its body muscles are arranged in V-shaped segments (**myomeres**), and a low fin fold runs along the back and around the tail."
+      },
+      {
+        "heading": "Feeding, breathing and circulation",
+        "body": "The lancelet is a **filter feeder**. The mouth is surrounded by small **tentacles** that keep out large particles. Beating cilia draw water through the mouth into a large **pharynx** pierced by many **gill slits**. Tiny food particles stick to mucus and pass on to the gut, while the water flows through the slits into a surrounding cavity (the **atrium**) and leaves through a pore, the **atriopore**. A **liver outgrowth** of the gut helps digestion. Gas exchange takes place through the walls of the gill slits and across the thin skin.\n\nThe circulatory system is **closed**, with **one circulation**, but there is **no heart**: blood is pushed by pulsing of the large vessel under the pharynx (the abdominal aorta). The blood is colourless. Waste is removed by many pairs of small **nephridia**."
+      },
+      {
+        "heading": "Nervous system, reproduction and importance",
+        "body": "The **nerve tube** lies above the notochord; its front end is only slightly widened. Light-sensitive cells lie along the tube, which shows through the transparent body.\n\nLancelets have **separate sexes**. Eggs and sperm are released into the water, where **fertilisation is external**. A free-swimming larva develops and later settles in the sand.\n\nThe lancelet is a living model of the earliest chordates. Studying its embryos, the Russian zoologist **Alexander Kovalevsky** showed that the lancelet develops like vertebrates, which supported the idea that vertebrates evolved from simpler, lancelet-like ancestors."
+      }
+    ],
+    "keyPoints": [
+      "Chordates have a notochord, a dorsal hollow nerve tube, gill slits in the pharynx and a tail behind the anus.",
+      "The lancelet keeps all chordate features for life and has no skull, jaws, paired fins or brain.",
+      "It lives buried in sand in warm shallow seas and filters food from water drawn through its pharynx.",
+      "Its circulation is closed, with no heart: the abdominal aorta pulses; blood is colourless.",
+      "Nephridia excrete; sexes are separate and fertilisation is external."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.zoology.t08.f01",
+      "front": "Four chordate features",
+      "back": "Notochord, dorsal hollow nerve tube, pharyngeal gill slits, tail behind the anus."
+    },
+    {
+      "id": "bio.zoology.t08.f02",
+      "front": "Notochord",
+      "back": "A flexible supporting rod along the back; in most vertebrates replaced by the spine."
+    },
+    {
+      "id": "bio.zoology.t08.f03",
+      "front": "Where the chordate nerve tube lies",
+      "back": "On the back (dorsal), above the notochord."
+    },
+    {
+      "id": "bio.zoology.t08.f04",
+      "front": "Lancelet habitat",
+      "back": "Sandy bottoms of warm shallow seas, buried with the front end out."
+    },
+    {
+      "id": "bio.zoology.t08.f05",
+      "front": "Lancelet size",
+      "back": "About 5 to 8 cm."
+    },
+    {
+      "id": "bio.zoology.t08.f06",
+      "front": "Why the lancelet is called skull-less",
+      "back": "It has no skull, no distinct head and no real brain."
+    },
+    {
+      "id": "bio.zoology.t08.f07",
+      "front": "Myomeres",
+      "back": "V-shaped segments of body muscle."
+    },
+    {
+      "id": "bio.zoology.t08.f08",
+      "front": "How the lancelet feeds",
+      "back": "Filter feeding: cilia draw water through the pharynx; particles stick to mucus."
+    },
+    {
+      "id": "bio.zoology.t08.f09",
+      "front": "Atrium and atriopore",
+      "back": "The cavity around the pharynx, and the pore through which water leaves it."
+    },
+    {
+      "id": "bio.zoology.t08.f10",
+      "front": "Lancelet heart",
+      "back": "None: the pulsing abdominal aorta moves the blood."
+    },
+    {
+      "id": "bio.zoology.t08.f11",
+      "front": "Lancelet circulatory system",
+      "back": "Closed, one circulation, colourless blood."
+    },
+    {
+      "id": "bio.zoology.t08.f12",
+      "front": "Lancelet excretory organs",
+      "back": "Many pairs of nephridia."
+    },
+    {
+      "id": "bio.zoology.t08.f13",
+      "front": "Lancelet reproduction",
+      "back": "Separate sexes, external fertilisation, a free-swimming larva."
+    },
+    {
+      "id": "bio.zoology.t08.f14",
+      "front": "Alexander Kovalevsky",
+      "back": "Showed that the lancelet's embryos develop like those of vertebrates."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.zoology.t08.q01",
+      "type": "multiple",
+      "prompt": "Which features mark the chordates? Select all that apply.",
+      "options": [
+        {
+          "text": "A notochord",
+          "explanation": "Yes."
+        },
+        {
+          "text": "A nerve tube on the back",
+          "explanation": "Yes: dorsal and hollow."
+        },
+        {
+          "text": "Gill slits in the pharynx",
+          "explanation": "Yes, at least in the embryo."
+        },
+        {
+          "text": "A ventral nerve cord",
+          "explanation": "No: that is typical of worms and arthropods."
+        },
+        {
+          "text": "An exoskeleton of chitin",
+          "explanation": "No: that belongs to arthropods."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Notochord, dorsal hollow nerve tube and pharyngeal gill slits are the chordate hallmarks (with a tail behind the anus).",
+      "difficulty": 1,
+      "tags": ["chordates"]
+    },
+    {
+      "id": "bio.zoology.t08.q02",
+      "type": "single",
+      "prompt": "What replaces the notochord in most adult vertebrates?",
+      "options": [
+        {
+          "text": "The spine",
+          "explanation": "Right."
+        },
+        {
+          "text": "The skull",
+          "explanation": "The skull protects the brain; the spine replaces the notochord."
+        },
+        {
+          "text": "The ribs",
+          "explanation": "Ribs support the chest."
+        },
+        {
+          "text": "The nerve tube",
+          "explanation": "The nerve tube becomes the spinal cord and brain."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Vertebrae form around the notochord and take over its role.",
+      "difficulty": 1,
+      "tags": ["chordates"]
+    },
+    {
+      "id": "bio.zoology.t08.q03",
+      "type": "true_false",
+      "prompt": "The lancelet keeps its notochord throughout its life.",
+      "answer": true,
+      "explanation": "True. The notochord runs the full length of the body in adults too.",
+      "difficulty": 1,
+      "tags": ["lancelet"]
+    },
+    {
+      "id": "bio.zoology.t08.q04",
+      "type": "single",
+      "prompt": "Where does the lancelet live?",
+      "options": [
+        {
+          "text": "Buried in sand on the bottom of warm shallow seas",
+          "explanation": "Right."
+        },
+        {
+          "text": "In fast mountain rivers",
+          "explanation": "It is a marine animal."
+        },
+        {
+          "text": "Inside other animals as a parasite",
+          "explanation": "It is free-living."
+        },
+        {
+          "text": "In the open ocean at great depths",
+          "explanation": "It lives in shallow coastal water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It lies in sand with only its front end out, filtering the water.",
+      "difficulty": 1,
+      "tags": ["lancelet"]
+    },
+    {
+      "id": "bio.zoology.t08.q05",
+      "type": "ordering",
+      "prompt": "Put the path of water through the lancelet in order.",
+      "items": ["Mouth", "Pharynx", "Gill slits", "Atrium", "Atriopore"],
+      "explanation": "Water enters the mouth, passes through the gill slits of the pharynx into the atrium and leaves through the atriopore.",
+      "difficulty": 2,
+      "tags": ["lancelet", "feeding"]
+    },
+    {
+      "id": "bio.zoology.t08.q06",
+      "type": "single",
+      "prompt": "What moves the blood in the lancelet?",
+      "options": [
+        {
+          "text": "Pulsing of the abdominal aorta",
+          "explanation": "Right: the lancelet has no heart."
+        },
+        {
+          "text": "A two-chambered heart",
+          "explanation": "That is found in fishes."
+        },
+        {
+          "text": "Five pairs of hearts",
+          "explanation": "That is the earthworm."
+        },
+        {
+          "text": "Movement of the cilia",
+          "explanation": "Cilia move water, not blood."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The large vessel under the pharynx contracts rhythmically.",
+      "difficulty": 2,
+      "tags": ["lancelet", "circulation"]
+    },
+    {
+      "id": "bio.zoology.t08.q07",
+      "type": "fill_blank",
+      "prompt": "The lancelet removes waste with many pairs of small organs called ___.",
+      "answer": ["nephridia", "nephridium"],
+      "explanation": "Nephridia are also the excretory organs of ringed worms.",
+      "difficulty": 2,
+      "tags": ["lancelet", "excretion"]
+    },
+    {
+      "id": "bio.zoology.t08.q08",
+      "type": "multiple",
+      "prompt": "Which of these does the lancelet lack? Select all that apply.",
+      "options": [
+        {
+          "text": "A skull",
+          "explanation": "Yes: it is a skull-less chordate."
+        },
+        {
+          "text": "Paired fins",
+          "explanation": "Yes: it has only a fin fold."
+        },
+        {
+          "text": "A heart",
+          "explanation": "Yes: the abdominal aorta pulses instead."
+        },
+        {
+          "text": "A notochord",
+          "explanation": "No: it has one for life."
+        },
+        {
+          "text": "Gill slits",
+          "explanation": "No: it has many."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The lancelet has the basic chordate features but none of the vertebrate additions.",
+      "difficulty": 2,
+      "tags": ["lancelet"]
+    },
+    {
+      "id": "bio.zoology.t08.q09",
+      "type": "true_false",
+      "prompt": "The lancelet's circulatory system is open, like that of arthropods.",
+      "answer": false,
+      "explanation": "False. It is closed, with one circulation, even though there is no heart.",
+      "difficulty": 2,
+      "tags": ["lancelet", "circulation"]
+    },
+    {
+      "id": "bio.zoology.t08.q10",
+      "type": "single",
+      "prompt": "How does the lancelet reproduce?",
+      "options": [
+        {
+          "text": "Separate sexes, external fertilisation in the water",
+          "explanation": "Right."
+        },
+        {
+          "text": "Hermaphrodite with cross-fertilisation",
+          "explanation": "That fits the earthworm."
+        },
+        {
+          "text": "Budding",
+          "explanation": "That fits hydra."
+        },
+        {
+          "text": "Internal fertilisation and live birth",
+          "explanation": "The lancelet releases eggs and sperm into water."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Eggs develop into a free-swimming larva, which later settles in the sand.",
+      "difficulty": 2,
+      "tags": ["lancelet", "reproduction"]
+    },
+    {
+      "id": "bio.zoology.t08.q11",
+      "type": "matching",
+      "prompt": "Match each lancelet structure to its job.",
+      "pairs": [
+        {
+          "left": "Notochord",
+          "right": "Supports the body"
+        },
+        {
+          "left": "Gill slits",
+          "right": "Let water out of the pharynx"
+        },
+        {
+          "left": "Mouth tentacles",
+          "right": "Keep out large particles"
+        },
+        {
+          "left": "Myomeres",
+          "right": "Bend the body for swimming"
+        }
+      ],
+      "explanation": "Each structure in the simple lancelet body has one clear job.",
+      "difficulty": 2,
+      "tags": ["lancelet"]
+    },
+    {
+      "id": "bio.zoology.t08.q12",
+      "type": "single",
+      "prompt": "Why is the lancelet important to biologists?",
+      "options": [
+        {
+          "text": "It shows the basic chordate body plan and links invertebrates with vertebrates",
+          "explanation": "Right: Kovalevsky's studies of its embryos showed this."
+        },
+        {
+          "text": "It is a major fishery resource",
+          "explanation": "It is small and not widely fished."
+        },
+        {
+          "text": "It carries human diseases",
+          "explanation": "It doesn't."
+        },
+        {
+          "text": "It is the ancestor of all insects",
+          "explanation": "Insects are arthropods, not chordates."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The lancelet is a living model of early chordates.",
+      "difficulty": 2,
+      "tags": ["importance"]
+    }
+  ],
+  "sources": ["Type of Chordates: Lancelet."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, section 29.1, and Britannica on lancelets)",
+    "reviewedAt": "2026-12-07"
+  }
+}
