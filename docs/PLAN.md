@@ -166,6 +166,16 @@ The final flags are set during content generation.
   "mastered" badge once cleared. One tap starts a review of the filtered set.
 - **Flashcards** use the same schedule with an "again / got it" choice, then
   extend to 14 and 30 days after mastering so they keep resurfacing lightly.
+- How it runs (rules in `lib/domain/review.ts`): a wrong answer in any quiz
+  (re)starts its question at 1 day; right answers only move items along inside a
+  review session, which is saved as a `review` quiz attempt. A topic's cards join
+  review, due the next day, when its deck is first finished; in a review round a
+  card counts as known only if it was "got" on the first try. Due days are the
+  learner's local dates (`profile.time_zone`).
+- Screens: Review shows questions and cards due today and links the notebook
+  (`/review/questions`, `/review/flashcards`, `/review/mistakes`). The notebook
+  filters by subject and section; "Review these" starts a session with every
+  not-yet-mastered question in the filter, due or not (up to 20 at a time).
 
 ### 3.5 Daily reminders
 - The learner sets a window (default 09:00 to 21:00) and a count (default 3/day).
@@ -397,7 +407,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `step_progress` | topic_id, step key (`explanation.<n>` for the nth section, `flashcards.done` after a full round; exercise steps later), done_at, for fine checkboxes |
 | `quiz_attempts` | id, kind (topic/pair/chapter/section/mock/quick), scope_id, counts, score, passed, started_at, finished_at |
 | `quiz_answers` | attempt_id, question_id, given (JSON, shape in `lib/quiz/grade.ts`), correct, answered_at |
-| `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result |
+| `review_items` | item_id (question or flashcard), kind, step (1/3/7/14/30), due_on, mastered_at, last_result, last_wrong_given (for the notebook) |
 | `streak_days` | local_date (PK), status (active/frozen/missed), counted_events |
 | `streak_state` | current, longest, freezes_used_this_month, month_key |
 | `xp_events` | source, amount, created_at |

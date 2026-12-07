@@ -98,7 +98,8 @@ app/            routes and layouts; globals.css holds the theme tokens
                 (learn/[subject] is the syllabus tree, learn/[subject]/[topic]
                 a topic page, with flashcards/, exercises/ and quiz/ under it;
                 learn/[subject]/ladder/[bank] a pair or chapter quiz,
-                exam/[section] a section exam, mock/ a timed mock exam), review, progress, me (settings such as
+                exam/[section] a section exam, mock/ a timed mock exam), review
+                (questions/, flashcards/ and the mistakes/ notebook), progress, me (settings such as
                 me/appearance)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
@@ -113,11 +114,13 @@ lib/theme/      color math, theme prefs and their tests
 content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, quizzes/ (pair, chapter and exam banks)
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
 scripts/        dev scripts (content:check)
-lib/supabase/   Supabase clients, config and generated database types
+lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
-lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams)
-lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes and exams
-lib/quiz/       grading, drawing and scoring quizzes, and checking submitted answers
+lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
+                days, spaced review)
+lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes, exams and review items
+lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
+                describing answers for the mistakes notebook
 lib/pwa/        install option logic and the browser's install offer
 supabase/       migrations, local config and the sign-in email template
 middleware.ts   session refresh and the sign-in redirect
