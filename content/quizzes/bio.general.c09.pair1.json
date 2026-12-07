@@ -1,0 +1,140 @@
+{
+  "id": "bio.general.c09.pair1",
+  "kind": "pair",
+  "topicIds": ["bio.general.t25", "bio.general.t26"],
+  "questions": [
+    {
+      "id": "bio.general.c09.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each cell to where it forms or what it becomes.",
+      "pairs": [
+        {
+          "left": "Spermatid",
+          "right": "Becomes a sperm in spermiogenesis"
+        },
+        {
+          "left": "Primary oocyte",
+          "right": "Waits in prophase I from before birth"
+        },
+        {
+          "left": "Polar body",
+          "right": "Small cell that dies"
+        },
+        {
+          "left": "Spermatogonium",
+          "right": "Divides by mitosis in the testis"
+        }
+      ],
+      "explanation": "These are the stages behind the finished gametes.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    },
+    {
+      "id": "bio.general.c09.pair1.q02",
+      "type": "single",
+      "prompt": "During which period of spermatogenesis does the acrosome form?",
+      "options": [
+        {
+          "text": "Formation (spermiogenesis)",
+          "explanation": "Right."
+        },
+        {
+          "text": "Multiplication",
+          "explanation": "Cells are still round spermatogonia."
+        },
+        {
+          "text": "Growth",
+          "explanation": "No."
+        },
+        {
+          "text": "Maturation",
+          "explanation": "That is meiosis."
+        }
+      ],
+      "answer": 0,
+      "explanation": "The Golgi of the spermatid builds it.",
+      "difficulty": 2,
+      "tags": ["acrosome"]
+    },
+    {
+      "id": "bio.general.c09.pair1.q03",
+      "type": "true_false",
+      "prompt": "Unequal divisions in oogenesis let the egg keep most of the cytoplasm and yolk.",
+      "answer": true,
+      "explanation": "True. Polar bodies receive very little cytoplasm.",
+      "difficulty": 2,
+      "tags": ["egg"]
+    },
+    {
+      "id": "bio.general.c09.pair1.q04",
+      "type": "numeric",
+      "prompt": "How many chromosomes does a human primary oocyte contain?",
+      "answer": 46,
+      "unit": "",
+      "tolerance": 0,
+      "check": "23 * 2",
+      "explanation": "It is still diploid; halving happens in meiosis I.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.c09.pair1.q05",
+      "type": "single",
+      "prompt": "Which gamete carries a Y chromosome?",
+      "options": [
+        {
+          "text": "About half of all sperm",
+          "explanation": "Right."
+        },
+        {
+          "text": "Every egg",
+          "explanation": "Eggs always carry X."
+        },
+        {
+          "text": "Every sperm",
+          "explanation": "Half carry X."
+        },
+        {
+          "text": "Polar bodies",
+          "explanation": "They come from oocytes and carry X."
+        }
+      ],
+      "answer": 0,
+      "explanation": "So the sperm decides the child's sex.",
+      "difficulty": 3,
+      "tags": ["sex"]
+    },
+    {
+      "id": "bio.general.c09.pair1.q06",
+      "type": "multiple",
+      "prompt": "Which statements are true? Select all that apply.",
+      "options": [
+        {
+          "text": "Sperm have mitochondria in the midpiece",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Spermatogenesis continues throughout adult life in men",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Women make new oocytes every month",
+          "explanation": "No: they are all formed before birth."
+        },
+        {
+          "text": "Eggs are much larger than sperm",
+          "explanation": "Yes."
+        }
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Oocytes are only matured monthly, not newly made.",
+      "difficulty": 2,
+      "tags": ["mixed"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 11 and 43)",
+    "reviewedAt": "2026-12-07"
+  }
+}
