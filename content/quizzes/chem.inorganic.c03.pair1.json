@@ -1,0 +1,95 @@
+{
+  "id": "chem.inorganic.c03.pair1",
+  "kind": "pair",
+  "topicIds": ["chem.inorganic.t19", "chem.inorganic.t20"],
+  "questions": [
+    {
+      "id": "chem.inorganic.c03.pair1.q01",
+      "type": "matching",
+      "prompt": "Match each property to CO₂ or SiO₂.",
+      "pairs": [
+        {
+          "left": "Gas made of small molecules",
+          "right": "CO₂"
+        },
+        {
+          "left": "Giant atomic lattice, melts near 1700 °C",
+          "right": "SiO₂"
+        },
+        {
+          "left": "Reacts with water to give a weak acid",
+          "right": "CO₂"
+        },
+        {
+          "left": "Attacked only by hydrofluoric acid among acids",
+          "right": "SiO₂"
+        }
+      ],
+      "explanation": "Both are acidic oxides of group IVA, but their structures are completely different.",
+      "difficulty": 2,
+      "tags": ["carbon", "silicon"]
+    },
+    {
+      "id": "chem.inorganic.c03.pair1.q02",
+      "type": "single",
+      "prompt": "What do carbon and silicon have in common?",
+      "options": [
+        {
+          "text": "Four outer electrons, and both form carbides or silicides with active metals",
+          "explanation": "Right."
+        },
+        {
+          "text": "Both are metals",
+          "explanation": "Both are non-metals."
+        },
+        {
+          "text": "Both occur mostly as the free element",
+          "explanation": "Silicon never occurs free."
+        },
+        {
+          "text": "Both form gaseous dioxides",
+          "explanation": "SiO₂ is a hard solid."
+        }
+      ],
+      "answer": 0,
+      "explanation": "As group IVA elements, they show −4 with metals and +4 with oxygen.",
+      "difficulty": 2,
+      "tags": ["carbon", "silicon"]
+    },
+    {
+      "id": "chem.inorganic.c03.pair1.q03",
+      "type": "ordering",
+      "prompt": "Order these acids from strongest to weakest.",
+      "items": ["H₂SO₄", "H₂CO₃", "H₂SiO₃"],
+      "explanation": "So CO₂ in water can displace silicic acid from silicates, and sulfuric acid can displace CO₂ from carbonates.",
+      "difficulty": 2,
+      "tags": ["acids"]
+    },
+    {
+      "id": "chem.inorganic.c03.pair1.q04",
+      "type": "numeric",
+      "prompt": "Silicon is made by reducing 12 g of SiO₂ with coke: SiO₂ + 2C → Si + 2CO. What volume of CO (STP) forms? (M(SiO₂) = 60 g/mol)",
+      "answer": 8.96,
+      "unit": "L",
+      "tolerance": 0.01,
+      "check": "12 / 60 * 2 * 22.4",
+      "explanation": "n(SiO₂) = 0.2 mol; n(CO) = 0.4 mol; V = 0.4 × 22.4 = 8.96 L.",
+      "difficulty": 2,
+      "tags": ["carbon", "silicon"]
+    },
+    {
+      "id": "chem.inorganic.c03.pair1.q05",
+      "type": "true_false",
+      "prompt": "Methane is stable in air, but silane, SiH₄, catches fire by itself.",
+      "answer": true,
+      "explanation": "True. Silane is far more reactive than its carbon analogue.",
+      "difficulty": 1,
+      "tags": ["carbon", "silicon"]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Chemistry 2e, chapter 18)",
+    "reviewedAt": "2026-12-07"
+  }
+}
