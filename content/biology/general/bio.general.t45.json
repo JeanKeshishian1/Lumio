@@ -1,0 +1,441 @@
+{
+  "id": "bio.general.t45",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c15",
+  "number": 45,
+  "title": "Interactions of non-allelic genes",
+  "subtopics": [],
+  "hasCalculations": true,
+  "effort": "heavy",
+  "quizFormat": [
+    "single",
+    "multiple",
+    "true_false",
+    "matching",
+    "fill_blank",
+    "numeric"
+  ],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "Genes work together",
+        "body": "A trait is often controlled not by one gene but by **several non-allelic genes**, lying at different loci (often on different chromosomes). Their products interact, so the phenotype depends on the **combination** of genes. This is why the genotype is a **system** of interacting genes, not a simple sum of separate genes.\n\nThe three main types of interaction of non-allelic genes are **complementarity**, **epistasis** and **polymery**. They are recognised by **modified dihybrid ratios** in F2: the 16 combinations of AaBb × AaBb are still there, but they are grouped into different phenotype classes than 9 : 3 : 3 : 1."
+      },
+      {
+        "heading": "Complementarity",
+        "body": "In **complementary** interaction, two dominant non-allelic genes **together** produce a **new trait** that neither gives on its own.\n\n**Sweet pea flowers** (Bateson and Punnett): two white-flowered lines (AAbb and aaBB) crossed together give **purple** F1 (AaBb). Purple pigment needs both A and B, since each gene controls one step of a pigment pathway. F2 gives **9 purple (A_B_) : 7 white** (A_bb, aaB_, aabb).\n\n**Chicken combs**: two genes give four comb shapes, **9 walnut : 3 rose : 3 pea : 1 single**; walnut (A_B_) is a new form that appears only when both dominant genes meet.\n\n**Human hearing**: normal hearing needs a dominant allele of at least two different genes (D for the cochlea and E for the auditory nerve, in the school model). Two deaf parents (DDee × ddEE) can have **children with normal hearing** (DdEe)."
+      },
+      {
+        "heading": "Epistasis",
+        "body": "In **epistasis**, one gene **suppresses** the expression of another, non-allelic gene. The suppressing gene is **epistatic**; the suppressed one is **hypostatic**. (Don't confuse this with dominance, which is between alleles of one gene.)\n\n**Dominant epistasis**: a dominant allele (I) blocks the other gene. In chickens, **I** prevents colour, so I_C_ birds are white even though C codes for colour; F2 gives **13 white : 3 coloured**. In some plants and horses dominant epistasis gives **12 : 3 : 1**.\n\n**Recessive epistasis**: a recessive homozygote blocks the other gene. In mice, **aa** (albino) prevents any pigment, hiding the coat-colour gene; F2 gives **9 agouti : 3 black : 4 albino**. In humans, the rare **Bombay phenotype** (hh) prevents A and B antigens from forming, so a person with Iᴬ or Iᴮ alleles tests as group O."
+      },
+      {
+        "heading": "Polymery",
+        "body": "In **polymery** (polygenic inheritance), **several genes** affect the **same trait** in the **same direction**, and their effects **add up**. The more dominant alleles, the stronger the trait. Such genes are written with the same letter and numbers: A₁, A₂, A₃.\n\n**Wheat kernel colour** (H. Nilsson-Ehle, 1909): with two genes, A₁A₁A₂A₂ (dark red) × a₁a₁a₂a₂ (white) gives intermediate F1, and in F2 the colours range from dark red to white in the ratio **1 : 4 : 6 : 4 : 1** (by the number of dominant alleles: 4, 3, 2, 1, 0). If any dominant allele gives colour, the ratio is **15 coloured : 1 white**.\n\nPolymery explains **quantitative traits** with **continuous variation** in humans: **skin colour**, **height**, body weight, blood pressure. These traits are also strongly influenced by the **environment**."
+      }
+    ],
+    "keyPoints": [
+      "Non-allelic genes at different loci can interact to shape one trait; they give modified dihybrid ratios.",
+      "Complementarity: two dominant genes together give a new trait (sweet pea 9 : 7; chicken combs; human hearing).",
+      "Epistasis: one gene suppresses another non-allelic gene (dominant 13 : 3 or 12 : 3 : 1; recessive 9 : 3 : 4).",
+      "Bombay phenotype (hh) masks ABO alleles, giving apparent group O.",
+      "Polymery: several genes add their effects on one trait (wheat colour 1 : 4 : 6 : 4 : 1 or 15 : 1).",
+      "Polygenic traits (skin colour, height) show continuous variation and environmental influence."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t45.f01",
+      "front": "Non-allelic genes",
+      "back": "Genes at different loci."
+    },
+    {
+      "id": "bio.general.t45.f02",
+      "front": "Complementarity",
+      "back": "Two dominant non-allelic genes together give a new trait."
+    },
+    {
+      "id": "bio.general.t45.f03",
+      "front": "Sweet pea F2 (complementarity)",
+      "back": "9 purple : 7 white."
+    },
+    {
+      "id": "bio.general.t45.f04",
+      "front": "Chicken comb F2",
+      "back": "9 walnut : 3 rose : 3 pea : 1 single."
+    },
+    {
+      "id": "bio.general.t45.f05",
+      "front": "Epistasis",
+      "back": "One gene suppresses another non-allelic gene."
+    },
+    {
+      "id": "bio.general.t45.f06",
+      "front": "Epistatic / hypostatic gene",
+      "back": "The suppressor / the suppressed gene."
+    },
+    {
+      "id": "bio.general.t45.f07",
+      "front": "Dominant epistasis ratios",
+      "back": "13 : 3 or 12 : 3 : 1."
+    },
+    {
+      "id": "bio.general.t45.f08",
+      "front": "Recessive epistasis ratio",
+      "back": "9 : 3 : 4."
+    },
+    {
+      "id": "bio.general.t45.f09",
+      "front": "Bombay phenotype",
+      "back": "hh hides A and B antigens; tests as group O."
+    },
+    {
+      "id": "bio.general.t45.f10",
+      "front": "Polymery",
+      "back": "Several genes add up their effects on one trait."
+    },
+    {
+      "id": "bio.general.t45.f11",
+      "front": "Wheat kernel colour F2 (two polymeric genes)",
+      "back": "1 : 4 : 6 : 4 : 1."
+    },
+    {
+      "id": "bio.general.t45.f12",
+      "front": "Polymery with any dominant giving colour",
+      "back": "15 : 1."
+    },
+    {
+      "id": "bio.general.t45.f13",
+      "front": "Human polygenic traits",
+      "back": "Skin colour, height, weight, blood pressure."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bio.general.t45.e01",
+      "prompt": "Sweet peas AaBb × AaBb (complementary genes) give 160 seedlings. How many have white flowers?",
+      "answer": 70,
+      "unit": "seedlings",
+      "tolerance": 0,
+      "check": "160 * 7 / 16",
+      "hints": ["Purple needs A_B_ (9/16).", "Everything else is white."],
+      "solution": "1. White = 7/16.\n2. 160 × 7/16 = **70**."
+    },
+    {
+      "id": "bio.general.t45.e02",
+      "prompt": "Mice AaBb × AaBb with recessive epistasis (aa = albino) give 320 young. How many are albino?",
+      "answer": 80,
+      "unit": "young",
+      "tolerance": 0,
+      "check": "320 * 4 / 16",
+      "hints": ["The ratio is 9 : 3 : 4.", "Albino = aa__ = 4/16."],
+      "solution": "1. Albino = 4/16 = 1/4.\n2. 320 / 4 = **80**."
+    },
+    {
+      "id": "bio.general.t45.e03",
+      "prompt": "Chickens IiCc × IiCc (dominant epistasis, 13 white : 3 coloured) give 208 chicks. How many are coloured?",
+      "answer": 39,
+      "unit": "chicks",
+      "tolerance": 0,
+      "check": "208 * 3 / 16",
+      "hints": ["Coloured = iiC_ = 3/16."],
+      "solution": "1. Coloured = 3/16.\n2. 208 × 3/16 = **39**."
+    },
+    {
+      "id": "bio.general.t45.e04",
+      "prompt": "Wheat A₁a₁A₂a₂ × A₁a₁A₂a₂ (polymery; any dominant allele gives colour) gives 320 plants. How many have white kernels?",
+      "answer": 20,
+      "unit": "plants",
+      "tolerance": 0,
+      "check": "320 / 16",
+      "hints": ["White = a₁a₁a₂a₂ only.", "The ratio is 15 : 1."],
+      "solution": "1. White = 1/16.\n2. 320 / 16 = **20**."
+    },
+    {
+      "id": "bio.general.t45.e05",
+      "prompt": "Two polymeric genes add up to skin tone. For AaBb × AaBb, what percentage of children have exactly two dominant alleles? Round to one decimal.",
+      "answer": 37.5,
+      "unit": "%",
+      "tolerance": 0.1,
+      "check": "6 / 16 * 100",
+      "hints": [
+        "The F2 ratio by number of dominant alleles is 1 : 4 : 6 : 4 : 1.",
+        "Two dominant alleles is the middle class."
+      ],
+      "solution": "1. Two dominant alleles = 6/16.\n2. 6/16 = **37.5%**."
+    },
+    {
+      "id": "bio.general.t45.e06",
+      "prompt": "Two deaf parents, DDee and ddEE, have a child. What is the probability, in %, that the child hears normally?",
+      "answer": 100,
+      "unit": "%",
+      "tolerance": 0,
+      "check": "100",
+      "hints": [
+        "Normal hearing needs D_E_.",
+        "What genotype must every child have?"
+      ],
+      "solution": "1. Every child is DdEe.\n2. D_E_ hears normally: **100%**."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio.general.t45.q01",
+      "type": "matching",
+      "prompt": "Match each type of non-allelic interaction to its definition.",
+      "pairs": [
+        {
+          "left": "Complementarity",
+          "right": "Two genes together give a new trait"
+        },
+        {
+          "left": "Epistasis",
+          "right": "One gene suppresses another"
+        },
+        {
+          "left": "Polymery",
+          "right": "Several genes add up on one trait"
+        }
+      ],
+      "explanation": "These are the three main types.",
+      "difficulty": 2,
+      "tags": ["types"]
+    },
+    {
+      "id": "bio.general.t45.q02",
+      "type": "matching",
+      "prompt": "Match each F2 ratio to its type of interaction.",
+      "pairs": [
+        {
+          "left": "9 : 7",
+          "right": "Complementarity"
+        },
+        {
+          "left": "9 : 3 : 4",
+          "right": "Recessive epistasis"
+        },
+        {
+          "left": "13 : 3",
+          "right": "Dominant epistasis"
+        },
+        {
+          "left": "15 : 1",
+          "right": "Polymery"
+        }
+      ],
+      "explanation": "All are regroupings of the 16 dihybrid combinations.",
+      "difficulty": 3,
+      "tags": ["ratios"]
+    },
+    {
+      "id": "bio.general.t45.q03",
+      "type": "single",
+      "prompt": "Two white-flowered sweet pea lines give purple F1. What explains this?",
+      "options": [
+        {
+          "text": "Complementary genes: each line supplies one dominant gene needed for pigment",
+          "explanation": "Right."
+        },
+        {
+          "text": "Incomplete dominance",
+          "explanation": "That would give an intermediate, not a new colour from two whites."
+        },
+        {
+          "text": "A mutation in every F1 plant",
+          "explanation": "Too unlikely."
+        },
+        {
+          "text": "Cytoplasmic inheritance",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "AAbb × aaBB gives AaBb.",
+      "difficulty": 2,
+      "tags": ["complementarity"]
+    },
+    {
+      "id": "bio.general.t45.q04",
+      "type": "true_false",
+      "prompt": "Epistasis is an interaction between alleles of the same gene.",
+      "answer": false,
+      "explanation": "False. It is between non-allelic genes; between alleles it is dominance.",
+      "difficulty": 2,
+      "tags": ["epistasis"]
+    },
+    {
+      "id": "bio.general.t45.q05",
+      "type": "single",
+      "prompt": "A person has the Iᴬ allele but tests as group O. Which explains this?",
+      "options": [
+        {
+          "text": "Bombay phenotype (hh), a recessive epistasis",
+          "explanation": "Right."
+        },
+        {
+          "text": "Codominance",
+          "explanation": "That would give AB."
+        },
+        {
+          "text": "Incomplete penetrance of i",
+          "explanation": "No."
+        },
+        {
+          "text": "Polymery",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "hh prevents A and B antigens from forming.",
+      "difficulty": 3,
+      "tags": ["Bombay"]
+    },
+    {
+      "id": "bio.general.t45.q06",
+      "type": "numeric",
+      "prompt": "AaBb × AaBb with complementary genes (9 : 7) gives 320 offspring. How many show the new trait (A_B_)?",
+      "answer": 180,
+      "unit": "",
+      "tolerance": 0,
+      "check": "320 * 9 / 16",
+      "explanation": "9/16 of 320 = 180.",
+      "difficulty": 2,
+      "tags": ["calculation"]
+    },
+    {
+      "id": "bio.general.t45.q07",
+      "type": "single",
+      "prompt": "Which human trait is controlled by polymery?",
+      "options": [
+        {
+          "text": "Skin colour",
+          "explanation": "Right."
+        },
+        {
+          "text": "ABO blood group",
+          "explanation": "One gene with multiple alleles."
+        },
+        {
+          "text": "Haemophilia",
+          "explanation": "One X-linked gene."
+        },
+        {
+          "text": "Albinism",
+          "explanation": "One gene."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Several genes add up their effects.",
+      "difficulty": 2,
+      "tags": ["polymery"]
+    },
+    {
+      "id": "bio.general.t45.q08",
+      "type": "fill_blank",
+      "prompt": "In epistasis, the gene whose expression is suppressed is called ___.",
+      "answer": ["hypostatic"],
+      "explanation": "The suppressing gene is epistatic.",
+      "difficulty": 2,
+      "tags": ["epistasis"]
+    },
+    {
+      "id": "bio.general.t45.q09",
+      "type": "multiple",
+      "prompt": "Which are features of polymeric traits? Select all that apply.",
+      "options": [
+        {
+          "text": "Continuous variation",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Effects of several genes add up",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Strong environmental influence",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Only two clear phenotype classes",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Height and skin colour are typical.",
+      "difficulty": 2,
+      "tags": ["polymery"]
+    },
+    {
+      "id": "bio.general.t45.q10",
+      "type": "single",
+      "prompt": "Two deaf parents have a child with normal hearing. Which interaction explains this?",
+      "options": [
+        {
+          "text": "Complementarity",
+          "explanation": "Right: each parent supplies a different dominant gene."
+        },
+        {
+          "text": "Polymery",
+          "explanation": "No."
+        },
+        {
+          "text": "Codominance",
+          "explanation": "That involves alleles of one gene."
+        },
+        {
+          "text": "Sex linkage",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "DDee × ddEE gives DdEe, which hears.",
+      "difficulty": 3,
+      "tags": ["hearing"]
+    },
+    {
+      "id": "bio.general.t45.q11",
+      "type": "true_false",
+      "prompt": "The walnut comb in chickens appears only when dominant alleles of two genes meet.",
+      "answer": true,
+      "explanation": "True. It is a classic complementary interaction.",
+      "difficulty": 2,
+      "tags": ["combs"]
+    },
+    {
+      "id": "bio.general.t45.q12",
+      "type": "single",
+      "prompt": "Who studied polymery in wheat kernel colour?",
+      "options": [
+        {
+          "text": "H. Nilsson-Ehle",
+          "explanation": "Right, in 1909."
+        },
+        {
+          "text": "T. H. Morgan",
+          "explanation": "He studied linkage."
+        },
+        {
+          "text": "G. Mendel",
+          "explanation": "He studied single genes in peas."
+        },
+        {
+          "text": "K. Landsteiner",
+          "explanation": "He found blood groups."
+        }
+      ],
+      "answer": 0,
+      "explanation": "He found ratios like 1 : 4 : 6 : 4 : 1 and 15 : 1.",
+      "difficulty": 2,
+      "tags": ["wheat"]
+    }
+  ],
+  "sources": [
+    "Interactions between non-allelic genes (complementarity, epistasis, polymery)."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapter 12, and Griffiths, Introduction to Genetic Analysis, chapter 6)",
+    "reviewedAt": "2026-12-07"
+  }
+}
