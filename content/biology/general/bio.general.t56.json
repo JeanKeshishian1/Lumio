@@ -1,0 +1,389 @@
+{
+  "id": "bio.general.t56",
+  "subjectId": "bio",
+  "sectionId": "bio.general",
+  "chapterId": "bio.general.c19",
+  "number": 56,
+  "title": "Ecology and ecological factors",
+  "subtopics": [],
+  "hasCalculations": false,
+  "effort": "medium",
+  "quizFormat": ["single", "multiple", "true_false", "matching", "fill_blank"],
+  "explanation": {
+    "sections": [
+      {
+        "heading": "What ecology studies",
+        "body": "**Ecology** is the science of the relationships of organisms with **each other** and with their **environment**. The word was introduced by **Ernst Haeckel** in 1866, from the Greek *oikos*, \"house\".\n\nOrganisms live in four main **environments**:\n\n- **water**;\n- **ground–air** (land);\n- **soil**;\n- **other organisms**, which are the environment of parasites and symbionts.\n\nEcology studies individuals, populations, communities and ecosystems up to the whole biosphere. It is also the scientific basis for protecting nature."
+      },
+      {
+        "heading": "Ecological factors",
+        "body": "An **ecological factor** is any part of the environment that acts on an organism. Factors fall into three groups:\n\n| Group | What it includes | Examples |\n| --- | --- | --- |\n| Abiotic | Non-living nature | Light, temperature, humidity, salinity, pressure, wind, soil composition |\n| Biotic | Effects of other organisms | Predation, competition, parasitism, pollination |\n| Anthropogenic | Human activity | Ploughing, building, pollution, hunting |\n\nFactors act **together**, and the effect of one can depend on another: a frost is more dangerous for a plant in dry, windy weather."
+      },
+      {
+        "heading": "How a factor acts",
+        "body": "For each factor an organism has an **optimum**, the most favourable value. Further from it lie the **zones of oppression**, where the organism survives but grows and breeds poorly. Beyond the **minimum** and **maximum**, the **limits of tolerance**, it dies. The range between them is the **range of tolerance**.\n\n- **Eurybionts** tolerate a **wide** range of a factor: the wolf or the house sparrow lives in many climates.\n- **Stenobionts** tolerate only a **narrow** range: reef-building corals need warm, clear, salty water.\n\n**Liebig's law of the minimum**: growth is limited by the factor in **shortest supply**, even if all the others are ideal. **Shelford's law of tolerance** adds that **too much** of a factor limits too. The factor furthest from the optimum is the **limiting factor**."
+      },
+      {
+        "heading": "Light, temperature and water",
+        "body": "**Light** drives photosynthesis. Plants are **light-loving** (sunflower) or **shade-tolerant** (many forest-floor plants). **Day length** controls seasonal events: flowering, leaf fall, migration, moulting and breeding. This response is **photoperiodism**. **Long-day** plants flower when days are long, **short-day** plants when they are short.\n\n**Temperature**: **cold-blooded** animals (poikilotherms), such as fish, amphibians and reptiles, take their body temperature from the surroundings and become sluggish in the cold. **Warm-blooded** animals (homeotherms), birds and mammals, keep a constant body temperature. Among related warm-blooded animals, those in colder climates tend to be **larger** (Bergmann's rule) with **shorter** ears, tails and limbs (Allen's rule), which saves heat.\n\n**Water**: plants are grouped as **hydrophytes** (water plants), **hygrophytes** (damp places), **mesophytes** (moderate moisture) and **xerophytes** (dry places, such as cacti).\n\nMany processes follow **biological rhythms**, daily and seasonal, tuned to these factors."
+      }
+    ],
+    "keyPoints": [
+      "Ecology studies relationships of organisms with each other and their environment (Haeckel, 1866).",
+      "Four environments: water, ground–air, soil, other organisms.",
+      "Ecological factors are abiotic, biotic and anthropogenic.",
+      "Each factor has an optimum, zones of oppression and limits of tolerance; eurybionts vs stenobionts.",
+      "Liebig: the factor in shortest supply limits growth; Shelford: excess limits too.",
+      "Photoperiodism is the response to day length; poikilotherms vs homeotherms."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "bio.general.t56.f01",
+      "front": "Ecology",
+      "back": "Science of relationships of organisms with each other and their environment."
+    },
+    {
+      "id": "bio.general.t56.f02",
+      "front": "Who coined 'ecology'",
+      "back": "Ernst Haeckel, 1866."
+    },
+    {
+      "id": "bio.general.t56.f03",
+      "front": "Four living environments",
+      "back": "Water, ground–air, soil, other organisms."
+    },
+    {
+      "id": "bio.general.t56.f04",
+      "front": "Abiotic factors",
+      "back": "Non-living: light, temperature, humidity, salinity..."
+    },
+    {
+      "id": "bio.general.t56.f05",
+      "front": "Biotic factors",
+      "back": "Effects of other organisms."
+    },
+    {
+      "id": "bio.general.t56.f06",
+      "front": "Anthropogenic factors",
+      "back": "Effects of human activity."
+    },
+    {
+      "id": "bio.general.t56.f07",
+      "front": "Optimum",
+      "back": "The most favourable value of a factor."
+    },
+    {
+      "id": "bio.general.t56.f08",
+      "front": "Limits of tolerance",
+      "back": "The minimum and maximum beyond which the organism dies."
+    },
+    {
+      "id": "bio.general.t56.f09",
+      "front": "Eurybiont",
+      "back": "Tolerates a wide range of a factor."
+    },
+    {
+      "id": "bio.general.t56.f10",
+      "front": "Stenobiont",
+      "back": "Tolerates only a narrow range."
+    },
+    {
+      "id": "bio.general.t56.f11",
+      "front": "Liebig's law of the minimum",
+      "back": "The factor in shortest supply limits growth."
+    },
+    {
+      "id": "bio.general.t56.f12",
+      "front": "Photoperiodism",
+      "back": "Response of organisms to day length."
+    },
+    {
+      "id": "bio.general.t56.f13",
+      "front": "Xerophytes",
+      "back": "Plants of dry places."
+    },
+    {
+      "id": "bio.general.t56.f14",
+      "front": "Homeotherms",
+      "back": "Warm-blooded animals with constant body temperature."
+    }
+  ],
+  "exercises": [],
+  "questions": [
+    {
+      "id": "bio.general.t56.q01",
+      "type": "fill_blank",
+      "prompt": "The term ecology was introduced in 1866 by Ernst ___.",
+      "answer": ["Haeckel"],
+      "explanation": "From the Greek oikos, house.",
+      "difficulty": 1,
+      "tags": ["history"]
+    },
+    {
+      "id": "bio.general.t56.q02",
+      "type": "matching",
+      "prompt": "Match each example to its group of ecological factors.",
+      "pairs": [
+        {
+          "left": "Soil salinity",
+          "right": "Abiotic"
+        },
+        {
+          "left": "A fox hunting mice",
+          "right": "Biotic"
+        },
+        {
+          "left": "Draining a marsh",
+          "right": "Anthropogenic"
+        },
+        {
+          "left": "Air temperature",
+          "right": "Abiotic"
+        }
+      ],
+      "explanation": "Non-living, living, human.",
+      "difficulty": 2,
+      "tags": ["factors"]
+    },
+    {
+      "id": "bio.general.t56.q03",
+      "type": "single",
+      "prompt": "What happens to an organism in the zone of oppression of a factor?",
+      "options": [
+        {
+          "text": "It survives but grows and breeds poorly",
+          "explanation": "Right."
+        },
+        {
+          "text": "It thrives best",
+          "explanation": "That is the optimum."
+        },
+        {
+          "text": "It dies at once",
+          "explanation": "That is beyond the limits."
+        },
+        {
+          "text": "Nothing changes",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Between the optimum and the limits of tolerance.",
+      "difficulty": 2,
+      "tags": ["tolerance"]
+    },
+    {
+      "id": "bio.general.t56.q04",
+      "type": "single",
+      "prompt": "Reef corals live only in warm, clear, salty water. They are...",
+      "options": [
+        {
+          "text": "Stenobionts",
+          "explanation": "Right: narrow tolerance."
+        },
+        {
+          "text": "Eurybionts",
+          "explanation": "Those tolerate a wide range."
+        },
+        {
+          "text": "Homeotherms",
+          "explanation": "Corals don't control their temperature."
+        },
+        {
+          "text": "Xerophytes",
+          "explanation": "Those are dry-land plants."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Small changes harm them.",
+      "difficulty": 2,
+      "tags": ["tolerance"]
+    },
+    {
+      "id": "bio.general.t56.q05",
+      "type": "single",
+      "prompt": "A crop has plenty of water, light and nitrogen but too little phosphorus. What limits its growth?",
+      "options": [
+        {
+          "text": "Phosphorus",
+          "explanation": "Right: the factor in shortest supply."
+        },
+        {
+          "text": "Water",
+          "explanation": "It is in plenty."
+        },
+        {
+          "text": "Light",
+          "explanation": "It is in plenty."
+        },
+        {
+          "text": "Nothing",
+          "explanation": "Phosphorus does."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Liebig's law of the minimum.",
+      "difficulty": 3,
+      "tags": ["Liebig"]
+    },
+    {
+      "id": "bio.general.t56.q06",
+      "type": "true_false",
+      "prompt": "Too much of a factor can limit an organism just as too little can.",
+      "answer": true,
+      "explanation": "True. That is Shelford's law of tolerance.",
+      "difficulty": 2,
+      "tags": ["Shelford"]
+    },
+    {
+      "id": "bio.general.t56.q07",
+      "type": "single",
+      "prompt": "What is photoperiodism?",
+      "options": [
+        {
+          "text": "A response to the length of day and night",
+          "explanation": "Right."
+        },
+        {
+          "text": "The speed of photosynthesis",
+          "explanation": "No."
+        },
+        {
+          "text": "Growth towards light",
+          "explanation": "That is phototropism."
+        },
+        {
+          "text": "The colour of light",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "It times flowering, migration and moulting.",
+      "difficulty": 2,
+      "tags": ["light"]
+    },
+    {
+      "id": "bio.general.t56.q08",
+      "type": "multiple",
+      "prompt": "Which events are controlled by day length? Select all that apply.",
+      "options": [
+        {
+          "text": "Bird migration",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Flowering of many plants",
+          "explanation": "Yes."
+        },
+        {
+          "text": "Seasonal moulting",
+          "explanation": "Yes."
+        },
+        {
+          "text": "The genetic code",
+          "explanation": "No."
+        }
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "Day length is a reliable seasonal signal.",
+      "difficulty": 2,
+      "tags": ["photoperiod"]
+    },
+    {
+      "id": "bio.general.t56.q09",
+      "type": "matching",
+      "prompt": "Match each plant group to its habitat.",
+      "pairs": [
+        {
+          "left": "Hydrophytes",
+          "right": "In water"
+        },
+        {
+          "left": "Hygrophytes",
+          "right": "Damp places"
+        },
+        {
+          "left": "Mesophytes",
+          "right": "Moderate moisture"
+        },
+        {
+          "left": "Xerophytes",
+          "right": "Dry places"
+        }
+      ],
+      "explanation": "Grouped by water needs.",
+      "difficulty": 2,
+      "tags": ["water"]
+    },
+    {
+      "id": "bio.general.t56.q10",
+      "type": "single",
+      "prompt": "Why do arctic foxes have shorter ears than desert foxes?",
+      "options": [
+        {
+          "text": "Short ears lose less heat in the cold",
+          "explanation": "Right: Allen's rule."
+        },
+        {
+          "text": "They hear better in snow",
+          "explanation": "No."
+        },
+        {
+          "text": "Cold makes ears shrink during life",
+          "explanation": "It is hereditary."
+        },
+        {
+          "text": "They are cold-blooded",
+          "explanation": "Foxes are warm-blooded."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Less surface, less heat loss.",
+      "difficulty": 3,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.general.t56.q11",
+      "type": "true_false",
+      "prompt": "Reptiles are warm-blooded animals.",
+      "answer": false,
+      "explanation": "False. They are cold-blooded (poikilotherms).",
+      "difficulty": 1,
+      "tags": ["temperature"]
+    },
+    {
+      "id": "bio.general.t56.q12",
+      "type": "single",
+      "prompt": "For a tapeworm, what is its living environment?",
+      "options": [
+        {
+          "text": "Another organism",
+          "explanation": "Right."
+        },
+        {
+          "text": "Soil",
+          "explanation": "No."
+        },
+        {
+          "text": "Ground–air",
+          "explanation": "No."
+        },
+        {
+          "text": "Open water",
+          "explanation": "No."
+        }
+      ],
+      "answer": 0,
+      "explanation": "Hosts are the environment of parasites.",
+      "difficulty": 2,
+      "tags": ["environment"]
+    }
+  ],
+  "sources": ["Ecology. Ecological factors."],
+  "review": {
+    "status": "reviewed",
+    "reviewedBy": "Claude (fact-checked against OpenStax Biology 2e, chapters 44 and 45, and Odum, Fundamentals of Ecology, chapter 5)",
+    "reviewedAt": "2026-12-07"
+  }
+}
