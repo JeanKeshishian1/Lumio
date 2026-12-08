@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HapticsSwitch } from "@/components/feel/HapticsSwitch";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { ThemePicker } from "@/components/theme/ThemePicker";
 import { BackLink } from "@/components/ui/BackLink";
@@ -15,6 +16,10 @@ export default function AppearancePage() {
 
       <section className="rounded-card bg-surface shadow-card p-6">
         <ThemePicker />
+      </section>
+
+      <section className="rounded-card bg-surface shadow-card p-6">
+        <HapticsSwitch />
       </section>
 
       <section
