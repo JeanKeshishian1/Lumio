@@ -54,6 +54,20 @@ export default async function ReviewPage() {
               : `${plural(overview.openMistakes, "question")} to master · ${overview.mastered} mastered`}
           </span>
         </Link>
+        <Link
+          href="/review/notes"
+          className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5"
+        >
+          <span className="flex items-center justify-between gap-3">
+            <span className="text-lg font-bold">My notes</span>
+            <span aria-hidden="true" className="text-accent-strong font-bold">
+              →
+            </span>
+          </span>
+          <span className="text-muted text-sm">
+            Highlights and notes from your lessons, all in one place.
+          </span>
+        </Link>
       </div>
     </>
   );
