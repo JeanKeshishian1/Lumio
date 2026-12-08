@@ -446,6 +446,18 @@ Features the owner picked after the first release (December 2026), one PR each
   time, with a link to change hours or exam dates (`lib/domain/pace.ts`;
   `SubjectPlan` now carries done, expected and recent minutes).
 
+- **Weekly recap** (row 1.1-7): a recap of each Monday-to-Sunday week in the
+  learner's zone at Progress, Weekly recap (`/progress/recap`, `?week=` any
+  date in an earlier week). It shows a headline (hours, topics finished, days
+  that counted) and the change from the week before; study time (plan
+  minutes of the steps finished that week, as in 3.10) against the week's
+  planned budget; topics finished; quizzes and their average score; focus
+  time; the week's streak days; and each subject's progress, pace and exam
+  countdown with the catch-up line when behind. By default it shows the week
+  ending on the latest Sunday. On Sunday at 19:00 local the reminders job sends
+  one notification (reminder kind `recap`, once per Sunday) that opens it, and
+  Today links to it from Sunday 19:00 through Monday (`lib/domain/recap.ts`,
+  `lib/learn/recap.ts`).
 ---
 
 ## 4. UI and theme system
@@ -566,7 +578,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `xp_events` | source, amount, created_at |
 | `badges` | badge_id, earned_at |
 | `push_subscriptions` | endpoint (PK), p256dh, auth, device_label, created_at, last_sent_at |
-| `reminders` | id, local_date, kind (daily/saver), send_at (UTC), sent_at, skipped_at, item_id, url, done_at |
+| `reminders` | id, local_date, kind (daily/saver/recap), send_at (UTC), sent_at, skipped_at, item_id, url, done_at |
 | `pomodoro_sessions` | started_at (PK with user), minutes, topic_id, finished_at (finished focus sessions only) |
 | `lesson_notes` | id, topic_id, part, quote (highlighted words, nullable), body (note, nullable), created_at, updated_at |
 
@@ -632,7 +644,7 @@ which includes calculations) to settle tone and format, then section by section.
 | Job | Schedule | Does |
 |---|---|---|
 | `close-day` | every 5 min | If the learner's local date has rolled over, close every unclosed past day (streak/freeze rules in 3.6). Idempotent. |
-| `reminders` | every 5 min | Plan today's random times (seeded per day, so every run agrees), add the 21:00 streak saver if nothing counted, then claim and send due reminders via Web Push, picking the task at send time. |
+| `reminders` | every 5 min | Plan today's random times (seeded per day, so every run agrees), add the 21:00 streak saver if nothing counted and the Sunday 19:00 recap, then claim and send due reminders via Web Push, picking the task at send time. |
 
 All rule logic (streak close, freeze use, reminder time picking, review scheduling, study schedule,
 ladder unlocks, XP/levels) lives in pure TypeScript functions in `lib/domain/`,
