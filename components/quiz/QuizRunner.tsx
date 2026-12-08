@@ -6,11 +6,14 @@ import { useEffect, useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
+import { useSavage } from "@/components/savage/useSavage";
+import { savageLines } from "@/content/savage-lines";
 import { buzz, correctRun, praiseFor } from "@/lib/feel/haptics";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { timeLeftMs } from "@/lib/domain/exams";
-import { PASS_MARK, isPass } from "@/lib/quiz/draw";
+import { PASS_MARK, isPass, seededRandom } from "@/lib/quiz/draw";
 import { grade, type Given, type Grade } from "@/lib/quiz/grade";
+import { pickLine, textSeed } from "@/lib/savage/lines";
 import type { SubmittedAnswer } from "@/lib/quiz/given";
 
 import { QuestionInput, isAnswerReady } from "./QuestionInput";
@@ -56,6 +59,7 @@ export function QuizRunner({
   timeLimitMinutes?: number;
 }) {
   const router = useRouter();
+  const savage = useSavage();
   const startedAt = useRef(new Date().toISOString());
   const [index, setIndex] = useState(0);
   const [draft, setDraft] = useState<Given | undefined>();
@@ -214,6 +218,16 @@ export function QuizRunner({
   };
 
   const { question } = item;
+  // Savage mode (PLAN 3.12): a roast under a wrong answer, the same one
+  // for the same question and place, so it doesn't flicker.
+  const roast =
+    savage && checked && !checked.correct
+      ? pickLine(
+          savageLines,
+          savageLines.wrongAnswer,
+          seededRandom(textSeed(`${question.id}:${index}`)),
+        )
+      : undefined;
   const run = checked?.correct
     ? correctRun([...answers, { correct: true }])
     : 0;
@@ -283,6 +297,9 @@ export function QuizRunner({
                   </span>
                 ) : null}
               </p>
+              {!checked.correct && roast ? (
+                <p className="text-danger font-semibold">{roast}</p>
+              ) : null}
               {optionNotes.map((option) => (
                 <div key={option.text} className="text-sm">
                   <p className="font-bold">{option.text}</p>

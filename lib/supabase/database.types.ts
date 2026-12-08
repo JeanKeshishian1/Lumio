@@ -81,6 +81,7 @@ export type Database = {
           reminder_window_end: string;
           reminder_window_start: string;
           reminders_per_day: number;
+          savage_mode: boolean;
           sound_on: boolean;
           study_start_date: string;
           theme_mode: string;
@@ -103,6 +104,7 @@ export type Database = {
           reminder_window_end?: string;
           reminder_window_start?: string;
           reminders_per_day?: number;
+          savage_mode?: boolean;
           sound_on?: boolean;
           study_start_date?: string;
           theme_mode?: string;
@@ -124,6 +126,7 @@ export type Database = {
           reminder_window_end?: string;
           reminder_window_start?: string;
           reminders_per_day?: number;
+          savage_mode?: boolean;
           sound_on?: boolean;
           study_start_date?: string;
           theme_mode?: string;
