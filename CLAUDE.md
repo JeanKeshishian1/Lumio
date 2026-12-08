@@ -41,7 +41,13 @@ replaced Lumi the firefly.
 
 - Refer to the user as **"the learner"** in docs and code comments. UI copy speaks
   to them directly as "you". Never assume pronouns.
-- Friendly, short, encouraging. No guilt-tripping in reminders or streak messages.
+- Friendly, short, encouraging. No guilt-tripping in reminders or streak messages,
+  except in **savage mode** (owner's request, on by default, a switch in Me):
+  then Papatya roasts the learner's study habits, swearing allowed. Every
+  savage line lives in `content/savage-lines.ts`, grouped by where it shows;
+  never put roast text anywhere else. Hard limits for those lines: no slurs,
+  nothing about race, religion, gender, sexuality or other identity, nothing
+  about the learner's body or health. Roast the habits, never the person.
 - Content is English, aimed at a pre-medical entrance exam level.
 
 ## Repository layout

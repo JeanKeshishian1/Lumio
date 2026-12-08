@@ -15,6 +15,7 @@ const LABELS: Record<MascotMood, string> = {
   sleepy: `${MASCOT_NAME} the daisy, a little sleepy`,
   blanket: `${MASCOT_NAME} the daisy, cosy under a blanket`,
   party: `${MASCOT_NAME} the daisy, wearing a party hat`,
+  wilting: `${MASCOT_NAME} the daisy, wilting and sulking`,
 };
 
 /** Petal angles, evenly spread around the face. */
@@ -42,8 +43,13 @@ export function Mascot({
   const petalCenter = 52 - 11 - bloom.petalLength;
   const bright = mood === "glowing" || mood === "party";
   const eyesClosed = mood === "sleepy";
-  // A sleepy daisy lets its head droop a little.
-  const head = eyesClosed ? "rotate(-14 60 52)" : undefined;
+  const wilting = mood === "wilting";
+  // A sleepy daisy lets its head droop a little; a wilting one hangs it.
+  const head = eyesClosed
+    ? "rotate(-14 60 52)"
+    : wilting
+      ? "rotate(34 60 86)"
+      : undefined;
   return (
     <svg
       viewBox="0 0 120 120"
@@ -68,7 +74,7 @@ export function Mascot({
         />
       ) : null}
       {/* Stem and leaves */}
-      <path d="M60 80c-2 12 0 24 2 36" />
+      <path d={wilting ? "M66 84c-4 12-4 22-4 32" : "M60 80c-2 12 0 24 2 36"} />
       <path
         d="M61 104c-10-10-22-10-28-6 6 8 18 10 28 6z"
         className="fill-success-soft"
@@ -110,13 +116,27 @@ export function Mascot({
             <path d="M51 50q3 3 6 0" />
             <path d="M63 50q3 3 6 0" />
           </>
+        ) : wilting ? (
+          <>
+            <path d="M50 45l6 2M70 45l-6 2" strokeWidth={2} />
+            <circle cx="54" cy="50" r="2" className="fill-current" />
+            <circle cx="66" cy="50" r="2" className="fill-current" />
+          </>
         ) : (
           <>
             <circle cx="54" cy="49" r="2" className="fill-current" />
             <circle cx="66" cy="49" r="2" className="fill-current" />
           </>
         )}
-        <path d={eyesClosed ? "M57 57h6" : "M55 56q5 4 10 0"} />
+        <path
+          d={
+            eyesClosed
+              ? "M57 57h6"
+              : wilting
+                ? "M55 59q5-4 10 0"
+                : "M55 56q5 4 10 0"
+          }
+        />
         {costume ? <Costume id={costume} /> : null}
       </g>
       {bloom.sparkles ? (
@@ -125,6 +145,25 @@ export function Mascot({
           <path d="M104 64v8M100 68h8" />
           <path d="M100 22v6M97 25h6" />
         </g>
+      ) : null}
+      {wilting ? (
+        <>
+          {/* A petal that fell off, and a sulky drop. */}
+          <ellipse
+            cx="98"
+            cy="112"
+            rx="4"
+            ry="8"
+            transform="rotate(70 98 112)"
+            className="fill-surface"
+            strokeWidth={2}
+          />
+          <path
+            d="M86 70q-3 5 0 7q3-2 0-7z"
+            className="fill-accent-soft"
+            strokeWidth={2}
+          />
+        </>
       ) : null}
       {mood === "sleepy" ? (
         <g strokeWidth={2.5}>

@@ -493,6 +493,24 @@ Features the owner picked after the first release (December 2026), one PR each
   `lib/learn/simulator.ts`). The mock exam stays as it was: it asks only
   about passed topics and leans on mistakes, so it is the study tool, and the
   simulator is the dress rehearsal.
+- **Savage mode** (row 1.1-12, owner's request): Papatya roasts the
+  learner's study habits, swearing allowed, using the owner's words ("poz",
+  "esh", "eshu glir"). It is **on by default** and the learner can turn it off
+  in Me (`profile.savage_mode`, copied to the device as `lumio.savage` for
+  the quiz). It overrides the "no guilt-tripping" rule of 3.5 and 3.6 while
+  on. Where it shows: a line under every wrong quiz or exam answer; a "Papatya
+  says" card on Today (a backhanded compliment once today counts, drama the
+  day after a freeze, a eulogy when the streak is back to 0, nagging
+  otherwise, a new line each hour), and Papatya **wilts** while nothing is
+  done today; the daily nudges, the 21:00 streak saver and the Sunday recap
+  notification; a verdict on the weekly recap (good week = planned time met,
+  empty, or slow); and a **Hall of shame** of fake achievements on Me (when
+  each is earned is fixed in `lib/domain/shame.ts`: missed days, freezes
+  used, quizzes failed or under 30%, a quiz at 2–5 am, an empty evening, a
+  lost streak). Every line is in one file, `content/savage-lines.ts`,
+  grouped by where it shows, with nicknames for `{name}` and a slot for
+  inside jokes; the owner adds lines there. Hard limits: no slurs, no
+  identity jokes, nothing about the learner's body or health.
 
 ---
 
