@@ -13,16 +13,16 @@ export function greeting(hour: number): string {
 }
 
 /**
- * Lumi's mood: glowing once today counts, wrapped in a blanket the day
+ * Daisy's mood: glowing once today counts, wrapped in a blanket the day
  * after a freeze, sleepy while nothing is done yet. (The party hat shows
  * on level-ups and badges, from the celebration.)
  */
-export type LumiMood = "glowing" | "sleepy" | "blanket" | "party";
+export type MascotMood = "glowing" | "sleepy" | "blanket" | "party";
 
-export function lumiMood(
+export function mascotMood(
   todayCounted: boolean,
   yesterday: DayStatus | undefined,
-): LumiMood {
+): MascotMood {
   if (todayCounted) return "glowing";
   if (yesterday === "frozen") return "blanket";
   return "sleepy";

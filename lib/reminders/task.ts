@@ -94,12 +94,12 @@ export function reminderMessage(
       };
     case "topic":
       return {
-        title: "A quick one from Lumi",
+        title: "A quick one from Daisy",
         body: `One question on ${task.topicTitle}.`,
       };
     case "none":
       return {
-        title: "Lumi says hi",
+        title: "Daisy says hi",
         body: "Papatya is here whenever you're ready for a few minutes.",
       };
   }

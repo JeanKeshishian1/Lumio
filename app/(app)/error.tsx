@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-import { Lumi } from "@/components/fun/Lumi";
+import { Mascot } from "@/components/fun/Mascot";
 
 /**
  * When a signed-in screen fails to load (PLAN 6, polish): a calm message
@@ -21,7 +21,7 @@ export default function AppError({
   const offline = typeof navigator !== "undefined" && !navigator.onLine;
   return (
     <section className="rounded-card bg-surface shadow-card flex flex-col items-center gap-4 p-8 text-center">
-      <Lumi mood="sleepy" />
+      <Mascot mood="sleepy" />
       <h1 className="font-serif text-3xl font-semibold">
         {offline ? "You're offline" : "That didn't load"}
       </h1>
