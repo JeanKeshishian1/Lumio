@@ -4,6 +4,9 @@ import { notFound } from "next/navigation";
 
 import { ListenButton } from "@/components/audio/ListenButton";
 import { AskPapatya } from "@/components/ask/AskPapatya";
+import { savageLines } from "@/content/savage-lines";
+import { pickNickname } from "@/lib/savage/lines";
+import { getSavageMode } from "@/lib/supabase/savage";
 import { Figure } from "@/components/content/Figure";
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
@@ -76,11 +79,15 @@ export default async function TopicPage({ params }: Props) {
     );
   }
 
-  const [facts, steps, notes] = await Promise.all([
+  const [facts, steps, notes, savage] = await Promise.all([
     getTopicFacts(),
     getStepsDone(topic.id),
     getLessonNotes(topic.id),
+    getSavageMode(),
   ]);
+  // Savage mode (PLAN 3.12): Ask Papatya calls the learner a new nickname
+  // from the lines file on every visit.
+  const nickname = savage ? pickNickname(savageLines, Math.random) : undefined;
   const topicFacts = facts.get(topic.id);
   const read = topicFacts?.explanationRead ?? false;
   const sections = topic.explanation.sections;
@@ -244,7 +251,11 @@ export default async function TopicPage({ params }: Props) {
           </ul>
         </section>
 
-        <AskPapatya topicId={topic.id} topicTitle={topic.title} />
+        <AskPapatya
+          topicId={topic.id}
+          topicTitle={topic.title}
+          nickname={nickname}
+        />
 
         {read ? (
           <p className="rounded-card bg-success-soft text-success flex items-center gap-3 p-6 font-bold">
