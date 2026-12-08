@@ -5,6 +5,7 @@ import { useEffect, useId, useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
 import { NumberField } from "@/components/ui/NumberField";
+import { buzz } from "@/lib/feel/haptics";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import type { Exercise } from "@/lib/content";
 import {
@@ -78,8 +79,14 @@ export function ExerciseSet({
     );
   }
 
-  const update = (next: ExerciseState) =>
+  const update = (next: ExerciseState) => {
+    // A new attempt was checked: a small buzz for right or wrong.
+    if (next.attempts !== states[index].attempts) {
+      if (next.last === "correct") buzz("correct");
+      else if (next.last === "wrong") buzz("wrong");
+    }
     setStates((all) => all.map((s, i) => (i === index ? next : s)));
+  };
 
   return (
     <div className="flex flex-col gap-5">
@@ -158,7 +165,7 @@ function ExerciseCard({
       </form>
 
       <div id={feedbackId} role="status" aria-live="polite">
-        <Feedback state={state} />
+        <Feedback key={state.attempts} state={state} />
       </div>
 
       {exercise.hints.slice(0, state.hintsShown).map((hint, i) => (
@@ -214,13 +221,13 @@ function Feedback({ state }: { state: ExerciseState }) {
   switch (state.last) {
     case "correct":
       return (
-        <p className="bg-success-soft text-success rounded-2xl p-4 font-bold">
+        <p className="bg-success-soft text-success answer-right rounded-2xl p-4 font-bold">
           Correct! Nicely done.
         </p>
       );
     case "wrong":
       return (
-        <p className="bg-danger-soft text-danger rounded-2xl p-4 font-semibold">
+        <p className="bg-danger-soft text-danger answer-wrong rounded-2xl p-4 font-semibold">
           {state.status === "shown"
             ? "Not this time. Here's how it works."
             : `Not quite. ${MAX_ATTEMPTS - state.attempts} ${

@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
+import { buzz, correctRun, praiseFor } from "@/lib/feel/haptics";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { timeLeftMs } from "@/lib/domain/exams";
 import { PASS_MARK, isPass } from "@/lib/quiz/draw";
@@ -181,7 +182,9 @@ export function QuizRunner({
 
   const check = () => {
     if (!given) return;
-    setChecked(grade(item.question, given));
+    const result = grade(item.question, given);
+    buzz(result.correct ? "correct" : "wrong");
+    setChecked(result);
   };
 
   const next = () => {
@@ -201,6 +204,9 @@ export function QuizRunner({
   };
 
   const { question } = item;
+  const run = checked?.correct
+    ? correctRun([...answers, { correct: true }])
+    : 0;
   // Explanations of the options the learner got wrong (PLAN 3.2: every
   // wrong option is explained).
   const optionNotes =
@@ -230,7 +236,10 @@ export function QuizRunner({
         <ProgressBar fraction={index / items.length} label="Quiz progress" />
       </div>
 
-      <section className="rounded-card bg-surface shadow-card flex flex-col gap-5 p-6">
+      <section
+        key={question.id}
+        className="rounded-card bg-surface shadow-card question-enter flex flex-col gap-5 p-6"
+      >
         <div className="text-lg font-semibold">
           <Markdown source={question.prompt} />
         </div>
@@ -248,13 +257,21 @@ export function QuizRunner({
           {checked ? (
             <div
               className={`flex flex-col gap-2 rounded-2xl p-4 ${
-                checked.correct ? "bg-success-soft" : "bg-danger-soft"
+                checked.correct
+                  ? "bg-success-soft answer-right"
+                  : "bg-danger-soft answer-wrong"
               }`}
             >
               <p
-                className={`font-bold ${checked.correct ? "text-success" : "text-danger"}`}
+                className={`flex items-center gap-2 font-bold ${checked.correct ? "text-success" : "text-danger"}`}
               >
-                {checked.correct ? "Correct!" : "Not quite."}
+                <AnswerMark correct={checked.correct} />
+                {checked.correct ? praiseFor(index) : "Not quite."}
+                {checked.correct && run >= 3 ? (
+                  <span className="bg-surface text-success ml-auto rounded-full px-3 py-0.5 text-sm">
+                    {run} in a row
+                  </span>
+                ) : null}
               </p>
               {optionNotes.map((option) => (
                 <div key={option.text} className="text-sm">
@@ -287,6 +304,31 @@ export function QuizRunner({
         )}
       </section>
     </div>
+  );
+}
+
+/** A check that draws itself for a right answer, a soft cross otherwise. */
+function AnswerMark({ correct }: { correct: boolean }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      width="22"
+      height="22"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className="shrink-0"
+    >
+      <circle cx="12" cy="12" r="10" strokeWidth="2" />
+      {correct ? (
+        <path className="check-draw" d="M7.5 12.5l3 3 6-6.5" />
+      ) : (
+        <path d="M9 9l6 6M15 9l-6 6" />
+      )}
+    </svg>
   );
 }
 
