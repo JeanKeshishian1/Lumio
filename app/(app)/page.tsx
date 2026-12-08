@@ -3,9 +3,11 @@ import { LevelCard } from "@/components/fun/LevelCard";
 import { Mascot } from "@/components/fun/Mascot";
 import { StreakCard } from "@/components/fun/StreakCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
+import { PaceWarningCard } from "@/components/today/PaceWarningCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
 import { UpNextCard } from "@/components/today/UpNextCard";
 import { WeakSpotCard } from "@/components/today/WeakSpotCard";
+import { catchUpPlan } from "@/lib/domain/pace";
 import { mascotMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
 import { getReviewOverview } from "@/lib/learn/review";
@@ -69,6 +71,22 @@ export default async function TodayPage() {
         {streak ? <StreakCard streak={streak} /> : null}
 
         {plan ? <DailyGoalCard plan={plan} /> : null}
+
+        {plan?.subjects.map((subject) => {
+          const catchUp = catchUpPlan(
+            subject,
+            plan.today,
+            plan.settings.weekly,
+          );
+          return catchUp ? (
+            <PaceWarningCard
+              key={subject.id}
+              title={subject.title}
+              deadline={subject.deadline}
+              catchUp={catchUp}
+            />
+          ) : null;
+        })}
 
         {trees.map((subject) => (
           <UpNextCard key={subject.id} subject={subject} />
