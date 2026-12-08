@@ -436,6 +436,15 @@ Features the owner picked after the first release (December 2026), one PR each
   (`lib/domain/weakspots.ts`). It is saved as a review attempt with scope
   `weakspots`, so right answers move mistakes along their 1/3/7-day steps and
   new misses join the notebook. No new table.
+- **Pace warning and catch-up plan** (row 1.1-6): when a subject is behind
+  its plan (the pace from 3.10) by an hour or more, outside the review weeks,
+  Today shows a Pace check card: how far behind it is, when the subject would
+  be finished at the pace of the last 14 days (or that little happened
+  lately), and a catch-up plan: about N extra minutes on each study day of the
+  next 14 days (the gap ÷ the days with a budget, rounded up to 5 min), today's
+  goal topics first, and the weak-spot round and flashcards when short on
+  time, with a link to change hours or exam dates (`lib/domain/pace.ts`;
+  `SubjectPlan` now carries done, expected and recent minutes).
 
 ---
 
