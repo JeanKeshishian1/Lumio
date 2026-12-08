@@ -416,6 +416,16 @@ Features the owner picked after the first release (December 2026), one PR each
   (Android; iPhones ignore web vibration) answers, flashcard taps and confetti
   give a short buzz (`lib/feel/haptics.ts`); a Vibration switch on Appearance
   turns it off, saved on the device. Reduced motion stops all the movement.
+- **Notes and highlights** (row 1.1-4): selecting words in an explanation
+  part brings up a bar to Highlight them (a butter marker) or Add a note about
+  them; each part also has "Add a note" for a note of its own. Highlights and
+  notes are listed under their part (edit, delete, remove highlight) and all
+  together under Review, My notes (`/review/notes`), each opening its part.
+  A highlight is saved as the marked words, not positions, and found again
+  ignoring white space (`lib/notes/highlight.ts`); it is painted with the CSS
+  Custom Highlight API, so the lesson's DOM is never changed (browsers without
+  it show the words in the list only). Stored in `lesson_notes` (one row per
+  highlight or note; RLS: the learner reads and changes only their own).
 
 ---
 
@@ -539,6 +549,7 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `push_subscriptions` | endpoint (PK), p256dh, auth, device_label, created_at, last_sent_at |
 | `reminders` | id, local_date, kind (daily/saver), send_at (UTC), sent_at, skipped_at, item_id, url, done_at |
 | `pomodoro_sessions` | started_at (PK with user), minutes, topic_id, finished_at (finished focus sessions only) |
+| `lesson_notes` | id, topic_id, part, quote (highlighted words, nullable), body (note, nullable), created_at, updated_at |
 
 Progress percentages are computed, not stored (`lib/domain/progress.ts`):
 - topic = steps done / steps (explanation, exercises if it has calculations, quiz);
