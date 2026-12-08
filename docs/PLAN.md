@@ -458,6 +458,15 @@ Features the owner picked after the first release (December 2026), one PR each
   one notification (reminder kind `recap`, once per Sunday) that opens it, and
   Today links to it from Sunday 19:00 through Monday (`lib/domain/recap.ts`,
   `lib/learn/recap.ts`).
+- **Papatya grows** (row 1.1-8): the mascot blooms with the learner's level:
+  Sprout (level 1, 5 petals), Bud (2, 7), Daisy (4, 10), Full bloom (7, 12
+  with an inner ring) and Champion bloom (11, 14 petals and sparkles). Levels
+  also unlock costumes, all deliberately silly at the owner's request: traffic
+  cone (2), dad moustache (3), clown nose (4), taped glasses (5), unibrow (6),
+  propeller beanie (7), sock on the head (8), bucket (10), tinfoil hat (12) and
+  a dunce cap (15). Me shows Papatya's wardrobe; tap a costume to put it on or
+  take it off (kept on the device, `lumio.costume`). Today's Papatya wears it
+  (`lib/domain/bloom.ts`, `components/fun/Costume.tsx`).
 ---
 
 ## 4. UI and theme system
