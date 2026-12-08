@@ -61,7 +61,10 @@ it to `lib/content/registry.ts`. Copy `id`, `chapterId`, `number`, `title` and
    `*-ink` for colored lines; `small` for minor labels), labels at least 13
    units tall so they stay readable on a phone. Use blue (`sky`) for
    oxygen-poor and pink (`rose`) for oxygen-rich blood. Give it an `alt` that
-   says what the picture shows and a short `caption`. Check it against the
+   says what the picture shows and a short `caption`. When the drawing names
+   4 or more parts, list them in `labels`, spelled exactly as on the drawing
+   (a name wrapped over two stacked lines counts as one label), so the
+   learner can hide them and practise. Check it against the
    same sources as the text, and look at it on a phone-width screen.
 2. **Flashcards** (6 to 15). Front: a term, a question or a formula to recall.
    Back: one or two sentences. One fact per card; no card repeats another.
