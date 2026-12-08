@@ -9,6 +9,31 @@ export type Json =
 export type Database = {
   public: {
     Tables: {
+      ask_log: {
+        Row: {
+          asked_at: string;
+          id: string;
+          local_date: string;
+          topic_id: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          asked_at?: string;
+          id?: string;
+          local_date: string;
+          topic_id: string;
+          user_id?: string;
+        };
+        Update: {
+          asked_at?: string;
+          id?: string;
+          local_date?: string;
+          topic_id?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       lesson_notes: {
         Row: {
           body: string | null;
