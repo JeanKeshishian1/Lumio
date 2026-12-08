@@ -4,6 +4,7 @@ import type { Question } from "@/lib/content";
 
 import {
   drawExam,
+  drawSimulator,
   drawLadderQuiz,
   drawQuiz,
   isPass,
@@ -162,5 +163,49 @@ describe("drawExam", () => {
       seededRandom(1),
     );
     expect(exam).toHaveLength(8);
+  });
+});
+
+describe("drawSimulator", () => {
+  const bank = (topic: string, n: number) =>
+    Array.from({ length: n }, (_, i) =>
+      question(i + 1, {
+        id: `bio.body.${topic}.q${String(i + 1).padStart(2, "0")}`,
+      }),
+    );
+  // Three chapters: 3 topics, 2 topics, 1 topic.
+  const chapters = [
+    [bank("t01", 6), bank("t02", 6), bank("t03", 6)],
+    [bank("t04", 6), bank("t05", 6)],
+    [bank("t06", 6)],
+  ];
+  const chapterOf = (id: string) =>
+    ["t01", "t02", "t03"].some((t) => id.includes(`.${t}.`))
+      ? 0
+      : ["t04", "t05"].some((t) => id.includes(`.${t}.`))
+        ? 1
+        : 2;
+
+  it("asks every chapter evenly and spreads over its topics", () => {
+    const ids = drawSimulator(chapters, 9, seededRandom(5)).map((q) => q.id);
+    expect(new Set(ids).size).toBe(9);
+    expect(
+      [0, 1, 2].map((c) => ids.filter((id) => chapterOf(id) === c).length),
+    ).toEqual([3, 3, 3]);
+    for (const t of ["t01", "t02", "t03"]) {
+      expect(ids.filter((id) => id.includes(`.${t}.`))).toHaveLength(1);
+    }
+  });
+
+  it("tops up from bigger chapters when a small one runs out", () => {
+    const ids = drawSimulator(chapters, 30, seededRandom(8)).map((q) => q.id);
+    expect(new Set(ids).size).toBe(30);
+    expect(ids.filter((id) => chapterOf(id) === 2)).toHaveLength(6);
+  });
+
+  it("draws differently each go", () => {
+    const a = drawSimulator(chapters, 9, seededRandom(1)).map((q) => q.id);
+    const b = drawSimulator(chapters, 9, seededRandom(2)).map((q) => q.id);
+    expect(a).not.toEqual(b);
   });
 });
