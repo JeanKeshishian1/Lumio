@@ -12,7 +12,8 @@ import type { Json } from "./database.types";
 import { signedIn } from "./progress";
 import { createClient } from "./server";
 
-const DEFAULT_TIME_ZONE = "Europe/Oslo";
+/** Used until the profile says otherwise (the learner is in Norway). */
+export const DEFAULT_TIME_ZONE = "Europe/Oslo";
 
 /** A review item as the Review screens use it. */
 export type ReviewItem = ReviewState & {
