@@ -515,8 +515,10 @@ Features the owner picked after the first release (December 2026), one PR each
   key points of every topic opens a small chat about that topic. The owner
   approved it as the only runtime AI in the app, on the condition that it
   costs nothing: it uses the Worker's Workers AI binding (`AI` in
-  wrangler.jsonc, no API key) with `@cf/google/gemma-4-26b-a4b-it`, a model
-  the Workers Free plan runs, inside its free 10,000 neurons a day. A
+  wrangler.jsonc, no API key) with `@cf/google/gemma-4-26b-a4b-it` (thinking
+  off), falling back to `@cf/meta/llama-3.1-8b-instruct-fp8-fast` when it
+  gives no answer; both run on the Workers Free plan, inside its free 10,000
+  neurons a day. A
   question sends the lesson text (cut to 12,000 characters), the last 6
   turns and the question, with rules: answer briefly at entrance-exam level,
   never contradict the lesson, say so when unsure, stay on biology and

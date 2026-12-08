@@ -3,11 +3,12 @@
 import { getAi } from "@/lib/ask/ai";
 import {
   ASK_DAILY_LIMIT,
-  ASK_MODEL,
-  MAX_ANSWER_TOKENS,
+  ASK_MODELS,
   askMessages,
+  askOptions,
   cleanHistory,
   cleanQuestion,
+  describeResult,
   readAnswer,
 } from "@/lib/ask/prompt";
 import { getSubject, hasTopicFile, loadTopic } from "@/lib/content";
@@ -56,32 +57,41 @@ export async function askPapatya(
   }
   const left = ASK_DAILY_LIMIT - usage.count - 1;
 
-  try {
-    const result = await ai.run(ASK_MODEL, {
-      messages: askMessages(
-        {
-          title: topic.title,
-          subjectTitle: subject.title,
-          parts: topic.explanation.sections,
-          keyPoints: topic.explanation.keyPoints,
-        },
-        cleanHistory(rawHistory),
-        question,
-      ),
-      max_completion_tokens: MAX_ANSWER_TOKENS,
-    });
-    const answer = readAnswer(result);
-    if (!answer) {
-      return { ok: false, error: "Papatya couldn't answer that one.", left };
+  const messages = askMessages(
+    {
+      title: topic.title,
+      subjectTitle: subject.title,
+      parts: topic.explanation.sections,
+      keyPoints: topic.explanation.keyPoints,
+    },
+    cleanHistory(rawHistory),
+    question,
+  );
+
+  // Try each free model in turn; the first readable answer wins.
+  let failed = false;
+  for (const model of ASK_MODELS) {
+    try {
+      const result = await ai.run(model, {
+        messages,
+        ...askOptions(model),
+      });
+      const answer = readAnswer(result);
+      if (answer) return { ok: true, answer, left };
+      console.error(
+        `Ask Papatya: no answer from ${model}:`,
+        describeResult(result),
+      );
+    } catch (err) {
+      failed = true;
+      console.error(`Ask Papatya: ${model} failed:`, err);
     }
-    return { ok: true, answer, left };
-  } catch (err) {
-    console.error("Ask Papatya failed:", err);
-    return {
-      ok: false,
-      error:
-        "Papatya can't answer right now (the free daily allowance may be used up). Try again later.",
-      left,
-    };
   }
+  return {
+    ok: false,
+    error: failed
+      ? "Papatya can't answer right now (the free daily allowance may be used up). Try again later."
+      : "Papatya couldn't answer that one.",
+    left,
+  };
 }
