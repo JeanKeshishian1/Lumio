@@ -1,11 +1,11 @@
 import { AchievementCelebration } from "@/components/fun/AchievementCelebration";
 import { LevelCard } from "@/components/fun/LevelCard";
-import { Lumi } from "@/components/fun/Lumi";
+import { Mascot } from "@/components/fun/Mascot";
 import { StreakCard } from "@/components/fun/StreakCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
 import { UpNextCard } from "@/components/today/UpNextCard";
-import { lumiMood } from "@/lib/domain/today";
+import { mascotMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
 import { getReviewOverview } from "@/lib/learn/review";
 import { getStudyPlan } from "@/lib/learn/schedule";
@@ -24,7 +24,7 @@ export default async function TodayPage() {
     getReviewOverview(),
     getStudyPlan(),
   ]);
-  const mood = lumiMood(streak?.todayCounted ?? false, streak?.yesterday);
+  const mood = mascotMood(streak?.todayCounted ?? false, streak?.yesterday);
 
   return (
     <>
@@ -53,7 +53,7 @@ export default async function TodayPage() {
             </ul>
           ) : null}
         </div>
-        <Lumi mood={mood} />
+        <Mascot mood={mood} />
       </header>
 
       {achievements ? (

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { daysUntil, greeting, lumiMood } from "./today";
+import { daysUntil, greeting, mascotMood } from "./today";
 
 describe("greeting", () => {
   it("follows the learner's clock", () => {
@@ -13,14 +13,14 @@ describe("greeting", () => {
   });
 });
 
-describe("lumiMood", () => {
+describe("mascotMood", () => {
   it("glows once today counts, whatever yesterday was", () => {
-    expect(lumiMood(true, "frozen")).toBe("glowing");
+    expect(mascotMood(true, "frozen")).toBe("glowing");
   });
   it("wears a blanket after a freeze, else sleeps", () => {
-    expect(lumiMood(false, "frozen")).toBe("blanket");
-    expect(lumiMood(false, "active")).toBe("sleepy");
-    expect(lumiMood(false, undefined)).toBe("sleepy");
+    expect(mascotMood(false, "frozen")).toBe("blanket");
+    expect(mascotMood(false, "active")).toBe("sleepy");
+    expect(mascotMood(false, undefined)).toBe("sleepy");
   });
 });
 

@@ -46,7 +46,7 @@ export default async function ReminderSettingsPage({
     <>
       <BackLink href="/me">Me</BackLink>
       <PageHeader title="Reminders">
-        Lumi nudges you at random times inside your window, at least 90 minutes
+        Daisy nudges you at random times inside your window, at least 90 minutes
         apart. Changes apply from tomorrow.
       </PageHeader>
 

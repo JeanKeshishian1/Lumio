@@ -1,14 +1,14 @@
 import Link from "next/link";
 
-import { Lumi } from "@/components/fun/Lumi";
+import { Mascot } from "@/components/fun/Mascot";
 
 /** A topic, quiz or exam that doesn't exist (yet), inside the app shell. */
 export default function AppNotFound() {
   return (
     <section className="rounded-card bg-surface shadow-card flex flex-col items-center gap-4 p-8 text-center">
-      <Lumi mood="sleepy" />
+      <Mascot mood="sleepy" />
       <h1 className="font-serif text-3xl font-semibold">
-        Lumi can&apos;t find that
+        Daisy can&apos;t find that
       </h1>
       <p className="text-muted">
         It may not be written yet, or the link is old. Everything you&apos;ve

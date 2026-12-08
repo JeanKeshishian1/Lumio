@@ -64,7 +64,7 @@ export default async function MePage() {
                   <span className="flex flex-col">
                     <span className="font-semibold">Reminders</span>
                     <span className="text-muted text-sm">
-                      Turn them on, and when Lumi may nudge you
+                      Turn them on, and when Daisy may nudge you
                     </span>
                   </span>
                   <span aria-hidden="true" className="text-muted">

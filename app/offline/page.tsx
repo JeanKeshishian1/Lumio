@@ -14,7 +14,7 @@ export default function OfflinePage() {
       <PapatyaMark size={96} />
       <h1 className="font-serif text-4xl font-semibold">You&apos;re offline</h1>
       <p className="text-muted">
-        Lumi will be right here when you&apos;re back online. Check your
+        Daisy will be right here when you&apos;re back online. Check your
         connection, then try again.
       </p>
       {/* A full page load, not a client-side one, so it goes back to the
