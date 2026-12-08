@@ -39,6 +39,20 @@ export default async function ReviewPage() {
               : "Finish a topic's flashcards and they'll come back here to keep them fresh."}
         </ReviewCard>
         <Link
+          href="/review/weak"
+          className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5"
+        >
+          <span className="flex items-center justify-between gap-3">
+            <span className="text-lg font-bold">Weak spots</span>
+            <span aria-hidden="true" className="text-accent-strong font-bold">
+              →
+            </span>
+          </span>
+          <span className="text-muted text-sm">
+            A daily round from your mistakes and your shakiest topics.
+          </span>
+        </Link>
+        <Link
           href="/review/mistakes"
           className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5"
         >
