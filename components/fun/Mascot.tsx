@@ -1,4 +1,11 @@
+import {
+  DEFAULT_BLOOM,
+  type BloomStage,
+  type CostumeId,
+} from "@/lib/domain/bloom";
 import type { MascotMood } from "@/lib/domain/today";
+
+import { Costume } from "./Costume";
 
 /** The mascot's name, used in its labels. UI copy writes it out in full. */
 export const MASCOT_NAME = "Papatya";
@@ -10,20 +17,29 @@ const LABELS: Record<MascotMood, string> = {
   party: `${MASCOT_NAME} the daisy, wearing a party hat`,
 };
 
-/** Ten petals around the flower's face, every 36 degrees. */
-const PETALS = Array.from({ length: 10 }, (_, i) => i * 36);
+/** Petal angles, evenly spread around the face. */
+function petalAngles(count: number, offset = 0): number[] {
+  return Array.from({ length: count }, (_, i) => offset + (i * 360) / count);
+}
 
 /**
  * Papatya, the app's pastel daisy mascot (PLAN 3.7), in line art. Colors come
- * from the theme tokens, so the petals follow the accent and dark mode.
+ * from the theme tokens, so the petals follow the accent and dark mode. It
+ * blooms with the learner's level and can wear a silly costume (PLAN 3.12).
  */
 export function Mascot({
   mood,
   size = 96,
+  bloom = DEFAULT_BLOOM,
+  costume,
 }: {
   mood: MascotMood;
   size?: number;
+  bloom?: BloomStage;
+  costume?: CostumeId;
 }) {
+  // Each petal's centre, so its inner end tucks under the face.
+  const petalCenter = 52 - 11 - bloom.petalLength;
   const bright = mood === "glowing" || mood === "party";
   const eyesClosed = mood === "sleepy";
   // A sleepy daisy lets its head droop a little.
@@ -34,7 +50,7 @@ export function Mascot({
       width={size}
       height={size}
       role="img"
-      aria-label={LABELS[mood]}
+      aria-label={`${LABELS[mood]}${costume ? ", in a silly costume" : ""}`}
       className="text-accent-strong shrink-0"
       fill="none"
       stroke="currentColor"
@@ -63,13 +79,27 @@ export function Mascot({
       />
       <g transform={head}>
         {/* Petals, then the face in the middle */}
-        {PETALS.map((angle) => (
+        {bloom.innerRing
+          ? petalAngles(bloom.petals, 180 / bloom.petals).map((angle) => (
+              <ellipse
+                key={`inner-${angle}`}
+                cx="60"
+                cy={petalCenter + 3}
+                rx="5"
+                ry={bloom.petalLength - 2}
+                transform={`rotate(${angle} 60 52)`}
+                className="fill-accent-soft"
+                strokeWidth={2}
+              />
+            ))
+          : null}
+        {petalAngles(bloom.petals).map((angle) => (
           <ellipse
             key={angle}
             cx="60"
-            cy="30"
-            rx="7"
-            ry="11"
+            cy={petalCenter}
+            rx={bloom.petals > 10 ? 6 : 7}
+            ry={bloom.petalLength}
             transform={`rotate(${angle} 60 52)`}
             className="fill-surface"
           />
@@ -87,7 +117,15 @@ export function Mascot({
           </>
         )}
         <path d={eyesClosed ? "M57 57h6" : "M55 56q5 4 10 0"} />
+        {costume ? <Costume id={costume} /> : null}
       </g>
+      {bloom.sparkles ? (
+        <g strokeWidth={2} className="text-flame">
+          <path d="M14 58v8M10 62h8" />
+          <path d="M104 64v8M100 68h8" />
+          <path d="M100 22v6M97 25h6" />
+        </g>
+      ) : null}
       {mood === "sleepy" ? (
         <g strokeWidth={2.5}>
           <path d="M90 26h7l-7 8h7" />
