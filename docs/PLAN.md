@@ -530,6 +530,14 @@ Features the owner picked after the first release (December 2026), one PR each
   Papatya can't answer right now. The answers are not savage, but in savage
   mode the card's title adds a random nickname from the lines file on every
   visit ("Ask Papatya, esh").
+- **Opening song** (owner's request): six seconds of "Papatya Gibisin"
+  (Tanju Okan, 0:17 to 0:23, trimmed with ffmpeg to
+  `public/sounds/papatya-gibisin.mp3`; the full song is not in the repo)
+  play when the app opens: once per visit, and again when the learner comes
+  back after 30 minutes or more away. Browsers block sound until the page is
+  touched, so if it can't play straight away it plays on the first tap or
+  key press. It lives in the app shell, so changing screens doesn't replay it
+  (`components/feel/OpeningSong.tsx`, `lib/feel/opening-song.ts`).
 
 ---
 

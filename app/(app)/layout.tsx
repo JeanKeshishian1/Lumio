@@ -1,3 +1,4 @@
+import { OpeningSong } from "@/components/feel/OpeningSong";
 import { OfflineBanner } from "@/components/pwa/OfflineBanner";
 import { AppNav } from "@/components/shell/AppNav";
 import { Main } from "@/components/shell/Main";
@@ -19,6 +20,7 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
       <Main>{children}</Main>
       <AppNav />
       <OfflineBanner />
+      <OpeningSong />
     </div>
   );
 }
