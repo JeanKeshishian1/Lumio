@@ -256,6 +256,12 @@ export const FigureSchema = z.object({
   alt: text,
   /** Short caption shown under the picture. */
   caption: text.optional(),
+  /**
+   * Parts the learner can practise naming (tap-to-name and a mini quiz,
+   * PLAN 3.12): each is one of the drawing's own labels, as written there
+   * (a label wrapped over two lines is written as one).
+   */
+  labels: z.array(text).min(4).optional(),
 });
 
 export const ExplanationSectionSchema = z.object({
