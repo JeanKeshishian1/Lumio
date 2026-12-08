@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { ListenButton } from "@/components/audio/ListenButton";
 import { Figure } from "@/components/content/Figure";
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
@@ -14,6 +15,7 @@ import {
   loadTopic,
   nextTopic,
 } from "@/lib/content";
+import { spokenMarkdown, spokenPart } from "@/lib/audio/speech";
 import { topicFraction } from "@/lib/domain/progress";
 import { PASS_MARK } from "@/lib/quiz/draw";
 import { FLASHCARDS_STEP, explanationStepKey } from "@/lib/learn/steps";
@@ -83,6 +85,14 @@ export default async function TopicPage({ params }: Props) {
   ).length;
   const fraction = topicFraction(topicFacts, topic.hasCalculations);
   const next = nextTopic(topic.id);
+  const spokenParts = sections.map((part) =>
+    spokenPart(part.heading, part.body),
+  );
+  const spokenLesson = [
+    ...spokenParts,
+    "Key points.",
+    spokenMarkdown(topic.explanation.keyPoints.map((p) => `- ${p}`).join("\n")),
+  ].join(" ");
 
   return (
     <>
@@ -152,6 +162,11 @@ export default async function TopicPage({ params }: Props) {
       </section>
 
       <div id="explanation" className="flex scroll-mt-6 flex-col gap-4">
+        <ListenButton
+          text={spokenLesson}
+          label="Listen to the whole lesson"
+          what="the whole lesson"
+        />
         {sections.map((part, i) => {
           const done = read || steps.has(explanationStepKey(i + 1));
           return (
@@ -166,6 +181,10 @@ export default async function TopicPage({ params }: Props) {
               >
                 {part.heading}
               </h2>
+              <ListenButton
+                text={spokenParts[i]}
+                what={`the part ${part.heading}`}
+              />
               <Markdown source={part.body} />
               {part.figure ? <Figure figure={part.figure} /> : null}
               {done ? (
