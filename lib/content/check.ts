@@ -23,6 +23,7 @@ import {
   type SyllabusTopic,
   type Topic,
 } from "./schema";
+import { findLabel, svgTexts } from "./figure-labels";
 import { MAX_FIGURES_PER_TOPIC, lintFigureSvg } from "./svg";
 
 /** A JSON file under content/, with its path relative to content/. */
@@ -100,7 +101,7 @@ export function checkContent(input: CheckInput): CheckResult {
   const syllabus = parsedSyllabus.data;
   const index = checkSyllabus(syllabus, errors);
 
-  const figures = new Set(Object.keys(input.figures));
+  const figures = new Map(Object.entries(input.figures));
   for (const [name, svg] of Object.entries(input.figures)) {
     if (!name.endsWith(".svg")) {
       errors.push(`figures/${name}: figures are .svg files`);
@@ -196,7 +197,7 @@ export function checkContent(input: CheckInput): CheckResult {
   )) {
     if (q.type === "diagram_label") used.add(q.figure);
   }
-  for (const name of figures) {
+  for (const name of figures.keys()) {
     if (!used.has(name)) warnings.push(`figures/${name}: not used by any file`);
   }
 
@@ -329,7 +330,7 @@ function checkTopicAgainstSyllabus(
 function checkTopicBody(
   topic: Topic,
   file: string,
-  figures: Set<string>,
+  figures: ReadonlyMap<string, string>,
   errors: string[],
   warnings: string[],
 ) {
@@ -345,10 +346,21 @@ function checkTopicBody(
   topic.explanation.sections.forEach((section, i) => {
     if (!section.figure) return;
     figureCount++;
-    if (!figures.has(section.figure.file)) {
+    const svg = figures.get(section.figure.file);
+    if (svg === undefined) {
       errors.push(
         `${file}: explanation.sections.${i}.figure "${section.figure.file}" is not in content/figures/`,
       );
+      return;
+    }
+    // Tap-to-name labels must be the drawing's own words (PLAN 3.12).
+    const texts = svgTexts(svg);
+    for (const label of section.figure.labels ?? []) {
+      if (!findLabel(texts, label)) {
+        errors.push(
+          `${file}: explanation.sections.${i}.figure label "${label}" is not a label in ${section.figure.file}`,
+        );
+      }
     }
   });
   if (figureCount > MAX_FIGURES_PER_TOPIC) {
@@ -373,7 +385,7 @@ function checkTopicBody(
 function checkQuestions(
   questions: Question[],
   file: string,
-  figures: Set<string>,
+  figures: ReadonlyMap<string, string>,
   errors: string[],
 ) {
   for (const q of questions) {
