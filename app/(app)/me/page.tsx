@@ -5,6 +5,7 @@ import { connection } from "next/server";
 import { AchievementCelebration } from "@/components/fun/AchievementCelebration";
 import { BadgeGrid } from "@/components/fun/BadgeGrid";
 import { LevelCard } from "@/components/fun/LevelCard";
+import { Wardrobe } from "@/components/fun/Wardrobe";
 import { InstallCard } from "@/components/pwa/InstallCard";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { signOut } from "@/app/sign-in/actions";
@@ -128,6 +129,7 @@ export default async function MePage() {
         {achievements ? (
           <div className="flex flex-col gap-6">
             <LevelCard xp={achievements.xp} level={achievements.level} />
+            <Wardrobe level={achievements.level.level} />
             <BadgeGrid badges={achievements.badges} />
           </div>
         ) : null}

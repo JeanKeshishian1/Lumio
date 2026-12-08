@@ -1,6 +1,7 @@
 import { AchievementCelebration } from "@/components/fun/AchievementCelebration";
 import { LevelCard } from "@/components/fun/LevelCard";
 import { Mascot } from "@/components/fun/Mascot";
+import { MyPapatya } from "@/components/fun/MyPapatya";
 import { StreakCard } from "@/components/fun/StreakCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { PaceWarningCard } from "@/components/today/PaceWarningCard";
@@ -61,7 +62,11 @@ export default async function TodayPage() {
             </ul>
           ) : null}
         </div>
-        <Mascot mood={mood} />
+        {achievements ? (
+          <MyPapatya mood={mood} level={achievements.level.level} />
+        ) : (
+          <Mascot mood={mood} />
+        )}
       </header>
 
       {achievements ? (
