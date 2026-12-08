@@ -306,6 +306,44 @@
   stroke: none;
 }
 
+/* Tap-to-name lesson pictures (components/content/InteractiveFigure.tsx). */
+.figure-art text.fig-hidden {
+  opacity: 0;
+}
+.fig-chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 24px;
+  border-radius: 8px;
+  border: 1.5px dashed var(--border);
+  background-color: var(--surface);
+  color: var(--accent-strong);
+  font-weight: 800;
+}
+button.fig-chip {
+  border-style: solid;
+  border-color: var(--accent);
+  cursor: pointer;
+}
+.fig-chip.fig-target {
+  border: 2px solid var(--accent-strong);
+  background-color: var(--accent-soft);
+  animation: fig-pulse 1.4s ease-in-out infinite;
+}
+@keyframes fig-pulse {
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in oklch, var(--accent) 35%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fig-chip.fig-target {
+    animation: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,
