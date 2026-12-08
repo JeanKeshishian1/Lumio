@@ -445,7 +445,6 @@ Features the owner picked after the first release (December 2026), one PR each
   goal topics first, and the weak-spot round and flashcards when short on
   time, with a link to change hours or exam dates (`lib/domain/pace.ts`;
   `SubjectPlan` now carries done, expected and recent minutes).
-
 - **Weekly recap** (row 1.1-7): a recap of each Monday-to-Sunday week in the
   learner's zone at Progress, Weekly recap (`/progress/recap`, `?week=` any
   date in an earlier week). It shows a headline (hours, topics finished, days
@@ -467,6 +466,17 @@ Features the owner picked after the first release (December 2026), one PR each
   a dunce cap (15). Me shows Papatya's wardrobe; tap a costume to put it on or
   take it off (kept on the device, `lumio.costume`). Today's Papatya wears it
   (`lib/domain/bloom.ts`, `components/fun/Costume.tsx`).
+- **Interactive diagrams** (row 1.1-9): a lesson picture may list `labels`,
+  the names written on it that the learner can practise (at least 4; each
+  must match the drawing's own text, which may wrap over stacked lines;
+  content:check verifies them, `lib/content/figure-labels.ts`). Such a
+  picture gets two buttons: Hide labels (each name turns into a "?" to tap
+  and check) and Quiz me (5 rounds; one part is marked and the learner picks
+  its name from 4, each part asked once, `lib/learn/diagram-quiz.ts`), with
+  the usual right/wrong feedback and vibration. Nothing is saved. 25 of the
+  40 pictures have labels; the rest (comparisons, processes, formulas,
+  pictures with fewer than 4 part names) don't.
+
 ---
 
 ## 4. UI and theme system
