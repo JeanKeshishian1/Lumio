@@ -384,6 +384,20 @@ Bottom tab bar (mobile) / side rail (desktop): **Today · Learn · Review · Pro
 - Review: due items, flashcards, mistakes notebook.
 - Me: badges, level, settings.
 
+### 3.12 Version 1.1
+Features the owner picked after the first release (December 2026), one PR each
+(roadmap 8.2). All of them are free to run: no paid services or keys.
+
+- **Search** (row 1.1-1): a search box on Learn opens `/search`, which looks
+  through every topic's title, subtopics, explanation, key points and
+  flashcards. Every word of the query must appear (a word also matches the
+  start of a longer word, so "mito" finds mitochondria); titles and headings
+  rank above lesson text. Each hit shows where the topic sits and a snippet with
+  the words highlighted, and opens the topic at the matching explanation part.
+  Pure ranking in `lib/search/search.ts`; the documents are built from the
+  committed content once per Worker instance (`lib/search/docs.ts`). No index
+  service and no dependency.
+
 ---
 
 ## 4. UI and theme system
@@ -649,6 +663,23 @@ history reads as a story.
 | 26 | `feat(progress): Progress screen and charts` | 6 |
 | 27 | `chore: accessibility, offline and empty-state polish` | 6 |
 | 28+ | `content: <section>` one PR per section (General Biology split into ~4 PRs), in schedule order | 7 |
+
+### 8.2 Version 1.1 roadmap
+
+Same rules as 8.1. Features are described in 3.12.
+
+| # | PR |
+|---|---|
+| 1.1-1 | `feat(search): search across all topics` |
+| 1.1-2 | `feat(audio): read lessons and flashcards aloud` |
+| 1.1-3 | `feat(feel): page transitions, quiz feedback, vibration` |
+| 1.1-4 | `feat(notes): notes and highlights in lessons` |
+| 1.1-5 | `feat(weak-spots): daily weak-spot practice` |
+| 1.1-6 | `feat(pace): pace warning and catch-up plan` |
+| 1.1-7 | `feat(recap): weekly recap every Sunday` |
+| 1.1-8 | `feat(fun): Papatya grows with levels` |
+| 1.1-9 | `feat(diagrams): tap-to-name lesson pictures and mini quiz` |
+| 1.1-10 | `feat(ask): Ask Papatya, on the Workers AI free tier` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.
