@@ -39,6 +39,9 @@ export const OVERLOAD_RATIO = 1.5;
 /** How far from the planned pace counts as ahead or behind (share of the subject). */
 export const PACE_TOLERANCE = 0.02;
 
+/** Days looked back on for the learner's recent pace. */
+export const RECENT_DAYS = 14;
+
 /** Lighter weeks run at a share of the usual budget (holidays). */
 export const LIGHT_WEEKS: { from: LocalDate; to: LocalDate; factor: number }[] =
   [{ from: "2026-12-31", to: "2027-01-07", factor: 0.5 }];
@@ -175,6 +178,12 @@ export type SubjectPlan = {
   doneTodayMinutes: number;
   targetTopics: TargetTopic[];
   pace: Pace;
+  /** Minutes done before today. */
+  doneMinutes: number;
+  /** Minutes the even planned spread expects done before today. */
+  expectedMinutes: number;
+  /** Minutes done in the RECENT_DAYS before today, for the recent pace. */
+  recentMinutes: number;
 };
 
 export type DayPlan = {
@@ -224,11 +233,14 @@ function planSubject(
   let total = 0;
   let before = 0;
   let doneToday = 0;
+  let beforeRecent = 0;
+  const recentFrom = addDays(today, -RECENT_DAYS);
   for (const topic of subject.topics) {
     const done = topicDoneMinutes(topic, today);
     total += topic.minutes;
     before += done.before;
     doneToday += done.today;
+    beforeRecent += topicDoneMinutes(topic, recentFrom).before;
   }
   const remaining = Math.max(total - before, 0);
   const reviewFrom = reviewStart(today, subject.deadline);
@@ -263,6 +275,9 @@ function planSubject(
     capacityMinutes: capacity,
     doneTodayMinutes: doneToday,
     pace,
+    doneMinutes: before,
+    expectedMinutes: expected * total,
+    recentMinutes: before - beforeRecent,
     rawShare,
   };
 }
