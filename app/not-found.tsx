@@ -11,7 +11,7 @@ export default function NotFound() {
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center gap-4 p-6 text-center">
       <PapatyaMark size={96} />
       <h1 className="font-serif text-4xl font-semibold">
-        Daisy can&apos;t find that page
+        Papatya can&apos;t find that page
       </h1>
       <p className="text-muted">
         The link may be old or mistyped. Everything you&apos;ve learned is still

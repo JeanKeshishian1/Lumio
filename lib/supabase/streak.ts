@@ -67,7 +67,7 @@ export type StreakView = {
   longest: number;
   freezesLeft: number;
   todayCounted: boolean;
-  /** How yesterday was closed, for the "Daisy used a freeze" card. */
+  /** How yesterday was closed, for the "Papatya used a freeze" card. */
   yesterday: DayStatus | undefined;
 };
 

@@ -8,7 +8,7 @@ export default function AppNotFound() {
     <section className="rounded-card bg-surface shadow-card flex flex-col items-center gap-4 p-8 text-center">
       <Mascot mood="sleepy" />
       <h1 className="font-serif text-3xl font-semibold">
-        Daisy can&apos;t find that
+        Papatya can&apos;t find that
       </h1>
       <p className="text-muted">
         It may not be written yet, or the link is old. Everything you&apos;ve

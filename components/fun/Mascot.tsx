@@ -1,7 +1,7 @@
 import type { MascotMood } from "@/lib/domain/today";
 
 /** The mascot's name, used in its labels. UI copy writes it out in full. */
-export const MASCOT_NAME = "Daisy";
+export const MASCOT_NAME = "Papatya";
 
 const LABELS: Record<MascotMood, string> = {
   glowing: `${MASCOT_NAME} the daisy, beaming in the sun`,
@@ -14,7 +14,7 @@ const LABELS: Record<MascotMood, string> = {
 const PETALS = Array.from({ length: 10 }, (_, i) => i * 36);
 
 /**
- * Daisy, Papatya's pastel daisy mascot (PLAN 3.7), in line art. Colors come
+ * Papatya, the app's pastel daisy mascot (PLAN 3.7), in line art. Colors come
  * from the theme tokens, so the petals follow the accent and dark mode.
  */
 export function Mascot({
