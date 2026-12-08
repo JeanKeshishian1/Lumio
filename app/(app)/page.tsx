@@ -4,10 +4,13 @@ import { Mascot } from "@/components/fun/Mascot";
 import { StreakCard } from "@/components/fun/StreakCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { PaceWarningCard } from "@/components/today/PaceWarningCard";
+import { RecapCard } from "@/components/today/RecapCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
 import { UpNextCard } from "@/components/today/UpNextCard";
 import { WeakSpotCard } from "@/components/today/WeakSpotCard";
+import { localHour } from "@/lib/domain/dates";
 import { catchUpPlan } from "@/lib/domain/pace";
+import { recapCardDue } from "@/lib/domain/recap";
 import { mascotMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
 import { getReviewOverview } from "@/lib/learn/review";
@@ -69,6 +72,14 @@ export default async function TodayPage() {
       ) : null}
       <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start">
         {streak ? <StreakCard streak={streak} /> : null}
+
+        {plan &&
+        recapCardDue(
+          plan.today,
+          localHour(new Date(), plan.settings.timeZone),
+        ) ? (
+          <RecapCard />
+        ) : null}
 
         {plan ? <DailyGoalCard plan={plan} /> : null}
 

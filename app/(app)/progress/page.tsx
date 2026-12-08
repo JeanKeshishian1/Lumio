@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import { PageHeader } from "@/components/shell/PageHeader";
 import { ActivityChart } from "@/components/progress/ActivityChart";
@@ -21,6 +22,15 @@ export default async function ProgressPage() {
   return (
     <>
       <PageHeader title="Progress">See how far you&apos;ve come.</PageHeader>
+      <Link
+        href="/progress/recap"
+        className="rounded-card bg-accent-soft flex min-h-11 items-center justify-between gap-3 p-5 font-bold"
+      >
+        Weekly recap
+        <span aria-hidden="true" className="text-accent-strong">
+          →
+        </span>
+      </Link>
       <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2">
         {trees.map((subject) => (
           <SubjectSummary
