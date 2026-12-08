@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const quiz = await getLadderQuiz(bank);
   return {
     title: quiz
-      ? `${titleOf(quiz.step.quiz)}: ${quiz.chapter.title} · Lumio`
-      : "Lumio",
+      ? `${titleOf(quiz.step.quiz)}: ${quiz.chapter.title} · Papatya`
+      : "Papatya",
   };
 }
 

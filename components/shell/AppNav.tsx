@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-import { LumioMark } from "./LumioMark";
+import { PapatyaMark } from "./PapatyaMark";
 import { TabIcon } from "./TabIcon";
 import { TABS, activeTab } from "./tabs";
 
@@ -23,8 +23,8 @@ export function AppNav() {
         href="/"
         className="hidden min-h-11 items-center gap-2 rounded-full px-3 font-serif text-2xl font-semibold md:flex"
       >
-        <LumioMark />
-        Lumio
+        <PapatyaMark />
+        Papatya
       </Link>
 
       <ul className="mx-auto flex max-w-md md:mx-0 md:max-w-none md:flex-col md:gap-1">

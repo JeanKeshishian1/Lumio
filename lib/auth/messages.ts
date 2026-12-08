@@ -16,7 +16,7 @@ export function signInErrorMessage(error: {
     // How Supabase reports the lock trigger's exception on email sign-up.
     text.includes("database error saving new user")
   ) {
-    return "This email can't sign in here. Lumio only opens for the account it was set up with.";
+    return "This email can't sign in here. Papatya only opens for the account it was set up with.";
   }
   if (
     error.status === 429 ||

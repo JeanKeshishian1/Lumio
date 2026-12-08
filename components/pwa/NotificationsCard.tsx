@@ -50,7 +50,7 @@ async function currentState(): Promise<{
 
 /**
  * Turns reminders on for this device (PLAN 3.5): asks for permission,
- * subscribes with Lumio's VAPID key and saves the device. On iPhone it
+ * subscribes with Papatya's VAPID key and saves the device. On iPhone it
  * first explains that the app must be on the Home Screen.
  */
 export function NotificationsCard({
@@ -135,13 +135,13 @@ export function NotificationsCard({
       </h2>
       {state === "install-first" ? (
         <p className="text-muted">
-          On iPhone and iPad, reminders work once Lumio is on your Home Screen.
-          Add it first (Share, then Add to Home Screen), open it from there, and
-          turn reminders on here.
+          On iPhone and iPad, reminders work once Papatya is on your Home
+          Screen. Add it first (Share, then Add to Home Screen), open it from
+          there, and turn reminders on here.
         </p>
       ) : state === "blocked" ? (
         <p className="text-muted">
-          Notifications are blocked for Lumio. Allow them in your browser or
+          Notifications are blocked for Papatya. Allow them in your browser or
           phone settings, then come back here.
         </p>
       ) : state === "off" ? (

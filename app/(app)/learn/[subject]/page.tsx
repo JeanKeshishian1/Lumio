@@ -21,7 +21,7 @@ export async function generateMetadata({
   params,
 }: PageProps<"/learn/[subject]">): Promise<Metadata> {
   const subject = getSubject((await params).subject);
-  return { title: subject ? `${subject.title} · Lumio` : "Lumio" };
+  return { title: subject ? `${subject.title} · Papatya` : "Papatya" };
 }
 
 export default async function SubjectPage({

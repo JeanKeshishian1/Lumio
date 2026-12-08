@@ -9,7 +9,7 @@ import { getStudyPlan } from "@/lib/learn/schedule";
 import { saveSchedule } from "./actions";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Study plan · Lumio" };
+export const metadata: Metadata = { title: "Study plan · Papatya" };
 
 const ERRORS: Record<string, string> = {
   past: "Exam dates need to be after today.",
@@ -42,7 +42,7 @@ export default async function SchedulePage({
     <>
       <BackLink href="/me">Me</BackLink>
       <PageHeader title="Study plan">
-        Lumio spreads what&apos;s left over your study days, keeps the last
+        Papatya spreads what&apos;s left over your study days, keeps the last
         weeks before each exam for review, and sets today&apos;s goal from it.
       </PageHeader>
 

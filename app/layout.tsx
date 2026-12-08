@@ -19,12 +19,12 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Lumio",
+  title: "Papatya",
   description: "Learn, review and keep your streak glowing.",
-  applicationName: "Lumio",
-  // Home Screen app on iPhone: full screen and named Lumio. Its icon is
+  applicationName: "Papatya",
+  // Home Screen app on iPhone: full screen and named Papatya. Its icon is
   // app/apple-icon.png; the favicon is app/icon.svg.
-  appleWebApp: { capable: true, title: "Lumio", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: "Papatya", statusBarStyle: "default" },
 };
 
 // viewport-fit=cover lets the app draw under a phone's notch and home bar;

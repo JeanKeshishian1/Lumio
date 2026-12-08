@@ -19,7 +19,7 @@ async function topicFor(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const topic = await topicFor(params);
-  return { title: topic ? `Exercises: ${topic.title} · Lumio` : "Lumio" };
+  return { title: topic ? `Exercises: ${topic.title} · Papatya` : "Papatya" };
 }
 
 export default async function ExercisesPage({ params }: Props) {

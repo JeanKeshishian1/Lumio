@@ -8,7 +8,7 @@ import { drawFreshQuiz } from "@/lib/quiz/draw";
 
 import { submitQuick } from "./actions";
 
-export const metadata: Metadata = { title: "Quick question · Lumio" };
+export const metadata: Metadata = { title: "Quick question · Papatya" };
 
 /** The focused one-question screen a reminder opens (PLAN 3.5). */
 export default async function QuickPage({ params }: PageProps<"/quick/[id]">) {

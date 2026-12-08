@@ -8,7 +8,7 @@ import { getPomodoroSettings } from "@/lib/learn/pomodoro";
 import { saveFocusSettings } from "./actions";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Focus timer · Lumio" };
+export const metadata: Metadata = { title: "Focus timer · Papatya" };
 
 const FOCUS = [15, 20, 25, 30, 40, 45, 50, 60];
 const BREAKS = [3, 5, 10, 15];

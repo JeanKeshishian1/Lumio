@@ -9,7 +9,7 @@ import { drawFreshQuiz } from "@/lib/quiz/draw";
 import { submitReview } from "./actions";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Review questions · Lumio" };
+export const metadata: Metadata = { title: "Review questions · Papatya" };
 
 export default async function ReviewQuestionsPage({
   searchParams,

@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { getReviewOverview } from "@/lib/learn/review";
 
-export const metadata: Metadata = { title: "Review · Lumio" };
+export const metadata: Metadata = { title: "Review · Papatya" };
 
 export default async function ReviewPage() {
   const overview = await getReviewOverview();

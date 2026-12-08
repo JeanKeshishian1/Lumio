@@ -4,7 +4,7 @@ import { SubjectCard } from "@/components/learn/SubjectCard";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { getSubjectTrees } from "@/lib/learn/state";
 
-export const metadata: Metadata = { title: "Learn · Lumio" };
+export const metadata: Metadata = { title: "Learn · Papatya" };
 
 export default async function LearnPage() {
   const subjects = await getSubjectTrees();

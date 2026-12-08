@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Lumio design tokens (docs/PLAN.md section 4).
+ * Papatya design tokens (docs/PLAN.md section 4).
  *
  * Every color in the app comes from these variables. Each one is written as
  * light-dark(<light value>, <dark value>), so one list covers both modes.

@@ -15,7 +15,7 @@ type Props = PageProps<"/learn/[subject]/exam/[section]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const section = getSection((await params).section);
-  return { title: section ? `${section.title} exam · Lumio` : "Lumio" };
+  return { title: section ? `${section.title} exam · Papatya` : "Papatya" };
 }
 
 export default async function SectionExamPage({ params }: Props) {

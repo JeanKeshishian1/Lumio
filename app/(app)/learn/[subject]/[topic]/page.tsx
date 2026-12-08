@@ -32,7 +32,7 @@ async function entryFor(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const entry = await entryFor(params);
-  return { title: entry ? `${entry.topic.title} · Lumio` : "Lumio" };
+  return { title: entry ? `${entry.topic.title} · Papatya` : "Papatya" };
 }
 
 export default async function TopicPage({ params }: Props) {

@@ -9,7 +9,7 @@ import { readScope } from "@/lib/learn/scope";
 import { givenAnswer, rightAnswer } from "@/lib/quiz/describe";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Mistakes notebook · Lumio" };
+export const metadata: Metadata = { title: "Mistakes notebook · Papatya" };
 
 /**
  * The mistakes notebook (PLAN 3.4): every missed question with the

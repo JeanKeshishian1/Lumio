@@ -20,7 +20,9 @@ type Props = PageProps<"/learn/[subject]/mock">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const subject = getSubject((await params).subject);
-  return { title: subject ? `${subject.title} mock exam · Lumio` : "Lumio" };
+  return {
+    title: subject ? `${subject.title} mock exam · Papatya` : "Papatya",
+  };
 }
 
 export default async function MockExamPage({ params }: Props) {

@@ -82,7 +82,7 @@ export function reminderMessage(
       title: "One small step ✨",
       body:
         task.kind === "none"
-          ? "A few minutes of Lumio keeps your streak glowing today."
+          ? "A few minutes of Papatya keeps your streak glowing today."
           : "One quick question keeps your streak glowing today.",
     };
   }
@@ -100,7 +100,7 @@ export function reminderMessage(
     case "none":
       return {
         title: "Lumi says hi",
-        body: "Lumio is here whenever you're ready for a few minutes.",
+        body: "Papatya is here whenever you're ready for a few minutes.",
       };
   }
 }

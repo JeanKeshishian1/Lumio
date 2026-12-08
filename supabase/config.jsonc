@@ -285,16 +285,16 @@
       //   "sender_name": "Admin"
       // },
 
-      // Lumio's sign-in email: a link plus a code (the code works inside the
+      // Papatya's sign-in email: a link plus a code (the code works inside the
       // installed app, where a link would open in the browser instead).
       // The same templates are pasted into the hosted project (see README).
       "template": {
         "magic_link": {
-          "subject": "Your Lumio sign-in link",
+          "subject": "Your Papatya sign-in link",
           "content_path": "./supabase/templates/sign-in.html",
         },
         "confirmation": {
-          "subject": "Your Lumio sign-in link",
+          "subject": "Your Papatya sign-in link",
           "content_path": "./supabase/templates/sign-in.html",
         },
       },

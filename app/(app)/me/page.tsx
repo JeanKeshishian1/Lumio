@@ -11,7 +11,7 @@ import { signOut } from "@/app/sign-in/actions";
 import { getAchievements } from "@/lib/learn/achievements";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Me · Lumio" };
+export const metadata: Metadata = { title: "Me · Papatya" };
 
 export default async function MePage() {
   // Render per request: who is signed in is only known at request time, and

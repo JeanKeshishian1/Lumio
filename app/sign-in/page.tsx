@@ -7,7 +7,7 @@ import { createClient } from "@/lib/supabase/server";
 import { signOut } from "./actions";
 import { SignInForm } from "./sign-in-form";
 
-export const metadata: Metadata = { title: "Sign in · Lumio" };
+export const metadata: Metadata = { title: "Sign in · Papatya" };
 
 export default async function SignInPage({
   searchParams,
@@ -25,7 +25,9 @@ export default async function SignInPage({
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col justify-center gap-6 p-6">
       <div className="flex flex-col gap-1">
-        <h1 className="font-serif text-4xl font-semibold">Welcome to Lumio</h1>
+        <h1 className="font-serif text-4xl font-semibold">
+          Welcome to Papatya
+        </h1>
         <p className="text-muted">
           Sign in with your email. No password needed.
         </p>
