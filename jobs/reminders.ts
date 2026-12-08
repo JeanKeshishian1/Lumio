@@ -1,9 +1,12 @@
 import {
   addDays,
   localDate,
+  localHour,
   localMinutes,
   localTimeToInstant,
 } from "@/lib/domain/dates";
+import { RECAP_HOUR } from "@/lib/domain/recap";
+import { weekdayIndex } from "@/lib/domain/schedule";
 import {
   RECENTLY_ACTIVE_MINUTES,
   SEND_GRACE_MINUTES,
@@ -18,6 +21,12 @@ import { lastActivityAt } from "@/lib/supabase/activity";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { sendToLearner } from "@/lib/supabase/push";
 import { countedDays } from "@/lib/supabase/streak";
+
+/** The Sunday recap notification (PLAN 3.12). */
+const RECAP_MESSAGE = {
+  title: "Your week with Papatya 🌼",
+  body: "Your weekly recap is ready: study time, topics and how you're pacing.",
+};
 
 type Admin = NonNullable<ReturnType<typeof createAdminClient>>;
 type Profile = {
@@ -143,6 +152,19 @@ async function forLearner(
     );
   }
 
+  // The weekly recap: Sunday from 19:00 local, once.
+  if (weekdayIndex(today) === 6 && localHour(now, zone) >= RECAP_HOUR) {
+    await supabase.from("reminders").upsert(
+      {
+        user_id: profile.user_id,
+        local_date: today,
+        kind: "recap",
+        send_at: localTimeToInstant(today, RECAP_HOUR * 60, zone).toISOString(),
+      },
+      { onConflict: "user_id,local_date,kind,send_at", ignoreDuplicates: true },
+    );
+  }
+
   // Send what's due.
   const { data: due } = await supabase
     .from("reminders")
@@ -164,6 +186,25 @@ async function forLearner(
     const late =
       now.getTime() - Date.parse(reminder.send_at) >
       SEND_GRACE_MINUTES * 60_000;
+    if (reminder.kind === "recap") {
+      // A recap sent hours late is still worth it the same evening.
+      const claim = await supabase
+        .from("reminders")
+        .update({ sent_at: now.toISOString(), url: "/progress/recap" })
+        .eq("id", reminder.id)
+        .is("sent_at", null)
+        .is("skipped_at", null)
+        .select("id");
+      if (!claim.data?.length) continue;
+      await sendToLearner(
+        supabase,
+        profile.user_id,
+        { ...RECAP_MESSAGE, url: "/progress/recap", tag: "lumio-recap" },
+        vapid,
+      );
+      result.sent += 1;
+      continue;
+    }
     const kind = reminder.kind === "saver" ? "saver" : "daily";
     // Mark it first, so a run at the same time can't send it twice.
     const claim = await supabase
