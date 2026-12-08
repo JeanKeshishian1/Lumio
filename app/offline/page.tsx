@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-import { LumioMark } from "@/components/shell/LumioMark";
+import { PapatyaMark } from "@/components/shell/PapatyaMark";
 
-export const metadata: Metadata = { title: "Offline · Lumio" };
+export const metadata: Metadata = { title: "Offline · Papatya" };
 
 /**
  * Shown by the service worker when a page can't load without a connection.
@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Offline · Lumio" };
 export default function OfflinePage() {
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center gap-4 p-6 text-center">
-      <LumioMark size={96} />
+      <PapatyaMark size={96} />
       <h1 className="font-serif text-4xl font-semibold">You&apos;re offline</h1>
       <p className="text-muted">
         Lumi will be right here when you&apos;re back online. Check your

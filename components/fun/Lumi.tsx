@@ -8,7 +8,7 @@ const LABELS: Record<LumiMood, string> = {
 };
 
 /**
- * Lumi, Lumio's pastel firefly (PLAN 3.7), in line art. Colors come from
+ * Lumi, Papatya's pastel firefly (PLAN 3.7), in line art. Colors come from
  * the theme tokens, so Lumi follows the accent and dark mode.
  */
 export function Lumi({ mood, size = 96 }: { mood: LumiMood; size?: number }) {

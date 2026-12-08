@@ -33,7 +33,7 @@ export const REVIEW_SHARE = 0.2;
 export const REVIEW_BUFFER_SHARE = 0.1;
 export const MIN_REVIEW_BUFFER_DAYS = 7;
 
-/** Above this share of the weekly budget, Lumio suggests more hours or a later date. */
+/** Above this share of the weekly budget, Papatya suggests more hours or a later date. */
 export const OVERLOAD_RATIO = 1.5;
 
 /** How far from the planned pace counts as ahead or behind (share of the subject). */

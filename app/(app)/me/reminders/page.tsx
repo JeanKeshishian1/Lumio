@@ -10,7 +10,7 @@ import { createClient } from "@/lib/supabase/server";
 import { saveReminderSettings } from "./actions";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Reminders · Lumio" };
+export const metadata: Metadata = { title: "Reminders · Papatya" };
 
 const HOURS = Array.from({ length: 20 }, (_, i) => i + 5); // 05:00 … 24:00
 

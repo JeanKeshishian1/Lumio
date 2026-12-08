@@ -3,7 +3,7 @@ import { Fragment } from "react";
 import { parseMarkdown, type Inline } from "@/lib/content/markdown";
 
 /**
- * Renders content Markdown (see lib/content/markdown.ts) with Lumio's
+ * Renders content Markdown (see lib/content/markdown.ts) with Papatya's
  * styles. Tables scroll sideways on narrow screens instead of squashing.
  */
 export function Markdown({ source }: { source: string }) {

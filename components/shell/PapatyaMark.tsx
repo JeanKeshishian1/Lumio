@@ -1,8 +1,8 @@
 /**
- * Lumio's mark: Lumi the firefly in line art, with a glowing tail in the
+ * Papatya's mark: Lumi the firefly in line art, with a glowing tail in the
  * accent color. Decorative, so it is hidden from screen readers.
  */
-export function LumioMark({ size = 32 }: { size?: number }) {
+export function PapatyaMark({ size = 32 }: { size?: number }) {
   return (
     <svg
       viewBox="0 0 32 32"

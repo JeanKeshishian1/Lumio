@@ -6,7 +6,7 @@ import { createClient } from "@/lib/supabase/server";
 
 /**
  * Where the sign-in email's link lands. Handles both link styles:
- * - `token_hash` + `type`: Lumio's email template (works on any device);
+ * - `token_hash` + `type`: Papatya's email template (works on any device);
  * - `code`: Supabase's default template (PKCE, same browser only).
  */
 export async function GET(request: NextRequest) {

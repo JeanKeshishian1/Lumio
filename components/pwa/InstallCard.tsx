@@ -5,7 +5,7 @@ import { useSyncExternalStore } from "react";
 import { installStore } from "@/lib/pwa/install-store";
 
 /**
- * Invites the learner to add Lumio to the home screen, with the one step
+ * Invites the learner to add Papatya to the home screen, with the one step
  * that works on this device. Hidden once installed or when there's no way.
  */
 export function InstallCard() {
@@ -22,7 +22,7 @@ export function InstallCard() {
       className="rounded-card bg-surface shadow-card flex flex-col gap-3 p-6"
     >
       <h2 id="install-title" className="text-lg font-bold">
-        Put Lumio on your home screen
+        Put Papatya on your home screen
       </h2>
       {option === "prompt" ? (
         <>
@@ -34,7 +34,7 @@ export function InstallCard() {
             onClick={() => void installStore.prompt()}
             className="bg-accent text-accent-contrast min-h-11 rounded-full px-6 font-bold transition-transform active:scale-95"
           >
-            Install Lumio
+            Install Papatya
           </button>
         </>
       ) : (
@@ -47,7 +47,7 @@ export function InstallCard() {
             Choose <strong className="text-text">Add to Home Screen</strong>,
             then <strong className="text-text">Add</strong>.
           </li>
-          <li>Open Lumio from your home screen and sign in once more.</li>
+          <li>Open Papatya from your home screen and sign in once more.</li>
         </ol>
       )}
     </section>

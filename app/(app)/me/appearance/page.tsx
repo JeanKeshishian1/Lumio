@@ -3,14 +3,14 @@ import { PageHeader } from "@/components/shell/PageHeader";
 import { ThemePicker } from "@/components/theme/ThemePicker";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Appearance · Lumio" };
+export const metadata: Metadata = { title: "Appearance · Papatya" };
 
 export default function AppearancePage() {
   return (
     <>
       <BackLink href="/me">Me</BackLink>
       <PageHeader title="Appearance">
-        Make Lumio feel like yours. Changes save right away.
+        Make Papatya feel like yours. Changes save right away.
       </PageHeader>
 
       <section className="rounded-card bg-surface shadow-card p-6">

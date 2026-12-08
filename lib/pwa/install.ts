@@ -1,5 +1,5 @@
 /**
- * How the learner can add Lumio to their home screen on this device:
+ * How the learner can add Papatya to their home screen on this device:
  * - "installed": already running as the installed app;
  * - "prompt": the browser offered its own install dialog (Chrome, Edge,
  *   Android), so one tap installs it;

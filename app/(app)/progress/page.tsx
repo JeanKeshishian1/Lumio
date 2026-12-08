@@ -9,7 +9,7 @@ import { getProgressOverview } from "@/lib/learn/progress";
 import { getStudyPlan } from "@/lib/learn/schedule";
 import { getSubjectTrees } from "@/lib/learn/state";
 
-export const metadata: Metadata = { title: "Progress · Lumio" };
+export const metadata: Metadata = { title: "Progress · Papatya" };
 
 /** Progress (docs/PLAN.md 3.9): subjects, activity, mistakes, the syllabus. */
 export default async function ProgressPage() {

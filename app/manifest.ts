@@ -4,14 +4,14 @@ import { APP_COLORS } from "@/lib/theme/app-colors";
 
 /**
  * The web app manifest, served at /manifest.webmanifest. It lets the
- * learner add Lumio to the home screen, where it opens full screen with its
+ * learner add Papatya to the home screen, where it opens full screen with its
  * own icon, like an installed app.
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Lumio",
-    short_name: "Lumio",
+    name: "Papatya",
+    short_name: "Papatya",
     description: "Learn, review and keep your streak glowing.",
     start_url: "/",
     scope: "/",

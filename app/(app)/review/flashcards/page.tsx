@@ -7,7 +7,7 @@ import { getDueCards } from "@/lib/learn/review";
 import { finishCardReview } from "./actions";
 import { BackLink } from "@/components/ui/BackLink";
 
-export const metadata: Metadata = { title: "Review flashcards · Lumio" };
+export const metadata: Metadata = { title: "Review flashcards · Papatya" };
 
 export default async function ReviewFlashcardsPage() {
   const cards = await getDueCards();

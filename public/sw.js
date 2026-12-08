@@ -1,4 +1,4 @@
-// Lumio's service worker (docs/PLAN.md 6, step 5).
+// Papatya's service worker (docs/PLAN.md 6, step 5).
 //
 // - Pages always come from the network, so the learner's data is never kept
 //   here. When there is no connection, a friendly offline page shows instead.
@@ -6,7 +6,7 @@
 //   the app opens fast. Their names change on every deploy, so a cached file
 //   never goes stale; old ones are trimmed.
 // - Push notifications (reminders) show here; tapping one opens or focuses
-//   Lumio at the page it points to.
+//   Papatya at the page it points to.
 //
 // Bump VERSION when this file changes how caching works: it clears old caches.
 
@@ -101,7 +101,7 @@ async function trim(cache) {
 
 // Push (docs/PLAN.md 3.5): the server sends { title, body, url, tag }.
 self.addEventListener("push", (event) => {
-  let message = { title: "Lumio", body: "", url: "/" };
+  let message = { title: "Papatya", body: "", url: "/" };
   try {
     message = { ...message, ...event.data.json() };
   } catch {
@@ -125,7 +125,7 @@ self.addEventListener("notificationclick", (event) => {
     event.notification.data?.url ?? "/",
     self.location.origin,
   );
-  // Only ever open Lumio's own pages.
+  // Only ever open Papatya's own pages.
   const url = target.origin === self.location.origin ? target.href : "/";
   event.waitUntil(
     (async () => {

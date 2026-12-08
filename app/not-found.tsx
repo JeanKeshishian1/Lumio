@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { LumioMark } from "@/components/shell/LumioMark";
+import { PapatyaMark } from "@/components/shell/PapatyaMark";
 
-export const metadata: Metadata = { title: "Not found · Lumio" };
+export const metadata: Metadata = { title: "Not found · Papatya" };
 
 /** A page that doesn't exist, such as an old or mistyped link. */
 export default function NotFound() {
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center gap-4 p-6 text-center">
-      <LumioMark size={96} />
+      <PapatyaMark size={96} />
       <h1 className="font-serif text-4xl font-semibold">
         Lumi can&apos;t find that page
       </h1>
