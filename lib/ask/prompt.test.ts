@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
 import {
+  ASK_MODELS,
   MAX_HISTORY,
   MAX_LESSON,
   MAX_QUESTION,
   askMessages,
+  askOptions,
   cleanHistory,
   cleanQuestion,
+  describeResult,
   lessonText,
   readAnswer,
   type LessonText,
@@ -99,5 +102,44 @@ describe("readAnswer", () => {
     expect(readAnswer({ choices: [] })).toBeUndefined();
     expect(readAnswer(null)).toBeUndefined();
     expect(readAnswer({ response: "<think>only</think>" })).toBeUndefined();
+  });
+
+  it("reads content parts and wrapped results", () => {
+    expect(
+      readAnswer({
+        choices: [
+          {
+            message: {
+              content: [
+                { type: "text", text: "Penicillin " },
+                { type: "text", text: "is an antibiotic." },
+              ],
+            },
+          },
+        ],
+      }),
+    ).toBe("Penicillin is an antibiotic.");
+    expect(readAnswer({ result: { response: "Wrapped." } })).toBe("Wrapped.");
+    expect(readAnswer({ choices: [{ text: "Plain text." }] })).toBe(
+      "Plain text.",
+    );
+    expect(
+      readAnswer({ choices: [{ message: { content: null } }] }),
+    ).toBeUndefined();
+  });
+});
+
+describe("askOptions", () => {
+  it("turns thinking off and sets the answer length per model", () => {
+    expect(askOptions(ASK_MODELS[0])).toMatchObject({
+      chat_template_kwargs: { enable_thinking: false },
+    });
+    expect(askOptions(ASK_MODELS[1])).toHaveProperty("max_tokens");
+  });
+
+  it("describes a result briefly for the logs", () => {
+    expect(describeResult({ response: "x".repeat(500) }).length).toBeLessThan(
+      200,
+    );
   });
 });

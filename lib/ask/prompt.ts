@@ -4,8 +4,14 @@
  * AI at runtime. Pure: building the prompt and reading the answer.
  */
 
-/** A small, capable model that the Workers Free plan can run. */
-export const ASK_MODEL = "@cf/google/gemma-4-26b-a4b-it";
+/**
+ * Models the Workers Free plan can run, tried in order: a capable one
+ * first, then a small, plain one if the first gives no answer.
+ */
+export const ASK_MODELS = [
+  "@cf/google/gemma-4-26b-a4b-it",
+  "@cf/meta/llama-3.1-8b-instruct-fp8-fast",
+] as const;
 
 /**
  * Questions a learner may ask a day. About 40 neurons each, so even two
@@ -22,8 +28,18 @@ export const MAX_HISTORY = 6;
 /** Lesson text sent along, in characters (about 3,000 tokens). */
 export const MAX_LESSON = 12_000;
 
-/** Longest answer, in tokens. */
-export const MAX_ANSWER_TOKENS = 500;
+/** Longest answer, in tokens (room for a model that thinks first). */
+export const MAX_ANSWER_TOKENS = 1024;
+
+/** What each model is sent besides the messages. Thinking is turned off. */
+export function askOptions(model: string): Record<string, unknown> {
+  return model.includes("gemma")
+    ? {
+        max_completion_tokens: MAX_ANSWER_TOKENS,
+        chat_template_kwargs: { enable_thinking: false },
+      }
+    : { max_tokens: MAX_ANSWER_TOKENS };
+}
 
 export type AskTurn = { role: "user" | "assistant"; content: string };
 
@@ -90,22 +106,61 @@ export function askMessages(
   ];
 }
 
+/** Text from a message's content: a string, or a list of text parts. */
+function contentText(content: unknown): string | undefined {
+  if (typeof content === "string") return content;
+  if (Array.isArray(content)) {
+    const text = content
+      .map((part) =>
+        typeof part === "string"
+          ? part
+          : typeof part === "object" && part !== null && "text" in part
+            ? String((part as { text: unknown }).text)
+            : "",
+      )
+      .join("");
+    return text || undefined;
+  }
+  return undefined;
+}
+
 /**
- * The answer text from a Workers AI result. Models answer either as
- * { response } or OpenAI style { choices: [{ message: { content } }] };
- * any thinking is left out.
+ * The answer text from a Workers AI result. Models answer as { response },
+ * OpenAI style { choices: [{ message: { content } }] } (content may be a
+ * list of parts), or wrapped in { result }. Any thinking is left out.
  */
 export function readAnswer(result: unknown): string | undefined {
   if (typeof result !== "object" || result === null) return undefined;
   const r = result as {
     response?: unknown;
-    choices?: { message?: { content?: unknown } }[];
+    result?: unknown;
+    choices?: { message?: { content?: unknown }; text?: unknown }[];
   };
+  if (r.result !== undefined && r.response === undefined && !r.choices) {
+    return readAnswer(r.result);
+  }
+  const choice = r.choices?.[0];
   const raw =
-    typeof r.response === "string"
-      ? r.response
-      : r.choices?.[0]?.message?.content;
-  if (typeof raw !== "string") return undefined;
-  const answer = raw.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+    contentText(r.response) ??
+    contentText(choice?.message?.content) ??
+    contentText(choice?.text);
+  if (raw === undefined) return undefined;
+  const answer = raw
+    .replace(/<think>[\s\S]*?<\/think>/g, "")
+    .replace(/<\|channel\|>thought[\s\S]*?<channel\|>/g, "")
+    .trim();
   return answer || undefined;
+}
+
+/** A short description of a result's shape, for the Worker's logs. */
+export function describeResult(result: unknown): string {
+  try {
+    return JSON.stringify(result, (_key, value: unknown) =>
+      typeof value === "string" && value.length > 120
+        ? `${value.slice(0, 120)}…`
+        : value,
+    ).slice(0, 1_500);
+  } catch {
+    return String(result);
+  }
 }
