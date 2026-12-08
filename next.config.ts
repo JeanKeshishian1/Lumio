@@ -20,4 +20,9 @@ const nextConfig: NextConfig = {
 export default nextConfig;
 
 // Gives `next dev` access to Cloudflare bindings (env vars, later KV/R2).
-initOpenNextCloudflareForDev();
+// The Workers AI binding (Ask Papatya) only works remotely, which needs a
+// Cloudflare login, so it is opt-in: CLOUDFLARE_REMOTE_BINDINGS=on after
+// `npx wrangler login`. Builds and CI never reach Cloudflare from here.
+initOpenNextCloudflareForDev({
+  remoteBindings: process.env.CLOUDFLARE_REMOTE_BINDINGS === "on",
+});

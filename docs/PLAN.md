@@ -511,6 +511,21 @@ Features the owner picked after the first release (December 2026), one PR each
   grouped by where it shows, with nicknames for `{name}` and a slot for
   inside jokes; the owner adds lines there. Hard limits: no slurs, no
   identity jokes, nothing about the learner's body or health.
+- **Ask Papatya** (row 1.1-10, built last): an "Ask Papatya" card under the
+  key points of every topic opens a small chat about that topic. The owner
+  approved it as the only runtime AI in the app, on the condition that it
+  costs nothing: it uses the Worker's Workers AI binding (`AI` in
+  wrangler.jsonc, no API key) with `@cf/google/gemma-4-26b-a4b-it`, a model
+  the Workers Free plan runs, inside its free 10,000 neurons a day. A
+  question sends the lesson text (cut to 12,000 characters), the last 6
+  turns and the question, with rules: answer briefly at entrance-exam level,
+  never contradict the lesson, say so when unsure, stay on biology and
+  chemistry (`lib/ask/prompt.ts`). Each learner gets 30 questions a day in
+  their zone, about 40 neurons each, counted in `ask_log` (topic and day
+  only, never the words) before the model is called. The chat lives on the
+  screen only, and says answers can be wrong and the lesson is what counts.
+  If the binding is missing or the allowance is used up, the card says
+  Papatya can't answer right now. Ask Papatya is not savage.
 
 ---
 

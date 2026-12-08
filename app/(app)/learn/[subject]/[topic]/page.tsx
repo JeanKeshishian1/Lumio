@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { ListenButton } from "@/components/audio/ListenButton";
+import { AskPapatya } from "@/components/ask/AskPapatya";
 import { Figure } from "@/components/content/Figure";
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
@@ -242,6 +243,8 @@ export default async function TopicPage({ params }: Props) {
             ))}
           </ul>
         </section>
+
+        <AskPapatya topicId={topic.id} topicTitle={topic.title} />
 
         {read ? (
           <p className="rounded-card bg-success-soft text-success flex items-center gap-3 p-6 font-bold">
