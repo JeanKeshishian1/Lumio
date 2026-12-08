@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, useTransition } from "react";
 
+import { useSpeaker } from "@/components/audio/useSpeaker";
 import { Markdown } from "@/components/content/Markdown";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import type { Flashcard } from "@/lib/content";
@@ -13,6 +14,11 @@ import {
   isDeckFinished,
   startDeck,
 } from "@/lib/learn/deck";
+import { play, speaker, stop } from "@/lib/audio/speaker";
+import { speakable, spokenMarkdown } from "@/lib/audio/speech";
+
+/** Owner name for the reading voice while cards are read aloud. */
+const VOICE_OWNER = "flashcards";
 
 /**
  * A round of flashcards: tap the card to turn it over, then say whether you
@@ -37,6 +43,33 @@ export function FlashcardDeck({
   const [saveFailed, setSaveFailed] = useState(false);
   const saved = useRef(false);
   const finished = isDeckFinished(deck);
+  const { supported: canRead } = useSpeaker();
+  const [readAloud, setReadAloud] = useState(false);
+  const currentId = finished ? undefined : deck.queue[0];
+
+  // Audio mode: read each new card's question, then its answer once turned.
+  useEffect(() => {
+    if (!readAloud || !currentId) return;
+    const current = byId.get(currentId);
+    if (!current) return;
+    play(
+      VOICE_OWNER,
+      flipped ? spokenMarkdown(current.back) : speakable(current.front),
+    );
+    // byId is rebuilt each render from the same cards; the id is what counts.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [readAloud, flipped, currentId]);
+
+  // Leaving the deck (or finishing it) stops the voice.
+  useEffect(() => {
+    if (finished && speaker.getSnapshot().owner === VOICE_OWNER) stop();
+  }, [finished]);
+  useEffect(
+    () => () => {
+      if (speaker.getSnapshot().owner === VOICE_OWNER) stop();
+    },
+    [],
+  );
 
   useEffect(() => {
     if (!finished || saved.current) return;
@@ -106,6 +139,38 @@ export function FlashcardDeck({
           label="Flashcards put away"
         />
       </div>
+
+      {canRead ? (
+        <button
+          type="button"
+          aria-pressed={readAloud}
+          onClick={() => {
+            if (readAloud) stop();
+            setReadAloud(!readAloud);
+          }}
+          className={`flex min-h-11 w-fit items-center gap-2 rounded-full px-4 text-sm font-semibold ${
+            readAloud
+              ? "bg-accent text-accent-contrast"
+              : "border-border text-accent-strong border"
+          }`}
+        >
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" />
+            <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+          </svg>
+          {readAloud ? "Reading cards aloud" : "Read cards aloud"}
+        </button>
+      ) : null}
 
       <button
         type="button"

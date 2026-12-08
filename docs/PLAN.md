@@ -397,6 +397,16 @@ Features the owner picked after the first release (December 2026), one PR each
   Pure ranking in `lib/search/search.ts`; the documents are built from the
   committed content once per Worker instance (`lib/search/docs.ts`). No index
   service and no dependency.
+- **Audio mode** (row 1.1-2): lessons and flashcards can be read aloud with
+  the voice built into the phone or browser (Web Speech API), so it is free and
+  works offline where the device has a local voice. Each topic has "Listen to
+  the whole lesson" and a Listen button on every explanation part, with pause,
+  stop and a speed chip (0.8× to 1.4×, saved on the device). Flashcards have a
+  "Read cards aloud" switch that reads each question, then the answer once the
+  card is turned. Text is made speakable first (formulas, arrows, charges and
+  tables read in words, `lib/audio/speech.ts`) and read in short pieces, since
+  some browsers cut long ones off (`lib/audio/speaker.ts`). Browsers without
+  speech simply show no buttons.
 
 ---
 
