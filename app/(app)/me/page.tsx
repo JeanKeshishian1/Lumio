@@ -7,9 +7,17 @@ import { BadgeGrid } from "@/components/fun/BadgeGrid";
 import { LevelCard } from "@/components/fun/LevelCard";
 import { Wardrobe } from "@/components/fun/Wardrobe";
 import { InstallCard } from "@/components/pwa/InstallCard";
+import { HallOfShame } from "@/components/savage/HallOfShame";
+import { SavageSwitch } from "@/components/savage/SavageSwitch";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { signOut } from "@/app/sign-in/actions";
+import { savageLines } from "@/content/savage-lines";
+import { localHour } from "@/lib/domain/dates";
+import { shameEarned } from "@/lib/domain/shame";
 import { getAchievements } from "@/lib/learn/achievements";
+import { getStreak } from "@/lib/learn/streak";
+import { learnerTimeZone } from "@/lib/supabase/review";
+import { getSavageMode } from "@/lib/supabase/savage";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Me · Papatya" };
@@ -21,7 +29,23 @@ export default async function MePage() {
   const supabase = await createClient();
   const { data } = supabase ? await supabase.auth.getClaims() : { data: null };
   const email = data?.claims?.email;
-  const achievements = await getAchievements();
+  // The streak first: it closes finished days, which badges read.
+  const streak = await getStreak();
+  const [achievements, savage, zone] = await Promise.all([
+    getAchievements(),
+    getSavageMode(),
+    learnerTimeZone(),
+  ]);
+  const shame =
+    savage && achievements && streak
+      ? shameEarned({
+          ...achievements.shame,
+          freezesLeft: streak.freezesLeft,
+          todayCounted: streak.todayCounted,
+          shownStreak: streak.shown,
+          hourNow: localHour(new Date(), zone),
+        })
+      : undefined;
 
   return (
     <>
@@ -108,6 +132,8 @@ export default async function MePage() {
             </ul>
           </section>
 
+          {email ? <SavageSwitch saved={savage} /> : null}
+
           <InstallCard />
 
           {email ? (
@@ -131,6 +157,12 @@ export default async function MePage() {
             <LevelCard xp={achievements.xp} level={achievements.level} />
             <Wardrobe level={achievements.level.level} />
             <BadgeGrid badges={achievements.badges} />
+            {shame ? (
+              <HallOfShame
+                achievements={savageLines.achievements}
+                earned={shame}
+              />
+            ) : null}
           </div>
         ) : null}
       </div>

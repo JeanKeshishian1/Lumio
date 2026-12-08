@@ -17,7 +17,13 @@ export function greeting(hour: number): string {
  * after a freeze, sleepy while nothing is done yet. (The party hat shows
  * on level-ups and badges, from the celebration.)
  */
-export type MascotMood = "glowing" | "sleepy" | "blanket" | "party";
+export type MascotMood =
+  | "glowing"
+  | "sleepy"
+  | "blanket"
+  | "party"
+  /** Savage mode (PLAN 3.12): drooping, when nothing is done today. */
+  | "wilting";
 
 export function mascotMood(
   todayCounted: boolean,

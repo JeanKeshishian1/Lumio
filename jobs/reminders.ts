@@ -14,9 +14,11 @@ import {
   pickReminderTimes,
   streakSaverDue,
 } from "@/lib/domain/reminders";
+import { savageLines } from "@/content/savage-lines";
 import { getVapidKeys } from "@/lib/push/config";
 import { seededRandom } from "@/lib/quiz/draw";
 import { pickReminderTask, reminderMessage } from "@/lib/reminders/task";
+import { savagePush } from "@/lib/savage/push";
 import { lastActivityAt } from "@/lib/supabase/activity";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { sendToLearner } from "@/lib/supabase/push";
@@ -35,6 +37,7 @@ type Profile = {
   reminder_window_start: string;
   reminder_window_end: string;
   reminders_per_day: number;
+  savage_mode: boolean;
 };
 
 /** A seed from text, so two runs on the same day plan the same times. */
@@ -69,13 +72,7 @@ export async function remindersJob(
   const users = [...new Set(devices.map((d) => d.user_id))];
   if (users.length === 0) return { sent: 0, skipped: 0 };
 
-  const { data: profiles, error } = await supabase
-    .from("profile")
-    .select(
-      "user_id, time_zone, reminder_window_start, reminder_window_end, reminders_per_day",
-    )
-    .in("user_id", users);
-  if (error) throw new Error(`reminders: loading profiles: ${error.message}`);
+  const profiles = await loadProfiles(supabase, users);
 
   const total = { sent: 0, skipped: 0 };
   for (const profile of profiles) {
@@ -196,10 +193,13 @@ async function forLearner(
         .is("skipped_at", null)
         .select("id");
       if (!claim.data?.length) continue;
+      const recap =
+        (profile.savage_mode && savagePush(savageLines, "recap", random)) ||
+        RECAP_MESSAGE;
       await sendToLearner(
         supabase,
         profile.user_id,
-        { ...RECAP_MESSAGE, url: "/progress/recap", tag: "lumio-recap" },
+        { ...recap, url: "/progress/recap", tag: "lumio-recap" },
         vapid,
       );
       result.sent += 1;
@@ -238,7 +238,18 @@ async function forLearner(
         url,
       })
       .eq("id", reminder.id);
-    const message = reminderMessage(task, kind);
+    // Savage mode (PLAN 3.12): guilt trips instead of the friendly words.
+    const message =
+      (profile.savage_mode &&
+        savagePush(
+          savageLines,
+          kind,
+          random,
+          kind === "saver"
+            ? await streakAtRisk(supabase, profile.user_id)
+            : undefined,
+        )) ||
+      reminderMessage(task, kind);
     await sendToLearner(
       supabase,
       profile.user_id,
@@ -248,4 +259,45 @@ async function forLearner(
     result.sent += 1;
   }
   return result;
+}
+
+/** Days in the streak up to yesterday: what tonight's saver could lose. */
+async function streakAtRisk(
+  supabase: Admin,
+  userId: string,
+): Promise<number | undefined> {
+  const { data } = await supabase
+    .from("streak_state")
+    .select("current")
+    .eq("user_id", userId)
+    .maybeSingle();
+  return data?.current;
+}
+
+/**
+ * The learners' reminder settings. Until the savage mode migration is run
+ * on a database, savage_mode is missing; then it counts as on (its default)
+ * and reminders keep going.
+ */
+async function loadProfiles(
+  supabase: Admin,
+  users: string[],
+): Promise<Profile[]> {
+  const full = await supabase
+    .from("profile")
+    .select(
+      "user_id, time_zone, reminder_window_start, reminder_window_end, reminders_per_day, savage_mode",
+    )
+    .in("user_id", users);
+  if (!full.error) return full.data;
+  const basic = await supabase
+    .from("profile")
+    .select(
+      "user_id, time_zone, reminder_window_start, reminder_window_end, reminders_per_day",
+    )
+    .in("user_id", users);
+  if (basic.error) {
+    throw new Error(`reminders: loading profiles: ${basic.error.message}`);
+  }
+  return basic.data.map((row) => ({ ...row, savage_mode: true }));
 }

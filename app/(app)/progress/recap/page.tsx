@@ -8,6 +8,11 @@ import { addDays } from "@/lib/domain/dates";
 import { recapHeadline } from "@/lib/domain/recap";
 import { formatMinutes } from "@/lib/domain/schedule";
 import { getRecap } from "@/lib/learn/recap";
+import { seededRandom } from "@/lib/quiz/draw";
+import { textSeed } from "@/lib/savage/lines";
+import { recapRoast } from "@/lib/savage/recap";
+import { getSavageMode } from "@/lib/supabase/savage";
+import { savageLines } from "@/content/savage-lines";
 
 export const metadata: Metadata = { title: "Weekly recap · Papatya" };
 
@@ -29,7 +34,10 @@ export default async function RecapPage({
   searchParams,
 }: PageProps<"/progress/recap">) {
   const raw = (await searchParams).week;
-  const recap = await getRecap(Array.isArray(raw) ? raw[0] : raw);
+  const [recap, savage] = await Promise.all([
+    getRecap(Array.isArray(raw) ? raw[0] : raw),
+    getSavageMode(),
+  ]);
   if (!recap) {
     return (
       <>
@@ -41,12 +49,18 @@ export default async function RecapPage({
 
   const range = `${dayLabel(recap.week.start, { day: "numeric", month: "short" })} – ${dayLabel(recap.week.end, { day: "numeric", month: "short" })}`;
   const diff = recap.studyMinutes - recap.previousMinutes;
+  // Savage mode (PLAN 3.12): the same verdict for the same week.
+  const roast = savage
+    ? recapRoast(savageLines, recap, seededRandom(textSeed(recap.week.start)))
+    : undefined;
   const mood =
-    recap.activeDays >= 5
-      ? "party"
-      : recap.activeDays >= 3
-        ? "glowing"
-        : "sleepy";
+    savage && recap.activeDays === 0
+      ? "wilting"
+      : recap.activeDays >= 5
+        ? "party"
+        : recap.activeDays >= 3
+          ? "glowing"
+          : "sleepy";
 
   return (
     <>
@@ -60,6 +74,12 @@ export default async function RecapPage({
         <p className="font-serif text-2xl font-semibold">
           {recapHeadline(recap)}
         </p>
+        {roast ? (
+          <p className="text-danger font-semibold">
+            <span aria-hidden="true">🌶️ </span>
+            {roast}
+          </p>
+        ) : null}
         {recap.previousMinutes || recap.studyMinutes ? (
           <p className="text-muted text-sm">
             {diff > 0

@@ -3,12 +3,14 @@ import { LevelCard } from "@/components/fun/LevelCard";
 import { Mascot } from "@/components/fun/Mascot";
 import { MyPapatya } from "@/components/fun/MyPapatya";
 import { StreakCard } from "@/components/fun/StreakCard";
+import { SavageCard } from "@/components/savage/SavageCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { PaceWarningCard } from "@/components/today/PaceWarningCard";
 import { RecapCard } from "@/components/today/RecapCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
 import { UpNextCard } from "@/components/today/UpNextCard";
 import { WeakSpotCard } from "@/components/today/WeakSpotCard";
+import { savageLines } from "@/content/savage-lines";
 import { localHour } from "@/lib/domain/dates";
 import { catchUpPlan } from "@/lib/domain/pace";
 import { recapCardDue } from "@/lib/domain/recap";
@@ -20,20 +22,40 @@ import { getSubjectTrees } from "@/lib/learn/state";
 import { getStreak } from "@/lib/learn/streak";
 import { getTodayHeader } from "@/lib/learn/today";
 import { getWeakSpotRound } from "@/lib/learn/weakspots";
+import { seededRandom } from "@/lib/quiz/draw";
+import { textSeed } from "@/lib/savage/lines";
+import { todayRoast } from "@/lib/savage/today";
+import { getSavageMode } from "@/lib/supabase/savage";
 
 /** Today, the home screen (docs/PLAN.md 3.8). */
 export default async function TodayPage() {
   // The streak first: it closes finished days, which badges read.
   const streak = await getStreak();
-  const [achievements, header, trees, review, plan, weak] = await Promise.all([
-    getAchievements(),
-    getTodayHeader(),
-    getSubjectTrees(),
-    getReviewOverview(),
-    getStudyPlan(),
-    getWeakSpotRound(),
-  ]);
-  const mood = mascotMood(streak?.todayCounted ?? false, streak?.yesterday);
+  const [achievements, header, trees, review, plan, weak, savage] =
+    await Promise.all([
+      getAchievements(),
+      getTodayHeader(),
+      getSubjectTrees(),
+      getReviewOverview(),
+      getStudyPlan(),
+      getWeakSpotRound(),
+      getSavageMode(),
+    ]);
+  // Savage mode (PLAN 3.12): a new line each hour, and Papatya wilts while
+  // nothing is done.
+  const roast =
+    savage && streak
+      ? todayRoast(
+          savageLines,
+          streak,
+          seededRandom(
+            textSeed(`${header.dateLabel}:${new Date().getHours()}`),
+          ),
+        )
+      : undefined;
+  const mood = roast?.wilting
+    ? "wilting"
+    : mascotMood(streak?.todayCounted ?? false, streak?.yesterday);
 
   return (
     <>
@@ -76,6 +98,7 @@ export default async function TodayPage() {
         />
       ) : null}
       <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start">
+        {roast ? <SavageCard line={roast.line} /> : null}
         {streak ? <StreakCard streak={streak} /> : null}
 
         {plan &&
