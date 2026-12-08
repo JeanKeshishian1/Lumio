@@ -14,6 +14,7 @@ import {
   isDeckFinished,
   startDeck,
 } from "@/lib/learn/deck";
+import { buzz } from "@/lib/feel/haptics";
 import { play, speaker, stop } from "@/lib/audio/speaker";
 import { speakable, spokenMarkdown } from "@/lib/audio/speech";
 
@@ -121,6 +122,7 @@ export function FlashcardDeck({
 
   const card = byId.get(deck.queue[0])!;
   const answer = (kind: "again" | "got") => {
+    buzz("tap");
     setDeck((current) => answerCard(current, kind));
     setFlipped(false);
   };

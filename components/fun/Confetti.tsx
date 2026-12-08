@@ -1,6 +1,8 @@
 "use client";
 
-import type { CSSProperties } from "react";
+import { useEffect, type CSSProperties } from "react";
+
+import { buzz } from "@/lib/feel/haptics";
 
 import type { ConfettiPiece } from "@/lib/learn/confetti";
 
@@ -11,6 +13,8 @@ import type { ConfettiPiece } from "@/lib/learn/confetti";
  * accent tokens at its own hue.
  */
 export function Confetti({ pieces }: { pieces: ConfettiPiece[] }) {
+  // A happy buzz on phones that vibrate, once per burst.
+  useEffect(() => buzz("celebrate"), []);
   return (
     <div
       aria-hidden="true"
