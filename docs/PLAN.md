@@ -426,6 +426,16 @@ Features the owner picked after the first release (December 2026), one PR each
   Custom Highlight API, so the lesson's DOM is never changed (browsers without
   it show the words in the list only). Stored in `lesson_notes` (one row per
   highlight or note; RLS: the learner reads and changes only their own).
+- **Weak-spot practice** (row 1.1-5): a daily round of 10 questions under
+  Review, Weak spots (`/review/weak`), also offered on Today until it is done.
+  Up to 6 come from open (not mastered) mistakes, oldest due first; the rest
+  come in turn from the 3 weakest topics: topics with at least 4 answered
+  topic-quiz questions (over the last 1,000 answers) and under 80% right,
+  lowest first. The draw is seeded with the learner's local date, so the round
+  stays the same all day and changes at local midnight
+  (`lib/domain/weakspots.ts`). It is saved as a review attempt with scope
+  `weakspots`, so right answers move mistakes along their 1/3/7-day steps and
+  new misses join the notebook. No new table.
 
 ---
 

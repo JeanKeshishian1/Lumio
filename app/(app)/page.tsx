@@ -5,6 +5,7 @@ import { StreakCard } from "@/components/fun/StreakCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
 import { UpNextCard } from "@/components/today/UpNextCard";
+import { WeakSpotCard } from "@/components/today/WeakSpotCard";
 import { mascotMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
 import { getReviewOverview } from "@/lib/learn/review";
@@ -12,17 +13,19 @@ import { getStudyPlan } from "@/lib/learn/schedule";
 import { getSubjectTrees } from "@/lib/learn/state";
 import { getStreak } from "@/lib/learn/streak";
 import { getTodayHeader } from "@/lib/learn/today";
+import { getWeakSpotRound } from "@/lib/learn/weakspots";
 
 /** Today, the home screen (docs/PLAN.md 3.8). */
 export default async function TodayPage() {
   // The streak first: it closes finished days, which badges read.
   const streak = await getStreak();
-  const [achievements, header, trees, review, plan] = await Promise.all([
+  const [achievements, header, trees, review, plan, weak] = await Promise.all([
     getAchievements(),
     getTodayHeader(),
     getSubjectTrees(),
     getReviewOverview(),
     getStudyPlan(),
+    getWeakSpotRound(),
   ]);
   const mood = mascotMood(streak?.todayCounted ?? false, streak?.yesterday);
 
@@ -75,6 +78,13 @@ export default async function TodayPage() {
           questions={review.dueQuestions}
           cards={review.dueCards}
         />
+
+        {weak.questions.length && !weak.doneToday ? (
+          <WeakSpotCard
+            count={weak.questions.length}
+            topics={weak.topics.map((t) => t.title)}
+          />
+        ) : null}
 
         {achievements ? (
           <LevelCard xp={achievements.xp} level={achievements.level} />
