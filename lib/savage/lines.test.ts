@@ -76,3 +76,11 @@ describe("the lines file", () => {
     }
   });
 });
+
+describe("pickNickname", () => {
+  it("picks from the list, or nothing when it's empty", async () => {
+    const { pickNickname } = await import("./lines");
+    expect(pickNickname(lines, () => 0.99)).toBe("poz");
+    expect(pickNickname({ ...lines, nicknames: [] }, () => 0)).toBeUndefined();
+  });
+});

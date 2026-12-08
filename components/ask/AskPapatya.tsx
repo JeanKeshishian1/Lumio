@@ -16,10 +16,14 @@ import { MAX_QUESTION, type AskTurn } from "@/lib/ask/prompt";
 export function AskPapatya({
   topicId,
   topicTitle,
+  nickname,
 }: {
   topicId: string;
   topicTitle: string;
+  /** Savage mode: a nickname from the lines file, added to the title. */
+  nickname?: string;
 }) {
+  const title = nickname ? `Ask Papatya, ${nickname}` : "Ask Papatya";
   const [open, setOpen] = useState(false);
   const [turns, setTurns] = useState<AskTurn[]>([]);
   const [draft, setDraft] = useState("");
@@ -71,7 +75,8 @@ export function AskPapatya({
         className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5 text-left"
       >
         <span className="text-lg font-bold">
-          <span aria-hidden="true">🌼 </span>Ask Papatya
+          <span aria-hidden="true">🌼 </span>
+          {title}
         </span>
         <span className="text-muted text-sm">
           Stuck on something in {topicTitle}? Ask a question about it.
@@ -87,7 +92,8 @@ export function AskPapatya({
     >
       <div className="flex flex-col gap-1">
         <h2 id="ask-papatya" className="text-lg font-bold">
-          <span aria-hidden="true">🌼 </span>Ask Papatya
+          <span aria-hidden="true">🌼 </span>
+          {title}
         </h2>
         <p className="text-muted text-sm">
           Answers come from an AI and can be wrong: the lesson is what counts.

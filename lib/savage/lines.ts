@@ -85,3 +85,14 @@ export function textSeed(text: string): number {
   }
   return hash >>> 0;
 }
+
+/** A random nickname for a title, or undefined when the list is empty. */
+export function pickNickname(
+  lines: SavageLines,
+  random: () => number,
+): string | undefined {
+  const { nicknames } = lines;
+  return nicknames.length
+    ? nicknames[Math.floor(random() * nicknames.length)]
+    : undefined;
+}

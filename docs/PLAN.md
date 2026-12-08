@@ -527,7 +527,9 @@ Features the owner picked after the first release (December 2026), one PR each
   only, never the words) before the model is called. The chat lives on the
   screen only, and says answers can be wrong and the lesson is what counts.
   If the binding is missing or the allowance is used up, the card says
-  Papatya can't answer right now. Ask Papatya is not savage.
+  Papatya can't answer right now. The answers are not savage, but in savage
+  mode the card's title adds a random nickname from the lines file on every
+  visit ("Ask Papatya, esh").
 
 ---
 
