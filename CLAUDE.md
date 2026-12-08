@@ -2,7 +2,7 @@
 
 Guidance for Claude (and humans) working in this repository.
 
-## What Lumio is
+## What Papatya is
 
 A mobile-first, installable web app that helps **one learner** study two fixed
 curricula, YSMU Biology and YSMU Chemistry (129 topics in total), with topic
@@ -12,6 +12,11 @@ daily push reminders, a streak with automatic freezes, and a light gamification 
 The full product spec and build phases are in **[`docs/PLAN.md`](docs/PLAN.md)**.
 Read it before starting any feature, and update it in the same PR when a
 decision changes.
+
+**Name:** the app is called **Papatya** (renamed from Lumio on 2026-12-08). The
+repo, the Worker `lumio`, its URL, the Supabase project, old migrations and
+localStorage keys (`lumio.*`) keep the old name on purpose; don't rename them
+without the owner. The mascot is still Lumi.
 
 ## Fixed decisions (don't revisit without the owner)
 
@@ -161,7 +166,7 @@ before using an API you're unsure of; some APIs differ from older versions.
   typecheck and tests on its own. No "wip" or "fix typo" commits left in a PR;
   tidy them before review.
 - **Merging:** rebase and merge, so `main` keeps the clean commit story.
-- Keep `README.md` current: what Lumio is, how to run it, where things live.
+- Keep `README.md` current: what Papatya is, how to run it, where things live.
 - If a change alters a rule in `docs/PLAN.md` (streak, ladder, reminders, XP...),
   update the plan in the same PR.
 - Don't add dependencies casually; prefer the platform and small libraries.

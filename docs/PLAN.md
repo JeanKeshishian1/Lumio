@@ -1,6 +1,6 @@
-# Lumio: product and build plan
+# Papatya: product and build plan
 
-Lumio is a mobile-first, installable web app that helps one learner work through
+Papatya is a mobile-first, installable web app that helps one learner work through
 two fixed curricula (YSMU Biology and YSMU Chemistry) with explanations, practice,
 a quiz ladder, spaced review and daily nudges. It should feel soothing, light and fun.
 
@@ -27,12 +27,12 @@ versioned and reviewable, and the database only stores the learner's progress.
 
 ## 2. Curriculum structure
 
-The PDFs list topics grouped into sections. Lumio uses this hierarchy:
+The PDFs list topics grouped into sections. Papatya uses this hierarchy:
 
 ```
 Subject (material)   Biology | Chemistry
 └─ Section           e.g. "Zoology", "Organic chemistry"
-   └─ Chapter        a run of ~3 consecutive topics inside a section (Lumio-defined)
+   └─ Chapter        a run of ~3 consecutive topics inside a section (Papatya-defined)
       └─ Topic       one numbered line from the PDF
          └─ Subtopic optional, from the PDF's bullet points
 ```
@@ -48,7 +48,7 @@ Subject (material)   Biology | Chemistry
 | Chemistry | Organic chemistry | 16 (t26 to t41) |
 | **Total** | | **129 topics** (88 Biology, 41 Chemistry) |
 
-**Chapters.** The PDFs have no chapter level, so Lumio splits every section into
+**Chapters.** The PDFs have no chapter level, so Papatya splits every section into
 chapters of 3 consecutive topics. If a section leaves a remainder of 1, that topic
 joins the previous chapter (chapter of 4). A remainder of 2 forms its own chapter
 of 2. Botany (2 topics) is one chapter of 2. Chapters get friendly titles during
@@ -356,7 +356,7 @@ recomputed from what is left:
 - daily targets on Today ("today: finish t14 and 10 review cards") are re-spread
   over the remaining study days, keeping the final review buffer
   (10% of remaining days, at least 7 days);
-- if the new date needs more than 1.5× the weekly budget, Lumio shows the hours
+- if the new date needs more than 1.5× the weekly budget, Papatya shows the hours
   per day it would take and suggests either raising the weekly hours or a later
   date, but still lets the learner keep the earlier date;
 - falling behind (or getting ahead) recomputes the same way, with no penalty

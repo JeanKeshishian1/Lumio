@@ -1,4 +1,8 @@
-# Lumio
+# Papatya
+
+_Formerly Lumio. The GitHub repo, the Cloudflare Worker (`lumio`), its
+`workers.dev` URL, the Supabase project and saved browser keys (`lumio.*`)
+keep the old name, so deploys and links keep working._
 
 A calm, pastel study app that helps one learner work through the YSMU Biology
 and Chemistry curricula: topic explanations, flashcards, calculation practice,
@@ -56,7 +60,7 @@ deploys automatically.
 
 ## Database and sign-in
 
-Lumio uses [Supabase](https://supabase.com) for Postgres and sign-in. There is
+Papatya uses [Supabase](https://supabase.com) for Postgres and sign-in. There is
 one learner, plus the owner's own account for trying things out. A database
 trigger only lets the emails in `private.allowed_emails` sign up (if that list
 is empty, only the first account). Each account has its own separate progress. Sign-in is by email, with no
@@ -80,7 +84,7 @@ on a phone, where tapping a link would open the browser instead of the app.
    built-in sender only reaches team members and locks the templates). A Gmail
    account with an app password works: host `smtp.gmail.com`, port 465.
    Then, in both the *Magic link* and *Confirm signup*
-   templates, set the subject to "Your Lumio sign-in link" and paste the body
+   templates, set the subject to "Your Papatya sign-in link" and paste the body
    of `supabase/templates/sign-in.html`.
 5. **Cloudflare → Workers → lumio → Settings → Variables and Secrets**: add
    `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` and `SUPABASE_SECRET_KEY` (type
@@ -106,7 +110,7 @@ app/            routes and layouts; globals.css holds the theme tokens
                 me/schedule and me/focus)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
-  manifest.ts   web app manifest, so Lumio can be added to the home screen
+  manifest.ts   web app manifest, so Papatya can be added to the home screen
 components/     UI components (ui/ has primitives such as ProgressBar and GoalRing; learn/
                 the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, Lumi, streak, level and badges; today/ the Today cards; pomodoro/ the focus timer; progress/ the Progress cards and charts; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
