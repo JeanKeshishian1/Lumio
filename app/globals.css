@@ -37,6 +37,8 @@
   --warn-soft: light-dark(oklch(0.95 0.045 80), oklch(0.32 0.045 70));
   --danger: light-dark(oklch(0.5 0.13 20), oklch(0.8 0.09 20));
   --danger-soft: light-dark(oklch(0.94 0.03 20), oklch(0.31 0.05 20));
+  /* Highlighter for marked lesson words (PLAN 3.12). */
+  --highlight: light-dark(oklch(0.92 0.09 95), oklch(0.42 0.07 85));
 
   /* Streak art (components/fun/StreakCard.tsx): a warm flame with a
      lighter core on a soft glow, and icy snowflakes for freezes. These are
@@ -503,4 +505,15 @@
 .check-draw {
   stroke-dasharray: 24;
   animation: check-draw 360ms 120ms ease-out both;
+}
+
+/* Lesson highlights (components/notes/highlights.ts), painted with the CSS
+   Custom Highlight API: a soft butter marker in both modes. */
+::highlight(lesson-highlight) {
+  background-color: var(--highlight);
+  color: var(--text);
+}
+
+.highlight-swatch {
+  background-color: var(--highlight);
 }
