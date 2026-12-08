@@ -29,6 +29,12 @@ replaced Lumi the firefly.
 - **Content is pre-generated and fixed.** Explanations, flashcards, exercises and
   questions are written ahead of time from the YSMU PDFs and committed under
   `content/`. **No AI/LLM calls at runtime**, and no AI SDK dependency in the app.
+  The one exception (owner's decision, 2026-12-08) is **Ask Papatya**, a
+  question box on topic pages: it calls Cloudflare Workers AI through the
+  Worker's `AI` binding, on the **free tier only** (10,000 neurons a day, no
+  keys, nothing paid), with a daily question limit per learner
+  (`lib/ask/prompt.ts`, `ask_log` table). Lessons, cards and quizzes stay
+  pre-written; never use AI anywhere else or switch to a paid model.
 - **Stack:** Next.js (App Router) + TypeScript (strict) + Tailwind CSS + Supabase
   (Postgres, Auth) + Web Push (VAPID). Deployed on **Cloudflare Workers** via the
   OpenNext adapter (`@opennextjs/cloudflare`); scheduled jobs run as Cloudflare
