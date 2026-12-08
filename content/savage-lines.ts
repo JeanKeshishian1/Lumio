@@ -28,7 +28,7 @@ import type { SavageLines } from "@/lib/savage/lines";
 
 export const savageLines: SavageLines = {
   // Nicknames for {name}. Add your own.
-  nicknames: ["esh", "eshu glir", "poz", "nigga", "yarram", "mongol", "shish",],
+  nicknames: ["esh", "eshu glir", "poz", "yarram", "shish"],
 
   // Inside jokes: mixed in with the Today lines, any day.
   // Example:  "Remember the thing? Papatya remembers.",
