@@ -407,6 +407,15 @@ Features the owner picked after the first release (December 2026), one PR each
   tables read in words, `lib/audio/speech.ts`) and read in short pieces, since
   some browsers cut long ones off (`lib/audio/speaker.ts`). Browsers without
   speech simply show no buttons.
+- **Smoother feel** (row 1.1-3): each screen's top blocks rise in gently, one
+  after another, when a screen opens or its skeleton turns into content (CSS
+  only, `#main > *` in `app/globals.css`). Quiz questions slide in; a right
+  answer pops with a check mark that draws itself and varied praise ("Spot
+  on!"), with "3 in a row" from three right answers on; a wrong one gives a
+  soft shake. Exercises get the same pop and shake. On phones that support it
+  (Android; iPhones ignore web vibration) answers, flashcard taps and confetti
+  give a short buzz (`lib/feel/haptics.ts`); a Vibration switch on Appearance
+  turns it off, saved on the device. Reduced motion stops all the movement.
 
 ---
 
