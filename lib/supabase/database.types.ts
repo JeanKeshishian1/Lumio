@@ -9,6 +9,40 @@ export type Json =
 export type Database = {
   public: {
     Tables: {
+      lesson_notes: {
+        Row: {
+          body: string | null;
+          created_at: string;
+          id: string;
+          part: number;
+          quote: string | null;
+          topic_id: string;
+          updated_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          body?: string | null;
+          created_at?: string;
+          id?: string;
+          part: number;
+          quote?: string | null;
+          topic_id: string;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Update: {
+          body?: string | null;
+          created_at?: string;
+          id?: string;
+          part?: number;
+          quote?: string | null;
+          topic_id?: string;
+          updated_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       pomodoro_sessions: {
         Row: {
           finished_at: string;
