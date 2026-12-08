@@ -1,6 +1,6 @@
 import { connection } from "next/server";
 
-import { lastAnsweredWrong } from "@/lib/domain/mistakes";
+import { lastAnsweredWrong, type AnswerRecord } from "@/lib/domain/mistakes";
 
 import type { Json } from "./database.types";
 import { signedIn } from "./progress";
@@ -57,7 +57,7 @@ export async function saveQuizAttempt(attempt: {
   await recordReviewAnswers(attempt.answers, attempt.kind === "review");
 }
 
-type AttemptKind =
+export type AttemptKind =
   "topic" | "pair" | "chapter" | "section" | "mock" | "quick" | "review";
 
 /** Scopes (bank, section or subject IDs) of the quizzes passed, by kind. */
@@ -88,14 +88,13 @@ export function getSectionExamsPassed(): Promise<Set<string>> {
 }
 
 /**
- * Questions the learner last answered wrong, anywhere, judged over their
- * most recent 1,000 answers (the API's page size), which is plenty to
- * weight an exam.
+ * The learner's most recent answers, newest first, up to 1,000 (the API's
+ * page size), which is plenty to judge mistakes and weak topics.
  */
-export async function getLastWrong(): Promise<Set<string>> {
+export async function getRecentAnswers(): Promise<AnswerRecord[]> {
   await connection();
   const supabase = await createClient();
-  if (!supabase) return new Set();
+  if (!supabase) return [];
   const { data, error } = await supabase
     .from("quiz_answers")
     .select("question_id, correct, answered_at")
@@ -103,13 +102,38 @@ export async function getLastWrong(): Promise<Set<string>> {
     .limit(1000);
   if (error) {
     console.error("Loading past answers failed:", error.message);
-    return new Set();
+    return [];
   }
-  return lastAnsweredWrong(
-    data.map((row) => ({
-      questionId: row.question_id,
-      correct: row.correct,
-      answeredAt: row.answered_at,
-    })),
-  );
+  return data.map((row) => ({
+    questionId: row.question_id,
+    correct: row.correct,
+    answeredAt: row.answered_at,
+  }));
+}
+
+/** Questions the learner last answered wrong, anywhere. */
+export async function getLastWrong(): Promise<Set<string>> {
+  return lastAnsweredWrong(await getRecentAnswers());
+}
+
+/** When the learner last finished a quiz of this kind and scope, if ever. */
+export async function getLastFinished(
+  kind: AttemptKind,
+  scopeId: string,
+): Promise<string | undefined> {
+  await connection();
+  const supabase = await createClient();
+  if (!supabase) return undefined;
+  const { data, error } = await supabase
+    .from("quiz_attempts")
+    .select("finished_at")
+    .eq("kind", kind)
+    .eq("scope_id", scopeId)
+    .order("finished_at", { ascending: false })
+    .limit(1);
+  if (error) {
+    console.error("Loading quiz attempts failed:", error.message);
+    return undefined;
+  }
+  return data[0]?.finished_at;
 }
