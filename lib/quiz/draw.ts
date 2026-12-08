@@ -192,3 +192,51 @@ export function drawFreshExam(
     random,
   );
 }
+
+/**
+ * Picks an exam simulator go (PLAN 3.12): no weighting to past mistakes,
+ * every chapter of the subject in turn (in a random order) giving one
+ * question at a time, each from the next of its topics, until the exam is
+ * full. So a 60-question go asks about every chapter about twice and
+ * spreads over as many topics as it can. Shuffled.
+ */
+export function drawSimulator(
+  chapters: readonly (readonly (readonly Question[])[])[],
+  size: number,
+  random: () => number,
+): PlayableQuestion[] {
+  const queues = shuffle(
+    chapters.map((topics) => {
+      const pools = shuffle(
+        topics.map((bank) =>
+          shuffle(bank.filter((q) => !q.retired).filter(isPlayable), random),
+        ),
+        random,
+      );
+      const queue: PlayableQuestion[] = [];
+      const longest = Math.max(0, ...pools.map((pool) => pool.length));
+      for (let round = 0; round < longest; round += 1) {
+        for (const pool of pools) if (pool[round]) queue.push(pool[round]);
+      }
+      return queue;
+    }),
+    random,
+  );
+  const picked: PlayableQuestion[] = [];
+  const longest = Math.max(0, ...queues.map((queue) => queue.length));
+  for (let round = 0; round < longest && picked.length < size; round += 1) {
+    for (const queue of queues) {
+      if (picked.length < size && queue[round]) picked.push(queue[round]);
+    }
+  }
+  return shuffle(picked, random);
+}
+
+/** drawSimulator with a random seed and scrambles, ready to show. */
+export function drawFreshSimulator(
+  chapters: readonly (readonly (readonly Question[])[])[],
+  size: number,
+): DrawnQuestion[] {
+  const random = seededRandom(crypto.getRandomValues(new Uint32Array(1))[0]);
+  return withOrders(drawSimulator(chapters, size, random), random);
+}
