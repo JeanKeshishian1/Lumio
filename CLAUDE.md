@@ -64,13 +64,19 @@ app/(app)/              signed-in screens: Today (page.tsx), learn, review,
 app/                    root layout, sign-in, auth/confirm, offline, manifest
 components/             UI components (ui/ for primitives, feature folders otherwise)
 lib/domain/             PURE rule logic: streak, freezes, ladder, review schedule,
-                        reminder time picking, XP/levels, progress math, study schedule
+                        reminder time picking, XP/levels, progress math, study schedule,
+                        weak spots, pace, recap, bloom/costumes, simulator, shame
 lib/learn/, lib/quiz/   learning flow, quiz drawing and grading over content + saved work
 lib/content/            content schema (Zod), loaders, registry.ts, check rules
 lib/supabase/           clients, generated types
 lib/push/               Web Push (VAPID, WebCrypto, no dependencies)
+lib/search/, lib/audio/, lib/feel/, lib/notes/, lib/fun/
+                        1.1 features: search, read-aloud, vibration, notes, costume
+lib/savage/             savage mode: picking and filling lines (words in content/)
+lib/ask/                Ask Papatya: prompt, answer reading, Workers AI binding
 content/                syllabus.json, PROMPT.md, biology/ and chemistry/ topic files,
-                        quizzes/ (ladder banks and section exams), figures/ (SVGs)
+                        quizzes/ (ladder banks and section exams), figures/ (SVGs),
+                        savage-lines.ts (every savage mode line, owner-edited)
 supabase/migrations/    SQL migrations (the only way to change the schema)
 jobs/                   Cron Trigger handlers (close-day, reminders); import lib/domain
 worker.ts               Worker entry: Next.js fetch handler plus scheduled jobs
@@ -140,8 +146,10 @@ All 129 topics and their quiz banks are written and reviewed. CI runs
 
 ### Lesson pictures
 
-- A section may carry `figure: {file, alt, caption?}`, at most 3 per topic, only
-  when seeing it helps.
+- A section may carry `figure: {file, alt, caption?, labels?}`, at most 3 per
+  topic, only when seeing it helps. `labels` (4 or more) are the part names
+  written on the drawing, for tap-to-name practice; each must match the SVG's
+  own `<text>` (content:check verifies).
 - Own line-art SVG in `content/figures/<topic-id>.<name>.svg`; colours only via
   the classes in `lib/content/svg.ts`.
 - Dark mode shows the same light drawing on a cream panel.
@@ -172,9 +180,11 @@ before using an API you're unsure of; some APIs differ from older versions.
 
 ## Working agreements
 
-- Follow the PR roadmap in `docs/PLAN.md` (8.1). One feature per PR, small and
+- Follow the PR roadmap in `docs/PLAN.md` (8.1, and 8.2 for version 1.1). One feature per PR, small and
   reviewable; link the plan section it implements in the PR body.
 - **Branches:** `feat/<short-name>`, `fix/...`, `content/<section>`, `chore/...`, `docs/...`.
+  Claude's cloud sessions can only push `claude/...` branches, so their PRs
+  use those names.
 - **Commits:** Conventional Commits (`feat(scope): ...`, `fix:`, `content:`,
   `chore:`, `docs:`, `test:`). Each commit is one logical step and passes lint,
   typecheck and tests on its own. No "wip" or "fix typo" commits left in a PR;

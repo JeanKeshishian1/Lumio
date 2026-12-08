@@ -8,6 +8,13 @@ A calm, pastel study app that helps one learner work through the YSMU Biology
 and Chemistry curricula: topic explanations, flashcards, calculation practice,
 a quiz ladder, spaced review, daily reminders and a streak to keep glowing.
 
+Version 1.1 (December 2026) added search, read-aloud audio, notes and
+highlights, a daily weak-spot round, a pace check with a catch-up plan, a
+Sunday recap, Papatya blooming with levels (and silly costumes), tap-to-name
+lesson pictures, a full-subject exam simulator, savage mode (Papatya roasts
+your study habits; on by default, off in Me) and Ask Papatya, a question box
+on each topic that runs on Cloudflare Workers AI's free tier.
+
 - **Product plan:** [`docs/PLAN.md`](docs/PLAN.md), the source of truth for features and rules.
 - **Conventions:** [`CLAUDE.md`](CLAUDE.md), how the code, content, commits and PRs are organised.
 
@@ -58,6 +65,21 @@ Import a repository) with build command `npx opennextjs-cloudflare build` and
 deploy command `npx opennextjs-cloudflare deploy`, so every push to `main`
 deploys automatically.
 
+### Ask Papatya (Workers AI)
+
+Ask Papatya uses the Worker's `AI` binding from `wrangler.jsonc`; there is no
+key to set. It only uses a model the Workers Free plan runs, and the app keeps
+each learner to 30 questions a day (the `ask_log` table) to stay inside the
+free 10,000 neurons a day. Locally, `npm run dev` reaches Workers AI only
+after `npx wrangler login` and with `CLOUDFLARE_REMOTE_BINDINGS=on` set;
+otherwise the card says Papatya can't answer right now.
+
+### Savage mode lines
+
+Everything Papatya says in savage mode is in one file,
+[`content/savage-lines.ts`](content/savage-lines.ts), grouped by where it
+shows. To add a line, copy one in its group and keep the quotes and the comma.
+
 ## Database and sign-in
 
 Papatya uses [Supabase](https://supabase.com) for Postgres and sign-in. There is
@@ -103,16 +125,18 @@ app/            routes and layouts; globals.css holds the theme tokens
                 (learn/[subject] is the syllabus tree, learn/[subject]/[topic]
                 a topic page, with flashcards/, exercises/ and quiz/ under it;
                 learn/[subject]/ladder/[bank] a pair or chapter quiz,
-                exam/[section] a section exam, mock/ a timed mock exam), review
-                (questions/, flashcards/ and the mistakes/ notebook), quick/[id] (the
-                one-question screen a reminder opens), progress, me (settings such as
-                me/appearance, me/reminders,
-                me/schedule and me/focus)
+                exam/[section] a section exam, mock/ a timed mock exam,
+                simulator/ the exam simulator with run/ and report/[attempt]),
+                search, review (questions/, flashcards/, the mistakes/ notebook,
+                weak/ the weak-spot round and notes/ all notes), quick/[id] (the
+                one-question screen a reminder opens), progress (recap/ the
+                weekly recap), me (settings such as me/appearance,
+                me/reminders, me/schedule and me/focus)
   sign-in/      sign-in page, outside the shell (email link at app/auth/confirm)
   offline/      the page the service worker shows without a connection
   manifest.ts   web app manifest, so Papatya can be added to the home screen
 components/     UI components (ui/ has primitives such as ProgressBar and GoalRing; learn/
-                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, the Papatya mascot, streak, level and badges; today/ the Today cards; pomodoro/ the focus timer; progress/ the Progress cards and charts; shell/ has the tab bar, side rail and page
+                the syllabus tree; content/ renders content Markdown; flashcards/ the card deck; exercises/ the practice set; quiz/ the quiz runner and question controls; fun/ confetti, the Papatya mascot, streak, level and badges; today/ the Today cards; pomodoro/ the focus timer; search/, audio/ (Listen buttons), feel/ (vibration switch), notes/ (highlights and notes), savage/ (savage mode switch, card and Hall of shame), ask/ (Ask Papatya); progress/ the Progress cards and charts; shell/ has the tab bar, side rail and page
                 header; theme/ has the accent and mode picker; pwa/ has the
                 service worker registration, the install card, the reminders card and
                 the offline note)
@@ -120,14 +144,14 @@ public/         sw.js (service worker) and icons/ (icon.svg is the source of
                 the app icons; badge.svg of the white notification badge,
                 badge-96.png)
 lib/theme/      color math, theme prefs and their tests
-content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, quizzes/ (pair, chapter and exam banks)
+content/        study content: syllabus.json (both PDFs), PROMPT.md (how topics are written), topic files, quizzes/ (pair, chapter and exam banks), figures/ (lesson pictures), savage-lines.ts (every savage mode line)
 lib/content/    content schema (Zod), ID formats, loaders and the content:check rules
 scripts/        dev scripts (content:check, vapid:keys)
 lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
                 days, spaced review, streak and freezes, reminder times, study schedule and daily goal, the focus timer, activity and mistakes summaries, XP, levels and badges, Today's greeting and
-                Papatya's mood)
+                Papatya's mood, weak spots, pace, the weekly recap, bloom stages and costumes, the exam simulator, savage mode's fake achievements)
 lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes, exams and review items
 lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
                 describing answers for the mistakes notebook
@@ -140,10 +164,15 @@ worker.ts       Cloudflare Worker entry: the app plus the Cron Trigger jobs
 jobs/           scheduled jobs (close-day closes the streak's finished days,
                 reminders plans and sends the daily nudges)
 lib/pomodoro/   the running focus timer, saved in the browser
+lib/search/     topic search (ranking and snippets) over the committed content
+lib/audio/      read-aloud with the browser's speech synthesis
+lib/feel/       vibration and praise words for answers
+lib/notes/      finding highlighted words in a lesson
+lib/fun/        the chosen costume, saved in the browser
+lib/savage/     picking and filling savage mode lines (Today, push, recap)
+lib/ask/        Ask Papatya's prompt, answer reading and the Workers AI binding
 lib/reminders/  picks the small task a reminder opens and writes its message
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template
 ```
 
-More folders (`jobs/`)
-arrive with the PRs that need them; see the layout in `CLAUDE.md`.
