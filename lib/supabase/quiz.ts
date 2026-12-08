@@ -16,6 +16,7 @@ export type GradedAnswer = {
 /**
  * Saves a finished quiz and its answers for the signed-in learner, then
  * moves spaced review along (mistakes anywhere, every answer on review).
+ * Returns the attempt's ID.
  */
 export async function saveQuizAttempt(attempt: {
   kind: AttemptKind;
@@ -24,7 +25,7 @@ export async function saveQuizAttempt(attempt: {
   score: number;
   passed: boolean;
   startedAt?: string;
-}): Promise<void> {
+}): Promise<string> {
   const { supabase, userId } = await signedIn();
   const { data, error } = await supabase
     .from("quiz_attempts")
@@ -55,6 +56,7 @@ export async function saveQuizAttempt(attempt: {
     throw new Error(`Saving the answers failed: ${answers.error.message}`);
   }
   await recordReviewAnswers(attempt.answers, attempt.kind === "review");
+  return data.id;
 }
 
 export type AttemptKind =
@@ -136,4 +138,107 @@ export async function getLastFinished(
     return undefined;
   }
   return data[0]?.finished_at;
+}
+
+export type AttemptSummary = {
+  id: string;
+  score: number;
+  passed: boolean;
+  questionCount: number;
+  correctCount: number;
+  startedAt: string | null;
+  finishedAt: string;
+};
+
+/** The learner's latest finished quizzes of a kind and scope, newest first. */
+export async function getAttempts(
+  kind: AttemptKind,
+  scopeId: string,
+  limit: number,
+): Promise<AttemptSummary[]> {
+  await connection();
+  const supabase = await createClient();
+  if (!supabase) return [];
+  const { data, error } = await supabase
+    .from("quiz_attempts")
+    .select(
+      "id, score, passed, question_count, correct_count, started_at, finished_at",
+    )
+    .eq("kind", kind)
+    .eq("scope_id", scopeId)
+    .order("finished_at", { ascending: false })
+    .limit(limit);
+  if (error) {
+    console.error("Loading quiz attempts failed:", error.message);
+    return [];
+  }
+  return data.map(toSummary);
+}
+
+function toSummary(row: {
+  id: string;
+  score: number;
+  passed: boolean;
+  question_count: number;
+  correct_count: number;
+  started_at: string | null;
+  finished_at: string;
+}): AttemptSummary {
+  return {
+    id: row.id,
+    score: row.score,
+    passed: row.passed,
+    questionCount: row.question_count,
+    correctCount: row.correct_count,
+    startedAt: row.started_at,
+    finishedAt: row.finished_at,
+  };
+}
+
+/**
+ * One of the learner's finished quizzes with its answers, if it is theirs
+ * (RLS) and of this kind and scope.
+ */
+export async function getAttemptWithAnswers(
+  id: string,
+  kind: AttemptKind,
+  scopeId: string,
+): Promise<
+  | (AttemptSummary & { answers: { questionId: string; correct: boolean }[] })
+  | undefined
+> {
+  if (!/^[0-9a-f-]{36}$/.test(id)) return undefined;
+  await connection();
+  const supabase = await createClient();
+  if (!supabase) return undefined;
+  const [attempt, answers] = await Promise.all([
+    supabase
+      .from("quiz_attempts")
+      .select(
+        "id, score, passed, question_count, correct_count, started_at, finished_at",
+      )
+      .eq("id", id)
+      .eq("kind", kind)
+      .eq("scope_id", scopeId)
+      .maybeSingle(),
+    supabase
+      .from("quiz_answers")
+      .select("question_id, correct")
+      .eq("attempt_id", id),
+  ]);
+  if (attempt.error || answers.error) {
+    console.error(
+      "Loading a quiz attempt failed:",
+      (attempt.error ?? answers.error)?.message,
+    );
+    return undefined;
+  }
+  if (!attempt.data) return undefined;
+  return {
+    ...toSummary(attempt.data),
+    answers: answers.data.map((row) => ({
+      questionId: row.question_id,
+      correct: row.correct,
+    })),
+  };
 }

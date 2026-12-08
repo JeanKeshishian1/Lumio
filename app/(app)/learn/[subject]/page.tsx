@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { SectionTree } from "@/components/learn/SectionTree";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { ProgressBar } from "@/components/ui/ProgressBar";
+import { SIMULATOR_MINUTES, SIMULATOR_SIZE } from "@/lib/domain/simulator";
 import { getSubject } from "@/lib/content";
 import { toPercent } from "@/lib/domain/progress";
 import {
@@ -77,6 +78,17 @@ export default async function SubjectPage({
           {mockOpen
             ? `Timed practice: ${MOCK_EXAM_SIZE} questions in ${MOCK_EXAM_MINUTES} minutes, from every topic you've passed so far. The clock starts when you open it.`
             : `Timed practice over ${tree.title}. Opens once you've passed ${MOCK_EXAM_MIN_TOPICS} topic quizzes.`}
+        </span>
+      </Link>
+      <Link
+        href={`/learn/${subject.id}/simulator`}
+        className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5"
+      >
+        <span className="text-lg font-bold">Exam simulator</span>
+        <span className="text-muted text-sm">
+          The whole of {tree.title} like the real exam: {SIMULATOR_SIZE}{" "}
+          questions from every chapter in {SIMULATOR_MINUTES} minutes, new ones
+          every go, then a report on your weak chapters.
         </span>
       </Link>
     </>

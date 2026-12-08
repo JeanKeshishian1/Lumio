@@ -34,12 +34,16 @@ export async function timeZoneOf(supabase: Supabase): Promise<string> {
   return data?.time_zone ?? DEFAULT_TIME_ZONE;
 }
 
-/** Today in the signed-in learner's time zone. */
-export async function learnerToday(): Promise<string> {
+/** The signed-in learner's IANA zone (the default when signed out). */
+export async function learnerTimeZone(): Promise<string> {
   await connection();
   const supabase = await createClient();
-  const zone = supabase ? await timeZoneOf(supabase) : DEFAULT_TIME_ZONE;
-  return localDate(new Date(), zone);
+  return supabase ? await timeZoneOf(supabase) : DEFAULT_TIME_ZONE;
+}
+
+/** Today in the signed-in learner's time zone. */
+export async function learnerToday(): Promise<string> {
+  return localDate(new Date(), await learnerTimeZone());
 }
 
 function toItem(row: {

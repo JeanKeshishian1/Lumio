@@ -476,6 +476,23 @@ Features the owner picked after the first release (December 2026), one PR each
   the usual right/wrong feedback and vibration. Nothing is saved. 25 of the
   40 pictures have labels; the rest (comparisons, processes, formulas,
   pictures with fewer than 4 part names) don't.
+- **Exam simulator** (row 1.1-11): a card on each subject page, after the
+  mock exam, opens `/learn/<subject>/simulator`. A go is the whole subject
+  like the real exam: 60 questions in 90 minutes from every chapter, studied
+  yet or not, always open. It is drawn fresh each go with no lean on past
+  mistakes: chapters take turns (in a random order) giving one question each,
+  each from the next of their topics, so every chapter is asked about twice
+  (`drawSimulator` in `lib/quiz/draw.ts`). Timing and scoring are the mock
+  exam's (questions left when time runs out count as wrong, 70% passes).
+  Goes are saved as mock attempts with scope `<subject>.full`, so they stay
+  apart from the mock exam without a migration and feed mistakes and review
+  like any answer. The result links to a report (`.../simulator/report/<id>`):
+  the score, then every chapter asked from weakest to strongest, chapters
+  under 70% marked weak with links to their topics. The simulator screen lists
+  the last 10 goes and the best score (`lib/domain/simulator.ts`,
+  `lib/learn/simulator.ts`). The mock exam stays as it was: it asks only
+  about passed topics and leans on mistakes, so it is the study tool, and the
+  simulator is the dress rehearsal.
 
 ---
 
@@ -760,6 +777,10 @@ Same rules as 8.1. Features are described in 3.12.
 | 1.1-8 | `feat(fun): Papatya grows with levels` |
 | 1.1-9 | `feat(diagrams): tap-to-name lesson pictures and mini quiz` |
 | 1.1-10 | `feat(ask): Ask Papatya, on the Workers AI free tier` |
+| 1.1-11 | `feat(exams): full-subject exam simulator` |
+| 1.1-12 | `feat(savage): savage mode, on by default` |
+
+Ask Papatya (1.1-10) is built last.
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.

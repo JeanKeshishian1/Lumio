@@ -20,6 +20,8 @@ export type QuizOutcome = {
   score: number;
   passed: boolean;
   completed: boolean;
+  /** A page that reports on this go, linked from the result. */
+  reportHref?: string;
 };
 
 /**
@@ -145,6 +147,14 @@ export function QuizRunner({
               : ""}
         </p>
         <div className="flex w-full flex-col gap-2">
+          {outcome !== "failed" && outcome?.reportHref ? (
+            <Link
+              href={outcome.reportHref}
+              className="bg-accent text-accent-contrast flex min-h-11 items-center justify-center rounded-full px-6 font-bold"
+            >
+              See your report
+            </Link>
+          ) : null}
           <button
             type="button"
             onClick={() => {
