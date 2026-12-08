@@ -7,6 +7,7 @@ import { Figure } from "@/components/content/Figure";
 import { Markdown } from "@/components/content/Markdown";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
 import { TopicCheck } from "@/components/learn/TopicCheck";
+import { PartNotes } from "@/components/notes/PartNotes";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import {
@@ -19,6 +20,7 @@ import { spokenMarkdown, spokenPart } from "@/lib/audio/speech";
 import { topicFraction } from "@/lib/domain/progress";
 import { PASS_MARK } from "@/lib/quiz/draw";
 import { FLASHCARDS_STEP, explanationStepKey } from "@/lib/learn/steps";
+import { getLessonNotes } from "@/lib/supabase/notes";
 import { getStepsDone, getTopicFacts } from "@/lib/supabase/progress";
 
 import { finishExplanation, tickSection } from "./actions";
@@ -73,9 +75,10 @@ export default async function TopicPage({ params }: Props) {
     );
   }
 
-  const [facts, steps] = await Promise.all([
+  const [facts, steps, notes] = await Promise.all([
     getTopicFacts(),
     getStepsDone(topic.id),
+    getLessonNotes(topic.id),
   ]);
   const topicFacts = facts.get(topic.id);
   const read = topicFacts?.explanationRead ?? false;
@@ -167,6 +170,11 @@ export default async function TopicPage({ params }: Props) {
           label="Listen to the whole lesson"
           what="the whole lesson"
         />
+        {notes && notes.length === 0 ? (
+          <p className="text-muted text-sm">
+            Tip: select words in the lesson to highlight them or add a note.
+          </p>
+        ) : null}
         {sections.map((part, i) => {
           const done = read || steps.has(explanationStepKey(i + 1));
           return (
@@ -185,7 +193,17 @@ export default async function TopicPage({ params }: Props) {
                 text={spokenParts[i]}
                 what={`the part ${part.heading}`}
               />
-              <Markdown source={part.body} />
+              {notes ? (
+                <PartNotes
+                  topicId={topic.id}
+                  part={i + 1}
+                  notes={notes.filter((n) => n.part === i + 1)}
+                >
+                  <Markdown source={part.body} />
+                </PartNotes>
+              ) : (
+                <Markdown source={part.body} />
+              )}
               {part.figure ? <Figure figure={part.figure} /> : null}
               {done ? (
                 <p className="text-success flex min-h-11 items-center gap-2 font-semibold">
