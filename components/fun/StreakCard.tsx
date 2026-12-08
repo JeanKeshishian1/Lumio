@@ -53,7 +53,7 @@ function Snowflake() {
 
 /**
  * The streak flame with freezes left this month (PLAN 3.6, 3.8). If a
- * freeze was used for yesterday, Daisy says so gently; never a guilt trip.
+ * freeze was used for yesterday, Papatya says so gently; never a guilt trip.
  */
 export function StreakCard({ streak }: { streak: StreakView }) {
   const lit = streak.todayCounted;
@@ -111,7 +111,7 @@ export function StreakCard({ streak }: { streak: StreakView }) {
       </div>
       {streak.yesterday === "frozen" ? (
         <p className="bg-accent-soft rounded-2xl p-3 text-sm">
-          Daisy used a freeze for yesterday, so your streak is safe. Rest days
+          Papatya used a freeze for yesterday, so your streak is safe. Rest days
           happen.
         </p>
       ) : null}

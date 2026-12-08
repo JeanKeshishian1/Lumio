@@ -52,7 +52,7 @@ export async function sendTestPush(): Promise<number> {
     supabase,
     userId,
     {
-      title: "Hello from Daisy ✨",
+      title: "Hello from Papatya ✨",
       body: "Notifications work. Reminders will look just like this.",
       url: "/",
       tag: "lumio-test",

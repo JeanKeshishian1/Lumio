@@ -16,8 +16,9 @@ decision changes.
 **Name:** the app is called **Papatya** (renamed from Lumio on 2026-12-08). The
 repo, the Worker `lumio`, its URL, the Supabase project, old migrations and
 localStorage keys (`lumio.*`) keep the old name on purpose; don't rename them
-without the owner. The mascot is Daisy, a pastel
-line-art daisy (`components/fun/Mascot.tsx`), which replaced Lumi the firefly.
+without the owner. The mascot is a pastel line-art
+daisy that shares the app's name, Papatya (`components/fun/Mascot.tsx`); it
+replaced Lumi the firefly.
 
 ## Fixed decisions (don't revisit without the owner)
 

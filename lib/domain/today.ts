@@ -13,7 +13,7 @@ export function greeting(hour: number): string {
 }
 
 /**
- * Daisy's mood: glowing once today counts, wrapped in a blanket the day
+ * Papatya's mood: glowing once today counts, wrapped in a blanket the day
  * after a freeze, sleepy while nothing is done yet. (The party hat shows
  * on level-ups and badges, from the celebration.)
  */

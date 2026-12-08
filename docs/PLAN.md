@@ -229,7 +229,7 @@ under Me, Reminders (`/me/reminders`).
 - At local midnight the day is closed:
   - counted → streak + 1, day = `active`;
   - not counted, freeze available → freeze used automatically, day = `frozen`,
-    streak kept (not increased); the learner sees a gentle "Daisy used a freeze" card;
+    streak kept (not increased); the learner sees a gentle "Papatya used a freeze" card;
   - not counted, no freezes → day = `missed`, streak resets to 0.
 - The close runs from a cron every 5 minutes and is idempotent (keyed by date). The app
   also runs the same check on open, so a missed cron run can't lose a streak.
@@ -259,8 +259,8 @@ under Me, Reminders (`/me/reminders`).
   bonus once each. Pair quizzes earn through their answers. "Calculator" waits
   until hint use is saved. Level-ups and new badges are celebrated once per
   device (Today and Me).
-- **Mascot "Daisy"**: an original pastel daisy in line-art style (Papatya is Turkish
-  for daisy; until 2026-12-08 the mascot was Lumi the firefly). Moods: beaming
+- **Mascot "Papatya"**: an original pastel daisy in line-art style that shares the
+  app's name (Papatya is Turkish for daisy; until 2026-12-08 the mascot was Lumi the firefly). Moods: beaming
   (streak alive), sleepy (nothing done yet today), wrapped in a blanket (freeze used),
   party hat (badge/level). Appears on Today, results screens and empty states.
 
@@ -272,7 +272,7 @@ Inspired by the warm "summary card" reference:
 - Daily goal ring (from exam countdown), XP bar and level.
 - Next reminder time, exam countdown chip.
 - Built so far (`app/(app)/page.tsx`): date and greeting on the learner's clock,
-  Daisy in the mood of the day (`lib/domain/today.ts`), exam countdown chips from
+  Papatya in the mood of the day (`lib/domain/today.ts`), exam countdown chips from
   the profile's exam dates, streak card, an "up next" card per subject (both run in
   parallel), review due card and the level card. Today's goal card (ring and target topics per subject) comes from the study
   schedule (row 24); a chip shows the next reminder still to come today (row 27).
@@ -604,7 +604,7 @@ Each phase ends in a working, deployed app and its own PR(s).
    charts, accessibility pass, empty states, offline handling.
    Polish (row 27): an axe-core pass over every screen in light and dark mode
    (fixed: labels on plain spans); an offline note in the app shell while the
-   device has no connection; friendly error and not-found screens with Daisy.
+   device has no connection; friendly error and not-found screens with Papatya.
 7. **Content rollout**: generate and review the remaining topics in batches,
    in the order of the study schedule (3.10), always staying a few weeks ahead
    of where the learner is.

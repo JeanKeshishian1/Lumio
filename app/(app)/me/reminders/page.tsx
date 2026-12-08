@@ -46,8 +46,8 @@ export default async function ReminderSettingsPage({
     <>
       <BackLink href="/me">Me</BackLink>
       <PageHeader title="Reminders">
-        Daisy nudges you at random times inside your window, at least 90 minutes
-        apart. Changes apply from tomorrow.
+        Papatya nudges you at random times inside your window, at least 90
+        minutes apart. Changes apply from tomorrow.
       </PageHeader>
 
       {vapid && data ? (
