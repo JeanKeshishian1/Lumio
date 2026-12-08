@@ -24,7 +24,13 @@
         "figure": {
           "file": "bio.general.t09.membrane.svg",
           "alt": "A patch of cell membrane cut through, with the outside of the cell at the top. Two layers of phospholipids face each other: round water-loving heads on the outside surfaces and pairs of water-fearing tails pointing inwards. An integral protein passes right through the bilayer; a peripheral protein sits on the inner surface; cholesterol lies among the tails; and short carbohydrate chains on the outer surface form the glycocalyx.",
-          "caption": "The fluid mosaic model: a phospholipid bilayer with proteins set into it."
+          "caption": "The fluid mosaic model: a phospholipid bilayer with proteins set into it.",
+          "labels": [
+            "Carbohydrate chains",
+            "Integral protein",
+            "Peripheral protein",
+            "Cholesterol"
+          ]
         }
       },
       {

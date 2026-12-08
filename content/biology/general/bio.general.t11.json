@@ -36,7 +36,15 @@
         "figure": {
           "file": "bio.general.t11.mitochondrion.svg",
           "alt": "A mitochondrion cut lengthwise. A smooth outer membrane surrounds an inner membrane folded into many cristae that reach into the matrix. The matrix holds the mitochondrion’s own circular DNA and ribosomes.",
-          "caption": "A mitochondrion: the folded inner membrane (cristae) gives a large surface for making ATP."
+          "caption": "A mitochondrion: the folded inner membrane (cristae) gives a large surface for making ATP.",
+          "labels": [
+            "Outer membrane",
+            "Inner membrane",
+            "Crista",
+            "Matrix",
+            "Own circular DNA",
+            "Ribosomes"
+          ]
         }
       },
       {
@@ -45,7 +53,14 @@
         "figure": {
           "file": "bio.general.t11.chloroplast.svg",
           "alt": "A chloroplast cut lengthwise. Inside a double membrane, flat sacs called thylakoids are stacked into grana, which are joined by single membranes and surrounded by the fluid stroma. The chloroplast has its own DNA.",
-          "caption": "A chloroplast: thylakoids stacked into grana, in the stroma."
+          "caption": "A chloroplast: thylakoids stacked into grana, in the stroma.",
+          "labels": [
+            "Double membrane",
+            "Granum",
+            "Stroma",
+            "Thylakoid",
+            "Own DNA"
+          ]
         }
       }
     ],

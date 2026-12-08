@@ -28,7 +28,15 @@
         "figure": {
           "file": "bio.body.t10.lungs.svg",
           "alt": "The lower airways and lungs from the front. Below the larynx, the trachea with its cartilage rings splits into two bronchi, which branch again and again into bronchioles inside the lungs. The right lung has three lobes and the left lung two, with a notch for the heart.",
-          "caption": "From the larynx down: trachea, two bronchi, and the branching bronchial tree inside the lungs."
+          "caption": "From the larynx down: trachea, two bronchi, and the branching bronchial tree inside the lungs.",
+          "labels": [
+            "Larynx",
+            "Trachea",
+            "Bronchus",
+            "Bronchioles",
+            "Right lung",
+            "Left lung"
+          ]
         }
       },
       {

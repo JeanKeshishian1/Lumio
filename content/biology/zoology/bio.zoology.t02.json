@@ -28,7 +28,17 @@
         "figure": {
           "file": "bio.zoology.t02.paramecium.svg",
           "alt": "A slipper-shaped paramecium covered in cilia, with a firm pellicle and trichocysts just under it. An oral groove on one side leads to the cell mouth. Inside are a large macronucleus with a small micronucleus beside it, round food vacuoles, and a star-shaped contractile vacuole near each end.",
-          "caption": "A paramecium (about 0.2 mm long): one cell, with all its organelles."
+          "caption": "A paramecium (about 0.2 mm long): one cell, with all its organelles.",
+          "labels": [
+            "Cilia",
+            "Trichocysts",
+            "Macronucleus",
+            "Micronucleus",
+            "Contractile vacuole",
+            "Oral groove",
+            "Food vacuole",
+            "Pellicle"
+          ]
         }
       },
       {

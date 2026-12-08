@@ -31,7 +31,15 @@
         "figure": {
           "file": "bio.body.t03.reflex-arc.svg",
           "alt": "Cross-section of the spinal cord, back at the top: butterfly-shaped grey matter inside white matter. A reflex arc runs from a receptor in the skin along a sensory neuron, whose cell body sits in the ganglion of the dorsal root, into the grey matter; an interneuron passes the signal to a motor neuron, which leaves by the ventral root and makes a muscle contract.",
-          "caption": "A reflex arc through the spinal cord: in by the dorsal root, out by the ventral root."
+          "caption": "A reflex arc through the spinal cord: in by the dorsal root, out by the ventral root.",
+          "labels": [
+            "Receptor in the skin",
+            "Muscle (effector)",
+            "Dorsal root",
+            "Ventral root",
+            "Grey matter",
+            "White matter"
+          ]
         }
       },
       {

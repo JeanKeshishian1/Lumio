@@ -36,7 +36,14 @@
         "figure": {
           "file": "bio.general.t05.phage.svg",
           "alt": "Bacteriophage T4 standing on a bacterial wall. A many-sided protein head holds the DNA; below it is a hollow tail wrapped in a contractile sheath, ending in a base plate with tail fibres that grip the bacterium.",
-          "caption": "Phage T4: the head holds the DNA, which is injected through the tail when the sheath contracts."
+          "caption": "Phage T4: the head holds the DNA, which is injected through the tail when the sheath contracts.",
+          "labels": [
+            "Head",
+            "DNA",
+            "Tail with contractile sheath",
+            "Base plate",
+            "Tail fibres"
+          ]
         }
       },
       {

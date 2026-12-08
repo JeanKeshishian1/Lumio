@@ -24,7 +24,18 @@
         "figure": {
           "file": "bio.body.t09.heart.svg",
           "alt": "Simplified diagram of the heart cut open from the front. The right atrium and right ventricle, holding oxygen-poor blood, are on the left of the picture; the left atrium and the thicker-walled left ventricle, holding oxygen-rich blood, are on the right. The venae cavae enter the right atrium, the pulmonary artery leaves the right ventricle, the pulmonary veins enter the left atrium and the aorta leaves the left ventricle. Flaps with cords sit between each atrium and ventricle.",
-          "caption": "A simplified heart seen from the front, so its right side is on your left. Blue: oxygen-poor blood. Pink: oxygen-rich blood. The flaps between atria and ventricles are the tricuspid (right) and mitral (left) valves; the small cups at the exits are the semilunar valves."
+          "caption": "A simplified heart seen from the front, so its right side is on your left. Blue: oxygen-poor blood. Pink: oxygen-rich blood. The flaps between atria and ventricles are the tricuspid (right) and mitral (left) valves; the small cups at the exits are the semilunar valves.",
+          "labels": [
+            "Right atrium",
+            "Left atrium",
+            "Right ventricle",
+            "Left ventricle",
+            "Superior vena cava",
+            "Pulmonary artery",
+            "Aorta",
+            "Pulmonary veins",
+            "Inferior vena cava"
+          ]
         }
       },
       {
@@ -41,7 +52,17 @@
         "figure": {
           "file": "bio.body.t09.circulation.svg",
           "alt": "Diagram of the two circuits of blood. Top loop: the right ventricle sends oxygen-poor blood through the pulmonary arteries to the lungs, and oxygen-rich blood returns through the pulmonary veins to the left atrium. Bottom loop: the left ventricle sends oxygen-rich blood through the aorta to the body organs, and oxygen-poor blood returns through the venae cavae to the right atrium.",
-          "caption": "Top loop: pulmonary (small) circulation. Bottom loop: systemic (large) circulation. Blue lines carry oxygen-poor blood, pink lines oxygen-rich blood."
+          "caption": "Top loop: pulmonary (small) circulation. Bottom loop: systemic (large) circulation. Blue lines carry oxygen-poor blood, pink lines oxygen-rich blood.",
+          "labels": [
+            "Right atrium",
+            "Left atrium",
+            "Right ventricle",
+            "Left ventricle",
+            "Pulmonary arteries",
+            "Pulmonary veins",
+            "Aorta",
+            "Venae cavae"
+          ]
         }
       }
     ],
