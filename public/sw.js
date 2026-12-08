@@ -10,7 +10,7 @@
 //
 // Bump VERSION when this file changes how caching works: it clears old caches.
 
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = `lumio-static-${VERSION}`;
 const OFFLINE_URL = "/offline";
 const MAX_ENTRIES = 300;
