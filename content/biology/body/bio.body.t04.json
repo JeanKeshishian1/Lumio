@@ -28,7 +28,22 @@
         "figure": {
           "file": "bio.body.t04.eye.svg",
           "alt": "Horizontal section of the eyeball with light entering from the left. At the front are the clear cornea, the aqueous humour, the iris around the pupil, and the lens hung from the ciliary body. The wall has three layers: sclera outside, choroid in the middle and retina inside. The vitreous body fills the eye. At the back are the yellow spot on the line of sight and, a little to one side, the blind spot where the optic nerve leaves.",
-          "caption": "The eyeball cut across, seen from above. Light passes cornea, pupil and lens to land on the retina."
+          "caption": "The eyeball cut across, seen from above. Light passes cornea, pupil and lens to land on the retina.",
+          "labels": [
+            "Cornea",
+            "Pupil",
+            "Aqueous humour",
+            "Iris",
+            "Ciliary body",
+            "Lens",
+            "Sclera",
+            "Choroid",
+            "Retina",
+            "Yellow spot",
+            "Optic nerve",
+            "Blind spot",
+            "Vitreous body"
+          ]
         }
       },
       {

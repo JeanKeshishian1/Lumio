@@ -28,7 +28,17 @@
         "figure": {
           "file": "bio.general.t06.bacterium.svg",
           "alt": "A rod-shaped bacterium cut open. From outside in: a slimy capsule, the cell wall and the cell membrane. Inside there is no nucleus: a single circular chromosome lies in the nucleoid region, with small rings of DNA called plasmids and many small ribosomes. Short pili cover the surface and a flagellum sticks out at one end.",
-          "caption": "A bacterial cell: no nucleus and no membrane-bound organelles."
+          "caption": "A bacterial cell: no nucleus and no membrane-bound organelles.",
+          "labels": [
+            "Capsule",
+            "Cell wall",
+            "Membrane",
+            "Nucleoid",
+            "Plasmid",
+            "Ribosomes",
+            "Flagellum",
+            "Pili"
+          ]
         }
       },
       {

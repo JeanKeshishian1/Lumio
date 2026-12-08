@@ -29,7 +29,14 @@
         "figure": {
           "file": "bio.botany.t01.mushroom.svg",
           "alt": "A gilled cap mushroom. Above ground is the fruiting body: a cap with thin gills on its underside, where spores form, on a stalk. Below ground a web of thin threads, the mycelium, spreads through the soil.",
-          "caption": "A cap mushroom: the mycelium in the soil is the main body; the fruiting body above only makes spores."
+          "caption": "A cap mushroom: the mycelium in the soil is the main body; the fruiting body above only makes spores.",
+          "labels": [
+            "Cap",
+            "Gills",
+            "Stalk",
+            "Fruiting body",
+            "Mycelium in the soil"
+          ]
         }
       },
       {

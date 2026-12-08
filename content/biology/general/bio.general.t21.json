@@ -29,7 +29,8 @@
         "figure": {
           "file": "bio.general.t21.mitosis.svg",
           "alt": "Four animal cells showing the phases of mitosis, each with two pairs of homologous chromosomes in two colours. Prophase: chromosomes of two chromatids condense inside a breaking-down nucleus, with centrioles at the poles. Metaphase: chromosomes line up at the equator, held by spindle fibres from both poles. Anaphase: sister chromatids separate and are pulled to opposite poles. Telophase: the cell pinches in two, and a new nucleus forms around each set of uncoiling chromosomes.",
-          "caption": "The four phases of mitosis (2n = 4). Each new cell gets the same set of chromosomes."
+          "caption": "The four phases of mitosis (2n = 4). Each new cell gets the same set of chromosomes.",
+          "labels": ["Prophase", "Metaphase", "Anaphase", "Telophase"]
         }
       },
       {

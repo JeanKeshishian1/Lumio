@@ -37,7 +37,8 @@
         "figure": {
           "file": "bio.general.t57.pyramid.svg",
           "alt": "A pyramid of energy with four stacked levels, each narrower than the one below: producers 10,000 kJ, herbivores 1,000 kJ, carnivores 100 kJ and top carnivores 10 kJ. About 10% of the energy passes up to each next level, and about 90% is lost as heat at each step.",
-          "caption": "Pyramid of energy: only about a tenth passes to each next level."
+          "caption": "Pyramid of energy: only about a tenth passes to each next level.",
+          "labels": ["Producers", "Herbivores", "Carnivores", "Top carnivores"]
         }
       },
       {

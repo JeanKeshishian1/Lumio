@@ -32,7 +32,8 @@
         "figure": {
           "file": "bio.zoology.t07.insect.svg",
           "alt": "An insect seen from above, in three parts. The head carries a pair of antennae and two compound eyes. The thorax carries three pairs of legs and two pairs of wings (drawn on one side only). The segmented abdomen has no legs and has small breathing holes, the spiracles, along its sides.",
-          "caption": "The insect body plan: head, thorax with 3 pairs of legs and 2 pairs of wings, and abdomen."
+          "caption": "The insect body plan: head, thorax with 3 pairs of legs and 2 pairs of wings, and abdomen.",
+          "labels": ["Antennae", "Head", "Thorax", "Abdomen"]
         }
       },
       {

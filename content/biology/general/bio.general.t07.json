@@ -36,7 +36,16 @@
         "figure": {
           "file": "bio.general.t07.cells.svg",
           "alt": "A plant cell and an animal cell side by side. The plant cell is box-shaped, with a cellulose cell wall outside its membrane, a large central vacuole, chloroplasts and a nucleus pushed to the side. The animal cell has no wall and a variable rounded shape, a central nucleus, small vacuoles, mitochondria and a pair of centrioles.",
-          "caption": "Plant cell: wall, chloroplasts, big central vacuole. Animal cell: no wall, centrioles, small vacuoles."
+          "caption": "Plant cell: wall, chloroplasts, big central vacuole. Animal cell: no wall, centrioles, small vacuoles.",
+          "labels": [
+            "Central vacuole",
+            "Cell wall",
+            "Chloroplast",
+            "Nucleus",
+            "Mitochondrion",
+            "Centrioles",
+            "Membrane"
+          ]
         }
       },
       {

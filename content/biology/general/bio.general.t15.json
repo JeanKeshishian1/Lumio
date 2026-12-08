@@ -28,7 +28,16 @@
         "figure": {
           "file": "bio.general.t15.chromosome.svg",
           "alt": "A metaphase chromosome made of two identical sister chromatids side by side, joined at a narrow centromere. The centromere divides each chromatid into a short arm above and a long arm below. Kinetochores sit on the centromere, with spindle fibres attached, and telomeres cap the ends.",
-          "caption": "A metaphase chromosome: two sister chromatids held together at the centromere."
+          "caption": "A metaphase chromosome: two sister chromatids held together at the centromere.",
+          "labels": [
+            "Telomere",
+            "Short arm",
+            "Long arm",
+            "Centromere",
+            "Kinetochore",
+            "Spindle fibres",
+            "Sister chromatids"
+          ]
         }
       },
       {

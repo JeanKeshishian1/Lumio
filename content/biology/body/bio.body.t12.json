@@ -28,7 +28,15 @@
         "figure": {
           "file": "bio.body.t12.kidney.svg",
           "alt": "A kidney cut lengthwise. The outer cortex surrounds cone-shaped pyramids of the medulla, whose tips point into the funnel-shaped renal pelvis. At the notch on the inner side, the renal artery enters, the renal vein leaves, and the ureter carries urine down to the bladder.",
-          "caption": "Inside a kidney: cortex outside, pyramids of the medulla inside, and the renal pelvis collecting urine into the ureter."
+          "caption": "Inside a kidney: cortex outside, pyramids of the medulla inside, and the renal pelvis collecting urine into the ureter.",
+          "labels": [
+            "Cortex",
+            "Pyramid",
+            "Renal pelvis",
+            "Renal vein",
+            "Renal artery",
+            "Ureter"
+          ]
         }
       },
       {
@@ -37,7 +45,13 @@
         "figure": {
           "file": "bio.body.t12.nephron.svg",
           "alt": "Simplified nephron. Blood flows into a ball of capillaries, the glomerulus, which sits in a cup-shaped capsule; liquid filtered here is primary urine. It flows along a twisted tubule, down and up the loop of Henle and into a collecting duct, while water, glucose and salts are taken back into the blood along the way.",
-          "caption": "A nephron, straightened out. 1: blood is filtered into the capsule. 2: the tubule takes back what the body needs; what is left becomes urine."
+          "caption": "A nephron, straightened out. 1: blood is filtered into the capsule. 2: the tubule takes back what the body needs; what is left becomes urine.",
+          "labels": [
+            "Glomerulus",
+            "Capsule",
+            "Loop of Henle",
+            "Collecting duct"
+          ]
         }
       },
       {

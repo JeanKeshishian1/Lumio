@@ -24,7 +24,19 @@
         "figure": {
           "file": "bio.body.t05.ear.svg",
           "alt": "Section through the ear. The outer ear is the pinna and the ear canal, which ends at the eardrum. The air-filled middle ear holds the hammer, anvil and stirrup; the stirrup presses on the oval window, and the Eustachian tube runs down from the middle ear. The inner ear has the semicircular canals, the vestibule and the coiled cochlea, from which the auditory nerve leaves.",
-          "caption": "The three parts of the ear. Sound travels eardrum → hammer → anvil → stirrup → oval window → cochlea."
+          "caption": "The three parts of the ear. Sound travels eardrum → hammer → anvil → stirrup → oval window → cochlea.",
+          "labels": [
+            "Pinna",
+            "Ear canal",
+            "Eardrum",
+            "Hammer",
+            "Anvil",
+            "Stirrup",
+            "Eustachian tube",
+            "Semicircular canals",
+            "Cochlea",
+            "Auditory nerve"
+          ]
         }
       },
       {

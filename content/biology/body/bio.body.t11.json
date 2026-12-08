@@ -29,7 +29,18 @@
         "figure": {
           "file": "bio.body.t11.digestive.svg",
           "alt": "The digestive tract from the front. Food goes from the mouth down the oesophagus to the stomach, then through the coiled small intestine and around the large intestine to the rectum and anus. The liver with the gallbladder lies above on the right side of the body, and the pancreas lies below the stomach.",
-          "caption": "The digestive tract and its large glands, seen from the front (the body’s right side is on your left)."
+          "caption": "The digestive tract and its large glands, seen from the front (the body’s right side is on your left).",
+          "labels": [
+            "Mouth",
+            "Oesophagus",
+            "Liver",
+            "Gallbladder",
+            "Large intestine",
+            "Rectum and anus",
+            "Stomach",
+            "Pancreas",
+            "Small intestine"
+          ]
         }
       },
       {
