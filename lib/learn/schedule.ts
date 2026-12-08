@@ -12,6 +12,7 @@ import {
   planDay,
   topicMinutes,
   type DayPlan,
+  type SubjectInput,
   type SubjectPlan,
   type TopicWork,
 } from "@/lib/domain/schedule";
@@ -47,6 +48,8 @@ export type StudyPlan = Omit<DayPlan, "subjects"> & {
   today: string;
   settings: ScheduleSettings;
   subjects: SubjectPlanView[];
+  /** Each subject's topics with the dates their steps were done. */
+  work: SubjectInput[];
 };
 
 /** Unwritten topics are planned as medium until their file sets the effort. */
@@ -162,6 +165,7 @@ export async function getStudyPlan(
     ...plan,
     today,
     settings,
+    work: inputs,
     subjects: plan.subjects.map((subjectPlan, i) => ({
       ...subjectPlan,
       title: subjects[i].title,
