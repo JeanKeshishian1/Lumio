@@ -20,6 +20,37 @@ without the owner. The mascot is a pastel line-art
 daisy that shares the app's name, Papatya (`components/fun/Mascot.tsx`); it
 replaced Lumi the firefly.
 
+## People and where things run
+
+- **The owner** (GitHub `JeanKeshishian1`) runs the project, reviews the work
+  and lives in Asia/Beirut. **The learner** is the owner's friend in Norway,
+  so the learner's zone is `Europe/Oslo` (the default for `profile.time_zone`).
+  Streaks, reminders and the Sunday recap follow the learner's zone, not the
+  owner's. The owner keeps a second account for trying the app, with its own
+  separate progress and no view of the learner's data; keep that access
+  working.
+- **The owner pays for nothing.** Free tiers only (Cloudflare Workers Free,
+  Supabase Free, Workers AI free allowance). No paid services, no keys to buy.
+- **Live app:** Cloudflare Worker `lumio` at `https://lumio.jeangarodk.workers.dev`.
+  Workers Builds deploys every merge to `main` (build
+  `npx opennextjs-cloudflare build`, deploy `npx opennextjs-cloudflare deploy`).
+  Deploy only by merging to `main`, so every deploy carries a commit message;
+  never push empty commits. If the live site looks stale, check the Worker's
+  Settings → Builds page.
+- **Cron:** one Cron Trigger every 5 minutes (`wrangler.jsonc`) runs
+  `jobs/close-day` and `jobs/reminders` through `worker.ts`.
+- **Hosted Supabase** project (North EU) has every migration applied and sign-ups
+  are turned off; only `private.allowed_emails` (owner and learner) can sign
+  in. A new migration is not live until the owner runs it on the hosted
+  database (SQL editor or `npx supabase db push`): say so in the PR and give
+  them the file name. Worker env vars (`SUPABASE_*`, `VAPID_*`) are set as
+  Secrets on the Worker; see `.env.example` and the README.
+- **The repository is public.** Never commit secrets, emails or personal data.
+- **Claude cloud sessions** can't reach `*.workers.dev` or `*.supabase.co`
+  (proxy), so they can't check the live site or the hosted database
+  directly; ask the owner to try it or run a query. Locally they can run
+  `dockerd &` then `npm run db:start` for a full local stack.
+
 ## Fixed decisions (don't revisit without the owner)
 
 - **Single learner.** No multi-user, teams, sharing or social features. Still use
@@ -113,6 +144,17 @@ docs/PLAN.md            product and build plan
   committed. Document new env vars in `.env.example`.
 - Keep components small; server components by default, client components only
   where interaction needs it.
+- **Screens feel instant:** every route folder under `app/(app)/` has a
+  `loading.tsx` (using `components/shell/PageSkeleton`), and layouts never
+  await data. Add a `loading.tsx` with every new route.
+- **Build-time gotcha:** Supabase env vars are absent during `next build`, so
+  a page that only reads the session would be prerendered as static. Such
+  pages call `await connection()` (from `next/server`) first.
+- **Laptops are first-class too:** tab screens go wide on large screens
+  (`components/shell/Main.tsx`), inner pages stay narrower; don't render a
+  phone column in the middle of a laptop.
+- **Refused by the owner:** more colour themes beyond the accent picker, and a
+  viewer/admin dashboard. Don't propose them again.
 
 ## Content workflow
 
@@ -129,6 +171,18 @@ All 129 topics and their quiz banks are written and reviewed. CI runs
 4. New files are `review.status: "draft"` until facts and answers are checked;
    only then set `"reviewed"`. Never mark content reviewed without checking it.
 5. Each question needs an explanation; choice questions explain each wrong option.
+
+Content details that trip people up:
+
+- Section IDs: `bio.botany`, `bio.zoology`, `bio.body`, `bio.general`,
+  `chem.general`, `chem.inorganic`, `chem.organic`. Chemistry keeps the PDF's
+  running topic numbers. Quiz bank IDs are `<chapter>.pair1`, `.pair2`,
+  `.chapter` and `<section>.exam`.
+- The content Markdown reader (`lib/content/markdown.ts`) knows paragraphs,
+  flat lists, tables, `**bold**` and `*italic*` only: no nested lists, and no
+  paragraph starting with `1.`.
+- `check` expressions use plain arithmetic (write `x*x*x`, not `**`).
+  Matching questions need at least 3 pairs.
 
 ### Fact-checking (reviewed content)
 
@@ -194,3 +248,14 @@ before using an API you're unsure of; some APIs differ from older versions.
 - If a change alters a rule in `docs/PLAN.md` (streak, ladder, reminders, XP...),
   update the plan in the same PR.
 - Don't add dependencies casually; prefer the platform and small libraries.
+- **Standing approval from the owner:** Claude may merge its own PRs
+  (rebase and merge) once CI is green, then shows the owner the commit
+  messages that landed on `main`. Anything that touches production outside
+  a merge (hosted database, Cloudflare settings) is the owner's step.
+- **`content/savage-lines.ts` is the owner's file.** The owner edits it
+  directly on `main`; Claude may add lines when asked but never removes or
+  rewrites the owner's own lines.
+- Keep this file, `content/PROMPT.md` and `docs/PLAN.md` current: when a rule,
+  workflow or layout changes, update them in the same PR. A new Claude on
+  another account should be able to pick the project up from these files
+  alone.
