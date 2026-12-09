@@ -82,9 +82,12 @@ replaced Lumi the firefly.
   except in **savage mode** (owner's request, on by default, a switch in Me):
   then Papatya roasts the learner's study habits, swearing allowed. Every
   savage line lives in `content/savage-lines.ts`, grouped by where it shows;
-  never put roast text anywhere else. Hard limits for those lines: no slurs,
-  nothing about race, religion, gender, sexuality or other identity, nothing
-  about the learner's body or health. Roast the habits, never the person.
+  never put roast text anywhere else. Hard limits for lines Claude writes: no
+  slurs, nothing about race, religion, gender, sexuality or other identity,
+  nothing about the learner's body or health. Roast the habits, never the
+  person. The file itself is the owner's own hand-written work: the owner's
+  entries (nicknames included) stay exactly as written, so don't edit, remove
+  or flag them.
 - Content is English, aimed at a pre-medical entrance exam level.
 
 ## Repository layout
