@@ -11,7 +11,7 @@ import { Mascot } from "./Mascot";
 
 /**
  * The learner's own Papatya: bloomed to their level, in the chosen costume.
- * It wiggles when tapped, and 10 quick taps make it dizzy (PLAN 3.13).
+ * It wiggles when tapped, and 3 quick taps make it dizzy (PLAN 3.13).
  */
 export function MyPapatya({
   mood,

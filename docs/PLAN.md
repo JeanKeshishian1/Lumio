@@ -555,7 +555,7 @@ guilt trip outside savage mode.
   "Just kidding!" with the real score, a party hat and confetti (no confetti
   with reduced motion). A perfect score otherwise shows Papatya in sunglasses.
 - **Easter eggs** (`lib/domain/eggs.ts`): Papatya on Today wiggles when tapped,
-  and 10 quick taps (under 1.2 s apart) make it dizzy for 4 seconds: spiral
+  and 3 quick taps (under 1.2 s apart, the owner's pick on 2026-12-10) make it dizzy for 4 seconds: spiral
   eyes, stars, a wobble. **Cheat code**: searching for `CHEAT_CODE` (in
   `lib/domain/eggs.ts`, set to `tsantsratsa` by the owner on 2026-12-10, any letter case, spaces ignored; the owner
   picks it and tells the learner) puts a spinning daisy on every button for
