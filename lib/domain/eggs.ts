@@ -14,7 +14,7 @@ import { localDate, type LocalDate } from "./dates";
  * the learner (or doesn't): change it here, nowhere else. Letters only;
  * case and spaces are ignored.
  */
-export const CHEAT_CODE = "daisyday";
+export const CHEAT_CODE = "tsantsratsa";
 
 /** How long the daisy buttons last once the code is typed. */
 export const DAISY_DAY_MS = 24 * 60 * 60 * 1000;

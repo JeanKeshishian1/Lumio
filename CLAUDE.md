@@ -167,8 +167,9 @@ docs/PLAN.md            product and build plan
   (`components/shell/Main.tsx`), inner pages stay narrower; don't render a
   phone column in the middle of a laptop.
 - **Silly extras** (PLAN 3.13): the cheat code is `CHEAT_CODE` in
-  `lib/domain/eggs.ts`; the owner picks its text and tells the learner, so
-  change it only when the owner asks. The pirate voice was refused. The April 1
+  `lib/domain/eggs.ts` (`tsantsratsa`, the owner's pick on 2026-12-10; any
+  letter case works, spaces are ignored), typed in the search box. Change it
+  only when the owner asks. The pirate voice was refused. The April 1
   upside-down flip (approved 2026-12-10) must keep its flip-back button.
 - **Refused by the owner:** more colour themes beyond the accent picker, and a
   viewer/admin dashboard. Don't propose them again.
