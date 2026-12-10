@@ -99,7 +99,8 @@ app/                    root layout, sign-in, auth/confirm, offline, manifest
 components/             UI components (ui/ for primitives, feature folders otherwise)
 lib/domain/             PURE rule logic: streak, freezes, ladder, review schedule,
                         reminder time picking, XP/levels, progress math, study schedule,
-                        weak spots, pace, recap, bloom/costumes, simulator, shame
+                        weak spots, pace, recap, bloom/costumes, simulator, shame,
+                        prank (fake 0%), eggs (dizzy taps, cheat code)
 lib/learn/, lib/quiz/   learning flow, quiz drawing and grading over content + saved work
 lib/content/            content schema (Zod), loaders, registry.ts, check rules
 lib/supabase/           clients, generated types
@@ -156,6 +157,10 @@ docs/PLAN.md            product and build plan
 - **Laptops are first-class too:** tab screens go wide on large screens
   (`components/shell/Main.tsx`), inner pages stay narrower; don't render a
   phone column in the middle of a laptop.
+- **Silly extras** (PLAN 3.13): the cheat code is `CHEAT_CODE` in
+  `lib/domain/eggs.ts`; the owner picks its text and tells the learner, so
+  change it only when the owner asks. The pirate voice was refused; an April 1
+  upside-down flip is only built if the owner says yes.
 - **Refused by the owner:** more colour themes beyond the accent picker, and a
   viewer/admin dashboard. Don't propose them again.
 
