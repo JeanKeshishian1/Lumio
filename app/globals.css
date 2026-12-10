@@ -555,3 +555,56 @@ button.fig-chip {
 .highlight-swatch {
   background-color: var(--highlight);
 }
+
+/* Easter eggs (PLAN 3.13). The cheat code (components/fun/DaisyDay.tsx)
+   puts a daisy on every button for a day: a daisy-shaped mask over a
+   butter centre and soft accent petals. */
+html.daisy-day :is(button, a.rounded-full):not(.no-daisy)::before {
+  content: "";
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.15em;
+  height: 1.15em;
+  margin-inline-end: 0.35em;
+  vertical-align: -0.2em;
+  background: radial-gradient(
+    circle,
+    var(--flame-core) 0 27%,
+    var(--accent-soft) 28%
+  );
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(45 12 12)'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(90 12 12)'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(135 12 12)'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(180 12 12)'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(225 12 12)'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(270 12 12)'/%3E%3Cellipse cx='12' cy='5' rx='2.6' ry='4.6' transform='rotate(315 12 12)'/%3E%3Ccircle cx='12' cy='12' r='3.6'/%3E%3C/g%3E%3C/svg%3E")
+    center / contain no-repeat;
+  animation: daisy-spin 6s linear infinite;
+}
+@keyframes daisy-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Tapping Papatya: a little wiggle each tap, a spin when dizzy. */
+.mascot-tap {
+  animation: mascot-wiggle 260ms ease-out;
+}
+@keyframes mascot-wiggle {
+  33% {
+    transform: rotate(-6deg);
+  }
+  66% {
+    transform: rotate(5deg);
+  }
+}
+.mascot-dizzy {
+  animation: mascot-dizzy 1.4s ease-in-out 2;
+}
+@keyframes mascot-dizzy {
+  25% {
+    transform: rotate(-18deg) translateX(-4px);
+  }
+  50% {
+    transform: rotate(14deg) translateX(4px);
+  }
+  75% {
+    transform: rotate(-8deg);
+  }
+}

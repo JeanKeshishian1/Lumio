@@ -18,6 +18,7 @@ const LABELS: Record<MascotMood, string> = {
   wilting: `${MASCOT_NAME} the daisy, wilting and sulking`,
   cool: `${MASCOT_NAME} the daisy, wearing sunglasses after a perfect quiz`,
   asleep: `${MASCOT_NAME} the daisy, fast asleep in a nightcap`,
+  dizzy: `${MASCOT_NAME} the daisy, dizzy with spinning eyes`,
 };
 
 /** Petal angles, evenly spread around the face. */
@@ -48,6 +49,7 @@ export function Mascot({
   const eyesClosed = mood === "sleepy" || asleep;
   const wilting = mood === "wilting";
   const cool = mood === "cool";
+  const dizzy = mood === "dizzy";
   // A sleepy daisy lets its head droop a little, an asleep one more; a
   // wilting one hangs it.
   const head = asleep
@@ -118,7 +120,19 @@ export function Mascot({
           />
         ))}
         <circle cx="60" cy="52" r="14" className="fill-flame-core" />
-        {cool ? (
+        {dizzy ? (
+          <>
+            {/* Spiral eyes. */}
+            <path
+              d="M54 49m-1 0a1 1 0 1 1 2 0a2.5 2.5 0 1 1-5 0a3.5 3.5 0 1 1 7 0"
+              strokeWidth={1.6}
+            />
+            <path
+              d="M66 49m-1 0a1 1 0 1 1 2 0a2.5 2.5 0 1 1-5 0a3.5 3.5 0 1 1 7 0"
+              strokeWidth={1.6}
+            />
+          </>
+        ) : cool ? (
           <>
             {/* Sunglasses: two dark lenses and a bridge. */}
             <path
@@ -160,7 +174,9 @@ export function Mascot({
                   ? "M55 59q5-4 10 0"
                   : cool
                     ? "M54 57q6 4 12-1"
-                    : "M55 56q5 4 10 0"
+                    : dizzy
+                      ? "M53 58q2-2 4 0t4 0t4 0t4 0"
+                      : "M55 56q5 4 10 0"
           }
         />
         {costume ? <Costume id={costume} /> : null}
@@ -200,6 +216,23 @@ export function Mascot({
             strokeWidth={2}
           />
         </>
+      ) : null}
+      {dizzy ? (
+        <g strokeWidth={2} className="text-flame">
+          {/* Stars circling the head. */}
+          <path
+            d="M22 18l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z"
+            className="fill-flame-core"
+          />
+          <path
+            d="M96 10l1.5 3 3 .5-2 2 .5 3-3-1.5-3 1.5.5-3-2-2 3-.5z"
+            className="fill-flame-core"
+          />
+          <path
+            d="M104 50l1.5 3 3 .5-2 2 .5 3-3-1.5-3 1.5.5-3-2-2 3-.5z"
+            className="fill-flame-core"
+          />
+        </g>
       ) : null}
       {asleep ? (
         <g strokeWidth={3}>

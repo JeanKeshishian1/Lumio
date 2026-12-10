@@ -553,6 +553,13 @@ guilt trip outside savage mode.
   per device, the result shows 0% and a wilting Papatya for 2 seconds, then
   "Just kidding!" with the real score, a party hat and confetti (no confetti
   with reduced motion). A perfect score otherwise shows Papatya in sunglasses.
+- **Easter eggs** (`lib/domain/eggs.ts`): Papatya on Today wiggles when tapped,
+  and 10 quick taps (under 1.2 s apart) make it dizzy for 4 seconds: spiral
+  eyes, stars, a wobble. **Cheat code**: searching for `CHEAT_CODE` (in
+  `lib/domain/eggs.ts`, default `daisyday`, case and spaces ignored; the owner
+  picks it and tells the learner) puts a spinning daisy on every button for
+  24 hours on that device (`components/fun/DaisyDay.tsx`, `html.daisy-day` in
+  `app/globals.css`). The search page shows a card to turn them off or on.
 
 ---
 
@@ -850,7 +857,7 @@ Approved by the owner on 2026-12-10. Same rules as 8.1; one PR each.
 |---|---|
 | S-1 | `feat(fun): Papatya moods: asleep, sunglasses, wilting when the streak is in danger` (3.7) |
 | S-2 | `feat(fun): rare fake 0% screen after a great quiz` (3.13) |
-| S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` |
+| S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` (3.13) |
 | S-4 | `feat(streak): streak funeral and comeback challenge` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
