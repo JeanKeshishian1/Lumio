@@ -589,6 +589,16 @@ All of them are free to run.
   and lines are in `lib/domain/boss.ts`; they are game banter, not roasts,
   so they stay out of `content/savage-lines.ts` (savage mode still adds its
   roast under wrong answers). Scoring, saving and XP don't change.
+- **Daily mystery question** (row 1.2-2): a Mystery question card on Today
+  (until it is answered) opens `/mystery`: one question a day from a topic
+  the learner has learned (lesson read or quiz passed), never saying which
+  topic. It is picked from the learner's local date (`Europe/Oslo` by
+  default), so it is the same all day and changes at their midnight
+  (`lib/domain/mystery.ts`). One go only: a second answer is refused. Right
+  on that go earns a **+25 XP bonus** on top of the usual 10 for a right
+  answer; wrong joins the mistakes notebook as any miss does. It is saved
+  as a `quick` attempt with scope `mystery.<yyyymmdd>`, so no migration;
+  XP counts the days whose first mystery attempt passed.
 
 ---
 
@@ -896,6 +906,7 @@ Same rules as 8.1. Features are described in 3.14.
 | # | PR |
 |---|---|
 | 1.2-1 | `feat(boss): boss battles on section and mock exams` |
+| 1.2-2 | `feat(mystery): daily mystery question with bonus XP` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.

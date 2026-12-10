@@ -6,6 +6,7 @@ import { StreakCard } from "@/components/fun/StreakCard";
 import { StreakFuneral } from "@/components/fun/StreakFuneral";
 import { SavageCard } from "@/components/savage/SavageCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
+import { MysteryCard } from "@/components/today/MysteryCard";
 import { PaceWarningCard } from "@/components/today/PaceWarningCard";
 import { RecapCard } from "@/components/today/RecapCard";
 import { ReviewDueCard } from "@/components/today/ReviewDueCard";
@@ -17,6 +18,7 @@ import { catchUpPlan } from "@/lib/domain/pace";
 import { recapCardDue } from "@/lib/domain/recap";
 import { mascotMood } from "@/lib/domain/today";
 import { getAchievements } from "@/lib/learn/achievements";
+import { getMysteryToday } from "@/lib/learn/mystery";
 import { getReviewOverview } from "@/lib/learn/review";
 import { getStudyPlan } from "@/lib/learn/schedule";
 import { getSubjectTrees } from "@/lib/learn/state";
@@ -32,7 +34,7 @@ import { getSavageMode } from "@/lib/supabase/savage";
 export default async function TodayPage() {
   // The streak first: it closes finished days, which badges read.
   const streak = await getStreak();
-  const [achievements, header, trees, review, plan, weak, savage] =
+  const [achievements, header, trees, review, plan, weak, savage, mystery] =
     await Promise.all([
       getAchievements(),
       getTodayHeader(),
@@ -41,6 +43,7 @@ export default async function TodayPage() {
       getStudyPlan(),
       getWeakSpotRound(),
       getSavageMode(),
+      getMysteryToday(),
     ]);
   // Savage mode (PLAN 3.12): a new line each hour, and Papatya wilts while
   // nothing is done. Otherwise the mood follows the learner's clock and
@@ -143,6 +146,8 @@ export default async function TodayPage() {
           questions={review.dueQuestions}
           cards={review.dueCards}
         />
+
+        {mystery.question && !mystery.answered ? <MysteryCard /> : null}
 
         {weak.questions.length && !weak.doneToday ? (
           <WeakSpotCard

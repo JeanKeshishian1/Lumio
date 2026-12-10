@@ -3,6 +3,8 @@
  * learner has done, never stored as a running total, so it can't drift or
  * be counted twice.
  */
+import { MYSTERY_BONUS_XP } from "./mystery";
+
 export const XP = {
   sectionRead: 5,
   correctAnswer: 10,
@@ -11,6 +13,8 @@ export const XP = {
   sectionExamPassed: 100,
   reviewCleared: 5,
   pomodoro: 15,
+  /** A daily mystery question right on the first try (PLAN 3.14). */
+  mysteryBonus: MYSTERY_BONUS_XP,
 } as const;
 
 export type XpCounts = {
@@ -25,6 +29,8 @@ export type XpCounts = {
   /** Correct answers in review sessions. */
   reviewsCleared: number;
   pomodoros: number;
+  /** Days whose mystery question was right on the first try. */
+  mysteryBonuses?: number;
 };
 
 export function totalXp(c: XpCounts): number {
@@ -35,7 +41,8 @@ export function totalXp(c: XpCounts): number {
     c.chapterQuizzesPassed * XP.chapterQuizPassed +
     c.sectionExamsPassed * XP.sectionExamPassed +
     c.reviewsCleared * XP.reviewCleared +
-    c.pomodoros * XP.pomodoro
+    c.pomodoros * XP.pomodoro +
+    (c.mysteryBonuses ?? 0) * XP.mysteryBonus
   );
 }
 

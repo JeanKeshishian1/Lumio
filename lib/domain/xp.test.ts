@@ -16,6 +16,21 @@ describe("totalXp", () => {
       }),
     ).toBe(20 + 70 + 20 + 50 + 10 + 15);
   });
+
+  it("adds the mystery question bonus", () => {
+    expect(
+      totalXp({
+        sectionsRead: 0,
+        correctAnswers: 1,
+        topicsCompleted: 0,
+        chapterQuizzesPassed: 0,
+        sectionExamsPassed: 0,
+        reviewsCleared: 0,
+        pomodoros: 0,
+        mysteryBonuses: 2,
+      }),
+    ).toBe(10 + 50);
+  });
 });
 
 describe("levels", () => {
