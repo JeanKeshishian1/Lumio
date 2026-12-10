@@ -100,7 +100,8 @@ components/             UI components (ui/ for primitives, feature folders other
 lib/domain/             PURE rule logic: streak, freezes, ladder, review schedule,
                         reminder time picking, XP/levels, progress math, study schedule,
                         weak spots, pace, recap, bloom/costumes, simulator, shame,
-                        prank (fake 0%), eggs (dizzy taps, cheat code)
+                        prank (fake 0%), eggs (dizzy taps, cheat code),
+                        boss battles
 lib/learn/, lib/quiz/   learning flow, quiz drawing and grading over content + saved work
 lib/content/            content schema (Zod), loaders, registry.ts, check rules
 lib/supabase/           clients, generated types
@@ -242,7 +243,7 @@ before using an API you're unsure of; some APIs differ from older versions.
 
 ## Working agreements
 
-- Follow the PR roadmap in `docs/PLAN.md` (8.1, 8.2 for version 1.1, 8.3 for the silly extras). One feature per PR, small and
+- Follow the PR roadmap in `docs/PLAN.md` (8.1, 8.2 for version 1.1, 8.3 for the silly extras, 8.4 for 1.2). One feature per PR, small and
   reviewable; link the plan section it implements in the PR body.
 - **Branches:** `feat/<short-name>`, `fix/...`, `content/<section>`, `chore/...`, `docs/...`.
   Claude's cloud sessions can only push `claude/...` branches, so their PRs

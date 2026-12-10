@@ -15,6 +15,8 @@ lesson pictures, a full-subject exam simulator, savage mode (Papatya roasts
 your study habits; on by default, off in Me) and Ask Papatya, a question box
 on each topic that runs on Cloudflare Workers AI's free tier.
 
+Version 1.2 (December 2026) turns section and mock exams into boss battles.
+
 - **Product plan:** [`docs/PLAN.md`](docs/PLAN.md), the source of truth for features and rules.
 - **Conventions:** [`CLAUDE.md`](CLAUDE.md), how the code, content, commits and PRs are organised.
 
@@ -151,7 +153,7 @@ lib/supabase/   Supabase clients, config, generated database types and queries
 lib/auth/       small pure helpers for the sign-in flow
 lib/domain/     pure rule logic with tests (progress math, quiz ladder, exams, learning
                 days, spaced review, streak and freezes, reminder times, study schedule and daily goal, the focus timer, activity and mistakes summaries, XP, levels and badges, Today's greeting and
-                Papatya's mood, weak spots, pace, the weekly recap, bloom stages and costumes, the exam simulator, savage mode's fake achievements)
+                Papatya's mood, weak spots, pace, the weekly recap, bloom stages and costumes, the exam simulator, savage mode's fake achievements, bosses)
 lib/learn/      builds the Learn tree from the syllabus and the learner's progress, and loads ladder quizzes, exams and review items
 lib/quiz/       grading, drawing and scoring quizzes, checking submitted answers, and
                 describing answers for the mistakes notebook
