@@ -5,7 +5,10 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useTransition } from "react";
 
 import { Markdown } from "@/components/content/Markdown";
+import { BurstOfConfetti } from "@/components/fun/BurstOfConfetti";
+import { Mascot } from "@/components/fun/Mascot";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
+import { usePrank } from "@/components/fun/usePrank";
 import { useSavage } from "@/components/savage/useSavage";
 import { savageLines } from "@/content/savage-lines";
 import { buzz, correctRun, praiseFor } from "@/lib/feel/haptics";
@@ -96,6 +99,11 @@ export function QuizRunner({
   });
 
   const finished = answers.length === items.length || timeUp;
+  const right = answers.filter((a) => a.correct).length;
+  // Unanswered questions count as wrong.
+  const fraction = right / items.length;
+  // Now and then a great result shows 0% first (PLAN 3.13).
+  const [prank, resetPrank] = usePrank(finished, fraction);
 
   useEffect(() => {
     if (!timeLimitMinutes || finished) return;
@@ -119,29 +127,50 @@ export function QuizRunner({
   const item = items[index];
 
   if (finished) {
-    const right = answers.filter((a) => a.correct).length;
-    // Unanswered questions count as wrong.
-    const fraction = right / items.length;
     const passed = isPass(fraction);
+    const fake = prank === "fake";
+    // Sunglasses for a perfect score (PLAN 3.7); the prank brings its own.
+    const mood = fake
+      ? "wilting"
+      : prank === "reveal"
+        ? "party"
+        : fraction === 1
+          ? "cool"
+          : undefined;
     return (
       <section className="rounded-card bg-surface shadow-card flex flex-col items-center gap-4 p-8 text-center">
-        {topicId && outcome !== "failed" && outcome?.completed ? (
+        {topicId && !fake && outcome !== "failed" && outcome?.completed ? (
           <TopicCelebration topicId={topicId} />
         ) : null}
+        {prank === "reveal" ? <BurstOfConfetti /> : null}
+        {mood ? <Mascot mood={mood} size={88} /> : null}
         <p className="font-serif text-6xl font-semibold">
-          {Math.round(fraction * 100)}%
+          {fake ? 0 : Math.round(fraction * 100)}%
         </p>
         <h2 className="text-xl font-bold">
-          {passed ? passTitle : "Almost there"}
+          {fake
+            ? "Oh no."
+            : prank === "reveal"
+              ? "Just kidding!"
+              : passed
+                ? passTitle
+                : "Almost there"}
         </h2>
         <p className="text-muted">
-          {timeUp ? "Time's up! " : ""}
-          {right} of {items.length} right.{" "}
-          {passed
-            ? outcome !== "failed" && outcome?.completed
-              ? "That was the last step: this topic is complete."
-              : "Lovely work."
-            : `You need ${Math.round(PASS_MARK * 100)}% to pass. Read the explanations, then have another go.`}
+          {fake ? (
+            `0 of ${items.length} right. Papatya can't even look.`
+          ) : (
+            <>
+              {timeUp ? "Time's up! " : ""}
+              {right} of {items.length} right
+              {prank === "reveal" ? ", obviously" : ""}.{" "}
+              {passed
+                ? outcome !== "failed" && outcome?.completed
+                  ? "That was the last step: this topic is complete."
+                  : "Lovely work."
+                : `You need ${Math.round(PASS_MARK * 100)}% to pass. Read the explanations, then have another go.`}
+            </>
+          )}
         </p>
         <p role="status" className="text-muted text-sm">
           {saving
@@ -171,6 +200,7 @@ export function QuizRunner({
               setOutcome(undefined);
               setTimeUp(false);
               setMsLeft(undefined);
+              resetPrank();
               startedAt.current = new Date().toISOString();
             }}
             className="border-border text-accent-strong min-h-11 rounded-full border px-6 font-semibold"
