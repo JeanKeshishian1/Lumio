@@ -567,6 +567,29 @@ guilt trip outside savage mode.
   challenge: study 3 days in a row. Once done, the card says "Back from the
   dead". A second miss in a row buries the funeral too.
 
+### 3.14 Version 1.2
+Features the owner picked on 2026-12-10, one PR each (roadmap 8.4). Weak-spot
+practice and the weekly recap already existed (3.12), so 1.2 builds on them.
+All of them are free to run.
+
+- **Boss battles** (row 1.2-1): every section exam is a boss, and each
+  subject's mock exam is that subject's final boss: Thornwick the Tangled
+  Weed (Botany), Sir Wriggles the Parasite Prince (Zoology), Grumbletum the
+  Gut Goblin (Human body), Mutato the Twisted Helix (General Biology),
+  Molezilla the Avogadro Beast (General chemistry), Rustbeard the Iron Golem
+  (Inorganic), Benzebub the Ring Lord (Organic), and the Biology and
+  Chemistry Overlords. A boss has as many hit points as right answers
+  needed to pass (25 questions: 18 HP), so every right answer lands one hit
+  and the boss goes down exactly when the exam is passed. A card above the
+  questions shows the boss (pastel line art, `components/fun/Boss.tsx`), its
+  health bar and a line it says: an intro, a gentle taunt after a wrong
+  answer, an "ow" after a right one. When too few questions are left to win,
+  it says so. The result shows the boss knocked out or still standing; the
+  section's exam row reads "Boss: <name>" and "Beaten" once passed. Names
+  and lines are in `lib/domain/boss.ts`; they are game banter, not roasts,
+  so they stay out of `content/savage-lines.ts` (savage mode still adds its
+  roast under wrong answers). Scoring, saving and XP don't change.
+
 ---
 
 ## 4. UI and theme system
@@ -865,6 +888,14 @@ Approved by the owner on 2026-12-10. Same rules as 8.1; one PR each.
 | S-2 | `feat(fun): rare fake 0% screen after a great quiz` (3.13) |
 | S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` (3.13) |
 | S-4 | `feat(streak): streak funeral and comeback challenge` (3.13) |
+
+### 8.4 Version 1.2 roadmap
+
+Same rules as 8.1. Features are described in 3.14.
+
+| # | PR |
+|---|---|
+| 1.2-1 | `feat(boss): boss battles on section and mock exams` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.

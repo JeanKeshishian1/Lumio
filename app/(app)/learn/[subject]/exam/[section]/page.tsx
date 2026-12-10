@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { QuizRunner } from "@/components/quiz/QuizRunner";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { getSection } from "@/lib/content";
+import { bossFor } from "@/lib/domain/boss";
 import { MISTAKE_SHARE, SECTION_EXAM_SIZE } from "@/lib/domain/exams";
 import { getSectionExam } from "@/lib/learn/exam";
 import { drawFreshExam } from "@/lib/quiz/draw";
@@ -27,6 +28,7 @@ export default async function SectionExamPage({ params }: Props) {
 
   const back = <BackLink href={subjectHref}>{exam.subject.title}</BackLink>;
   const title = `${exam.section.title} exam`;
+  const boss = bossFor(sectionId);
 
   if (!exam.unlocked) {
     return (
@@ -40,7 +42,8 @@ export default async function SectionExamPage({ params }: Props) {
           <p>
             Finish every chapter of {exam.section.title} first: its topics and
             its chapter quizzes. Then this exam brings the whole section
-            together.
+            together
+            {boss ? `, and ${boss.name} ${boss.epithet} waits for you` : ""}.
           </p>
         </section>
       </>
@@ -61,6 +64,9 @@ export default async function SectionExamPage({ params }: Props) {
       <PageHeader title={title}>
         {items.length} questions from every chapter, with extra care for the
         ones you missed before.
+        {boss
+          ? ` Boss battle: every right answer hits ${boss.name}. Pass to win.`
+          : ""}
       </PageHeader>
       <QuizRunner
         items={items}
@@ -68,6 +74,7 @@ export default async function SectionExamPage({ params }: Props) {
         backHref={subjectHref}
         backLabel={`Back to ${exam.subject.title}`}
         passTitle="Exam passed!"
+        bossId={sectionId}
       />
     </>
   );

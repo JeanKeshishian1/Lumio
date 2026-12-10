@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { QuizRunner } from "@/components/quiz/QuizRunner";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { getSubject } from "@/lib/content";
+import { bossFor } from "@/lib/domain/boss";
 import {
   MISTAKE_SHARE,
   MOCK_EXAM_MIN_TOPICS,
@@ -31,6 +32,7 @@ export default async function MockExamPage({ params }: Props) {
   if (!exam) notFound();
   const subjectHref = `/learn/${subjectId}`;
   const title = `${exam.subject.title} mock exam`;
+  const boss = bossFor(subjectId);
 
   const back = <BackLink href={subjectHref}>{exam.subject.title}</BackLink>;
 
@@ -68,6 +70,7 @@ export default async function MockExamPage({ params }: Props) {
         {items.length} questions in {MOCK_EXAM_MINUTES} minutes, from the{" "}
         {exam.covered} of {exam.total} topics you have passed so far. Questions
         left when time runs out count as wrong.
+        {boss ? ` Final boss: ${boss.name}. Pass to beat it.` : ""}
       </PageHeader>
       <QuizRunner
         items={items}
@@ -76,6 +79,7 @@ export default async function MockExamPage({ params }: Props) {
         backLabel={`Back to ${exam.subject.title}`}
         passTitle="Mock exam passed!"
         timeLimitMinutes={MOCK_EXAM_MINUTES}
+        bossId={subjectId}
       />
     </>
   );

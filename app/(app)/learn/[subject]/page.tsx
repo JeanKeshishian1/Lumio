@@ -7,6 +7,7 @@ import { PageHeader } from "@/components/shell/PageHeader";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { SIMULATOR_MINUTES, SIMULATOR_SIZE } from "@/lib/domain/simulator";
 import { getSubject } from "@/lib/content";
+import { bossFor } from "@/lib/domain/boss";
 import { toPercent } from "@/lib/domain/progress";
 import {
   MOCK_EXAM_MIN_TOPICS,
@@ -36,6 +37,7 @@ export default async function SubjectPage({
     .flatMap((s) => s.chapters.flatMap((c) => c.topics))
     .filter((t) => state.facts.get(t.id)?.quizPassed).length;
   const mockOpen = isMockExamOpen(quizzesPassed);
+  const finalBoss = bossFor(subject.id);
   // Open the first section that isn't finished, so the learner lands where
   // they left off.
   const openId = (tree.sections.find((s) => s.fraction < 1) ?? tree.sections[0])
@@ -78,6 +80,7 @@ export default async function SubjectPage({
           {mockOpen
             ? `Timed practice: ${MOCK_EXAM_SIZE} questions in ${MOCK_EXAM_MINUTES} minutes, from every topic you've passed so far. The clock starts when you open it.`
             : `Timed practice over ${tree.title}. Opens once you've passed ${MOCK_EXAM_MIN_TOPICS} topic quizzes.`}
+          {finalBoss ? ` Final boss: ${finalBoss.name}.` : ""}
         </span>
       </Link>
       <Link

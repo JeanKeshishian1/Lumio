@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { ProgressBar } from "@/components/ui/ProgressBar";
+import { bossFor } from "@/lib/domain/boss";
 import { toPercent } from "@/lib/domain/progress";
 import type { LadderNode, SectionNode, TopicNode } from "@/lib/learn/tree";
 
@@ -100,7 +101,8 @@ function hrefFor(topic: TopicNode): string {
 /** The section exam, last in the section. */
 function ExamRow({ section }: { section: SectionNode }) {
   const { unlocked, passed } = section.exam;
-  const badge = passed ? "Passed" : unlocked ? "Open" : "Locked";
+  const badge = passed ? "Beaten" : unlocked ? "Open" : "Locked";
+  const boss = bossFor(section.id);
   return (
     <Link
       href={`/learn/${section.id.split(".")[0]}/exam/${section.id}`}
@@ -127,13 +129,15 @@ function ExamRow({ section }: { section: SectionNode }) {
       <span
         className={`flex flex-1 flex-col ${unlocked || passed ? "" : "text-muted"}`}
       >
-        <span className="font-semibold">Section exam</span>
+        <span className="font-semibold">
+          {boss ? `Boss: ${boss.name}` : "Section exam"}
+        </span>
         <span className="text-muted text-xs">
           {passed
-            ? "Passed. Retake it any time."
+            ? `${boss ? "Defeated! " : ""}Exam passed. Fight again any time.`
             : unlocked
-              ? "Every chapter is done: ready when you are."
-              : "Opens when every chapter is complete."}
+              ? "Every chapter is done: the section exam is ready when you are."
+              : "The section exam opens when every chapter is complete."}
         </span>
       </span>
       <span

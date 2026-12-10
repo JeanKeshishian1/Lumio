@@ -7,12 +7,15 @@ import { useEffect, useRef, useState, useTransition } from "react";
 import { Markdown } from "@/components/content/Markdown";
 import { BurstOfConfetti } from "@/components/fun/BurstOfConfetti";
 import { Mascot } from "@/components/fun/Mascot";
+import { Boss } from "@/components/fun/Boss";
+import { BossBattle } from "@/components/fun/BossBattle";
 import { TopicCelebration } from "@/components/fun/TopicCelebration";
 import { usePrank } from "@/components/fun/usePrank";
 import { useSavage } from "@/components/savage/useSavage";
 import { savageLines } from "@/content/savage-lines";
 import { buzz, correctRun, praiseFor } from "@/lib/feel/haptics";
 import { ProgressBar } from "@/components/ui/ProgressBar";
+import { bossFor, bossHealth } from "@/lib/domain/boss";
 import { timeLeftMs } from "@/lib/domain/exams";
 import { PASS_MARK, isPass, seededRandom } from "@/lib/quiz/draw";
 import { grade, type Given, type Grade } from "@/lib/quiz/grade";
@@ -37,6 +40,9 @@ export type QuizOutcome = {
  *
  * With `timeLimitMinutes` it's a timed exam: a clock counts down, and when
  * it runs out the answers so far are sent and the rest count as wrong.
+ *
+ * With `bossId` (a section or subject ID) it's a boss battle (PLAN 3.14):
+ * the boss's health drops with every right answer.
  */
 export function QuizRunner({
   items,
@@ -46,6 +52,7 @@ export function QuizRunner({
   backLabel = "Back to the topic",
   passTitle = "Quiz passed!",
   timeLimitMinutes,
+  bossId,
 }: {
   items: QuizItem[];
   /** Gets the answers, when the quiz started and how many it asked. */
@@ -60,6 +67,7 @@ export function QuizRunner({
   backLabel?: string;
   passTitle?: string;
   timeLimitMinutes?: number;
+  bossId?: string;
 }) {
   const router = useRouter();
   const savage = useSavage();
@@ -75,6 +83,7 @@ export function QuizRunner({
   const [msLeft, setMsLeft] = useState<number | undefined>();
   const [timeUp, setTimeUp] = useState(false);
   const answersRef = useRef(answers);
+  const boss = bossId ? bossFor(bossId) : undefined;
 
   const submit = (all: (SubmittedAnswer & { correct: boolean })[]) => {
     startSaving(async () => {
@@ -144,6 +153,9 @@ export function QuizRunner({
         ) : null}
         {prank === "reveal" ? <BurstOfConfetti /> : null}
         {mood ? <Mascot mood={mood} size={88} /> : null}
+        {boss ? (
+          <BossResult boss={boss} right={right} asked={items.length} />
+        ) : null}
         <p className="font-serif text-6xl font-semibold">
           {fake ? 0 : Math.round(fraction * 100)}%
         </p>
@@ -290,6 +302,18 @@ export function QuizRunner({
         <ProgressBar fraction={index / items.length} label="Quiz progress" />
       </div>
 
+      {boss ? (
+        <BossBattle
+          boss={boss}
+          right={
+            answers.filter((a) => a.correct).length + (checked?.correct ? 1 : 0)
+          }
+          answered={answers.length + (checked ? 1 : 0)}
+          asked={items.length}
+          last={checked ? (checked.correct ? "right" : "wrong") : undefined}
+        />
+      ) : null}
+
       <section
         key={question.id}
         className="rounded-card bg-surface shadow-card question-enter flex flex-col gap-5 p-6"
@@ -360,6 +384,39 @@ export function QuizRunner({
           </button>
         )}
       </section>
+    </div>
+  );
+}
+
+/** The boss at the end of a battle: knocked out, or still standing. */
+function BossResult({
+  boss,
+  right,
+  asked,
+}: {
+  boss: NonNullable<ReturnType<typeof bossFor>>;
+  right: number;
+  asked: number;
+}) {
+  const { defeated, hp } = bossHealth(right, asked, asked);
+  return (
+    <div className="flex flex-col items-center gap-1">
+      <Boss
+        look={boss.look}
+        tint={boss.tint}
+        mood={defeated ? "defeated" : "taunt"}
+        size={112}
+        label={`${boss.name}, ${defeated ? "defeated" : "still standing"}`}
+      />
+      <p className="font-bold">
+        {defeated
+          ? `${boss.name} is defeated!`
+          : `${boss.name} survived with ${hp} HP.`}
+      </p>
+      <p className="text-muted text-sm italic">
+        “{defeated ? boss.defeat : "Come back when you've studied, challenger."}
+        ”
+      </p>
     </div>
   );
 }
