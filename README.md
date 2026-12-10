@@ -17,7 +17,8 @@ on each topic that runs on Cloudflare Workers AI's free tier.
 
 Version 1.2 (December 2026) turns section and mock exams into boss battles
 and adds a daily mystery question with bonus XP and photo cards (flashcards
-from a photo of your notes, on Workers AI's free tier).
+from a photo of your notes, on Workers AI's free tier), and the weekly recap
+can be shared as a picture.
 
 - **Product plan:** [`docs/PLAN.md`](docs/PLAN.md), the source of truth for features and rules.
 - **Conventions:** [`CLAUDE.md`](CLAUDE.md), how the code, content, commits and PRs are organised.

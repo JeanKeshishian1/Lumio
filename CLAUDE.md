@@ -53,7 +53,9 @@ replaced Lumi the firefly.
 
 ## Fixed decisions (don't revisit without the owner)
 
-- **Single learner.** No multi-user, teams, sharing or social features. Still use
+- **Single learner.** No multi-user, teams, sharing or social features. (The
+  one exception, owner's decision 2026-12-10: the weekly recap can be saved
+  or sent as a picture through the phone's share sheet; nothing is uploaded.) Still use
   Supabase Auth + RLS so data is private. The owner may keep a second account to
   try the app; only emails in `private.allowed_emails` can sign up. Scheduled
   jobs act per profile, never assume exactly one row.
@@ -106,7 +108,7 @@ lib/domain/             PURE rule logic: streak, freezes, ladder, review schedul
                         reminder time picking, XP/levels, progress math, study schedule,
                         weak spots, pace, recap, bloom/costumes, simulator, shame,
                         prank (fake 0%), eggs (dizzy taps, cheat code),
-                        boss battles, mystery question
+                        boss battles, mystery question, recap share card
 lib/learn/, lib/quiz/   learning flow, quiz drawing and grading over content + saved work
 lib/content/            content schema (Zod), loaders, registry.ts, check rules
 lib/supabase/           clients, generated types

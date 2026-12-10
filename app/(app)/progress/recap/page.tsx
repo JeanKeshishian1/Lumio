@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Mascot } from "@/components/fun/Mascot";
+import { ShareRecapCard } from "@/components/progress/ShareRecapCard";
 import { PageHeader } from "@/components/shell/PageHeader";
 import { BackLink } from "@/components/ui/BackLink";
 import { addDays } from "@/lib/domain/dates";
 import { recapHeadline } from "@/lib/domain/recap";
+import { shareCard } from "@/lib/domain/sharecard";
 import { formatMinutes } from "@/lib/domain/schedule";
 import { getRecap } from "@/lib/learn/recap";
 import { seededRandom } from "@/lib/quiz/draw";
@@ -226,6 +228,19 @@ export default async function RecapPage({
           })}
         </ul>
       </section>
+
+      <ShareRecapCard
+        card={shareCard({
+          week: recap.week,
+          studyMinutes: recap.studyMinutes,
+          topicsCompleted: recap.topicsCompleted.length,
+          activeDays: recap.activeDays,
+          quizzes: recap.quizzes,
+          averageScore: recap.averageScore,
+          bestStreak: recap.bestStreak,
+          days: recap.days,
+        })}
+      />
 
       <nav
         aria-label="Other weeks"
