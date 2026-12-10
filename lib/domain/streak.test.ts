@@ -1,10 +1,14 @@
 import { describe, expect, it } from "vitest";
 
+import { addDays } from "./dates";
 import {
+  COMEBACK_DAYS,
   closeDays,
   freezesLeft,
   shownStreak,
   startStreak,
+  streakFuneral,
+  type DayStatus,
   type StreakState,
 } from "./streak";
 
@@ -112,5 +116,61 @@ describe("freezesLeft and shownStreak", () => {
   it("adds today once something counted", () => {
     expect(shownStreak(state, false)).toBe(4);
     expect(shownStreak(state, true)).toBe(5);
+  });
+});
+
+describe("streakFuneral", () => {
+  const today = "2026-12-10";
+  const run = (
+    from: string,
+    statuses: DayStatus[],
+  ): { day: string; status: DayStatus }[] =>
+    statuses.map((status, i) => ({ day: addDays(from, i), status }));
+
+  it("mourns the streak that died yesterday, counting only active days", () => {
+    const days = run("2026-12-03", [
+      "missed",
+      "active",
+      "active",
+      "frozen",
+      "active",
+      "active",
+      "missed",
+    ]);
+    expect(streakFuneral(days, today, 0)).toEqual({
+      lost: 4,
+      diedOn: "2026-12-09",
+      comeback: 0,
+    });
+  });
+  it("tracks the comeback for a few days, up to the goal", () => {
+    const days = run("2026-12-03", [
+      "active",
+      "active",
+      "missed",
+      "active",
+      "active",
+      "active",
+    ]);
+    expect(streakFuneral(days, "2026-12-09", 4)).toEqual({
+      lost: 2,
+      diedOn: "2026-12-05",
+      comeback: COMEBACK_DAYS,
+    });
+    expect(streakFuneral(days, "2026-12-08", 2)?.comeback).toBe(2);
+    expect(streakFuneral(days, "2026-12-10", 5)).toBeUndefined();
+  });
+  it("lets short streaks and repeat misses go quietly", () => {
+    expect(
+      streakFuneral(run("2026-12-07", ["active", "missed"]), today, 0),
+    ).toBeUndefined();
+    expect(
+      streakFuneral(
+        run("2026-12-06", ["active", "active", "missed", "missed"]),
+        today,
+        0,
+      ),
+    ).toBeUndefined();
+    expect(streakFuneral([], today, 0)).toBeUndefined();
   });
 });
