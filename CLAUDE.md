@@ -94,14 +94,14 @@ replaced Lumi the firefly.
 
 ```
 app/(app)/              signed-in screens: Today (page.tsx), learn, review,
-                        progress, me, quick/[id]; nav lives in components/shell/
+                        progress, me, quick/[id], mystery; nav lives in components/shell/
 app/                    root layout, sign-in, auth/confirm, offline, manifest
 components/             UI components (ui/ for primitives, feature folders otherwise)
 lib/domain/             PURE rule logic: streak, freezes, ladder, review schedule,
                         reminder time picking, XP/levels, progress math, study schedule,
                         weak spots, pace, recap, bloom/costumes, simulator, shame,
                         prank (fake 0%), eggs (dizzy taps, cheat code),
-                        boss battles
+                        boss battles, mystery question
 lib/learn/, lib/quiz/   learning flow, quiz drawing and grading over content + saved work
 lib/content/            content schema (Zod), loaders, registry.ts, check rules
 lib/supabase/           clients, generated types

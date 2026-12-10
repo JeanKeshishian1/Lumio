@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { listTopics, SUBJECT_IDS } from "@/lib/content";
 import { badges, type Badge } from "@/lib/domain/badges";
 import { localHour } from "@/lib/domain/dates";
+import { mysteryBonusDays } from "@/lib/domain/mystery";
 import type { ShameFacts } from "@/lib/domain/shame";
 import { levelFor, totalXp, type Level } from "@/lib/domain/xp";
 import { timeZoneOf } from "@/lib/supabase/review";
@@ -89,6 +90,13 @@ export async function getAchievements(): Promise<Achievements | undefined> {
     sectionExamsPassed: passed("section"),
     reviewsCleared: correct(true),
     pomodoros: focus.count ?? 0,
+    mysteryBonuses: mysteryBonusDays(
+      quizzes.map((a) => ({
+        scopeId: a.scope_id,
+        passed: a.passed,
+        finishedAt: a.finished_at,
+      })),
+    ),
   });
 
   const quizHours = quizzes.map((a) =>

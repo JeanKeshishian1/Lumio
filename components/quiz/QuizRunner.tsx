@@ -53,6 +53,7 @@ export function QuizRunner({
   passTitle = "Quiz passed!",
   timeLimitMinutes,
   bossId,
+  oneTry,
 }: {
   items: QuizItem[];
   /** Gets the answers, when the quiz started and how many it asked. */
@@ -68,6 +69,8 @@ export function QuizRunner({
   passTitle?: string;
   timeLimitMinutes?: number;
   bossId?: string;
+  /** A one-go quiz: no new set at the end, and this line on a miss. */
+  oneTry?: string;
 }) {
   const router = useRouter();
   const savage = useSavage();
@@ -180,7 +183,8 @@ export function QuizRunner({
                 ? outcome !== "failed" && outcome?.completed
                   ? "That was the last step: this topic is complete."
                   : "Lovely work."
-                : `You need ${Math.round(PASS_MARK * 100)}% to pass. Read the explanations, then have another go.`}
+                : (oneTry ??
+                  `You need ${Math.round(PASS_MARK * 100)}% to pass. Read the explanations, then have another go.`)}
             </>
           )}
         </p>
@@ -200,25 +204,27 @@ export function QuizRunner({
               See your report
             </Link>
           ) : null}
-          <button
-            type="button"
-            onClick={() => {
-              // A fresh page draws a new set of questions.
-              router.refresh();
-              setAnswers([]);
-              setIndex(0);
-              setDraft(undefined);
-              setChecked(undefined);
-              setOutcome(undefined);
-              setTimeUp(false);
-              setMsLeft(undefined);
-              resetPrank();
-              startedAt.current = new Date().toISOString();
-            }}
-            className="border-border text-accent-strong min-h-11 rounded-full border px-6 font-semibold"
-          >
-            Try another set
-          </button>
+          {oneTry === undefined ? (
+            <button
+              type="button"
+              onClick={() => {
+                // A fresh page draws a new set of questions.
+                router.refresh();
+                setAnswers([]);
+                setIndex(0);
+                setDraft(undefined);
+                setChecked(undefined);
+                setOutcome(undefined);
+                setTimeUp(false);
+                setMsLeft(undefined);
+                resetPrank();
+                startedAt.current = new Date().toISOString();
+              }}
+              className="border-border text-accent-strong min-h-11 rounded-full border px-6 font-semibold"
+            >
+              Try another set
+            </button>
+          ) : null}
           <Link
             href={backHref}
             className="bg-accent text-accent-contrast flex min-h-11 items-center justify-center rounded-full px-6 font-bold"
