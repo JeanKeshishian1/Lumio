@@ -3,6 +3,7 @@ import { LevelCard } from "@/components/fun/LevelCard";
 import { Mascot } from "@/components/fun/Mascot";
 import { MyPapatya } from "@/components/fun/MyPapatya";
 import { StreakCard } from "@/components/fun/StreakCard";
+import { StreakFuneral } from "@/components/fun/StreakFuneral";
 import { SavageCard } from "@/components/savage/SavageCard";
 import { DailyGoalCard } from "@/components/today/DailyGoalCard";
 import { PaceWarningCard } from "@/components/today/PaceWarningCard";
@@ -105,6 +106,7 @@ export default async function TodayPage() {
       ) : null}
       <div className="flex flex-col gap-6 lg:grid lg:grid-cols-2 lg:items-start">
         {roast ? <SavageCard line={roast.line} /> : null}
+        {streak?.funeral ? <StreakFuneral funeral={streak.funeral} /> : null}
         {streak ? <StreakCard streak={streak} /> : null}
 
         {plan &&

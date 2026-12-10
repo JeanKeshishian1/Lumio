@@ -6,7 +6,9 @@ import {
   freezesLeft,
   shownStreak,
   startStreak,
+  streakFuneral,
   type DayStatus,
+  type StreakFuneral,
   type StreakState,
 } from "@/lib/domain/streak";
 
@@ -69,6 +71,8 @@ export type StreakView = {
   todayCounted: boolean;
   /** How yesterday was closed, for the "Papatya used a freeze" card. */
   yesterday: DayStatus | undefined;
+  /** A recently lost streak and the comeback so far (PLAN 3.13). */
+  funeral: StreakFuneral | undefined;
 };
 
 /**
@@ -143,20 +147,32 @@ export async function syncStreak(
     state = closed.state;
   }
 
-  const yesterday = addDays(today, -1);
-  const { data: last } = await supabase
+  // Recent closed days: yesterday for the freeze note, and the run before
+  // the latest miss for the streak funeral (PLAN 3.13). Frozen days stretch
+  // a streak a little, so this reaches well past the longest one.
+  const { data: recent, error: recentError } = await supabase
     .from("streak_days")
-    .select("status")
+    .select("local_date, status")
     .eq("user_id", userId)
-    .eq("local_date", yesterday)
-    .maybeSingle();
+    .gte("local_date", addDays(today, -(state.longest + 120)))
+    .order("local_date", { ascending: false });
+  if (recentError) {
+    throw new Error(`Loading streak days failed: ${recentError.message}`);
+  }
+  const days = (recent ?? []).map((row) => ({
+    day: row.local_date,
+    status: row.status as DayStatus,
+  }));
+  const yesterday = addDays(today, -1);
   const todayCounted = counted.has(today);
+  const shown = shownStreak(state, todayCounted);
   return {
-    shown: shownStreak(state, todayCounted),
-    longest: Math.max(state.longest, shownStreak(state, todayCounted)),
+    shown,
+    longest: Math.max(state.longest, shown),
     freezesLeft: freezesLeft(state, today),
     todayCounted,
-    yesterday: (last?.status as DayStatus | undefined) ?? undefined,
+    yesterday: days.find((d) => d.day === yesterday)?.status,
+    funeral: streakFuneral(days, today, shown),
   };
 }
 

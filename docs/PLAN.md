@@ -560,6 +560,12 @@ guilt trip outside savage mode.
   picks it and tells the learner) puts a spinning daisy on every button for
   24 hours on that device (`components/fun/DaisyDay.tsx`, `html.daisy-day` in
   `app/globals.css`). The search page shows a card to turn them off or on.
+- **Streak funeral** (`streakFuneral` in `lib/domain/streak.ts`,
+  `components/fun/StreakFuneral.tsx`): when a day closes as missed and the
+  streak before it had 2 or more active days, Today shows a tiny tombstone,
+  "Here lies the N-day streak", for 4 days after the miss, with a comeback
+  challenge: study 3 days in a row. Once done, the card says "Back from the
+  dead". A second miss in a row buries the funeral too.
 
 ---
 
@@ -858,7 +864,7 @@ Approved by the owner on 2026-12-10. Same rules as 8.1; one PR each.
 | S-1 | `feat(fun): Papatya moods: asleep, sunglasses, wilting when the streak is in danger` (3.7) |
 | S-2 | `feat(fun): rare fake 0% screen after a great quiz` (3.13) |
 | S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` (3.13) |
-| S-4 | `feat(streak): streak funeral and comeback challenge` |
+| S-4 | `feat(streak): streak funeral and comeback challenge` (3.13) |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.

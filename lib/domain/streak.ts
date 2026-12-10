@@ -89,3 +89,51 @@ export function closeDays(
 export function shownStreak(state: StreakState, todayCounted: boolean): number {
   return state.current + (todayCounted ? 1 : 0);
 }
+
+/** The comeback challenge after a streak dies: this many days in a row. */
+export const COMEBACK_DAYS = 3;
+/** The funeral card stays up this many days after the streak died. */
+export const FUNERAL_SHOWN_DAYS = 4;
+/** Shorter streaks die quietly. */
+export const FUNERAL_MIN_STREAK = 2;
+
+export type StreakFuneral = {
+  /** How long the streak was when it died. */
+  lost: number;
+  /** The day it was missed. */
+  diedOn: LocalDate;
+  /** Days of the comeback so far (the streak shown now), up to the goal. */
+  comeback: number;
+};
+
+/**
+ * The streak funeral (PLAN 3.13): when a closed day was "missed" in the
+ * last few days and the streak before it was long enough to mourn. The
+ * lost streak counts the active days before the miss; frozen days hold it
+ * and add nothing. `days` are closed days in any order (from `streak_days`).
+ */
+export function streakFuneral(
+  days: readonly { day: LocalDate; status: DayStatus }[],
+  today: LocalDate,
+  shown: number,
+): StreakFuneral | undefined {
+  const status = new Map(days.map((d) => [d.day, d.status]));
+  let diedOn: LocalDate | undefined;
+  for (let back = 1; back <= FUNERAL_SHOWN_DAYS; back += 1) {
+    const day = addDays(today, -back);
+    if (status.get(day) === "missed") {
+      diedOn = day;
+      break;
+    }
+  }
+  if (!diedOn) return undefined;
+
+  let lost = 0;
+  for (let day = addDays(diedOn, -1); ; day = addDays(day, -1)) {
+    const s = status.get(day);
+    if (s === "active") lost += 1;
+    else if (s !== "frozen") break;
+  }
+  if (lost < FUNERAL_MIN_STREAK) return undefined;
+  return { lost, diedOn, comeback: Math.min(shown, COMEBACK_DAYS) };
+}
