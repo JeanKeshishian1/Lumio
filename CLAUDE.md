@@ -60,12 +60,17 @@ replaced Lumi the firefly.
 - **Content is pre-generated and fixed.** Explanations, flashcards, exercises and
   questions are written ahead of time from the YSMU PDFs and committed under
   `content/`. **No AI/LLM calls at runtime**, and no AI SDK dependency in the app.
-  The one exception (owner's decision, 2026-12-08) is **Ask Papatya**, a
-  question box on topic pages: it calls Cloudflare Workers AI through the
-  Worker's `AI` binding, on the **free tier only** (10,000 neurons a day, no
-  keys, nothing paid), with a daily question limit per learner
-  (`lib/ask/prompt.ts`, `ask_log` table). Lessons, cards and quizzes stay
-  pre-written; never use AI anywhere else or switch to a paid model.
+  There are exactly two exceptions (owner's decisions), both calling
+  Cloudflare Workers AI through the Worker's `AI` binding on the **free tier
+  only** (10,000 neurons a day shared, no keys, nothing paid), each with a
+  daily limit per learner counted before the model is called:
+  **Ask Papatya** (2026-12-08), a question box on topic pages
+  (`lib/ask/prompt.ts`, `ask_log` table, 30 a day), and **Photo cards**
+  (2026-12-10), which turn a photo of the learner's own notes into
+  flashcards they check and keep (`lib/photo/cards.ts`, `photo_scans` and
+  `photo_cards` tables, 5 photos a day, the photo is never stored). Lessons,
+  cards and quizzes stay pre-written; never use AI anywhere else or switch
+  to a paid model.
 - **Stack:** Next.js (App Router) + TypeScript (strict) + Tailwind CSS + Supabase
   (Postgres, Auth) + Web Push (VAPID). Deployed on **Cloudflare Workers** via the
   OpenNext adapter (`@opennextjs/cloudflare`); scheduled jobs run as Cloudflare
@@ -110,6 +115,7 @@ lib/search/, lib/audio/, lib/feel/, lib/notes/, lib/fun/
                         1.1 features: search, read-aloud, vibration, notes, costume
 lib/savage/             savage mode: picking and filling lines (words in content/)
 lib/ask/                Ask Papatya: prompt, answer reading, Workers AI binding
+lib/photo/              photo cards: photo check, vision prompt, reading cards
 content/                syllabus.json, PROMPT.md, biology/ and chemistry/ topic files,
                         quizzes/ (ladder banks and section exams), figures/ (SVGs),
                         savage-lines.ts (every savage mode line, owner-edited)
