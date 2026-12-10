@@ -16,7 +16,8 @@ your study habits; on by default, off in Me) and Ask Papatya, a question box
 on each topic that runs on Cloudflare Workers AI's free tier.
 
 Version 1.2 (December 2026) turns section and mock exams into boss battles
-and adds a daily mystery question with bonus XP.
+and adds a daily mystery question with bonus XP and photo cards (flashcards
+from a photo of your notes, on Workers AI's free tier).
 
 - **Product plan:** [`docs/PLAN.md`](docs/PLAN.md), the source of truth for features and rules.
 - **Conventions:** [`CLAUDE.md`](CLAUDE.md), how the code, content, commits and PRs are organised.
@@ -76,6 +77,12 @@ each learner to 30 questions a day (the `ask_log` table) to stay inside the
 free 10,000 neurons a day. Locally, `npm run dev` reaches Workers AI only
 after `npx wrangler login` and with `CLOUDFLARE_REMOTE_BINDINGS=on` set;
 otherwise the card says Papatya can't answer right now.
+
+Photo cards (Review, Photo cards) use the same binding with a vision model
+from the free plan: the learner photographs their notes, the browser shrinks
+the photo, and Papatya drafts up to 12 flashcards to check, edit and keep. 5
+photos a learner a day (the `photo_scans` table); photos are never stored,
+only the kept cards (`photo_cards`).
 
 ### Savage mode lines
 
@@ -174,6 +181,7 @@ lib/notes/      finding highlighted words in a lesson
 lib/fun/        the chosen costume, saved in the browser
 lib/savage/     picking and filling savage mode lines (Today, push, recap)
 lib/ask/        Ask Papatya's prompt, answer reading and the Workers AI binding
+lib/photo/      photo cards: checking the photo, the vision prompt, reading the cards
 lib/reminders/  picks the small task a reminder opens and writes its message
 docs/PLAN.md    product and build plan
 .github/        CI workflow and PR template

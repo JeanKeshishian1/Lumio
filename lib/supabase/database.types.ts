@@ -68,6 +68,53 @@ export type Database = {
         };
         Relationships: [];
       };
+      photo_cards: {
+        Row: {
+          back: string;
+          created_at: string;
+          front: string;
+          id: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          back: string;
+          created_at?: string;
+          front: string;
+          id?: string;
+          user_id?: string;
+        };
+        Update: {
+          back?: string;
+          created_at?: string;
+          front?: string;
+          id?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
+      photo_scans: {
+        Row: {
+          id: string;
+          local_date: string;
+          scanned_at: string;
+          user_id: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          id?: string;
+          local_date: string;
+          scanned_at?: string;
+          user_id?: string;
+        };
+        Update: {
+          id?: string;
+          local_date?: string;
+          scanned_at?: string;
+          user_id?: string;
+        };
+        Relationships: [];
+      };
       pomodoro_sessions: {
         Row: {
           finished_at: string;

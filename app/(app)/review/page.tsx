@@ -82,6 +82,20 @@ export default async function ReviewPage() {
             Highlights and notes from your lessons, all in one place.
           </span>
         </Link>
+        <Link
+          href="/review/photo"
+          className="rounded-card bg-surface shadow-card flex min-h-11 flex-col gap-1 p-5"
+        >
+          <span className="flex items-center justify-between gap-3">
+            <span className="text-lg font-bold">Photo cards</span>
+            <span aria-hidden="true" className="text-accent-strong font-bold">
+              →
+            </span>
+          </span>
+          <span className="text-muted text-sm">
+            Snap a page of your notes and Papatya turns it into flashcards.
+          </span>
+        </Link>
       </div>
     </>
   );

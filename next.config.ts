@@ -4,6 +4,12 @@ import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 // cacheComponents and partialPrefetching (create-next-app defaults) are left
 // off: the Cloudflare Workers runtime hangs on them with OpenNext today.
 const nextConfig: NextConfig = {
+  experimental: {
+    // Photo-to-flashcard (PLAN 3.14) sends one resized photo as a data URL
+    // (at most 2,000,000 characters, lib/photo/cards.ts); the default 1 MB
+    // is too tight for that.
+    serverActions: { bodySizeLimit: "3mb" },
+  },
   turbopack: {
     rules: {
       "*.css": {

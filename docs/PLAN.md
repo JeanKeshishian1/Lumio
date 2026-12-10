@@ -13,7 +13,7 @@ Status: plan only. No app code yet. See `CLAUDE.md` for conventions.
 | Topic | Decision |
 |---|---|
 | Users | One learner, plus the owner's own account to try the app (separate progress, no access to the learner's data). No multi-tenant features, no social features. |
-| Content | Generated from the two YSMU PDFs **ahead of time**, reviewed, committed to the repo and kept fixed. No live AI calls at runtime. |
+| Content | Generated from the two YSMU PDFs **ahead of time**, reviewed, committed to the repo and kept fixed. No live AI calls at runtime, except Ask Papatya and photo cards on Workers AI's free tier (3.12, 3.14). |
 | Stack | Next.js (App Router, TypeScript) + Tailwind CSS + Supabase (Postgres, Auth). Deployed on Cloudflare Workers with the OpenNext adapter (`@opennextjs/cloudflare`); scheduled jobs use Cloudflare Cron Triggers. Installable PWA with Web Push. |
 | Look | Pastel, soothing, simple, line-illustration style. Light and dark modes. Learner-selectable accent color. |
 
@@ -517,7 +517,8 @@ Features the owner picked after the first release (December 2026), one PR each
   identity jokes, nothing about the learner's body or health.
 - **Ask Papatya** (row 1.1-10, built last): an "Ask Papatya" card under the
   key points of every topic opens a small chat about that topic. The owner
-  approved it as the only runtime AI in the app, on the condition that it
+  approved it as the first runtime AI in the app (photo cards, 3.14, is the
+  second and last), on the condition that it
   costs nothing: it uses the Worker's Workers AI binding (`AI` in
   wrangler.jsonc, no API key) with `@cf/google/gemma-4-26b-a4b-it` (thinking
   off), falling back to `@cf/meta/llama-3.1-8b-instruct-fp8-fast` when it
@@ -599,6 +600,23 @@ All of them are free to run.
   answer; wrong joins the mistakes notebook as any miss does. It is saved
   as a `quick` attempt with scope `mystery.<yyyymmdd>`, so no migration;
   XP counts the days whose first mystery attempt passed.
+- **Photo cards** (row 1.2-3, owner's decision 2026-12-10): Review, Photo
+  cards (`/review/photo`) lets the learner take or pick a photo of their own
+  notes; Papatya drafts up to 12 flashcards from it, which the learner checks,
+  edits or removes before keeping them. Kept cards are listed there (delete
+  any) and practised as a deck; they are the learner's own, so they are not
+  part of spaced review or XP. This is the **second and last runtime AI
+  exception** after Ask Papatya, under the same condition: free only. The
+  browser shrinks the photo to 1280 px (JPEG) and sends it as a data URL
+  (JPEG, PNG or WebP, at most 2,000,000 characters; Server Actions accept 3
+  MB) to the Worker's `AI` binding, trying `@cf/google/gemma-4-26b-a4b-it`
+  (vision, thinking off) and then `@cf/meta/llama-4-scout-17b-16e-instruct`,
+  both on the Workers Free plan. The prompt asks for JSON cards only from
+  what the notes say; the answer's first JSON list is read and tidied
+  (`lib/photo/cards.ts`). Each learner gets **5 photos a day** in their zone,
+  a few hundred neurons each, counted in `photo_scans` (the day only)
+  before the model is called. The photo is never stored; only kept cards
+  are, in `photo_cards` (RLS: the learner reads and changes only their own).
 
 ---
 
@@ -723,6 +741,9 @@ system) and are validated and cached on first load (`loadTopic`, `loadQuizBank`)
 | `reminders` | id, local_date, kind (daily/saver/recap), send_at (UTC), sent_at, skipped_at, item_id, url, done_at |
 | `pomodoro_sessions` | started_at (PK with user), minutes, topic_id, finished_at (finished focus sessions only) |
 | `lesson_notes` | id, topic_id, part, quote (highlighted words, nullable), body (note, nullable), created_at, updated_at |
+| `ask_log` | id, topic_id, local_date, asked_at (Ask Papatya's daily limit; no words kept) |
+| `photo_scans` | id, local_date, scanned_at (photo cards' daily limit; no image kept) |
+| `photo_cards` | id, front, back, created_at (flashcards the learner kept from photos) |
 
 Progress percentages are computed, not stored (`lib/domain/progress.ts`):
 - topic = steps done / steps (explanation, exercises if it has calculations, quiz);
@@ -907,6 +928,7 @@ Same rules as 8.1. Features are described in 3.14.
 |---|---|
 | 1.2-1 | `feat(boss): boss battles on section and mock exams` |
 | 1.2-2 | `feat(mystery): daily mystery question with bonus XP` |
+| 1.2-3 | `feat(photo): flashcards from a photo of notes, on Workers AI's free tier` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.
