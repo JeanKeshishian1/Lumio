@@ -543,6 +543,17 @@ Features the owner picked after the first release (December 2026), one PR each
   key press. It lives in the app shell, so changing screens doesn't replay it
   (`components/feel/OpeningSong.tsx`, `lib/feel/opening-song.ts`).
 
+### 3.13 Silly stuff and pranks
+
+Approved by the owner on 2026-12-10 (roadmap 8.3). Light jokes, never a
+guilt trip outside savage mode.
+
+- **Fake 0%** (`lib/domain/prank.ts`, `components/fun/usePrank.ts`): after a
+  quiz scoring 90% or more, with a 15% chance and at most once every 3 days
+  per device, the result shows 0% and a wilting Papatya for 2 seconds, then
+  "Just kidding!" with the real score, a party hat and confetti (no confetti
+  with reduced motion). A perfect score otherwise shows Papatya in sunglasses.
+
 ---
 
 ## 4. UI and theme system
@@ -838,7 +849,7 @@ Approved by the owner on 2026-12-10. Same rules as 8.1; one PR each.
 | # | PR |
 |---|---|
 | S-1 | `feat(fun): Papatya moods: asleep, sunglasses, wilting when the streak is in danger` (3.7) |
-| S-2 | `feat(fun): rare fake 0% screen after a great quiz` |
+| S-2 | `feat(fun): rare fake 0% screen after a great quiz` (3.13) |
 | S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` |
 | S-4 | `feat(streak): streak funeral and comeback challenge` |
 
