@@ -1,7 +1,7 @@
 /**
  * Easter eggs (PLAN 3.13). Pure: callers pass the time.
  *
- * - Tap Papatya 10 times quickly and it gets dizzy.
+ * - Tap Papatya 3 times quickly and it gets dizzy.
  * - Search for the cheat code and every button is a daisy for a day.
  * - On April 1 (the learner's date) the whole app is upside down, until
  *   the learner flips it back.
@@ -20,7 +20,7 @@ export const CHEAT_CODE = "tsantsratsa";
 export const DAISY_DAY_MS = 24 * 60 * 60 * 1000;
 
 /** Taps it takes to make Papatya dizzy. */
-export const DIZZY_TAPS = 10;
+export const DIZZY_TAPS = 3;
 /** A longer pause between taps starts the count again. */
 export const TAP_GAP_MS = 1_200;
 /** How long Papatya stays dizzy. */
