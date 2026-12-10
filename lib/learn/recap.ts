@@ -16,6 +16,8 @@ export type RecapView = Recap & {
   previousMinutes: number;
   subjects: (SubjectPlanView & { catchUp?: CatchUp })[];
   streak: number;
+  /** The longest streak so far, for the share card. */
+  bestStreak: number;
   isThisWeek: boolean;
 };
 
@@ -99,6 +101,7 @@ export async function getRecap(date?: string): Promise<RecapView | undefined> {
       catchUp: catchUpPlan(s, today, plan.settings.weekly),
     })),
     streak: streak?.shown ?? 0,
+    bestStreak: streak?.longest ?? 0,
     isThisWeek: week.end >= today,
   };
 }

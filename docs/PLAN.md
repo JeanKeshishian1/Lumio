@@ -617,6 +617,17 @@ All of them are free to run.
   a few hundred neurons each, counted in `photo_scans` (the day only)
   before the model is called. The photo is never stored; only kept cards
   are, in `photo_cards` (RLS: the learner reads and changes only their own).
+- **Shareable recap card** (row 1.2-4): the weekly recap (3.12) ends with
+  "Share your week", a 1080 × 1350 picture drawn in the browser on a canvas:
+  Papatya, the week's dates, study time, topics finished, days studied (of
+  7), quizzes with their average, the best streak, the week's days as dots
+  and a cheerful line to match (`lib/domain/sharecard.ts`,
+  `components/progress/ShareRecapCard.tsx`). Colours and fonts are read from
+  the theme tokens, so it follows the accent and light or dark mode. Share
+  opens the phone's share sheet with the image (where the browser can share
+  files); Save image downloads the PNG. Nothing is uploaded, and savage mode
+  roasts are never on it, since the picture can leave the app. This is the
+  only "sharing" in Papatya: there are still no in-app social features.
 
 ---
 
@@ -929,6 +940,7 @@ Same rules as 8.1. Features are described in 3.14.
 | 1.2-1 | `feat(boss): boss battles on section and mock exams` |
 | 1.2-2 | `feat(mystery): daily mystery question with bonus XP` |
 | 1.2-3 | `feat(photo): flashcards from a photo of notes, on Workers AI's free tier` |
+| 1.2-4 | `feat(recap): a shareable picture of the weekly recap` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.
