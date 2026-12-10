@@ -19,6 +19,7 @@ describe("isCheatCode", () => {
     expect(
       isCheatCode(`${CHEAT_CODE.slice(0, 3)} ${CHEAT_CODE.slice(3)}`),
     ).toBe(true);
+    expect(isCheatCode("TsantsRatsa")).toBe(true);
     expect(isCheatCode("mitochondria")).toBe(false);
     expect(isCheatCode("")).toBe(false);
   });

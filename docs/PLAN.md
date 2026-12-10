@@ -557,7 +557,7 @@ guilt trip outside savage mode.
 - **Easter eggs** (`lib/domain/eggs.ts`): Papatya on Today wiggles when tapped,
   and 10 quick taps (under 1.2 s apart) make it dizzy for 4 seconds: spiral
   eyes, stars, a wobble. **Cheat code**: searching for `CHEAT_CODE` (in
-  `lib/domain/eggs.ts`, default `daisyday`, case and spaces ignored; the owner
+  `lib/domain/eggs.ts`, set to `tsantsratsa` by the owner on 2026-12-10, any letter case, spaces ignored; the owner
   picks it and tells the learner) puts a spinning daisy on every button for
   24 hours on that device (`components/fun/DaisyDay.tsx`, `html.daisy-day` in
   `app/globals.css`). The search page shows a card to turn them off or on.
