@@ -26,7 +26,9 @@ export type MascotMood =
   /** Sunglasses on: a perfect quiz today. */
   | "cool"
   /** Fast asleep in a nightcap, after the learner's midnight. */
-  | "asleep";
+  | "asleep"
+  /** Spiral eyes and stars: tapped 10 times (an easter egg, PLAN 3.13). */
+  | "dizzy";
 
 /** From the learner's midnight until this hour, Papatya is asleep. */
 export const ASLEEP_UNTIL_HOUR = 5;

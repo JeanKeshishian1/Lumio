@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import { CheatCode } from "@/components/fun/CheatCode";
 import { Mascot } from "@/components/fun/Mascot";
 import { Highlighted } from "@/components/search/Highlighted";
 import { SearchForm } from "@/components/search/SearchForm";
 import { BackLink } from "@/components/ui/BackLink";
 import { PageHeader } from "@/components/shell/PageHeader";
+import { isCheatCode } from "@/lib/domain/eggs";
 import { getSearchDocs } from "@/lib/search/docs";
 import { queryWords, searchTopics } from "@/lib/search/search";
 
@@ -16,7 +18,9 @@ export default async function SearchPage({
 }: PageProps<"/search">) {
   const raw = (await searchParams).q;
   const query = (Array.isArray(raw) ? raw[0] : (raw ?? "")).slice(0, 100);
-  const words = queryWords(query);
+  // The cheat code (PLAN 3.13) is a search that finds daisies, not topics.
+  const cheat = isCheatCode(query);
+  const words = cheat ? [] : queryWords(query);
   const hits = words.length ? searchTopics(await getSearchDocs(), query) : [];
 
   return (
@@ -27,7 +31,9 @@ export default async function SearchPage({
       </PageHeader>
       <SearchForm query={query} autoFocus={!query} />
 
-      {!words.length ? (
+      {cheat ? (
+        <CheatCode />
+      ) : !words.length ? (
         query ? (
           <p className="text-muted">Type at least two letters.</p>
         ) : null
