@@ -567,6 +567,11 @@ guilt trip outside savage mode.
   "Here lies the N-day streak", for 4 days after the miss, with a comeback
   challenge: study 3 days in a row. Once done, the card says "Back from the
   dead". A second miss in a row buries the funeral too.
+- **April 1 flip** (`upsideDown` in `lib/domain/eggs.ts`,
+  `components/fun/AprilFlip.tsx`): on April 1 in the learner's zone the whole
+  app shows upside down (`html.upside-down` in `app/globals.css`), with an
+  upright "Flip me back" button that keeps it normal for the rest of that day
+  on the device. Approved by the owner on 2026-12-10, with the button.
 
 ### 3.14 Version 1.2
 Features the owner picked on 2026-12-10, one PR each (roadmap 8.4). Weak-spot
@@ -930,6 +935,7 @@ Approved by the owner on 2026-12-10. Same rules as 8.1; one PR each.
 | S-2 | `feat(fun): rare fake 0% screen after a great quiz` (3.13) |
 | S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` (3.13) |
 | S-4 | `feat(streak): streak funeral and comeback challenge` (3.13) |
+| S-5 | `feat(fun): April 1 upside-down app with a flip-back button` (3.13) |
 
 ### 8.4 Version 1.2 roadmap
 

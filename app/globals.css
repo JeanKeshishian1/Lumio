@@ -608,3 +608,15 @@ html.daisy-day :is(button, a.rounded-full):not(.no-daisy)::before {
     transform: rotate(-8deg);
   }
 }
+
+/* April Fools' Day (components/fun/AprilFlip.tsx): the whole page turns
+   upside down, with a short spin in unless motion is reduced. */
+html.upside-down .app-flip {
+  rotate: 180deg;
+  animation: app-flip-in 900ms ease-out;
+}
+@keyframes app-flip-in {
+  from {
+    rotate: 0deg;
+  }
+}

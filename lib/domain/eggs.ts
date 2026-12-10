@@ -3,7 +3,11 @@
  *
  * - Tap Papatya 10 times quickly and it gets dizzy.
  * - Search for the cheat code and every button is a daisy for a day.
+ * - On April 1 (the learner's date) the whole app is upside down, until
+ *   the learner flips it back.
  */
+
+import { localDate, type LocalDate } from "./dates";
 
 /**
  * The cheat code, typed in the search box. The owner picks it and tells
@@ -44,4 +48,22 @@ export function countTap(
 ): number {
   if (!previous || now - previous.at > TAP_GAP_MS) return 1;
   return previous.count + 1;
+}
+
+/** Whether `today` (a learner's local date) is April Fools' Day. */
+export function isAprilFools(today: LocalDate): boolean {
+  return today.slice(5) === "04-01";
+}
+
+/**
+ * Whether the app shows upside down at `now`: on the learner's April 1,
+ * unless the learner flipped it back that day (`flippedBackOn`).
+ */
+export function upsideDown(
+  now: Date,
+  timeZone: string,
+  flippedBackOn: string | null,
+): boolean {
+  const today = localDate(now, timeZone);
+  return isAprilFools(today) && flippedBackOn !== today;
 }
