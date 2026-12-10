@@ -180,7 +180,7 @@ before using an API you're unsure of; some APIs differ from older versions.
 
 ## Working agreements
 
-- Follow the PR roadmap in `docs/PLAN.md` (8.1, and 8.2 for version 1.1). One feature per PR, small and
+- Follow the PR roadmap in `docs/PLAN.md` (8.1, 8.2 for version 1.1, 8.3 for the silly extras). One feature per PR, small and
   reviewable; link the plan section it implements in the PR body.
 - **Branches:** `feat/<short-name>`, `fix/...`, `content/<section>`, `chore/...`, `docs/...`.
   Claude's cloud sessions can only push `claude/...` branches, so their PRs

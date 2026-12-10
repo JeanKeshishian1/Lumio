@@ -43,6 +43,20 @@ export async function getTodayHeader(now = new Date()) {
         .maybeSingle()
     : { data: null };
 
+  // A perfect quiz today puts Papatya's sunglasses on (PLAN 3.7). One-question
+  // reminders don't count; a day back in UTC covers every zone.
+  const { data: perfect } = supabase
+    ? await supabase
+        .from("quiz_attempts")
+        .select("finished_at")
+        .neq("kind", "quick")
+        .gte("score", 1)
+        .gte("finished_at", new Date(now.getTime() - 86_400_000).toISOString())
+    : { data: null };
+  const perfectQuizToday = (perfect ?? []).some(
+    (row) => localDate(new Date(row.finished_at), zone) === today,
+  );
+
   const exams: ExamCountdown[] = data
     ? [
         {
@@ -60,8 +74,12 @@ export async function getTodayHeader(now = new Date()) {
       ].filter((exam) => exam.days >= 0)
     : [];
 
+  const hour = localHour(now, zone);
   return {
-    greeting: greeting(localHour(now, zone)),
+    greeting: greeting(hour),
+    /** The hour on the learner's clock. */
+    hour,
+    perfectQuizToday,
     dateLabel: new Intl.DateTimeFormat("en-GB", {
       timeZone: zone,
       weekday: "long",

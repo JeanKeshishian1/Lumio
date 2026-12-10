@@ -13,24 +13,50 @@ export function greeting(hour: number): string {
 }
 
 /**
- * Papatya's mood: glowing once today counts, wrapped in a blanket the day
- * after a freeze, sleepy while nothing is done yet. (The party hat shows
- * on level-ups and badges, from the celebration.)
+ * Papatya's mood (PLAN 3.7). The party hat shows on level-ups and badges,
+ * from the celebration; everything else comes from `mascotMood`.
  */
 export type MascotMood =
   | "glowing"
   | "sleepy"
   | "blanket"
   | "party"
-  /** Savage mode (PLAN 3.12): drooping, when nothing is done today. */
-  | "wilting";
+  /** Drooping: nothing done and the streak is in danger (or savage mode). */
+  | "wilting"
+  /** Sunglasses on: a perfect quiz today. */
+  | "cool"
+  /** Fast asleep in a nightcap, after the learner's midnight. */
+  | "asleep";
 
-export function mascotMood(
-  todayCounted: boolean,
-  yesterday: DayStatus | undefined,
-): MascotMood {
-  if (todayCounted) return "glowing";
-  if (yesterday === "frozen") return "blanket";
+/** From the learner's midnight until this hour, Papatya is asleep. */
+export const ASLEEP_UNTIL_HOUR = 5;
+/** From this hour, an unfinished day with a streak to lose wilts Papatya. */
+export const DANGER_FROM_HOUR = 18;
+
+/**
+ * Papatya's mood on Today, first match wins: asleep after the learner's
+ * midnight; sunglasses after a perfect quiz today; glowing once today
+ * counts; wilting while the streak is in danger (evening, nothing done,
+ * a streak to lose) or when savage mode says so; a blanket the day after
+ * a freeze; otherwise sleepy.
+ */
+export function mascotMood(day: {
+  /** The hour on the learner's clock. */
+  hour: number;
+  todayCounted: boolean;
+  yesterday: DayStatus | undefined;
+  /** The streak shown now. */
+  streak: number;
+  perfectQuizToday?: boolean;
+  /** Savage mode wants Papatya to wilt. */
+  savageWilting?: boolean;
+}): MascotMood {
+  if (day.hour < ASLEEP_UNTIL_HOUR) return "asleep";
+  if (day.perfectQuizToday) return "cool";
+  if (day.todayCounted) return "glowing";
+  if (day.savageWilting) return "wilting";
+  if (day.streak > 0 && day.hour >= DANGER_FROM_HOUR) return "wilting";
+  if (day.yesterday === "frozen") return "blanket";
   return "sleepy";
 }
 

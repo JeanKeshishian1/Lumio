@@ -14,13 +14,46 @@ describe("greeting", () => {
 });
 
 describe("mascotMood", () => {
+  const day = {
+    hour: 12,
+    todayCounted: false,
+    yesterday: undefined,
+    streak: 0,
+  } as const;
   it("glows once today counts, whatever yesterday was", () => {
-    expect(mascotMood(true, "frozen")).toBe("glowing");
+    expect(
+      mascotMood({ ...day, todayCounted: true, yesterday: "frozen" }),
+    ).toBe("glowing");
   });
   it("wears a blanket after a freeze, else sleeps", () => {
-    expect(mascotMood(false, "frozen")).toBe("blanket");
-    expect(mascotMood(false, "active")).toBe("sleepy");
-    expect(mascotMood(false, undefined)).toBe("sleepy");
+    expect(mascotMood({ ...day, yesterday: "frozen" })).toBe("blanket");
+    expect(mascotMood({ ...day, yesterday: "active", streak: 4 })).toBe(
+      "sleepy",
+    );
+    expect(mascotMood(day)).toBe("sleepy");
+  });
+  it("falls asleep from the learner's midnight until 5", () => {
+    expect(mascotMood({ ...day, hour: 0, todayCounted: true })).toBe("asleep");
+    expect(mascotMood({ ...day, hour: 4, perfectQuizToday: true })).toBe(
+      "asleep",
+    );
+    expect(mascotMood({ ...day, hour: 5 })).toBe("sleepy");
+  });
+  it("wears sunglasses after a perfect quiz today", () => {
+    expect(
+      mascotMood({ ...day, todayCounted: true, perfectQuizToday: true }),
+    ).toBe("cool");
+  });
+  it("wilts in the evening when a streak is in danger", () => {
+    expect(mascotMood({ ...day, hour: 17, streak: 3 })).toBe("sleepy");
+    expect(mascotMood({ ...day, hour: 18, streak: 3 })).toBe("wilting");
+    expect(mascotMood({ ...day, hour: 23, streak: 0 })).toBe("sleepy");
+    expect(
+      mascotMood({ ...day, hour: 21, streak: 3, todayCounted: true }),
+    ).toBe("glowing");
+  });
+  it("wilts any time savage mode asks", () => {
+    expect(mascotMood({ ...day, savageWilting: true })).toBe("wilting");
   });
 });
 
