@@ -260,9 +260,13 @@ under Me, Reminders (`/me/reminders`).
   until hint use is saved. Level-ups and new badges are celebrated once per
   device (Today and Me).
 - **Mascot "Papatya"**: an original pastel daisy in line-art style that shares the
-  app's name (Papatya is Turkish for daisy; until 2026-12-08 the mascot was Lumi the firefly). Moods: beaming
-  (streak alive), sleepy (nothing done yet today), wrapped in a blanket (freeze used),
-  party hat (badge/level). Appears on Today, results screens and empty states.
+  app's name (Papatya is Turkish for daisy; until 2026-12-08 the mascot was Lumi the firefly). Moods, first match wins
+  (`mascotMood` in `lib/domain/today.ts`, on the learner's clock): fast asleep in a
+  nightcap from midnight until 5; sunglasses after a perfect quiz today (score 100%,
+  one-question reminders don't count); beaming once today counts; wilting from 18:00
+  when nothing is done and there is a streak to lose (or any time savage mode says
+  so); wrapped in a blanket the day after a freeze; sleepy otherwise. Party hat on
+  badges and level-ups. Appears on Today, results screens and empty states.
 
 ### 3.8 Today screen (home)
 Inspired by the warm "summary card" reference:
@@ -826,6 +830,17 @@ Same rules as 8.1. Features are described in 3.12.
 | 1.1-12 | `feat(savage): savage mode, on by default` |
 
 Ask Papatya (1.1-10) is built last.
+
+### 8.3 Silly stuff and pranks
+
+Approved by the owner on 2026-12-10. Same rules as 8.1; one PR each.
+
+| # | PR |
+|---|---|
+| S-1 | `feat(fun): Papatya moods: asleep, sunglasses, wilting when the streak is in danger` (3.7) |
+| S-2 | `feat(fun): rare fake 0% screen after a great quiz` |
+| S-3 | `feat(fun): easter eggs: dizzy Papatya and the daisy cheat code` |
+| S-4 | `feat(streak): streak funeral and comeback challenge` |
 
 Domain rules (streak, ladder, review, schedule, XP) arrive in the PR that first
 needs them, as a pure module in `lib/domain/` with its tests in the same PR.

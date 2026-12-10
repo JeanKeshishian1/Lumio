@@ -16,6 +16,8 @@ const LABELS: Record<MascotMood, string> = {
   blanket: `${MASCOT_NAME} the daisy, cosy under a blanket`,
   party: `${MASCOT_NAME} the daisy, wearing a party hat`,
   wilting: `${MASCOT_NAME} the daisy, wilting and sulking`,
+  cool: `${MASCOT_NAME} the daisy, wearing sunglasses after a perfect quiz`,
+  asleep: `${MASCOT_NAME} the daisy, fast asleep in a nightcap`,
 };
 
 /** Petal angles, evenly spread around the face. */
@@ -41,15 +43,20 @@ export function Mascot({
 }) {
   // Each petal's centre, so its inner end tucks under the face.
   const petalCenter = 52 - 11 - bloom.petalLength;
-  const bright = mood === "glowing" || mood === "party";
-  const eyesClosed = mood === "sleepy";
+  const bright = mood === "glowing" || mood === "party" || mood === "cool";
+  const asleep = mood === "asleep";
+  const eyesClosed = mood === "sleepy" || asleep;
   const wilting = mood === "wilting";
-  // A sleepy daisy lets its head droop a little; a wilting one hangs it.
-  const head = eyesClosed
-    ? "rotate(-14 60 52)"
-    : wilting
-      ? "rotate(34 60 86)"
-      : undefined;
+  const cool = mood === "cool";
+  // A sleepy daisy lets its head droop a little, an asleep one more; a
+  // wilting one hangs it.
+  const head = asleep
+    ? "rotate(-24 60 52)"
+    : eyesClosed
+      ? "rotate(-14 60 52)"
+      : wilting
+        ? "rotate(34 60 86)"
+        : undefined;
   return (
     <svg
       viewBox="0 0 120 120"
@@ -111,7 +118,22 @@ export function Mascot({
           />
         ))}
         <circle cx="60" cy="52" r="14" className="fill-flame-core" />
-        {eyesClosed ? (
+        {cool ? (
+          <>
+            {/* Sunglasses: two dark lenses and a bridge. */}
+            <path
+              d="M46 45h12v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4z"
+              className="fill-current"
+              strokeWidth={2}
+            />
+            <path
+              d="M62 45h12v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4z"
+              className="fill-current"
+              strokeWidth={2}
+            />
+            <path d="M58 46h4" strokeWidth={2} />
+          </>
+        ) : eyesClosed ? (
           <>
             <path d="M51 50q3 3 6 0" />
             <path d="M63 50q3 3 6 0" />
@@ -130,14 +152,28 @@ export function Mascot({
         )}
         <path
           d={
-            eyesClosed
-              ? "M57 57h6"
-              : wilting
-                ? "M55 59q5-4 10 0"
-                : "M55 56q5 4 10 0"
+            asleep
+              ? "M58 57q2 2 4 0"
+              : eyesClosed
+                ? "M57 57h6"
+                : wilting
+                  ? "M55 59q5-4 10 0"
+                  : cool
+                    ? "M54 57q6 4 12-1"
+                    : "M55 56q5 4 10 0"
           }
         />
         {costume ? <Costume id={costume} /> : null}
+        {asleep ? (
+          <>
+            {/* A floppy nightcap with a bobble. */}
+            <path
+              d="M45 41q15-7 30 0l20-22q-30-6-50 22z"
+              className="fill-accent-soft"
+            />
+            <circle cx="96" cy="18" r="4.5" className="fill-surface" />
+          </>
+        ) : null}
       </g>
       {bloom.sparkles ? (
         <g strokeWidth={2} className="text-flame">
@@ -164,6 +200,13 @@ export function Mascot({
             strokeWidth={2}
           />
         </>
+      ) : null}
+      {asleep ? (
+        <g strokeWidth={3}>
+          <path d="M96 44h9l-9 10h9" />
+          <path d="M104 26h7l-7 8h7" strokeWidth={2.5} />
+          <path d="M108 6h5l-5 6h5" strokeWidth={2} />
+        </g>
       ) : null}
       {mood === "sleepy" ? (
         <g strokeWidth={2.5}>

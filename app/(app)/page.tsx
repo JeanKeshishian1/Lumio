@@ -42,7 +42,8 @@ export default async function TodayPage() {
       getSavageMode(),
     ]);
   // Savage mode (PLAN 3.12): a new line each hour, and Papatya wilts while
-  // nothing is done.
+  // nothing is done. Otherwise the mood follows the learner's clock and
+  // day (PLAN 3.7).
   const roast =
     savage && streak
       ? todayRoast(
@@ -53,9 +54,14 @@ export default async function TodayPage() {
           ),
         )
       : undefined;
-  const mood = roast?.wilting
-    ? "wilting"
-    : mascotMood(streak?.todayCounted ?? false, streak?.yesterday);
+  const mood = mascotMood({
+    hour: header.hour,
+    todayCounted: streak?.todayCounted ?? false,
+    yesterday: streak?.yesterday,
+    streak: streak?.shown ?? 0,
+    perfectQuizToday: header.perfectQuizToday,
+    savageWilting: roast?.wilting,
+  });
 
   return (
     <>
