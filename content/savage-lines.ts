@@ -28,7 +28,7 @@ import type { SavageLines } from "@/lib/savage/lines";
 
 export const savageLines: SavageLines = {
   // Nicknames for {name}. Add your own.
-  nicknames: ["esh", "eshu glir", "poz", "nigga", "yarram", "mongol", "shish"],
+  nicknames: ["esh", "eshu glir", "nigga", "yarram", "mongol", "shish"],
 
   // Inside jokes: mixed in with the Today lines, any day.
   // Example:  "Remember the thing? Papatya remembers.",
@@ -41,7 +41,7 @@ export const savageLines: SavageLines = {
     "Wrong, esh. Read the explanation before you embarrass us both again.",
     "That answer was so wrong it made the daisy wilt.",
     "Eshu glir, that's not it.",
-    "Incorrect. Did you even open the lesson, poz?",
+    "Incorrect. Did you even open the lesson, {name}?",
     "Wrong. Confidently, beautifully wrong.",
     "Who taught you that? Not Papatya. Nobody. You made it up.",
     "Wrong again. At this point it's a talent.",
@@ -55,11 +55,11 @@ export const savageLines: SavageLines = {
 
   // Today: nothing studied yet today. Papatya wilts next to it.
   nothingYet: [
-    "Papatya hasn't been watered today. She's wilting. This is on you, poz.",
+    "Papatya hasn't been watered today. She's wilting. This is on you, {name}.",
     "Zero minutes studied today. Impressive commitment to nothing, {name}.",
     "Your {days}-day streak is on life support and you're scrolling. Classic esh behaviour.",
     "Open a lesson. Any lesson. Papatya is begging, eshu glir.",
-    "The exam isn't going to postpone itself, poz.",
+    "The exam isn't going to postpone itself, {name}.",
     "Still nothing today? Papatya is writing her will.",
     "You opened the app. Wow. Now do literally anything else in it.",
     "Your textbooks miss you. Papatya doesn't. Papatya is furious.",
@@ -76,7 +76,7 @@ export const savageLines: SavageLines = {
 
   // Today: the streak is back to 0 after a missed day. Papatya wilts.
   streakDead: [
-    "Papatya hasn't been watered in days. She's dying. This is on you, poz.",
+    "Papatya hasn't been watered in days. She's dying. This is on you, {name}.",
     "Streak: 0. Just like your effort, {name}.",
     "You killed the streak. Papatya saw everything.",
     "A streak died here. Papatya is wearing black. Thanks, esh.",
@@ -86,14 +86,14 @@ export const savageLines: SavageLines = {
   // Today: the day after a streak freeze was used.
   freezeUsed: [
     "Papatya burned a streak freeze to cover your lazy ass yesterday. You're welcome.",
-    "A freeze got used yesterday. Papatya is shivering under a blanket because of you, poz.",
+    "A freeze got used yesterday. Papatya is shivering under a blanket because of you, {name}.",
     "Yesterday: nothing. Papatya froze herself to save your streak. Drama? Yes. Deserved? Also yes.",
     "{freezes} freezes left this month. Spend them wisely, eshu glir.",
   ],
 
   // Push notifications: the random daily nudges.
   reminders: [
-    "Papatya is thirsty and you're doing whatever that is. Study, poz.",
+    "Papatya is thirsty and you're doing whatever that is. Study, {name}.",
     "Open the app, esh. One question. You can manage one question.",
     "Your exam is getting closer. Your knowledge isn't.",
     "Papatya called. She says you're a disappointment. Prove her wrong.",
@@ -104,14 +104,14 @@ export const savageLines: SavageLines = {
 
   // Push notification at 21:00 when nothing counts today yet.
   streakSaver: [
-    "It's 9 PM and you've done nothing. Your {days}-day streak dies at midnight, poz.",
+    "It's 9 PM and you've done nothing. Your {days}-day streak dies at midnight, {name}.",
     "Papatya is wilting. You have till midnight to water her, esh.",
     "Nothing today? Really? One question saves the streak. Move, {name}.",
   ],
 
   // Push notification on Sunday at 19:00: the weekly recap is ready.
   recapReady: [
-    "Your weekly recap is in. Papatya has notes, poz.",
+    "Your weekly recap is in. Papatya has notes, {name}.",
     "Sunday judgement time. Come see what you did this week, {name}.",
   ],
 
@@ -123,14 +123,14 @@ export const savageLines: SavageLines = {
 
   // Weekly recap: some study, but under the plan.
   recapSlowWeek: [
-    "That was a week, technically. Barely any studying in it, poz.",
+    "That was a week, technically. Barely any studying in it, {name}.",
     "Papatya has seen more effort from a houseplant. She is a houseplant.",
     "Half a week of effort. The exam will be a whole exam, {name}.",
   ],
 
   // Weekly recap: nothing studied all week.
   recapEmptyWeek: [
-    "Nothing. All week. Bold strategy for someone with an exam, poz.",
+    "Nothing. All week. Bold strategy for someone with an exam, {name}.",
     "Zero study this week. Papatya reported you missing, esh.",
   ],
 
@@ -162,7 +162,7 @@ export const savageLines: SavageLines = {
     {
       when: "freezes-gone",
       title: "Out of Freezes, Out of Excuses",
-      text: "Used up this month's freezes. Living dangerously, poz.",
+      text: "Used up this month's freezes. Living dangerously, {name}.",
     },
     {
       when: "failed-quiz",
